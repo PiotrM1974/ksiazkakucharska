@@ -2,15 +2,15 @@
 
 Ostatnia aktualizacja: 2026-12-08
 
-## Etap 0 — rozpoznanie i szkielet (kod i build gotowe lokalnie; synchronizacja oczekuje)
+## Etap 0 — rozpoznanie i szkielet (ukończony)
 
 - [x] Potwierdzono istniejące publiczne repozytorium `PiotrM1974/ksiazkakucharska`, gałąź domyślną `main` i początkowy commit `a261a02f3b58afecbe4e3a692b6eaf0986acc903` z `README.md`.
-- [x] Rozpoznano brak lokalnego checkoutu Git. Host nie rozwiązywał `github.com` przez `git ls-remote`; do zachowania historii `main` użyty zostanie GitHub connector, a nie niezależna historia.
+- [x] Rozpoznano brak lokalnego checkoutu Git. Host nie rozwiązywał `github.com` przez `git ls-remote`; synchronizację wykonano GitHub connectorem, zachowując istniejący commit jako rodzica.
 - [x] Przygotowano natywny projekt Kotlin/Compose z ekranem startowym, podstawową nawigacją i filtrami.
 - [x] Dodano model domenowy, połączone filtrowanie kategorii, kuchni, urządzenia i czasu oraz początkowy schemat Room z relacjami dla wielu kuchni i wariantów urządzeń.
 - [x] Gradle 8.13, JDK 21, API 36; `:app:testDebugUnitTest` i `:app:assembleDebug` zakończyły się `BUILD SUCCESSFUL`.
 - [x] Debug APK: `app/build/outputs/apk/debug/app-debug.apk`.
-- [ ] Umieścić kod i dokumentację w istniejącej gałęzi `main` bez zastępowania wcześniejszego commita, a następnie potwierdzić commit zdalnie.
+- [x] Kod i dokumentację zsynchronizowano z `main`; commit `15b08642108e0a7e8c7aec677a05943a91e98d6f` został odczytany ponownie przez GitHub connector.
 - [ ] Sprawdzić model tabletu po podłączeniu; ADB dotychczas nie wykazał dostępnego urządzenia.
 
 ## Etap 1 — interfejs (rozpoczęty)
@@ -32,3 +32,4 @@ Jeszcze nieukończone. Zawartość etapów i kryteria odbioru opisano w [planie 
 - Podczas przetwarzania SDK pojawia się ostrzeżenie o SDK XML v4, którego starszy element narzędzi nie rozpoznaje w całości; samo budowanie kończy się powodzeniem.
 - `adb devices -l` nie wykazał podłączonego urządzenia, a emulator nie jest zainstalowany. UI nie zostało potwierdzone wizualnie na A9/A9+.
 - Aktualna baza nie zawiera jeszcze przepisów ani zdjęć. Warianty EY8328 nie są oznaczone jako sprawdzone w urządzeniu.
+
