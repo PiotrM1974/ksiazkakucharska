@@ -86,6 +86,14 @@ private val aglioSource = RecipeSource(
     verificationNote = "Porcje, składniki i 3/12 minut oparte na źródle; kroki w języku polskim są skróconą parafrazą. Brak testu domowego.",
 )
 
+private val pancakeSource = RecipeSource(
+    title = "Classic pancakes",
+    url = "https://www.bbcgoodfood.com/recipes/classic-pancakes",
+    publisher = "BBC Good Food",
+    accessDate = "2026-12-08",
+    verificationNote = "Podstawowe proporcje, wydajność 8 sztuk i czas 30 minut oparte na źródle; kroki parafrazowane.",
+)
+
 private fun householdVariant(
     id: String,
     device: PreparationDevice,
@@ -163,25 +171,27 @@ private val baseDemoRecipes = listOf(
     Recipe(
         id = "crepes-demo", title = "Francuskie naleśniki",
         description = "Cienkie naleśniki z prostego ciasta, do słodkich i wytrawnych dodatków.",
-        category = RecipeCategory.BREAKFAST, cuisines = setOf(Cuisine.FRENCH), servings = 4,
-        preparationMinutes = 10, cookingMinutes = 25,
+        category = RecipeCategory.BREAKFAST, cuisines = setOf(Cuisine.FRENCH), servings = 8,
+        preparationMinutes = 10, cookingMinutes = 20,
         ingredients = listOf(
-            amount("Mąka pszenna", "200", IngredientUnit.GRAM),
+            amount("Mąka pszenna", "100", IngredientUnit.GRAM),
             amount("Mleko", "300", IngredientUnit.MILLILITER),
-            amount("Jajka", "2", IngredientUnit.PIECE),
-            amount("Masło roztopione", "25", IngredientUnit.GRAM),
+            amount("Jajko", "1", IngredientUnit.PIECE),
+            amount("Olej", "15", IngredientUnit.MILLILITER),
             amount("Sól", "1", IngredientUnit.PINCH),
         ),
         preparationVariants = listOf(householdVariant(
             "crepes-pan", PreparationDevice.PAN, "Patelnia", 35,
             listOf(
-                step(1, "Wymieszaj mąkę, mleko, jajka, masło i sól do uzyskania gładkiego ciasta."),
-                step(2, "Odstaw ciasto na 10 minut." , 10),
-                step(3, "Rozgrzej lekko natłuszczoną patelnię. Wlej cienką porcję ciasta i rozprowadź."),
-                step(4, "Smaż do ścięcia brzegów, odwróć i dosmaż drugą stronę. Powtórz z resztą ciasta."),
+                step(1, "Przesiej mąkę i sól. Dodaj jajko, połowę mleka i ubij gładko, następnie wlej resztę mleka oraz olej."),
+                step(2, "Rozgrzej patelnię i rozprowadź odrobinę tłuszczu, nadmiar zlej."),
+                step(3, "Wlej cienką porcję ciasta, obracając patelnię, aby pokryło dno."),
+                step(4, "Smaż około pół minuty do minuty, odwróć i dosmaż drugą stronę. Powtórz z resztą ciasta."),
             ),
+            verification = PreparationVerification.SOURCE_SUPPORTED,
+            source = pancakeSource,
         )),
-        sources = listOf(householdDraft),
+        sources = listOf(pancakeSource),
     ),
     Recipe(
         id = "ratatouille-demo", title = "Ratatouille warzywne",
@@ -436,6 +446,14 @@ private val secondDraftRecipes = listOf(
     localDraft("mediterranean-baked-salmon", "Łosoś pieczony z warzywami", "Filet pieczony z warzywami; sprawdź czas dla grubości kawałka i swojego piekarnika.", RecipeCategory.MAIN, Cuisine.MEDITERRANEAN, 4, 15, 20, PreparationDevice.OVEN,
         listOf(amount("Filety z łososia", "500", IngredientUnit.GRAM), amount("Cukinia", "1", IngredientUnit.PIECE), amount("Pomidory", "200", IngredientUnit.GRAM), amount("Oliwa z oliwek", "15", IngredientUnit.MILLILITER), amount("Cytryna", "1", IngredientUnit.PIECE)),
         listOf("Rozgrzej piekarnik do temperatury zalecanej dla używanej metody pieczenia.", "Pokrój warzywa i ułóż w naczyniu, skrop oliwą.", "Połóż łososia na warzywach, dodaj cytrynę i przyprawy.", "Piecz do odpowiedniego ścięcia ryby; sprawdź środek i dostosuj czas do grubości filetu.")),
+    localDraft("bbc-real-tomato-soup", "Kremowa zupa pomidorowa", "Zupa z pomidorów z mlekiem i bazylią.", RecipeCategory.SOUP, Cuisine.OTHER, 4, 5, 25, PreparationDevice.POT,
+        listOf(amount("Oliwa z oliwek", "30", IngredientUnit.MILLILITER), amount("Cebula", "1", IngredientUnit.PIECE), amount("Czosnek", "1", IngredientUnit.PIECE), amount("Koncentrat pomidorowy", "15", IngredientUnit.GRAM), amount("Pomidory krojone", "400", IngredientUnit.GRAM), amount("Bazylia", "10", IngredientUnit.GRAM), amount("Mleko", "600", IngredientUnit.MILLILITER), amount("Soda oczyszczona", "1", IngredientUnit.PINCH)),
+        listOf("Na oliwie podduś posiekaną cebulę i czosnek do miękkości.", "Dodaj koncentrat pomidorowy, pomidory oraz bazylię. Doprowadź do wrzenia i gotuj łagodnie około 15 minut.", "Jeśli chcesz gładką zupę, zmiksuj ją blenderem.", "Rozprowadź sodę w odrobinie mleka, wlej do zupy razem z resztą mleka. Podgrzej, nie przypalając."),
+        source = RecipeSource("Real tomato soup", "https://www.bbcgoodfood.com/recipes/real-tomato-soup", "BBC Good Food", "2026-12-08", "Składniki i czas 5/25 minut oparte na źródle; kroki w języku polskim są parafrazą."), verification = PreparationVerification.SOURCE_SUPPORTED),
+    localDraft("bbc-chilli-con-carne", "Chili con carne", "Duszone mięso wołowe z fasolą i pomidorami.", RecipeCategory.MAIN, Cuisine.MEXICAN, 4, 10, 60, PreparationDevice.POT,
+        listOf(amount("Cebula", "1", IngredientUnit.PIECE), amount("Papryka", "1", IngredientUnit.PIECE), amount("Czosnek", "2", IngredientUnit.PIECE), amount("Olej", "15", IngredientUnit.MILLILITER), amount("Wołowina mielona", "500", IngredientUnit.GRAM), amount("Pomidory krojone", "400", IngredientUnit.GRAM), amount("Fasola czerwona", "410", IngredientUnit.GRAM), amount("Ryż", "240", IngredientUnit.GRAM)),
+        listOf("Posiekaj cebulę, paprykę i czosnek.", "Rozgrzej olej w garnku. Podduś cebulę i paprykę, dodaj czosnek oraz przyprawy.", "Dodaj mieloną wołowinę i smaż, rozdrabniając, aż zmieni kolor.", "Dodaj pomidory i odsączoną fasolę. Duś pod przykryciem do zgęstnienia; podawaj z osobno ugotowanym ryżem."),
+        source = RecipeSource("Chilli con carne recipe", "https://www.bbcgoodfood.com/recipes/chilli-con-carne-recipe", "BBC Good Food", "2026-12-08", "Porcje, składniki podstawowe i około 10/60 minut na podstawie źródła; polskie kroki są parafrazą."), verification = PreparationVerification.SOURCE_SUPPORTED),
 )
 
 val demoRecipes = baseDemoRecipes + additionalDraftRecipes + secondDraftRecipes
