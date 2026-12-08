@@ -340,15 +340,18 @@ private fun localDraft(
     device: PreparationDevice,
     ingredients: List<RecipeIngredient>,
     instructions: List<String>,
+    source: RecipeSource = householdDraft,
+    verification: PreparationVerification = PreparationVerification.NEEDS_HOME_TRIAL,
 ) = Recipe(
     id = id, title = title, description = description, category = category, cuisines = setOf(cuisine),
     servings = servings, preparationMinutes = preparationMinutes, cookingMinutes = cookingMinutes,
     ingredients = ingredients,
-    preparationVariants = listOf(householdVariant(
-        "$id-${device.name.lowercase()}", device, device.label, preparationMinutes + cookingMinutes,
-        instructions.mapIndexed { index, text -> step(index + 1, text) },
+    preparationVariants = listOf(PreparationVariant(
+        id = "$id-${device.name.lowercase()}", device = device, title = device.label,
+        totalMinutes = preparationMinutes + cookingMinutes, verification = verification,
+        steps = instructions.mapIndexed { index, text -> step(index + 1, text) }, source = source,
     )),
-    sources = listOf(householdDraft),
+    sources = listOf(source),
 )
 
 private val additionalDraftRecipes = listOf(
@@ -365,8 +368,10 @@ private val additionalDraftRecipes = listOf(
         listOf(amount("Makaron", "320", IngredientUnit.GRAM), amount("Pomidory krojone", "400", IngredientUnit.GRAM), amount("Oliwa z oliwek", "20", IngredientUnit.MILLILITER), amount("Czosnek", "2", IngredientUnit.PIECE), amount("Bazylia", "5", IngredientUnit.GRAM)),
         listOf("Ugotuj makaron al dente zgodnie z instrukcją na opakowaniu i zachowaj trochę wody.", "Na patelni podgrzej oliwę i krótko podduś posiekany czosnek.", "Dodaj pomidory, gotuj łagodnie aż sos zgęstnieje, po czym dodaj bazylię.", "Wymieszaj sos z makaronem; w razie potrzeby dodaj łyżkę wody z gotowania.")),
     localDraft("italian-mushroom-risotto", "Risotto z pieczarkami", "Ryż gotowany stopniowo z bulionem i pieczarkami.", RecipeCategory.MAIN, Cuisine.ITALIAN, 4, 10, 30, PreparationDevice.PAN,
-        listOf(amount("Ryż arborio", "300", IngredientUnit.GRAM), amount("Pieczarki", "250", IngredientUnit.GRAM), amount("Bulion warzywny", "900", IngredientUnit.MILLILITER), amount("Cebula", "1", IngredientUnit.PIECE), amount("Masło", "25", IngredientUnit.GRAM), amount("Parmezan", "40", IngredientUnit.GRAM)),
-        listOf("Podgrzej bulion w osobnym garnku. Cebulę drobno posiekaj, pieczarki pokrój.", "Na patelni zeszklij cebulę na części masła, dodaj pieczarki, następnie wsyp ryż i wymieszaj.", "Dolewaj gorący bulion partiami, mieszając; kolejną porcję dodawaj po wchłonięciu poprzedniej.", "Gdy ryż będzie miękki, ale sprężysty, zdejmij z ognia i wmieszaj resztę masła oraz parmezan.")),
+        listOf(amount("Ryż arborio", "300", IngredientUnit.GRAM), amount("Pieczarki", "250", IngredientUnit.GRAM), amount("Borowiki suszone", "50", IngredientUnit.GRAM), amount("Bulion warzywny", "1000", IngredientUnit.MILLILITER), amount("Cebula", "1", IngredientUnit.PIECE), amount("Czosnek", "2", IngredientUnit.PIECE), amount("Oliwa z oliwek", "30", IngredientUnit.MILLILITER), amount("Białe wino", "175", IngredientUnit.MILLILITER), amount("Masło", "25", IngredientUnit.GRAM), amount("Natka pietruszki", "10", IngredientUnit.GRAM), amount("Parmezan", "50", IngredientUnit.GRAM)),
+        listOf("Zalej suszone grzyby wrzątkiem i odstaw na około 20 minut; płyn zachowaj jako część wywaru.", "Podgrzej bulion. Na patelni podduś cebulę i czosnek na oliwie, dodaj pieczarki i namoczone grzyby.", "Wsyp ryż i mieszaj przez minutę. Wlej wino, a po jego wchłonięciu dolewaj gorący bulion partiami, często mieszając.", "Gdy ryż będzie miękki, lecz sprężysty, zdejmij z ognia, wmieszaj masło i parmezan. Odstaw na kilka minut i podawaj z natką."),
+        source = RecipeSource("Mushroom risotto", "https://www.bbcgoodfood.com/recipes/mushroom-risotto", "BBC Good Food", "2026-12-08", "Liczba porcji, składniki i czas przygotowania opracowane na podstawie źródła; polskie kroki są parafrazą. Wariant nie był testowany w domu."),
+        verification = PreparationVerification.SOURCE_SUPPORTED),
     localDraft("french-onion-soup", "Francuska zupa cebulowa", "Długo duszona cebula z bulionem; zapiekana grzanka jest opcjonalna.", RecipeCategory.SOUP, Cuisine.FRENCH, 4, 15, 50, PreparationDevice.POT,
         listOf(amount("Cebula", "700", IngredientUnit.GRAM), amount("Masło", "30", IngredientUnit.GRAM), amount("Bulion wołowy", "1000", IngredientUnit.MILLILITER), amount("Chleb", "4", IngredientUnit.PIECE), amount("Ser gruyère", "80", IngredientUnit.GRAM, optional = true)),
         listOf("Cebulę pokrój w cienkie półplasterki.", "Duś cebulę na małym ogniu z masłem, mieszając regularnie, aż będzie miękka i złocista.", "Wlej bulion i gotuj łagodnie, aby smaki się połączyły. Dopraw do smaku.", "Podawaj z grzanką; ser na grzance jest dodatkiem opcjonalnym.")),

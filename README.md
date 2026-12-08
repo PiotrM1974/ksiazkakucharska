@@ -9,7 +9,7 @@ Natywna, polskojęzyczna aplikacja Android dla tabletu Samsung Galaxy Tab A9/A9+
 - Room z migracjami, przepisami, wariantami urządzeń, ulubionymi, spiżarnią, pozycjami zakupów i wybranymi przepisami/porcjami.
 - Formularz tworzenia i edycji własnych przepisów, wyboru kategorii/kuchni/metody oraz usuwania z potwierdzeniem.
 - Orientacyjny szacunek kcal na porcję i dla całego dania, wyświetlany w katalogu, wynikach dopasowania i szczegółach. Nieznane składniki lub jednostki są jawnie wymieniane; jeśli nie ma żadnych zgodnych danych, aplikacja nie pokazuje zera jako wyniku.
-- Trzydzieści startowych przepisów: 24 domowe szkice wymagające próby i 6 wariantów air fryera opartych na instrukcji EY8328E0. Żaden nie jest potwierdzony testem na domowym urządzeniu.
+- Trzydzieści startowych przepisów: 23 domowe szkice wymagające próby, 6 wariantów air fryera z instrukcji EY8328E0 oraz risotto oparte na opublikowanym źródle kulinarnym. Żaden wariant nie jest potwierdzony testem na domowym urządzeniu.
 - Brak fotografii z prawem użycia: aplikacja pokazuje czytelny placeholder zamiast przypisywać daniu przypadkowe zdjęcie.
 - Import i eksport kopii JSON obejmują cały katalog przepisów oraz ulubione, spiżarnię, zakupy i wybrane porcje. Import scala rekordy zamiast czyścić istniejącą bazę.
 - Rozbudowa bazy do celu 30–50 i weryfikacja wizualna na tablecie pozostają do wykonania. JSON przechowuje ścieżki do mediów, ale nie pakuje plików zdjęć; zdjęcia użytkownika wymagają osobnego przeniesienia.

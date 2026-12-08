@@ -12,6 +12,6 @@ class DemoRecipeCatalogTest {
         assertEquals(demoRecipes.size, demoRecipes.map { it.id }.distinct().size)
         assertTrue(demoRecipes.all { it.ingredients.isNotEmpty() && it.preparationVariants.isNotEmpty() })
         assertTrue(demoRecipes.all { recipe -> recipe.preparationVariants.all { it.steps.isNotEmpty() } })
-        assertEquals(24, demoRecipes.count { recipe -> recipe.preparationVariants.all { it.verification == PreparationVerification.NEEDS_HOME_TRIAL } })
+        assertEquals(23, demoRecipes.count { recipe -> recipe.preparationVariants.all { it.verification == PreparationVerification.NEEDS_HOME_TRIAL } })
     }
 }
