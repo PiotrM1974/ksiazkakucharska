@@ -22,8 +22,9 @@ Ostatnia aktualizacja: 2026-12-08
 - Szacunek energii pokazuje kcal/porcję w katalogu i wynikach dopasowania oraz kcal/porcję i całe danie w szczegółach. Tabela lokalna opiera się na typowych wartościach USDA FoodData Central; nieobsługiwane składniki/jednostki są zgłaszane, a częściowy wynik jest oznaczony. Testy obejmują sumę/porcję oraz jawne pomijanie nieznanych danych.
 - Katalog startowy ma 33 pozycje: 19 własnych szkiców (status „wymaga próby domowej”), 6 ustawień EY8328E0 opartych na instrukcji producenta oraz 8 przepisów z danymi opartymi na BBC Good Food. Test jednostkowy sprawdza liczbę, unikalne ID i obecność składników/kroków. Raport źródeł, statusów i zdjęć jest w [docs/RECIPE_SOURCES.md](RECIPE_SOURCES.md). Obecnie nie ma dołączonych fotografii potraw.
 - Test kodeka kopii JSON porównuje przepisy i wszystkie typy danych użytkownika po round-trip, w tym brak ilości, oraz odrzuca nieobsługiwaną wersję i ulubione wskazujące na brakujący przepis. Biblioteka `org.json` jest wyłącznie zależnością testową. Pełny zestaw `:app:testDebugUnitTest :app:assembleDebug` zakończył się `BUILD SUCCESSFUL`.
+- Formularz własnych przepisów obsługuje teraz wiele niezależnych wariantów urządzeń, z osobnymi krokami dla każdego wariantu. Edycja istniejących wariantów zachowuje ich czas, temperaturę, model i status weryfikacji. Test jednostkowy sprawdza wiele wariantów i zachowanie tych danych; pełny zestaw testów i budowa APK zakończyły się `BUILD SUCCESSFUL`.
 - `:app:testDebugUnitTest :app:assembleDebug` po zmianach Room 3, kalkulatora zakupów i formularza własnego przepisu: `BUILD SUCCESSFUL`. Testy są jednostkowe; nie ma testu migracji Room na urządzeniu.
-- Pozostaje: test round-trip kopii na urządzeniu, formularz wielu wariantów i zdjęć, przenoszenie plików zdjęć w kopii, zwiększenie i uwiarygodnienie bazy do celu 30–50, testy UI/urządzenia oraz sprawdzenie zachowania przy dużym tekście.
+- Pozostaje: test round-trip kopii na urządzeniu, załączanie zdjęć i przenoszenie ich plików w kopii, zwiększenie i uwiarygodnienie bazy do celu 30–50, testy UI/urządzenia oraz sprawdzenie zachowania przy dużym tekście.
 
 ## Etapy 2–6
 
