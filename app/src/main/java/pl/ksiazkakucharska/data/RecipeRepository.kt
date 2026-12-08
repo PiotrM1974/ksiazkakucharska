@@ -35,6 +35,8 @@ class RecipeRepository(private val database: CookbookDatabase) {
         recipes
     }
 
+    suspend fun snapshotRecipes(): List<Recipe> = dao.getAllRecipeRows().mapNotNull { readRecipe(it.id) }
+
     suspend fun seedIfEmpty(recipes: List<Recipe>) {
         database.withTransaction {
             if (dao.getAllRecipeRows().isEmpty()) {

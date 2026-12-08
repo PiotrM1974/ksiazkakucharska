@@ -7,6 +7,8 @@ import android.content.Context
 import android.content.Intent
 import android.net.Uri
 import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Row
@@ -44,6 +46,7 @@ import pl.ksiazkakucharska.domain.matching.canonicalIngredientName
 import pl.ksiazkakucharska.domain.matching.PantryStock
 import pl.ksiazkakucharska.data.UserDataRepository
 import pl.ksiazkakucharska.data.RecipeRepository
+import pl.ksiazkakucharska.data.CookbookBackupCodec
 import pl.ksiazkakucharska.data.local.ShoppingItemEntity
 import pl.ksiazkakucharska.data.local.ShoppingRecipeSelectionEntity
 import pl.ksiazkakucharska.domain.shopping.RecipePortion
@@ -81,6 +84,27 @@ internal fun CookbookRoot(recipes: List<Recipe>, userData: UserDataRepository, r
     var catalogFilters by remember { mutableStateOf(RecipeCatalogFilters()) }
     var selectedRecipeId by remember { mutableStateOf<String?>(null) }
     var selectedVariantId by remember { mutableStateOf<String?>(null) }
+    var backupStatus by remember { mutableStateOf("") }
+    val exportBackup = rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("application/json")) { uri ->
+        if (uri != null) scope.launch {
+            backupStatus = runCatching {
+                val json = CookbookBackupCodec.encode(recipeRepository.snapshotRecipes(), userData.backupSnapshot())
+                requireNotNull(context.contentResolver.openOutputStream(uri)).bufferedWriter(Charsets.UTF_8).use { it.write(json) }
+                "Kopia JSON została zapisana."
+            }.getOrElse { "Nie udało się zapisać kopii: ${it.message ?: "błąd pliku"}" }
+        }
+    }
+    val importBackup = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
+        if (uri != null) scope.launch {
+            backupStatus = runCatching {
+                val json = requireNotNull(context.contentResolver.openInputStream(uri)).bufferedReader(Charsets.UTF_8).use { it.readText() }
+                val decoded = CookbookBackupCodec.decode(json)
+                decoded.recipes.forEach { recipeRepository.save(it) }
+                userData.mergeBackup(decoded.userData)
+                "Wczytano ${decoded.recipes.size} przepisów. Dane połączono z obecną bazą."
+            }.getOrElse { "Nie udało się wczytać kopii: ${it.message ?: "plik jest nieprawidłowy"}" }
+        }
+    }
     val favorites by userData.observeFavoriteIds().collectAsState(initial = emptySet())
     val pantry by userData.observePantry().collectAsState(initial = emptyList())
     val storedShopping by userData.observeShoppingItems().collectAsState(initial = emptyList())
@@ -277,6 +301,9 @@ internal fun CookbookRoot(recipes: List<Recipe>, userData: UserDataRepository, r
                         )
                         AppScreen.SETTINGS -> SettingsScreen(
                             onMyRecipes = { screen = AppScreen.MY_RECIPES },
+                            onExportBackup = { exportBackup.launch("ksiazkakucharska-kopia.json") },
+                            onImportBackup = { importBackup.launch(arrayOf("application/json", "text/json")) },
+                            backupStatus = backupStatus,
                             modifier = Modifier.weight(1f).fillMaxHeight().padding(horizontal = if (wide) 64.dp else 18.dp, vertical = 16.dp),
                         )
                         AppScreen.MY_RECIPES -> MyRecipesScreen(

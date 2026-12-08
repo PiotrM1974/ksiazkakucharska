@@ -18,10 +18,11 @@ Ostatnia aktualizacja: 2026-12-08
 - Dostępne widoki: start, katalog, szczegóły przepisu, gotowanie krok po kroku, spiżarnia, dopasowanie, ulubione, zakupy i ustawienia. Szeroki ekran pokazuje katalog obok szczegółów.
 - Tryb gotowania ma minutniki i utrzymuje ekran włączony tylko w aktywnym widoku. Lista zakupów zapisuje pozycje lokalnie, scala potrzebne ilości, uwzględnia spiżarnię i zapisuje wybór przepisów/porcji. Ręczne pozycje i edycje pozostają w liście przy ponownym przeliczeniu.
 - Formularz dodaje własny przepis do Room; składniki wpisuje się jako `nazwa; ilość; jednostka`, kroki po jednym w linii. Obecny formularz zapisuje domyślną kategorię „Dania główne” i wariant „Garnek”.
+- Ustawienia eksportują katalog i dane użytkownika do wersjonowanego JSON przez Android SAF. Import waliduje strukturę przed zapisem i scala dane, zachowując istniejące rekordy. Nie kopiuje binarnych plików zdjęć; ich ścieżki są częścią metadanych.
 - Szacunek energii pokazuje kcal/porcję w katalogu i wynikach dopasowania oraz kcal/porcję i całe danie w szczegółach. Tabela lokalna opiera się na typowych wartościach USDA FoodData Central; nieobsługiwane składniki/jednostki są zgłaszane, a częściowy wynik jest oznaczony. Testy obejmują sumę/porcję oraz jawne pomijanie nieznanych danych.
 - Katalog startowy ma 10 pozycji demonstracyjnych: 4 opracowane lokalnie i oznaczone jako wymagające próby oraz 6 ustawień air fryera opartych na instrukcji EY8328E0. Brak zdjęć zastępczych dla rzeczywistych fotografii; obecnie nie ma dołączonych fotografii potraw.
 - `:app:testDebugUnitTest :app:assembleDebug` po zmianach Room 3, kalkulatora zakupów i formularza własnego przepisu: `BUILD SUCCESSFUL`. Testy są jednostkowe; nie ma testu migracji Room na urządzeniu.
-- Pozostaje: eksport/import kopii danych, pełniejszy formularz własnego przepisu (kuchnie, kategorie, kilka wariantów i zdjęcia), zwiększenie i uwiarygodnienie bazy do celu 30–50, testy UI/urządzenia oraz sprawdzenie zachowania przy dużym tekście.
+- Pozostaje: test round-trip kopii na urządzeniu, pełniejszy formularz własnego przepisu (kuchnie, kategorie, kilka wariantów i zdjęcia), przenoszenie plików zdjęć w kopii, zwiększenie i uwiarygodnienie bazy do celu 30–50, testy UI/urządzenia oraz sprawdzenie zachowania przy dużym tekście.
 
 ## Etapy 2–6
 
@@ -37,5 +38,6 @@ Są w toku i nie są ukończone. Zawartość etapów i kryteria odbioru opisano 
 - Podczas przetwarzania SDK pojawia się ostrzeżenie o SDK XML v4, którego starszy element narzędzi nie rozpoznaje w całości; samo budowanie kończy się powodzeniem.
 - `adb devices -l` nie wykazał podłączonego urządzenia, a emulator nie jest zainstalowany. UI nie zostało potwierdzone wizualnie na A9/A9+.
 - ADB nie wykazuje podłączonego urządzenia; emulator nie jest zainstalowany. UI nie zostało potwierdzone wizualnie na A9/A9+.
+- JSON backup skompilował się, ale import/eksport nie został jeszcze przetestowany na urządzeniu ani round-trip w runtime.
 - Sześć wariantów EY8328E0 ma status źródłowy, nie testu domowego. Cztery inne przepisy są lokalnymi szkicami z etykietą wymaganej próby.
 - Nie ma dołączonych zdjęć potraw. UI wyświetla jawny placeholder.

@@ -15,6 +15,18 @@ import pl.ksiazkakucharska.domain.matching.canonicalIngredientName
 class UserDataRepository(database: CookbookDatabase) {
     private val dao = database.userDataDao()
 
+    suspend fun backupSnapshot() = UserDataBackupSnapshot(
+        favorites = dao.getFavorites(), pantry = dao.getPantryItems(), shopping = dao.getShoppingItems(),
+        selectedRecipes = dao.getShoppingRecipeSelections(),
+    )
+
+    suspend fun mergeBackup(snapshot: UserDataBackupSnapshot) {
+        dao.putFavorites(snapshot.favorites)
+        dao.putPantryItems(snapshot.pantry)
+        dao.putShoppingItems(snapshot.shopping)
+        dao.putShoppingRecipeSelections(snapshot.selectedRecipes)
+    }
+
     fun observeFavoriteIds(): Flow<Set<String>> = dao.observeFavoriteIds().map { it.toSet() }
 
     suspend fun addFavorite(recipeId: String) {
@@ -73,3 +85,10 @@ class UserDataRepository(database: CookbookDatabase) {
     private inline fun <reified T : Enum<T>> enumOrNull(value: String): T? =
         runCatching { enumValueOf<T>(value) }.getOrNull()
 }
+
+data class UserDataBackupSnapshot(
+    val favorites: List<FavoriteEntity>,
+    val pantry: List<PantryItemEntity>,
+    val shopping: List<ShoppingItemEntity>,
+    val selectedRecipes: List<ShoppingRecipeSelectionEntity>,
+)

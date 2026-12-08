@@ -11,7 +11,8 @@ Natywna, polskojęzyczna aplikacja Android dla tabletu Samsung Galaxy Tab A9/A9+
 - Orientacyjny szacunek kcal na porcję i dla całego dania, wyświetlany w katalogu, wynikach dopasowania i szczegółach. Nieznane składniki lub jednostki są jawnie wymieniane; jeśli nie ma żadnych zgodnych danych, aplikacja nie pokazuje zera jako wyniku.
 - Dziesięć startowych przykładów; część jest szkicem wymagającym próby domowej, a sześć wariantów opiera się na instrukcji producenta EY8328E0. Nie są potwierdzone testem na domowym urządzeniu.
 - Brak fotografii z prawem użycia: aplikacja pokazuje czytelny placeholder zamiast przypisywać daniu przypadkowe zdjęcie.
-- Eksport/import danych, pełna rozbudowana baza 30–50 przepisów i weryfikacja wizualna na tablecie pozostają do wykonania.
+- Import i eksport kopii JSON obejmują cały katalog przepisów oraz ulubione, spiżarnię, zakupy i wybrane porcje. Import scala rekordy zamiast czyścić istniejącą bazę.
+- Rozbudowa bazy do celu 30–50 i weryfikacja wizualna na tablecie pozostają do wykonania. JSON przechowuje ścieżki do mediów, ale nie pakuje plików zdjęć; zdjęcia użytkownika wymagają osobnego przeniesienia.
 
 Szacowanie kalorii korzysta z lokalnej tabeli typowych wartości energetycznych na podstawie [USDA FoodData Central](https://fdc.nal.usda.gov/); wynik jest przybliżony i zależy od marki, odmiany oraz rzeczywistej masy produktów. Ilości w sztukach lub jednostkach bez bezpiecznego przelicznika są pomijane z ostrzeżeniem.
 

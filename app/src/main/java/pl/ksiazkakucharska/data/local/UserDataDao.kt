@@ -9,6 +9,8 @@ import kotlinx.coroutines.flow.Flow
 
 @Dao
 interface UserDataDao {
+    @Query("SELECT * FROM favorites")
+    suspend fun getFavorites(): List<FavoriteEntity>
     @Query("SELECT recipeId FROM favorites ORDER BY addedAtEpochMillis DESC")
     fun observeFavoriteIds(): Flow<List<String>>
 
@@ -21,6 +23,9 @@ interface UserDataDao {
     @Query("SELECT * FROM pantry_items ORDER BY displayName COLLATE NOCASE")
     fun observePantry(): Flow<List<PantryItemEntity>>
 
+    @Query("SELECT * FROM pantry_items")
+    suspend fun getPantryItems(): List<PantryItemEntity>
+
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun putPantryItem(item: PantryItemEntity)
 
@@ -29,6 +34,9 @@ interface UserDataDao {
 
     @Query("SELECT * FROM shopping_items ORDER BY displayOrder, displayName COLLATE NOCASE")
     fun observeShoppingItems(): Flow<List<ShoppingItemEntity>>
+
+    @Query("SELECT * FROM shopping_items ORDER BY displayOrder")
+    suspend fun getShoppingItems(): List<ShoppingItemEntity>
 
     @Query("DELETE FROM shopping_items")
     suspend fun clearShoppingItems()
@@ -45,6 +53,9 @@ interface UserDataDao {
     @Query("SELECT * FROM shopping_recipe_selections ORDER BY displayOrder")
     fun observeShoppingRecipeSelections(): Flow<List<ShoppingRecipeSelectionEntity>>
 
+    @Query("SELECT * FROM shopping_recipe_selections ORDER BY displayOrder")
+    suspend fun getShoppingRecipeSelections(): List<ShoppingRecipeSelectionEntity>
+
     @Query("DELETE FROM shopping_recipe_selections")
     suspend fun clearShoppingRecipeSelections()
 
@@ -56,4 +67,10 @@ interface UserDataDao {
         clearShoppingRecipeSelections()
         putShoppingRecipeSelections(items)
     }
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun putFavorites(items: List<FavoriteEntity>)
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun putPantryItems(items: List<PantryItemEntity>)
 }

@@ -545,12 +545,23 @@ private fun normalizedUnit(unit: String) = when (unit.trim().lowercase()) {
 }
 
 @Composable
-internal fun SettingsScreen(onMyRecipes: () -> Unit, modifier: Modifier = Modifier) {
+internal fun SettingsScreen(
+    onMyRecipes: () -> Unit,
+    onExportBackup: () -> Unit,
+    onImportBackup: () -> Unit,
+    backupStatus: String,
+    modifier: Modifier = Modifier,
+) {
     Column(modifier.verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(16.dp)) {
         Text("Ustawienia", style = MaterialTheme.typography.headlineMedium, fontFamily = FontFamily.Serif, fontWeight = FontWeight.Bold)
         Text("Dane aplikacji pozostają lokalnie na urządzeniu.", style = MaterialTheme.typography.bodyLarge)
         Button(onClick = onMyRecipes) { Text("Moje przepisy") }
-        EmptyCard("Kopie i wygląd", "Eksport, import oraz wybór rozmiaru tekstu będą dostępne po ukończeniu magazynu danych użytkownika.")
+        Text("Kopia JSON obejmuje przepisy, ulubione, spiżarnię i listę zakupów. Import łączy dane z obecną bazą.", style = MaterialTheme.typography.bodyLarge)
+        Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+            OutlinedButton(onClick = onExportBackup, modifier = Modifier.weight(1f)) { Text("Eksportuj kopię") }
+            Button(onClick = onImportBackup, modifier = Modifier.weight(1f)) { Text("Importuj kopię") }
+        }
+        if (backupStatus.isNotBlank()) Text(backupStatus, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.primary)
     }
 }
 
