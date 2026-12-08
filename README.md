@@ -7,7 +7,7 @@ Natywna, polskojęzyczna aplikacja Android dla tabletu Samsung Galaxy Tab A9/A9+
 - Ekran startowy, katalog, szczegóły, tryb gotowania z minutnikami i utrzymaniem ekranu, spiżarnia, dopasowanie składników, ulubione i lista zakupów.
 - Filtry kuchni, kategorii, urządzenia i czasu. Układ katalogu i szczegółów obok siebie przy szerokim ekranie.
 - Room z migracjami, przepisami, wariantami urządzeń, ulubionymi, spiżarnią, pozycjami zakupów i wybranymi przepisami/porcjami.
-- Formularz zapisu własnego przepisu do lokalnej bazy.
+- Formularz tworzenia i edycji własnych przepisów, wyboru kategorii/kuchni/metody oraz usuwania z potwierdzeniem.
 - Orientacyjny szacunek kcal na porcję i dla całego dania, wyświetlany w katalogu, wynikach dopasowania i szczegółach. Nieznane składniki lub jednostki są jawnie wymieniane; jeśli nie ma żadnych zgodnych danych, aplikacja nie pokazuje zera jako wyniku.
 - Dziesięć startowych przykładów; część jest szkicem wymagającym próby domowej, a sześć wariantów opiera się na instrukcji producenta EY8328E0. Nie są potwierdzone testem na domowym urządzeniu.
 - Brak fotografii z prawem użycia: aplikacja pokazuje czytelny placeholder zamiast przypisywać daniu przypadkowe zdjęcie.

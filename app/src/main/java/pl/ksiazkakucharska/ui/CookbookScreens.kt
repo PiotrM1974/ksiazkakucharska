@@ -566,17 +566,63 @@ internal fun SettingsScreen(
 }
 
 @Composable
-internal fun MyRecipesScreen(onBack: () -> Unit, onSave: (Recipe) -> Unit, modifier: Modifier = Modifier) {
+internal fun MyRecipesScreen(
+    recipes: List<Recipe>,
+    onBack: () -> Unit,
+    onSave: (Recipe) -> Unit,
+    onDelete: (String) -> Unit,
+    modifier: Modifier = Modifier,
+) {
     var title by remember { mutableStateOf("") }
     var ingredientsText by remember { mutableStateOf("") }
     var stepsText by remember { mutableStateOf("") }
     var servings by remember { mutableStateOf("4") }
     var saved by remember { mutableStateOf(false) }
+    var editing by remember { mutableStateOf<Recipe?>(null) }
+    var cuisine by remember { mutableStateOf(Cuisine.POLISH) }
+    var category by remember { mutableStateOf(RecipeCategory.MAIN) }
+    var device by remember { mutableStateOf(PreparationDevice.POT) }
+    var pendingDelete by remember { mutableStateOf<Recipe?>(null) }
     Column(modifier.verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(16.dp)) {
         Text("Moje przepisy", style = MaterialTheme.typography.headlineMedium, fontFamily = FontFamily.Serif, fontWeight = FontWeight.Bold)
-        Text("Dodaj przepis do lokalnej bazy. Każdy składnik wpisz w osobnej linii: nazwa; ilość; jednostka.", style = MaterialTheme.typography.bodyLarge)
+        Text("Twoje przepisy są zapisane lokalnie. Wybierz wpis, aby go poprawić, albo dodaj nowy. Składnik wpisz jako: nazwa; ilość; jednostka.", style = MaterialTheme.typography.bodyLarge)
+        if (recipes.isEmpty()) EmptyCard("Brak własnych przepisów", "Wpisane przepisy pojawią się tutaj i będą dostępne offline.")
+        recipes.forEach { recipe ->
+            Card(colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface)) {
+                Row(Modifier.fillMaxWidth().padding(12.dp), verticalAlignment = Alignment.CenterVertically) {
+                    Text(recipe.title, Modifier.weight(1f), style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
+                    Text("Edytuj", Modifier.clickable {
+                        editing = recipe
+                        title = recipe.title
+                        servings = recipe.servings.toString()
+                        category = recipe.category
+                        cuisine = recipe.cuisines.firstOrNull() ?: Cuisine.POLISH
+                        device = recipe.preparationVariants.firstOrNull()?.device ?: PreparationDevice.POT
+                        ingredientsText = recipe.ingredients.joinToString("\n") { item ->
+                            "${item.name}; ${item.quantity?.stripTrailingZeros()?.toPlainString().orEmpty()}; ${item.unit.label.ifBlank { "szt." }}"
+                        }
+                        stepsText = recipe.preparationVariants.firstOrNull()?.steps.orEmpty().joinToString("\n") { it.instruction }
+                        saved = false
+                    }.padding(10.dp), color = MaterialTheme.colorScheme.primary)
+                    Text("Usuń", Modifier.clickable { pendingDelete = recipe }.padding(10.dp), color = MaterialTheme.colorScheme.secondary)
+                }
+            }
+        }
+        Text(if (editing == null) "Nowy przepis" else "Edytuj: ${editing?.title}", style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold)
         OutlinedTextField(title, { title = it; saved = false }, Modifier.fillMaxWidth(), label = { Text("Nazwa dania") }, singleLine = true)
         OutlinedTextField(servings, { servings = it.filter(Char::isDigit) }, label = { Text("Liczba porcji") }, singleLine = true)
+        Text("Kategoria", style = MaterialTheme.typography.titleMedium)
+        Row(Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            RecipeCategory.entries.forEach { option -> FilterChip(selected = category == option, onClick = { category = option }, label = { Text(option.label) }) }
+        }
+        Text("Kuchnia", style = MaterialTheme.typography.titleMedium)
+        Row(Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            Cuisine.entries.filter { it != Cuisine.OTHER }.forEach { option -> FilterChip(selected = cuisine == option, onClick = { cuisine = option }, label = { Text(option.label) }) }
+        }
+        Text("Metoda przygotowania dla wpisywanych kroków", style = MaterialTheme.typography.titleMedium)
+        Row(Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            PreparationDevice.entries.forEach { option -> FilterChip(selected = device == option, onClick = { device = option }, label = { Text(option.label) }) }
+        }
         OutlinedTextField(ingredientsText, { ingredientsText = it; saved = false }, Modifier.fillMaxWidth().height(160.dp), label = { Text("Składniki") }, minLines = 4)
         OutlinedTextField(stepsText, { stepsText = it; saved = false }, Modifier.fillMaxWidth().height(180.dp), label = { Text("Kroki przygotowania") }, minLines = 4)
         Button(onClick = {
@@ -592,15 +638,27 @@ internal fun MyRecipesScreen(onBack: () -> Unit, onSave: (Recipe) -> Unit, modif
             }
             val parsedSteps = stepsText.lines().map(String::trim).filter(String::isNotBlank).mapIndexed { index, text -> RecipeStep(index + 1, text) }
             if (title.isNotBlank() && parsedIngredients.isNotEmpty() && parsedSteps.isNotEmpty() && (servings.toIntOrNull() ?: 0) > 0) {
-                val variantId = UUID.randomUUID().toString()
-                onSave(Recipe(UUID.randomUUID().toString(), title.trim(), "Własny przepis", RecipeCategory.MAIN, emptySet(), servings.toInt(), 0, 0, parsedIngredients,
-                    listOf(PreparationVariant(variantId, PreparationDevice.POT, "Przygotowanie", 0, verification = PreparationVerification.UNVERIFIED, steps = parsedSteps)),
-                    isUserCreated = true))
+                val old = editing
+                val variants = if (old == null) listOf(PreparationVariant(UUID.randomUUID().toString(), device, device.label, 0, verification = PreparationVerification.UNVERIFIED, steps = parsedSteps))
+                    else old.preparationVariants.mapIndexed { index, variant -> if (index == 0) variant.copy(device = device, title = device.label, steps = parsedSteps) else variant }
+                onSave(Recipe(old?.id ?: UUID.randomUUID().toString(), title.trim(), old?.description ?: "Własny przepis", category, setOf(cuisine), servings.toInt(),
+                    old?.preparationMinutes ?: 0, old?.cookingMinutes ?: 0, parsedIngredients, variants,
+                    notes = old?.notes.orEmpty(), sources = old?.sources.orEmpty(), mediaSources = old?.mediaSources.orEmpty(), isUserCreated = true))
                 saved = true
             }
         }, enabled = title.isNotBlank() && ingredientsText.isNotBlank() && stepsText.isNotBlank()) { Text("Zapisz przepis") }
         if (saved) Text("Zapisano w lokalnej bazie przepisów.", color = MaterialTheme.colorScheme.primary, style = MaterialTheme.typography.bodyLarge)
+        if (editing != null) OutlinedButton(onClick = { editing = null; title = ""; ingredientsText = ""; stepsText = ""; servings = "4"; saved = false }) { Text("Anuluj edycję") }
         OutlinedButton(onClick = onBack) { Text("Wróć do ustawień") }
+    }
+    pendingDelete?.let { recipe ->
+        androidx.compose.material3.AlertDialog(
+            onDismissRequest = { pendingDelete = null },
+            title = { Text("Usunąć przepis?") },
+            text = { Text("„${recipe.title}” zostanie usunięty z lokalnej bazy.") },
+            confirmButton = { Button(onClick = { onDelete(recipe.id); pendingDelete = null; if (editing?.id == recipe.id) editing = null }) { Text("Usuń") } },
+            dismissButton = { OutlinedButton(onClick = { pendingDelete = null }) { Text("Anuluj") } },
+        )
     }
 }
 

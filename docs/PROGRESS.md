@@ -17,12 +17,12 @@ Ostatnia aktualizacja: 2026-12-08
 
 - Dostępne widoki: start, katalog, szczegóły przepisu, gotowanie krok po kroku, spiżarnia, dopasowanie, ulubione, zakupy i ustawienia. Szeroki ekran pokazuje katalog obok szczegółów.
 - Tryb gotowania ma minutniki i utrzymuje ekran włączony tylko w aktywnym widoku. Lista zakupów zapisuje pozycje lokalnie, scala potrzebne ilości, uwzględnia spiżarnię i zapisuje wybór przepisów/porcji. Ręczne pozycje i edycje pozostają w liście przy ponownym przeliczeniu.
-- Formularz dodaje własny przepis do Room; składniki wpisuje się jako `nazwa; ilość; jednostka`, kroki po jednym w linii. Obecny formularz zapisuje domyślną kategorię „Dania główne” i wariant „Garnek”.
+- Formularz własnych przepisów pokazuje lokalne wpisy oraz obsługuje dodanie, edycję i usunięcie z potwierdzeniem. Można wskazać kategorię, kuchnię i metodę przygotowania; składniki wpisuje się jako `nazwa; ilość; jednostka`, kroki po jednym w linii.
 - Ustawienia eksportują katalog i dane użytkownika do wersjonowanego JSON przez Android SAF. Import waliduje strukturę przed zapisem i scala dane, zachowując istniejące rekordy. Nie kopiuje binarnych plików zdjęć; ich ścieżki są częścią metadanych.
 - Szacunek energii pokazuje kcal/porcję w katalogu i wynikach dopasowania oraz kcal/porcję i całe danie w szczegółach. Tabela lokalna opiera się na typowych wartościach USDA FoodData Central; nieobsługiwane składniki/jednostki są zgłaszane, a częściowy wynik jest oznaczony. Testy obejmują sumę/porcję oraz jawne pomijanie nieznanych danych.
 - Katalog startowy ma 10 pozycji demonstracyjnych: 4 opracowane lokalnie i oznaczone jako wymagające próby oraz 6 ustawień air fryera opartych na instrukcji EY8328E0. Brak zdjęć zastępczych dla rzeczywistych fotografii; obecnie nie ma dołączonych fotografii potraw.
 - `:app:testDebugUnitTest :app:assembleDebug` po zmianach Room 3, kalkulatora zakupów i formularza własnego przepisu: `BUILD SUCCESSFUL`. Testy są jednostkowe; nie ma testu migracji Room na urządzeniu.
-- Pozostaje: test round-trip kopii na urządzeniu, pełniejszy formularz własnego przepisu (kuchnie, kategorie, kilka wariantów i zdjęcia), przenoszenie plików zdjęć w kopii, zwiększenie i uwiarygodnienie bazy do celu 30–50, testy UI/urządzenia oraz sprawdzenie zachowania przy dużym tekście.
+- Pozostaje: test round-trip kopii na urządzeniu, formularz wielu wariantów i zdjęć, przenoszenie plików zdjęć w kopii, zwiększenie i uwiarygodnienie bazy do celu 30–50, testy UI/urządzenia oraz sprawdzenie zachowania przy dużym tekście.
 
 ## Etapy 2–6
 

@@ -307,8 +307,10 @@ internal fun CookbookRoot(recipes: List<Recipe>, userData: UserDataRepository, r
                             modifier = Modifier.weight(1f).fillMaxHeight().padding(horizontal = if (wide) 64.dp else 18.dp, vertical = 16.dp),
                         )
                         AppScreen.MY_RECIPES -> MyRecipesScreen(
+                            recipes = recipes.filter { it.isUserCreated },
                             onBack = { screen = AppScreen.SETTINGS },
                             onSave = { recipe -> scope.launch { recipeRepository.save(recipe) } },
+                            onDelete = { id -> scope.launch { recipeRepository.delete(id) } },
                             modifier = Modifier.weight(1f).fillMaxHeight().padding(20.dp),
                         )
                         AppScreen.DETAILS -> selectedRecipe?.let { recipe ->
