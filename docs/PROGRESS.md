@@ -20,7 +20,7 @@ Ostatnia aktualizacja: 2026-12-08
 - Formularz własnych przepisów pokazuje lokalne wpisy oraz obsługuje dodanie, edycję i usunięcie z potwierdzeniem. Można wskazać kategorię, kuchnię i metodę przygotowania; składniki wpisuje się jako `nazwa; ilość; jednostka`, kroki po jednym w linii.
 - Ustawienia eksportują katalog i dane użytkownika do wersjonowanego JSON przez Android SAF. Import waliduje strukturę przed zapisem i scala dane, zachowując istniejące rekordy. Nie kopiuje binarnych plików zdjęć; ich ścieżki są częścią metadanych.
 - Szacunek energii pokazuje kcal/porcję w katalogu i wynikach dopasowania oraz kcal/porcję i całe danie w szczegółach. Tabela lokalna opiera się na typowych wartościach USDA FoodData Central; nieobsługiwane składniki/jednostki są zgłaszane, a częściowy wynik jest oznaczony. Testy obejmują sumę/porcję oraz jawne pomijanie nieznanych danych.
-- Katalog startowy ma 31 pozycji: 21 własnych szkiców (status „wymaga próby domowej”), 6 ustawień EY8328E0 opartych na instrukcji producenta oraz 4 przepisy z danymi opartymi na BBC Good Food. Test jednostkowy sprawdza liczbę, unikalne ID i obecność składników/kroków. Obecnie nie ma dołączonych fotografii potraw.
+- Katalog startowy ma 31 pozycji: 20 własnych szkiców (status „wymaga próby domowej”), 6 ustawień EY8328E0 opartych na instrukcji producenta oraz 5 przepisów z danymi opartymi na BBC Good Food. Test jednostkowy sprawdza liczbę, unikalne ID i obecność składników/kroków. Obecnie nie ma dołączonych fotografii potraw.
 - `:app:testDebugUnitTest :app:assembleDebug` po zmianach Room 3, kalkulatora zakupów i formularza własnego przepisu: `BUILD SUCCESSFUL`. Testy są jednostkowe; nie ma testu migracji Room na urządzeniu.
 - Pozostaje: test round-trip kopii na urządzeniu, formularz wielu wariantów i zdjęć, przenoszenie plików zdjęć w kopii, zwiększenie i uwiarygodnienie bazy do celu 30–50, testy UI/urządzenia oraz sprawdzenie zachowania przy dużym tekście.
 
@@ -39,5 +39,5 @@ Są w toku i nie są ukończone. Zawartość etapów i kryteria odbioru opisano 
 - `adb devices -l` nie wykazał podłączonego urządzenia, a emulator nie jest zainstalowany. UI nie zostało potwierdzone wizualnie na A9/A9+.
 - ADB nie wykazuje podłączonego urządzenia; emulator nie jest zainstalowany. UI nie zostało potwierdzone wizualnie na A9/A9+.
 - JSON backup skompilował się, ale import/eksport nie został jeszcze przetestowany na urządzeniu ani round-trip w runtime.
-- Sześć wariantów EY8328E0 oraz cztery przepisy kulinarne mają status oparty na źródłach, nie testu domowego. Pozostałe 21 przepisów to lokalne szkice z etykietą wymaganej próby.
+- Sześć wariantów EY8328E0 oraz pięć przepisów kulinarnych mają status oparty na źródłach, nie testu domowego. Pozostałe 20 przepisów to lokalne szkice z etykietą wymaganej próby.
 - Nie ma dołączonych zdjęć potraw. UI wyświetla jawny placeholder.

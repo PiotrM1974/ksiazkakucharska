@@ -78,20 +78,30 @@ private val householdDraft = RecipeSource(
     verificationNote = "Przykładowy wpis do budowy interfejsu; przed użyciem należy sprawdzić ilości i przebieg.",
 )
 
+private val aglioSource = RecipeSource(
+    title = "Spaghetti aglio e olio",
+    url = "https://www.bbcgoodfood.com/recipes/spaghetti-aglio-e-olio",
+    publisher = "BBC Good Food",
+    accessDate = "2026-12-08",
+    verificationNote = "Porcje, składniki i 3/12 minut oparte na źródle; kroki w języku polskim są skróconą parafrazą. Brak testu domowego.",
+)
+
 private fun householdVariant(
     id: String,
     device: PreparationDevice,
     title: String,
     minutes: Int,
     steps: List<RecipeStep>,
+    verification: PreparationVerification = PreparationVerification.NEEDS_HOME_TRIAL,
+    source: RecipeSource = householdDraft,
 ) = PreparationVariant(
     id = id,
     device = device,
     title = title,
     totalMinutes = minutes,
-    verification = PreparationVerification.NEEDS_HOME_TRIAL,
+    verification = verification,
     steps = steps,
-    source = householdDraft,
+    source = source,
 )
 
 /** Local UI examples. Only EY8328 settings are manufacturer-sourced; none are marked device-tested. */
@@ -124,32 +134,31 @@ private val baseDemoRecipes = listOf(
         id = "aglio-olio-demo", title = "Spaghetti aglio e olio",
         description = "Makaron z czosnkiem, oliwą i natką pietruszki.",
         category = RecipeCategory.MAIN, cuisines = setOf(Cuisine.ITALIAN), servings = 2,
-        preparationMinutes = 10, cookingMinutes = 15,
+        preparationMinutes = 3, cookingMinutes = 12,
         ingredients = listOf(
             amount("Spaghetti", "200", IngredientUnit.GRAM),
             amount("Oliwa z oliwek", "45", IngredientUnit.MILLILITER),
-            amount("Czosnek", "3", IngredientUnit.PIECE),
-            amount("Płatki chili", "1", IngredientUnit.TEASPOON, optional = true),
+            amount("Czosnek", "4", IngredientUnit.PIECE),
+            amount("Papryczka chili", "0.5", IngredientUnit.PIECE, optional = true),
             amount("Natka pietruszki", "10", IngredientUnit.GRAM),
-            amount("Sól", unit = IngredientUnit.TO_TASTE),
         ),
         preparationVariants = listOf(
-            householdVariant("aglio-pot-pan", PreparationDevice.POT, "Garnek i patelnia", 25,
+            householdVariant("aglio-pot-pan", PreparationDevice.POT, "Garnek i patelnia", 15,
                 listOf(
                     step(1, "Ugotuj spaghetti w osolonej wodzie al dente. Zachowaj kubek wody z gotowania."),
                     step(2, "Na patelni delikatnie podgrzej oliwę z cienko pokrojonym czosnkiem i chili; nie dopuść do zbrązowienia czosnku."),
                     step(3, "Przełóż makaron na patelnię, dodaj kilka łyżek wody z gotowania i wymieszaj."),
                     step(4, "Zdejmij z ognia, dodaj posiekaną natkę i podawaj."),
-                )),
-            householdVariant("aglio-pan", PreparationDevice.PAN, "Wykończenie na patelni", 20,
+                ), verification = PreparationVerification.SOURCE_SUPPORTED, source = aglioSource),
+            householdVariant("aglio-pan", PreparationDevice.PAN, "Wykończenie na patelni", 15,
                 listOf(
                     step(1, "Ugotuj spaghetti w garnku al dente; zachowaj trochę wody."),
                     step(2, "Na szerokiej patelni podgrzej oliwę i czosnek na małym ogniu, aż zacznie pachnieć."),
                     step(3, "Dodaj makaron, chili według uznania i odrobinę wody z gotowania. Energicznie wymieszaj."),
                     step(4, "Dodaj natkę i podawaj od razu."),
-                )),
+                ), verification = PreparationVerification.SOURCE_SUPPORTED, source = aglioSource),
         ),
-        sources = listOf(householdDraft),
+        sources = listOf(aglioSource),
     ),
     Recipe(
         id = "crepes-demo", title = "Francuskie naleśniki",
