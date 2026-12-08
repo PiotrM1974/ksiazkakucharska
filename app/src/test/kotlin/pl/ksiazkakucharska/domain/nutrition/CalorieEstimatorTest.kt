@@ -46,6 +46,19 @@ class CalorieEstimatorTest {
         assertEquals(true, estimate.isComplete)
     }
 
+    @Test
+    fun estimatesCannedChickpeasSilkenTofuAndMisoPaste() {
+        val estimate = estimateCalories(recipe(listOf(
+            RecipeIngredient("Ciecierzyca z puszki", BigDecimal("100"), IngredientUnit.GRAM),
+            RecipeIngredient("Tofu jedwabiste", BigDecimal("100"), IngredientUnit.GRAM),
+            RecipeIngredient("Pasta miso", BigDecimal("100"), IngredientUnit.GRAM),
+        )))
+
+        assertEquals(392, estimate.totalKcal)
+        assertEquals(196, estimate.kcalPerServing)
+        assertEquals(true, estimate.isComplete)
+    }
+
     private fun recipe(ingredients: List<RecipeIngredient>) = Recipe(
         id = "calories-test", title = "Test", description = "", category = RecipeCategory.MAIN,
         cuisines = setOf(Cuisine.POLISH), servings = 2, preparationMinutes = 0, cookingMinutes = 0,

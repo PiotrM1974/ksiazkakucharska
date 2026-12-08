@@ -10,9 +10,12 @@ import pl.ksiazkakucharska.domain.nutrition.estimateCalories
 
 class SourcedRecipeEnrichmentTest {
     @Test
-    fun fourExpandedRecipesHaveSourceBackedIngredientsStepsAndCalorieEstimates() {
+    fun eightExpandedRecipesHaveSourceBackedIngredientsStepsAndCalorieEstimates() {
         val recipes = demoRecipes.associateBy { it.id }
-        val ids = listOf("polish-potato-pancakes", "spanish-potato-tortilla", "american-pancakes", "thai-coconut-chicken-curry")
+        val ids = listOf(
+            "polish-potato-pancakes", "spanish-potato-tortilla", "american-pancakes", "thai-coconut-chicken-curry",
+            "indian-chickpea-curry", "japanese-miso-tofu-soup", "french-quiche-lorraine", "italian-caprese-salad",
+        )
         assertTrue(ids.all(recipes::containsKey))
 
         ids.forEach { id ->
@@ -28,5 +31,9 @@ class SourcedRecipeEnrichmentTest {
         assertEquals(BigDecimal("500"), recipes.getValue("spanish-potato-tortilla").ingredients.first { it.name == "Ziemniaki" }.quantity)
         assertEquals(3, recipes.getValue("american-pancakes").ingredients.first { it.name == "Jajka" }.quantity?.toInt())
         assertEquals(BigDecimal("500"), recipes.getValue("thai-coconut-chicken-curry").ingredients.first { it.name.contains("kurczaka", true) }.quantity)
+        assertEquals(BigDecimal("480"), recipes.getValue("indian-chickpea-curry").ingredients.first { it.name.contains("ciecierzyc", true) }.quantity)
+        assertEquals(BigDecimal("960"), recipes.getValue("japanese-miso-tofu-soup").ingredients.first { it.name == "Woda" }.quantity)
+        assertEquals(5, recipes.getValue("french-quiche-lorraine").ingredients.first { it.name == "Jajka" }.quantity?.toInt())
+        assertEquals(8, recipes.getValue("italian-caprese-salad").ingredients.first { it.name.contains("pomidory", ignoreCase = true) }.quantity?.toInt())
     }
 }

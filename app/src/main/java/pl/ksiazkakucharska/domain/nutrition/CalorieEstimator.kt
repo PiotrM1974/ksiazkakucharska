@@ -25,6 +25,8 @@ private data class NutritionReference(
 private val references = mapOf(
     "pomidory" to NutritionReference(kcalPer100g = 18.bd), "pomidor" to NutritionReference(kcalPer100g = 18.bd),
     "ziemniaki" to NutritionReference(kcalPer100g = 77.bd), "ziemniak" to NutritionReference(kcalPer100g = 77.bd),
+    "ciecierzyca" to NutritionReference(kcalPer100g = 139.bd), "tofu" to NutritionReference(kcalPer100g = 55.bd),
+    "miso" to NutritionReference(kcalPer100g = 198.bd), "szpinak" to NutritionReference(kcalPer100g = 23.bd),
     "pomidory krojone" to NutritionReference(kcalPer100g = 24.bd), "mrozone frytki" to NutritionReference(kcalPer100g = 153.bd), "ryz" to NutritionReference(kcalPer100g = 365.bd),
     "makaron" to NutritionReference(kcalPer100g = 371.bd), "spaghetti" to NutritionReference(kcalPer100g = 371.bd),
     "maka pszenna" to NutritionReference(kcalPer100g = 364.bd), "mleko" to NutritionReference(kcalPer100ml = 61.bd),
