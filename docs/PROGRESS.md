@@ -21,6 +21,7 @@ Ostatnia aktualizacja: 2026-12-08
 - Ustawienia eksportują katalog i dane użytkownika do wersjonowanego JSON przez Android SAF. Import waliduje strukturę przed zapisem i scala dane, zachowując istniejące rekordy. Nie kopiuje binarnych plików zdjęć; ich ścieżki są częścią metadanych.
 - Szacunek energii pokazuje kcal/porcję w katalogu i wynikach dopasowania oraz kcal/porcję i całe danie w szczegółach. Tabela lokalna opiera się na typowych wartościach USDA FoodData Central; nieobsługiwane składniki/jednostki są zgłaszane, a częściowy wynik jest oznaczony. Testy obejmują sumę/porcję oraz jawne pomijanie nieznanych danych.
 - Katalog startowy ma 33 pozycje: 19 własnych szkiców (status „wymaga próby domowej”), 6 ustawień EY8328E0 opartych na instrukcji producenta oraz 8 przepisów z danymi opartymi na BBC Good Food. Test jednostkowy sprawdza liczbę, unikalne ID i obecność składników/kroków. Raport źródeł, statusów i zdjęć jest w [docs/RECIPE_SOURCES.md](RECIPE_SOURCES.md). Obecnie nie ma dołączonych fotografii potraw.
+- Test kodeka kopii JSON porównuje przepisy i wszystkie typy danych użytkownika po round-trip, w tym brak ilości, oraz odrzuca nieobsługiwaną wersję i ulubione wskazujące na brakujący przepis. Biblioteka `org.json` jest wyłącznie zależnością testową. Pełny zestaw `:app:testDebugUnitTest :app:assembleDebug` zakończył się `BUILD SUCCESSFUL`.
 - `:app:testDebugUnitTest :app:assembleDebug` po zmianach Room 3, kalkulatora zakupów i formularza własnego przepisu: `BUILD SUCCESSFUL`. Testy są jednostkowe; nie ma testu migracji Room na urządzeniu.
 - Pozostaje: test round-trip kopii na urządzeniu, formularz wielu wariantów i zdjęć, przenoszenie plików zdjęć w kopii, zwiększenie i uwiarygodnienie bazy do celu 30–50, testy UI/urządzenia oraz sprawdzenie zachowania przy dużym tekście.
 
@@ -38,6 +39,6 @@ Są w toku i nie są ukończone. Zawartość etapów i kryteria odbioru opisano 
 - Podczas przetwarzania SDK pojawia się ostrzeżenie o SDK XML v4, którego starszy element narzędzi nie rozpoznaje w całości; samo budowanie kończy się powodzeniem.
 - `adb devices -l` nie wykazał podłączonego urządzenia, a emulator nie jest zainstalowany. UI nie zostało potwierdzone wizualnie na A9/A9+.
 - ADB nie wykazuje podłączonego urządzenia; emulator nie jest zainstalowany. UI nie zostało potwierdzone wizualnie na A9/A9+.
-- JSON backup skompilował się, ale import/eksport nie został jeszcze przetestowany na urządzeniu ani round-trip w runtime.
+- Kodek JSON ma round-trip sprawdzony w teście JVM; eksport/import przez Android SAF, scalanie z Room i przywracanie na tablecie nadal wymagają testu runtime.
 - Sześć wariantów EY8328E0 oraz osiem przepisów kulinarnych mają status oparty na źródłach, nie testu domowego. Pozostałe 19 przepisów to lokalne szkice z etykietą wymaganej próby.
 - Nie ma dołączonych zdjęć potraw. UI wyświetla jawny placeholder.
