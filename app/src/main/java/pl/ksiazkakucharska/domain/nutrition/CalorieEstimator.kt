@@ -24,9 +24,11 @@ private data class NutritionReference(
 /** Local average values. Unmatched foods/units are surfaced instead of silently guessed. */
 private val references = mapOf(
     "pomidory" to NutritionReference(kcalPer100g = 18.bd), "pomidor" to NutritionReference(kcalPer100g = 18.bd),
+    "ziemniaki" to NutritionReference(kcalPer100g = 77.bd), "ziemniak" to NutritionReference(kcalPer100g = 77.bd),
     "pomidory krojone" to NutritionReference(kcalPer100g = 24.bd), "mrozone frytki" to NutritionReference(kcalPer100g = 153.bd), "ryz" to NutritionReference(kcalPer100g = 365.bd),
     "makaron" to NutritionReference(kcalPer100g = 371.bd), "spaghetti" to NutritionReference(kcalPer100g = 371.bd),
     "maka pszenna" to NutritionReference(kcalPer100g = 364.bd), "mleko" to NutritionReference(kcalPer100ml = 61.bd),
+    "mleko kokosowe" to NutritionReference(kcalPer100ml = 197.bd), "cukier" to NutritionReference(kcalPer100g = 387.bd),
     "maslo" to NutritionReference(kcalPer100g = 717.bd), "oliwa" to NutritionReference(kcalPer100ml = 805.bd),
     "oliwa z oliwek" to NutritionReference(kcalPer100ml = 805.bd), "olej" to NutritionReference(kcalPer100ml = 884.bd),
     "bulion warzywny" to NutritionReference(kcalPer100ml = 5.bd), "marchew" to NutritionReference(kcalPerPiece = 25.bd),

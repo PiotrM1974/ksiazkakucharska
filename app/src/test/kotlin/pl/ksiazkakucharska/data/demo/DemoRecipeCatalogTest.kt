@@ -7,11 +7,11 @@ import pl.ksiazkakucharska.domain.catalog.PreparationVerification
 
 class DemoRecipeCatalogTest {
     @Test
-    fun starterCatalogContainsTwentyDistinctRecipesWithDetailedVariants() {
+    fun starterCatalogContainsThirtyThreeDistinctRecipesWithDetailedVariants() {
         assertEquals(33, demoRecipes.size)
         assertEquals(demoRecipes.size, demoRecipes.map { it.id }.distinct().size)
         assertTrue(demoRecipes.all { it.ingredients.isNotEmpty() && it.preparationVariants.isNotEmpty() })
         assertTrue(demoRecipes.all { recipe -> recipe.preparationVariants.all { it.steps.isNotEmpty() } })
-        assertEquals(19, demoRecipes.count { recipe -> recipe.preparationVariants.all { it.verification == PreparationVerification.NEEDS_HOME_TRIAL } })
+        assertEquals(15, demoRecipes.count { recipe -> recipe.preparationVariants.all { it.verification == PreparationVerification.NEEDS_HOME_TRIAL } })
     }
 }
