@@ -37,6 +37,7 @@ private fun tefalSource(section: String) = RecipeSource(
     verificationNote = "Ustawienia przepisano z tabeli producenta; nie testowano na domowym egzemplarzu.",
 )
 
+
 private fun tefalVariant(
     id: String,
     title: String,
@@ -94,7 +95,7 @@ private fun householdVariant(
 )
 
 /** Local UI examples. Only EY8328 settings are manufacturer-sourced; none are marked device-tested. */
-val demoRecipes = listOf(
+private val baseDemoRecipes = listOf(
     Recipe(
         id = "tomato-soup-demo", title = "Zupa pomidorowa z ryżem",
         description = "Domowa zupa na pomidorach, z ryżem gotowanym osobno.",
@@ -326,3 +327,61 @@ val demoRecipes = listOf(
         sources = listOf(tefalSource("muffiny")),
     ),
 )
+
+private fun localDraft(
+    id: String,
+    title: String,
+    description: String,
+    category: RecipeCategory,
+    cuisine: Cuisine,
+    servings: Int,
+    preparationMinutes: Int,
+    cookingMinutes: Int,
+    device: PreparationDevice,
+    ingredients: List<RecipeIngredient>,
+    instructions: List<String>,
+) = Recipe(
+    id = id, title = title, description = description, category = category, cuisines = setOf(cuisine),
+    servings = servings, preparationMinutes = preparationMinutes, cookingMinutes = cookingMinutes,
+    ingredients = ingredients,
+    preparationVariants = listOf(householdVariant(
+        "$id-${device.name.lowercase()}", device, device.label, preparationMinutes + cookingMinutes,
+        instructions.mapIndexed { index, text -> step(index + 1, text) },
+    )),
+    sources = listOf(householdDraft),
+)
+
+private val additionalDraftRecipes = listOf(
+    localDraft("polish-potato-pancakes", "Placki ziemniaczane", "Smażone placki z tartych ziemniaków.", RecipeCategory.MAIN, Cuisine.POLISH, 4, 20, 25, PreparationDevice.PAN,
+        listOf(amount("Ziemniaki", "1000", IngredientUnit.GRAM), amount("Cebula", "1", IngredientUnit.PIECE), amount("Jajko", "1", IngredientUnit.PIECE), amount("Mąka pszenna", "40", IngredientUnit.GRAM), amount("Olej", "30", IngredientUnit.MILLILITER)),
+        listOf("Ziemniaki zetrzyj na tarce, odciśnij nadmiar płynu i zachowaj osiadłą skrobię.", "Dodaj startą cebulę, jajko i mąkę. Wymieszaj; masa ma dać się nakładać łyżką.", "Smaż niewielkie placki na rozgrzanej patelni z obu stron do zrumienienia.", "Odsącz na papierze i podawaj od razu.")),
+    localDraft("polish-scrambled-eggs", "Jajecznica ze szczypiorkiem", "Proste śniadanie z jajek smażonych na małym ogniu.", RecipeCategory.BREAKFAST, Cuisine.POLISH, 2, 5, 6, PreparationDevice.PAN,
+        listOf(amount("Jajka", "4", IngredientUnit.PIECE), amount("Masło", "10", IngredientUnit.GRAM), amount("Szczypiorek", "10", IngredientUnit.GRAM), amount("Sól", unit = IngredientUnit.TO_TASTE)),
+        listOf("Roztrzep jajka widelcem tylko do połączenia białek i żółtek.", "Rozpuść masło na małej patelni na małym ogniu.", "Wlej jajka i mieszaj powoli, zdejmując patelnię z ognia, gdy masa jest jeszcze lekko wilgotna.", "Dopraw, posyp szczypiorkiem i podawaj.")),
+    localDraft("polish-oatmeal-apple", "Owsianka z jabłkiem", "Płatki gotowane na mleku z jabłkiem i cynamonem.", RecipeCategory.BREAKFAST, Cuisine.POLISH, 2, 5, 10, PreparationDevice.POT,
+        listOf(amount("Płatki owsiane", "100", IngredientUnit.GRAM), amount("Mleko", "400", IngredientUnit.MILLILITER), amount("Jabłko", "1", IngredientUnit.PIECE), amount("Cynamon", "1", IngredientUnit.PINCH)),
+        listOf("Wsyp płatki do garnka i wlej mleko.", "Podgrzewaj na małym ogniu, często mieszając, aż płatki zmiękną.", "Jabłko zetrzyj lub pokrój w drobną kostkę.", "Podaj owsiankę z jabłkiem i cynamonem.")),
+    localDraft("italian-marinara-pasta", "Makaron z sosem pomidorowym", "Makaron podany z prostym sosem pomidorowym i czosnkiem.", RecipeCategory.MAIN, Cuisine.ITALIAN, 4, 10, 25, PreparationDevice.POT,
+        listOf(amount("Makaron", "320", IngredientUnit.GRAM), amount("Pomidory krojone", "400", IngredientUnit.GRAM), amount("Oliwa z oliwek", "20", IngredientUnit.MILLILITER), amount("Czosnek", "2", IngredientUnit.PIECE), amount("Bazylia", "5", IngredientUnit.GRAM)),
+        listOf("Ugotuj makaron al dente zgodnie z instrukcją na opakowaniu i zachowaj trochę wody.", "Na patelni podgrzej oliwę i krótko podduś posiekany czosnek.", "Dodaj pomidory, gotuj łagodnie aż sos zgęstnieje, po czym dodaj bazylię.", "Wymieszaj sos z makaronem; w razie potrzeby dodaj łyżkę wody z gotowania.")),
+    localDraft("italian-mushroom-risotto", "Risotto z pieczarkami", "Ryż gotowany stopniowo z bulionem i pieczarkami.", RecipeCategory.MAIN, Cuisine.ITALIAN, 4, 10, 30, PreparationDevice.PAN,
+        listOf(amount("Ryż arborio", "300", IngredientUnit.GRAM), amount("Pieczarki", "250", IngredientUnit.GRAM), amount("Bulion warzywny", "900", IngredientUnit.MILLILITER), amount("Cebula", "1", IngredientUnit.PIECE), amount("Masło", "25", IngredientUnit.GRAM), amount("Parmezan", "40", IngredientUnit.GRAM)),
+        listOf("Podgrzej bulion w osobnym garnku. Cebulę drobno posiekaj, pieczarki pokrój.", "Na patelni zeszklij cebulę na części masła, dodaj pieczarki, następnie wsyp ryż i wymieszaj.", "Dolewaj gorący bulion partiami, mieszając; kolejną porcję dodawaj po wchłonięciu poprzedniej.", "Gdy ryż będzie miękki, ale sprężysty, zdejmij z ognia i wmieszaj resztę masła oraz parmezan.")),
+    localDraft("french-onion-soup", "Francuska zupa cebulowa", "Długo duszona cebula z bulionem; zapiekana grzanka jest opcjonalna.", RecipeCategory.SOUP, Cuisine.FRENCH, 4, 15, 50, PreparationDevice.POT,
+        listOf(amount("Cebula", "700", IngredientUnit.GRAM), amount("Masło", "30", IngredientUnit.GRAM), amount("Bulion wołowy", "1000", IngredientUnit.MILLILITER), amount("Chleb", "4", IngredientUnit.PIECE), amount("Ser gruyère", "80", IngredientUnit.GRAM, optional = true)),
+        listOf("Cebulę pokrój w cienkie półplasterki.", "Duś cebulę na małym ogniu z masłem, mieszając regularnie, aż będzie miękka i złocista.", "Wlej bulion i gotuj łagodnie, aby smaki się połączyły. Dopraw do smaku.", "Podawaj z grzanką; ser na grzance jest dodatkiem opcjonalnym.")),
+    localDraft("mexican-bean-chili", "Chili z fasolą", "Gulasz z fasoli, pomidorów i przypraw.", RecipeCategory.MAIN, Cuisine.MEXICAN, 4, 15, 35, PreparationDevice.POT,
+        listOf(amount("Fasola czerwona", "400", IngredientUnit.GRAM), amount("Pomidory krojone", "400", IngredientUnit.GRAM), amount("Cebula", "1", IngredientUnit.PIECE), amount("Papryka", "1", IngredientUnit.PIECE), amount("Kukurydza", "150", IngredientUnit.GRAM), amount("Olej", "15", IngredientUnit.MILLILITER)),
+        listOf("Posiekaj cebulę i pokrój paprykę.", "Na oleju podduś cebulę z papryką, aż zmiękną.", "Dodaj pomidory, odsączoną fasolę i kukurydzę. Wymieszaj.", "Gotuj bez przykrycia na małym ogniu, mieszając, aż sos zgęstnieje. Dopraw do smaku.")),
+    localDraft("indian-red-lentil-dal", "Dal z czerwonej soczewicy", "Gęsta potrawa z soczewicy z pomidorami i mlekiem kokosowym.", RecipeCategory.MAIN, Cuisine.INDIAN, 4, 10, 30, PreparationDevice.POT,
+        listOf(amount("Soczewica czerwona", "250", IngredientUnit.GRAM), amount("Pomidory krojone", "400", IngredientUnit.GRAM), amount("Mleko kokosowe", "200", IngredientUnit.MILLILITER), amount("Cebula", "1", IngredientUnit.PIECE), amount("Olej", "15", IngredientUnit.MILLILITER)),
+        listOf("Przepłucz soczewicę na sicie.", "Na oleju podduś posiekaną cebulę do miękkości.", "Dodaj soczewicę, pomidory i wodę tak, by przykryła składniki. Gotuj, mieszając.", "Gdy soczewica zmięknie, wlej mleko kokosowe i gotuj jeszcze kilka minut. Dopraw.")),
+    localDraft("chinese-egg-fried-rice", "Ryż smażony z jajkiem", "Szybkie danie z ugotowanego, ostudzonego ryżu.", RecipeCategory.MAIN, Cuisine.CHINESE, 3, 10, 10, PreparationDevice.PAN,
+        listOf(amount("Ryż ugotowany", "450", IngredientUnit.GRAM), amount("Jajka", "2", IngredientUnit.PIECE), amount("Groszek", "100", IngredientUnit.GRAM), amount("Olej", "15", IngredientUnit.MILLILITER), amount("Sos sojowy", "15", IngredientUnit.MILLILITER)),
+        listOf("Użyj wcześniej ugotowanego i ostudzonego ryżu; rozdziel grudki widelcem.", "Rozgrzej patelnię lub wok z olejem. Wlej roztrzepane jajka i szybko je zetnij.", "Dodaj ryż i groszek, smaż na mocniejszym ogniu, mieszając.", "Dopraw sosem sojowym i podgrzej całość równomiernie.")),
+    localDraft("greek-salad", "Sałatka grecka", "Sałatka z pomidorów, ogórka, oliwek i sera feta.", RecipeCategory.SALAD, Cuisine.MEDITERRANEAN, 4, 15, 0, PreparationDevice.NO_COOKING,
+        listOf(amount("Pomidory", "300", IngredientUnit.GRAM), amount("Ogórek", "1", IngredientUnit.PIECE), amount("Ser feta", "150", IngredientUnit.GRAM), amount("Oliwki", "60", IngredientUnit.GRAM), amount("Oliwa z oliwek", "20", IngredientUnit.MILLILITER)),
+        listOf("Umyj warzywa; pomidory pokrój na cząstki, a ogórek w grubsze półplasterki.", "Przełóż warzywa i oliwki do miski.", "Dodaj pokruszoną lub pokrojoną fetę.", "Polej oliwą tuż przed podaniem i delikatnie wymieszaj.")),
+)
+
+val demoRecipes = baseDemoRecipes + additionalDraftRecipes
