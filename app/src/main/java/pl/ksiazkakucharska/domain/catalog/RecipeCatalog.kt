@@ -42,6 +42,20 @@ enum class PreparationDevice(val label: String) {
     NO_COOKING("Bez gotowania"),
 }
 
+enum class PreparationVerification(val label: String) {
+    UNVERIFIED("Niezweryfikowane"),
+    SOURCE_SUPPORTED("Oparte na źródle producenta"),
+    NEEDS_HOME_TRIAL("Wymaga próby domowej"),
+    DEVICE_TESTED("Sprawdzone na tym urządzeniu"),
+}
+
+enum class MediaUsageStatus(val label: String) {
+    PLACEHOLDER("Grafika zastępcza"),
+    OWNED("Własne zdjęcie"),
+    PERMISSION_CONFIRMED("Zgoda potwierdzona"),
+    UNVERIFIED("Prawa do sprawdzenia"),
+}
+
 data class RecipeSummary(
     val id: String,
     val category: RecipeCategory,
@@ -95,6 +109,8 @@ data class Recipe(
     val preparationVariants: List<PreparationVariant>,
     val notes: String = "",
     val sources: List<RecipeSource> = emptyList(),
+    val mediaSources: List<MediaSource> = emptyList(),
+    val isUserCreated: Boolean = false,
 ) {
     init {
         require(id.isNotBlank() && title.isNotBlank())
@@ -137,8 +153,12 @@ data class PreparationVariant(
     val device: PreparationDevice,
     val title: String,
     val totalMinutes: Int,
+    val minimumMinutes: Int? = null,
+    val maximumMinutes: Int? = null,
     val temperatureCelsius: Int? = null,
     val preheatMinutes: Int? = null,
+    val deviceModel: String? = null,
+    val verification: PreparationVerification = PreparationVerification.UNVERIFIED,
     val settings: List<DeviceSetting> = emptyList(),
     val steps: List<RecipeStep>,
     val source: RecipeSource? = null,
@@ -146,6 +166,8 @@ data class PreparationVariant(
     init {
         require(id.isNotBlank() && title.isNotBlank())
         require(totalMinutes >= 0)
+        require((minimumMinutes == null) == (maximumMinutes == null))
+        require(minimumMinutes == null || maximumMinutes == null || minimumMinutes <= maximumMinutes)
         require(temperatureCelsius == null || temperatureCelsius in 0..300)
         require(preheatMinutes == null || preheatMinutes >= 0)
         require(steps.isNotEmpty()) { "Each preparation variant needs its own steps" }
@@ -182,4 +204,21 @@ data class RecipeSource(
     val usageNote: String? = null,
 ) {
     init { require(title.isNotBlank()) }
+}
+
+data class MediaSource(
+    val id: String,
+    val title: String,
+    val localPath: String? = null,
+    val url: String? = null,
+    val publisher: String? = null,
+    val license: String? = null,
+    val permissionStatus: MediaUsageStatus = MediaUsageStatus.UNVERIFIED,
+    val usageNote: String? = null,
+    val accessDate: String? = null,
+) {
+    init {
+        require(id.isNotBlank() && title.isNotBlank())
+        require(permissionStatus != MediaUsageStatus.PLACEHOLDER || localPath != null)
+    }
 }

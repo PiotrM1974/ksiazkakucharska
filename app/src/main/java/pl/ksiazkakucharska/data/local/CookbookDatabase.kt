@@ -2,6 +2,7 @@ package pl.ksiazkakucharska.data.local
 
 import android.content.Context
 import androidx.room.Database
+import androidx.room.AutoMigration
 import androidx.room.Room
 import androidx.room.RoomDatabase
 
@@ -14,12 +15,19 @@ import androidx.room.RoomDatabase
         DeviceSettingEntity::class,
         PreparationStepEntity::class,
         RecipeSourceEntity::class,
+        MediaSourceEntity::class,
+        FavoriteEntity::class,
+        PantryItemEntity::class,
+        ShoppingItemEntity::class,
+        ShoppingRecipeSelectionEntity::class,
     ],
-    version = 1,
+    version = 3,
+    autoMigrations = [AutoMigration(from = 1, to = 2), AutoMigration(from = 2, to = 3)],
     exportSchema = true,
 )
 abstract class CookbookDatabase : RoomDatabase() {
     abstract fun recipeDao(): RecipeDao
+    abstract fun userDataDao(): UserDataDao
 
     companion object {
         @Volatile

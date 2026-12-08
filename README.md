@@ -1,14 +1,19 @@
 # Książka Kucharska
 
-Natywna aplikacja Android dla tabletu Samsung Galaxy Tab A9/A9+. Projekt jest we wczesnym etapie: działa szkielet Kotlin/Compose, podstawowy ekran startowy z filtrami oraz lokalna baza Room. Pełne ekrany, właściwa baza przepisów i scenariusze użytkownika są jeszcze w budowie.
+Natywna, polskojęzyczna aplikacja Android dla tabletu Samsung Galaxy Tab A9/A9+. Aplikacja używa Kotlin, Jetpack Compose i Room; zapisane przepisy i dane domowe są przechowywane lokalnie.
 
 ## Obecny stan
 
-- Ekran startowy i podstawowy katalog w Jetpack Compose, z nawigacją dolną i boczną dla szerszego ekranu.
-- Interaktywne filtry kuchni, rodzaju dania i metody/urządzenia.
-- Model domenowy przepisów oraz filtrowanie łączone według kategorii, kuchni, urządzenia i czasu.
-- Lokalny schemat Room dla przepisów, wielu kuchni, składników, wariantów urządzeń, osobnych ustawień i kroków oraz źródeł.
-- Baza jest pusta na tym etapie; UI wyświetla informację o jej przygotowaniu. Nie dodano fikcyjnych rekordów ani losowych zdjęć.
+- Ekran startowy, katalog, szczegóły, tryb gotowania z minutnikami i utrzymaniem ekranu, spiżarnia, dopasowanie składników, ulubione i lista zakupów.
+- Filtry kuchni, kategorii, urządzenia i czasu. Układ katalogu i szczegółów obok siebie przy szerokim ekranie.
+- Room z migracjami, przepisami, wariantami urządzeń, ulubionymi, spiżarnią, pozycjami zakupów i wybranymi przepisami/porcjami.
+- Formularz zapisu własnego przepisu do lokalnej bazy.
+- Orientacyjny szacunek kcal na porcję i dla całego dania, wyświetlany w katalogu, wynikach dopasowania i szczegółach. Nieznane składniki lub jednostki są jawnie wymieniane; jeśli nie ma żadnych zgodnych danych, aplikacja nie pokazuje zera jako wyniku.
+- Dziesięć startowych przykładów; część jest szkicem wymagającym próby domowej, a sześć wariantów opiera się na instrukcji producenta EY8328E0. Nie są potwierdzone testem na domowym urządzeniu.
+- Brak fotografii z prawem użycia: aplikacja pokazuje czytelny placeholder zamiast przypisywać daniu przypadkowe zdjęcie.
+- Eksport/import danych, pełna rozbudowana baza 30–50 przepisów i weryfikacja wizualna na tablecie pozostają do wykonania.
+
+Szacowanie kalorii korzysta z lokalnej tabeli typowych wartości energetycznych na podstawie [USDA FoodData Central](https://fdc.nal.usda.gov/); wynik jest przybliżony i zależy od marki, odmiany oraz rzeczywistej masy produktów. Ilości w sztukach lub jednostkach bez bezpiecznego przelicznika są pomijane z ostrzeżeniem.
 
 ## Budowanie lokalnie
 
@@ -24,7 +29,7 @@ $env:GRADLE_USER_HOME = '.gradle-cache'
 & 'C:\ścieżka\do\Gradle 8.13\bin\gradle.bat' :app:testDebugUnitTest :app:assembleDebug --no-daemon
 ```
 
-Debug APK po udanym budowaniu: `app/build/outputs/apk/debug/app-debug.apk`. Kompilacja APK nie zastępuje testu na tablecie. Dotychczas nie potwierdzono podłączonego urządzenia i nie sprawdzono renderowania UI na emulatorze.
+Ostatnie `:app:testDebugUnitTest :app:assembleDebug` zakończyło się `BUILD SUCCESSFUL`. Debug APK: `app/build/outputs/apk/debug/app-debug.apk`. Kompilacja APK nie zastępuje testu na tablecie. Nie potwierdzono podłączonego urządzenia i nie sprawdzono renderowania UI na emulatorze.
 
 ## Dokumentacja
 

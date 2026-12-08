@@ -4,6 +4,7 @@ import androidx.room.Entity
 import androidx.room.ForeignKey
 import androidx.room.Index
 import androidx.room.PrimaryKey
+import androidx.room.ColumnInfo
 
 @Entity(tableName = "recipes")
 data class RecipeEntity(
@@ -15,6 +16,7 @@ data class RecipeEntity(
     val preparationMinutes: Int,
     val cookingMinutes: Int,
     val notes: String,
+    @ColumnInfo(defaultValue = "0") val isUserCreated: Boolean = false,
 )
 
 @Entity(
@@ -67,8 +69,11 @@ data class PreparationVariantEntity(
     val device: String,
     val title: String,
     val totalMinutes: Int,
+    val minimumMinutes: Int?,
+    val maximumMinutes: Int?,
     val temperatureCelsius: Int?,
     val preheatMinutes: Int?,
+    val deviceModel: String?,
     val verificationStatus: String,
 )
 
@@ -124,4 +129,78 @@ data class RecipeSourceEntity(
     val accessDate: String?,
     val verificationNote: String?,
     val usageNote: String?,
+)
+
+@Entity(
+    tableName = "media_sources",
+    indices = [Index("recipeId")],
+    foreignKeys = [ForeignKey(
+        entity = RecipeEntity::class,
+        parentColumns = ["id"],
+        childColumns = ["recipeId"],
+        onDelete = ForeignKey.CASCADE,
+    )],
+)
+data class MediaSourceEntity(
+    @PrimaryKey val id: String,
+    val recipeId: String,
+    val title: String,
+    val localPath: String?,
+    val url: String?,
+    val publisher: String?,
+    val license: String?,
+    val permissionStatus: String,
+    val usageNote: String?,
+    val accessDate: String?,
+)
+
+@Entity(
+    tableName = "favorites",
+    foreignKeys = [ForeignKey(
+        entity = RecipeEntity::class,
+        parentColumns = ["id"],
+        childColumns = ["recipeId"],
+        onDelete = ForeignKey.CASCADE,
+    )],
+)
+data class FavoriteEntity(@androidx.room.PrimaryKey val recipeId: String, val addedAtEpochMillis: Long)
+
+@Entity(tableName = "pantry_items", indices = [Index("canonicalName")])
+data class PantryItemEntity(
+    @PrimaryKey val id: String,
+    val displayName: String,
+    val canonicalName: String,
+    val quantity: String?,
+    val unit: String,
+    val updatedAtEpochMillis: Long,
+)
+
+@Entity(tableName = "shopping_items", indices = [Index("canonicalName"), Index("displayOrder")])
+data class ShoppingItemEntity(
+    @PrimaryKey val id: String,
+    val displayName: String,
+    val canonicalName: String,
+    val quantity: String?,
+    val unit: String,
+    val checked: Boolean,
+    val isManual: Boolean,
+    val manuallyEdited: Boolean,
+    val origin: String,
+    val displayOrder: Int,
+)
+
+@Entity(
+    tableName = "shopping_recipe_selections",
+    indices = [Index("displayOrder")],
+    foreignKeys = [ForeignKey(
+        entity = RecipeEntity::class,
+        parentColumns = ["id"],
+        childColumns = ["recipeId"],
+        onDelete = ForeignKey.CASCADE,
+    )],
+)
+data class ShoppingRecipeSelectionEntity(
+    @PrimaryKey val recipeId: String,
+    val servings: Int,
+    val displayOrder: Int,
 )

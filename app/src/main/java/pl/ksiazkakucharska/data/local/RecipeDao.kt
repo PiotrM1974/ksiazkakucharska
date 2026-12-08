@@ -15,6 +15,9 @@ interface RecipeDao {
     @Query("SELECT * FROM recipes WHERE id = :recipeId")
     suspend fun getRecipe(recipeId: String): RecipeEntity?
 
+    @Query("SELECT * FROM recipes ORDER BY title COLLATE NOCASE")
+    suspend fun getAllRecipeRows(): List<RecipeEntity>
+
     @Query("SELECT * FROM recipe_cuisines WHERE recipeId = :recipeId ORDER BY cuisine")
     suspend fun getCuisines(recipeId: String): List<RecipeCuisineEntity>
 
@@ -29,6 +32,12 @@ interface RecipeDao {
 
     @Query("SELECT * FROM device_settings WHERE variantId = :variantId ORDER BY name")
     suspend fun getDeviceSettings(variantId: String): List<DeviceSettingEntity>
+
+    @Query("SELECT * FROM recipe_sources WHERE recipeId = :recipeId ORDER BY title")
+    suspend fun getSources(recipeId: String): List<RecipeSourceEntity>
+
+    @Query("SELECT * FROM media_sources WHERE recipeId = :recipeId ORDER BY title")
+    suspend fun getMediaSources(recipeId: String): List<MediaSourceEntity>
 
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun putRecipes(items: List<RecipeEntity>)
@@ -51,6 +60,9 @@ interface RecipeDao {
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun putSources(items: List<RecipeSourceEntity>)
 
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun putMediaSources(items: List<MediaSourceEntity>)
+
     @Query("DELETE FROM recipes WHERE id = :recipeId")
     suspend fun deleteRecipe(recipeId: String)
 
@@ -63,6 +75,7 @@ interface RecipeDao {
         settings: List<DeviceSettingEntity>,
         steps: List<PreparationStepEntity>,
         sources: List<RecipeSourceEntity>,
+        mediaSources: List<MediaSourceEntity> = emptyList(),
     ) {
         putRecipes(listOf(recipe))
         putCuisines(cuisines)
@@ -71,5 +84,6 @@ interface RecipeDao {
         putSettings(settings)
         putSteps(steps)
         putSources(sources)
+        putMediaSources(mediaSources)
     }
 }

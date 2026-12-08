@@ -13,14 +13,19 @@ Ostatnia aktualizacja: 2026-12-08
 - [x] Kod i dokumentację zsynchronizowano z `main`; commit `15b08642108e0a7e8c7aec677a05943a91e98d6f` został odczytany ponownie przez GitHub connector.
 - [ ] Sprawdzić model tabletu po podłączeniu; ADB dotychczas nie wykazał dostępnego urządzenia.
 
-## Etap 1 — interfejs (rozpoczęty)
+## Etap 1 — interfejs i przepływy lokalne (w trakcie)
 
-- Dostępny ekran startowy z kartą powitalną, wyszukiwaniem, interaktywnymi filtrami kuchni, kategorii i urządzenia oraz adaptacją do szerokiego ekranu.
-- Do zrobienia: wszystkie główne widoki, przykładowe prawdziwe dane, szczegóły, tryb gotowania, spiżarnia, dopasowanie, zakupy i ustawienia; sprawdzenie pionu, poziomu i dużego tekstu na emulatorze/tablecie.
+- Dostępne widoki: start, katalog, szczegóły przepisu, gotowanie krok po kroku, spiżarnia, dopasowanie, ulubione, zakupy i ustawienia. Szeroki ekran pokazuje katalog obok szczegółów.
+- Tryb gotowania ma minutniki i utrzymuje ekran włączony tylko w aktywnym widoku. Lista zakupów zapisuje pozycje lokalnie, scala potrzebne ilości, uwzględnia spiżarnię i zapisuje wybór przepisów/porcji. Ręczne pozycje i edycje pozostają w liście przy ponownym przeliczeniu.
+- Formularz dodaje własny przepis do Room; składniki wpisuje się jako `nazwa; ilość; jednostka`, kroki po jednym w linii. Obecny formularz zapisuje domyślną kategorię „Dania główne” i wariant „Garnek”.
+- Szacunek energii pokazuje kcal/porcję w katalogu i wynikach dopasowania oraz kcal/porcję i całe danie w szczegółach. Tabela lokalna opiera się na typowych wartościach USDA FoodData Central; nieobsługiwane składniki/jednostki są zgłaszane, a częściowy wynik jest oznaczony. Testy obejmują sumę/porcję oraz jawne pomijanie nieznanych danych.
+- Katalog startowy ma 10 pozycji demonstracyjnych: 4 opracowane lokalnie i oznaczone jako wymagające próby oraz 6 ustawień air fryera opartych na instrukcji EY8328E0. Brak zdjęć zastępczych dla rzeczywistych fotografii; obecnie nie ma dołączonych fotografii potraw.
+- `:app:testDebugUnitTest :app:assembleDebug` po zmianach Room 3, kalkulatora zakupów i formularza własnego przepisu: `BUILD SUCCESSFUL`. Testy są jednostkowe; nie ma testu migracji Room na urządzeniu.
+- Pozostaje: eksport/import kopii danych, pełniejszy formularz własnego przepisu (kuchnie, kategorie, kilka wariantów i zdjęcia), zwiększenie i uwiarygodnienie bazy do celu 30–50, testy UI/urządzenia oraz sprawdzenie zachowania przy dużym tekście.
 
 ## Etapy 2–6
 
-Jeszcze nieukończone. Zawartość etapów i kryteria odbioru opisano w [planie realizacji](ROADMAP.md).
+Są w toku i nie są ukończone. Zawartość etapów i kryteria odbioru opisano w [planie realizacji](ROADMAP.md). Eksport/import i fizyczne testy tabletu pozostają wymaganiami odbioru.
 
 ## Środowisko i ograniczenia
 
@@ -31,5 +36,6 @@ Jeszcze nieukończone. Zawartość etapów i kryteria odbioru opisano w [planie 
 - Pierwsza próba z Compose BOM 2026.09.00 wykazała, że pobrane wtedy artefakty wymagają API 37 i AGP 9.1. Wersję BOM obniżono do 2025.12.01; ponowna kompilacja i testy przeszły. SDK i IDE nie były pobierane.
 - Podczas przetwarzania SDK pojawia się ostrzeżenie o SDK XML v4, którego starszy element narzędzi nie rozpoznaje w całości; samo budowanie kończy się powodzeniem.
 - `adb devices -l` nie wykazał podłączonego urządzenia, a emulator nie jest zainstalowany. UI nie zostało potwierdzone wizualnie na A9/A9+.
-- Aktualna baza nie zawiera jeszcze przepisów ani zdjęć. Warianty EY8328 nie są oznaczone jako sprawdzone w urządzeniu.
-
+- ADB nie wykazuje podłączonego urządzenia; emulator nie jest zainstalowany. UI nie zostało potwierdzone wizualnie na A9/A9+.
+- Sześć wariantów EY8328E0 ma status źródłowy, nie testu domowego. Cztery inne przepisy są lokalnymi szkicami z etykietą wymaganej próby.
+- Nie ma dołączonych zdjęć potraw. UI wyświetla jawny placeholder.

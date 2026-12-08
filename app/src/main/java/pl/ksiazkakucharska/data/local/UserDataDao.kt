@@ -1,0 +1,59 @@
+package pl.ksiazkakucharska.data.local
+
+import androidx.room.Dao
+import androidx.room.Insert
+import androidx.room.OnConflictStrategy
+import androidx.room.Query
+import androidx.room.Transaction
+import kotlinx.coroutines.flow.Flow
+
+@Dao
+interface UserDataDao {
+    @Query("SELECT recipeId FROM favorites ORDER BY addedAtEpochMillis DESC")
+    fun observeFavoriteIds(): Flow<List<String>>
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun putFavorite(item: FavoriteEntity)
+
+    @Query("DELETE FROM favorites WHERE recipeId = :recipeId")
+    suspend fun removeFavorite(recipeId: String)
+
+    @Query("SELECT * FROM pantry_items ORDER BY displayName COLLATE NOCASE")
+    fun observePantry(): Flow<List<PantryItemEntity>>
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun putPantryItem(item: PantryItemEntity)
+
+    @Query("DELETE FROM pantry_items WHERE id = :id")
+    suspend fun removePantryItem(id: String)
+
+    @Query("SELECT * FROM shopping_items ORDER BY displayOrder, displayName COLLATE NOCASE")
+    fun observeShoppingItems(): Flow<List<ShoppingItemEntity>>
+
+    @Query("DELETE FROM shopping_items")
+    suspend fun clearShoppingItems()
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun putShoppingItems(items: List<ShoppingItemEntity>)
+
+    @Transaction
+    suspend fun replaceShoppingItems(items: List<ShoppingItemEntity>) {
+        clearShoppingItems()
+        putShoppingItems(items)
+    }
+
+    @Query("SELECT * FROM shopping_recipe_selections ORDER BY displayOrder")
+    fun observeShoppingRecipeSelections(): Flow<List<ShoppingRecipeSelectionEntity>>
+
+    @Query("DELETE FROM shopping_recipe_selections")
+    suspend fun clearShoppingRecipeSelections()
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun putShoppingRecipeSelections(items: List<ShoppingRecipeSelectionEntity>)
+
+    @Transaction
+    suspend fun replaceShoppingRecipeSelections(items: List<ShoppingRecipeSelectionEntity>) {
+        clearShoppingRecipeSelections()
+        putShoppingRecipeSelections(items)
+    }
+}
