@@ -12,6 +12,8 @@ Zbudować adaptacyjne ekrany startu, katalogu, szczegółów, gotowania, spiżar
 
 Wprowadzić schemat Room, migracje i import lokalnego katalogu; udokumentować pochodzenie, status sprawdzenia i warunki użycia zdjęć. Budować możliwie obszerną bazę bez sztywnego limitu liczby pozycji. Każdy przepis ma szczegółowy opis, składniki i własne, kompletne kroki dla każdego wspieranego wariantu urządzenia; ustawienia air fryera, piekarnika i innych metod weryfikuje się osobno.
 
+Szacować kcal na porcję i całe danie z lokalnych danych referencyjnych, z jawnym wskazaniem niepełnych wyliczeń.
+
 ## Etap 3 — książka offline
 
 Połączyć katalog, wyszukiwanie, filtry, ulubione, własne przepisy, szczegóły i krokowy tryb gotowania z bazą. Utrzymać ekran włączony wyłącznie w aktywnym gotowaniu.

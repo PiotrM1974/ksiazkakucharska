@@ -37,3 +37,4 @@ Ostatnie `:app:testDebugUnitTest :app:assembleDebug` zakończyło się `BUILD SU
 - [Architektura](docs/ARCHITECTURE.md)
 - [Postęp i weryfikacja etapów](docs/PROGRESS.md)
 - [Plan realizacji](docs/ROADMAP.md)
+- [Źródła, statusy przepisów i zdjęcia](docs/RECIPE_SOURCES.md)
