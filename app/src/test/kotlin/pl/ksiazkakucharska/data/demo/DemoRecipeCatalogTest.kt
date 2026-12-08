@@ -8,10 +8,10 @@ import pl.ksiazkakucharska.domain.catalog.PreparationVerification
 class DemoRecipeCatalogTest {
     @Test
     fun starterCatalogContainsTwentyDistinctRecipesWithDetailedVariants() {
-        assertEquals(20, demoRecipes.size)
+        assertEquals(30, demoRecipes.size)
         assertEquals(demoRecipes.size, demoRecipes.map { it.id }.distinct().size)
         assertTrue(demoRecipes.all { it.ingredients.isNotEmpty() && it.preparationVariants.isNotEmpty() })
         assertTrue(demoRecipes.all { recipe -> recipe.preparationVariants.all { it.steps.isNotEmpty() } })
-        assertEquals(14, demoRecipes.count { recipe -> recipe.preparationVariants.all { it.verification == PreparationVerification.NEEDS_HOME_TRIAL } })
+        assertEquals(24, demoRecipes.count { recipe -> recipe.preparationVariants.all { it.verification == PreparationVerification.NEEDS_HOME_TRIAL } })
     }
 }

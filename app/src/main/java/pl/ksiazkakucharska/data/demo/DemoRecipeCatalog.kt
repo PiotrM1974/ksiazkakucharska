@@ -384,4 +384,37 @@ private val additionalDraftRecipes = listOf(
         listOf("Umyj warzywa; pomidory pokrój na cząstki, a ogórek w grubsze półplasterki.", "Przełóż warzywa i oliwki do miski.", "Dodaj pokruszoną lub pokrojoną fetę.", "Polej oliwą tuż przed podaniem i delikatnie wymieszaj.")),
 )
 
-val demoRecipes = baseDemoRecipes + additionalDraftRecipes
+private val secondDraftRecipes = listOf(
+    localDraft("polish-buckwheat-mushrooms", "Kasza gryczana z pieczarkami", "Kasza podana z duszonymi pieczarkami i cebulą.", RecipeCategory.MAIN, Cuisine.POLISH, 4, 10, 25, PreparationDevice.PAN,
+        listOf(amount("Kasza gryczana", "250", IngredientUnit.GRAM), amount("Pieczarki", "300", IngredientUnit.GRAM), amount("Cebula", "1", IngredientUnit.PIECE), amount("Olej", "15", IngredientUnit.MILLILITER)),
+        listOf("Kaszę ugotuj zgodnie z instrukcją na opakowaniu.", "Pokrój cebulę i pieczarki.", "Na patelni rozgrzej olej, podduś cebulę, dodaj pieczarki i smaż aż odparuje płyn.", "Wymieszaj z ugotowaną kaszą i dopraw.")),
+    localDraft("spanish-potato-tortilla", "Hiszpańska tortilla ziemniaczana", "Omlet z cienko pokrojonych ziemniaków i jajek.", RecipeCategory.MAIN, Cuisine.MEDITERRANEAN, 4, 15, 30, PreparationDevice.PAN,
+        listOf(amount("Ziemniaki", "500", IngredientUnit.GRAM), amount("Jajka", "5", IngredientUnit.PIECE), amount("Cebula", "1", IngredientUnit.PIECE), amount("Oliwa z oliwek", "25", IngredientUnit.MILLILITER)),
+        listOf("Ziemniaki pokrój w cienkie plasterki, cebulę w piórka.", "Duś ziemniaki z cebulą na patelni na umiarkowanym ogniu, aż będą miękkie; nie dopuść do przypalenia.", "Ostudź chwilę, połącz z roztrzepanymi jajkami i dopraw.", "Wlej masę na patelnię i smaż pod przykryciem; ostrożnie odwróć lub dopiecz wierzch, aż jajka się zetną.")),
+    localDraft("american-pancakes", "Puszyste placuszki", "Grubsze placuszki smażone na patelni, podawane z owocami.", RecipeCategory.BREAKFAST, Cuisine.AMERICAN, 4, 10, 20, PreparationDevice.PAN,
+        listOf(amount("Mąka pszenna", "200", IngredientUnit.GRAM), amount("Mleko", "250", IngredientUnit.MILLILITER), amount("Jajko", "1", IngredientUnit.PIECE), amount("Cukier", "20", IngredientUnit.GRAM), amount("Olej", "10", IngredientUnit.MILLILITER)),
+        listOf("Wymieszaj mąkę z cukrem i proszkiem do pieczenia.", "Dodaj mleko i jajko; mieszaj krótko, tylko do połączenia składników.", "Rozgrzej lekko natłuszczoną patelnię i nakładaj małe porcje ciasta.", "Smaż do pojawienia się pęcherzyków na powierzchni, odwróć i dosmaż.")),
+    localDraft("thai-coconut-chicken-curry", "Kokosowe curry z kurczakiem", "Kurczak duszony w mleku kokosowym z warzywami i pastą curry.", RecipeCategory.MAIN, Cuisine.THAI, 4, 15, 25, PreparationDevice.POT,
+        listOf(amount("Filety z piersi kurczaka", "500", IngredientUnit.GRAM), amount("Mleko kokosowe", "400", IngredientUnit.MILLILITER), amount("Papryka", "1", IngredientUnit.PIECE), amount("Pasta curry", "25", IngredientUnit.GRAM), amount("Ryż", "250", IngredientUnit.GRAM)),
+        listOf("Ugotuj ryż osobno według instrukcji z opakowania.", "Pokrój kurczaka i paprykę. W garnku lub głębokiej patelni podgrzej pastę curry.", "Dodaj kurczaka i mieszaj aż zewnętrzna powierzchnia zmieni kolor.", "Wlej mleko kokosowe, dodaj paprykę i duś do pełnego ugotowania kurczaka. Podawaj z ryżem.")),
+    localDraft("indian-chickpea-curry", "Curry z ciecierzycy", "Ciecierzyca w pomidorowym sosie z przyprawami.", RecipeCategory.MAIN, Cuisine.INDIAN, 4, 10, 25, PreparationDevice.POT,
+        listOf(amount("Ciecierzyca ugotowana", "400", IngredientUnit.GRAM), amount("Pomidory krojone", "400", IngredientUnit.GRAM), amount("Cebula", "1", IngredientUnit.PIECE), amount("Olej", "15", IngredientUnit.MILLILITER), amount("Ryż", "250", IngredientUnit.GRAM)),
+        listOf("Ugotuj ryż zgodnie z instrukcją na opakowaniu.", "Posiekaj cebulę i podduś ją na oleju do miękkości.", "Dodaj pomidory oraz odsączoną ciecierzycę i wymieszaj.", "Gotuj łagodnie, aż sos zgęstnieje, dopraw przyprawami i podawaj z ryżem.")),
+    localDraft("japanese-miso-tofu-soup", "Zupa miso z tofu", "Lekka zupa z pastą miso, tofu i glonami wakame.", RecipeCategory.SOUP, Cuisine.JAPANESE, 4, 10, 10, PreparationDevice.POT,
+        listOf(amount("Tofu naturalne", "200", IngredientUnit.GRAM), amount("Pasta miso", "40", IngredientUnit.GRAM), amount("Woda", "1000", IngredientUnit.MILLILITER), amount("Wakame suszone", "5", IngredientUnit.GRAM), amount("Szczypiorek", "10", IngredientUnit.GRAM)),
+        listOf("Zalej wakame wodą zgodnie z opisem na opakowaniu i odstaw do nawodnienia.", "Podgrzej wodę; nie doprowadzaj do gwałtownego wrzenia.", "Rozprowadź pastę miso w niewielkiej ilości gorącej wody i wlej do garnka.", "Dodaj pokrojone tofu i wakame, delikatnie podgrzej. Posyp szczypiorkiem.")),
+    localDraft("french-quiche-lorraine", "Quiche z boczkiem", "Tarta z jajecznym nadzieniem i boczkiem; czas pieczenia wymaga próby w konkretnym piekarniku.", RecipeCategory.BAKING, Cuisine.FRENCH, 6, 20, 40, PreparationDevice.OVEN,
+        listOf(amount("Ciasto kruche", "250", IngredientUnit.GRAM), amount("Jajka", "3", IngredientUnit.PIECE), amount("Śmietanka", "200", IngredientUnit.MILLILITER), amount("Boczek", "120", IngredientUnit.GRAM), amount("Ser gruyère", "80", IngredientUnit.GRAM)),
+        listOf("Wyłóż formę ciastem i ponakłuwaj spód widelcem.", "Podpiecz spód do lekkiego zrumienienia; czas i temperaturę dostosuj do opakowania ciasta.", "Podsmaż boczek i rozłóż na spodzie razem z serem.", "Wymieszaj jajka ze śmietanką, wlej do formy i piecz do ścięcia nadzienia. Sprawdź środek przed podaniem.")),
+    localDraft("italian-caprese-salad", "Sałatka caprese", "Pomidory z mozzarellą, bazylią i oliwą.", RecipeCategory.SALAD, Cuisine.ITALIAN, 2, 10, 0, PreparationDevice.NO_COOKING,
+        listOf(amount("Pomidory", "300", IngredientUnit.GRAM), amount("Mozzarella", "200", IngredientUnit.GRAM), amount("Bazylia", "10", IngredientUnit.GRAM), amount("Oliwa z oliwek", "15", IngredientUnit.MILLILITER)),
+        listOf("Umyj pomidory i bazylię.", "Pokrój pomidory i mozzarellę na plastry.", "Ułóż naprzemiennie na talerzu.", "Dodaj liście bazylii, polej oliwą i podawaj.")),
+    localDraft("polish-beet-soup", "Zupa buraczkowa", "Zupa z buraków i warzyw korzeniowych.", RecipeCategory.SOUP, Cuisine.POLISH, 4, 15, 45, PreparationDevice.POT,
+        listOf(amount("Buraki", "500", IngredientUnit.GRAM), amount("Bulion warzywny", "1000", IngredientUnit.MILLILITER), amount("Marchew", "1", IngredientUnit.PIECE), amount("Cebula", "1", IngredientUnit.PIECE), amount("Sok z cytryny", "15", IngredientUnit.MILLILITER)),
+        listOf("Buraki obierz i zetrzyj na tarce, marchew pokrój.", "Włóż warzywa do garnka i zalej bulionem.", "Gotuj łagodnie do miękkości buraków.", "Dopraw sokiem z cytryny i przyprawami; podawaj samą lub z dodatkiem.")),
+    localDraft("mediterranean-baked-salmon", "Łosoś pieczony z warzywami", "Filet pieczony z warzywami; sprawdź czas dla grubości kawałka i swojego piekarnika.", RecipeCategory.MAIN, Cuisine.MEDITERRANEAN, 4, 15, 20, PreparationDevice.OVEN,
+        listOf(amount("Filety z łososia", "500", IngredientUnit.GRAM), amount("Cukinia", "1", IngredientUnit.PIECE), amount("Pomidory", "200", IngredientUnit.GRAM), amount("Oliwa z oliwek", "15", IngredientUnit.MILLILITER), amount("Cytryna", "1", IngredientUnit.PIECE)),
+        listOf("Rozgrzej piekarnik do temperatury zalecanej dla używanej metody pieczenia.", "Pokrój warzywa i ułóż w naczyniu, skrop oliwą.", "Połóż łososia na warzywach, dodaj cytrynę i przyprawy.", "Piecz do odpowiedniego ścięcia ryby; sprawdź środek i dostosuj czas do grubości filetu.")),
+)
+
+val demoRecipes = baseDemoRecipes + additionalDraftRecipes + secondDraftRecipes
