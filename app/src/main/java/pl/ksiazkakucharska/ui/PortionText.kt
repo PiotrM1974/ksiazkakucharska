@@ -6,10 +6,12 @@ import java.math.RoundingMode
 // A rule only applies to the reviewed text of that recipe. Never multiply
 // temperatures, pot sizes, per-piece amounts or manufacturer limits by guessing.
 private object PortionRules {
-    val data = checkNotNull(javaClass.getResourceAsStream("/portion-rules.json"))
+    @Volatile var data = checkNotNull(javaClass.getResourceAsStream("/portion-rules.json"))
         .bufferedReader().use { JSONObject(it.readText()) }
     val token = Regex("""\{([^{}]+)\}""")
 }
+
+internal fun replacePortionRules(data: JSONObject) { PortionRules.data = data }
 
 internal fun portionText(id: String, text: String, servings: Int, base: Int): String {
     if (servings == base || servings <= 0 || base <= 0) return text

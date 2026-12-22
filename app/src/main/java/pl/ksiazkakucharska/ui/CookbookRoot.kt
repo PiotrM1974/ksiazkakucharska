@@ -137,6 +137,7 @@ internal fun CookbookRoot(recipes: List<Recipe>, userData: UserDataRepository, r
             confirmButton = { TextButton({ message = null }) { Text("Rozumiem") } })
     }
     var screen by rememberSaveable { mutableStateOf(AppScreen.HOME) }
+    androidx.compose.runtime.SideEffect { pl.ksiazkakucharska.update.Updates.page = screen.name }
     var selectedRecipeId by rememberSaveable { mutableStateOf<String?>(null) }
     var selectedVariantId by rememberSaveable { mutableStateOf<String?>(null) }
     var detailReturnScreen by rememberSaveable { mutableStateOf(AppScreen.HOME) }

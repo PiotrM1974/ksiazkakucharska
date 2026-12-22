@@ -8,7 +8,7 @@ import pl.ksiazkakucharska.domain.catalog.Recipe
 
 /** Use the same bundled photo manifest for the older recipes outside staging. */
 fun loadActiveDishPhotos(context: Context, recipes: List<Recipe>): List<Recipe> {
-    val json = context.assets.open("photo-assignments.json")
+    val json = pl.ksiazkakucharska.update.CatalogFiles.open(context,"photo-assignments.json")
         .bufferedReader(Charsets.UTF_8).use { it.readText().trimStart('\uFEFF') }
     val assignments = JSONArray(json)
     val photos = mutableMapOf<String, MediaSource>()

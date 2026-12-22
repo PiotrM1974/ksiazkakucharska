@@ -82,6 +82,8 @@ internal fun FavoriteToggle(favorite: Boolean, onClick: () -> Unit, modifier: Mo
 }
 
 // Read only the pixels needed for this slot, outside the UI thread.
+internal fun resetGallery() { covers.evictAll(); resetStepIndex() }
+
 private val covers = object : android.util.LruCache<String, ImageBitmap>(coverBudget(Runtime.getRuntime().maxMemory())) {
     override fun sizeOf(key: String, value: ImageBitmap) = value.width * value.height * 4
 }
@@ -89,7 +91,7 @@ private val covers = object : android.util.LruCache<String, ImageBitmap>(coverBu
 @Composable
 internal fun AssetPhoto(path: String?, description: String, modifier: Modifier, target: Int = 720, fit: Boolean = false) {
     val context = LocalContext.current
-    val assets = context.assets
+    fun openImage(path: String) = pl.ksiazkakucharska.update.CatalogFiles.open(context,path)
     val lowRam = remember(context) { context.getSystemService(android.app.ActivityManager::class.java)?.isLowRamDevice == true }
     val size = androidx.compose.ui.platform.LocalWindowInfo.current.containerSize
     val pixels = photoTarget(target, maxOf(size.width, size.height), lowRam)
@@ -102,12 +104,12 @@ internal fun AssetPhoto(path: String?, description: String, modifier: Modifier, 
             photo = withContext(Dispatchers.IO) {
                 runCatching {
                     val opts = BitmapFactory.Options().apply { inJustDecodeBounds = true }
-                    assets.open(path).use { BitmapFactory.decodeStream(it, null, opts) }
+                    openImage(path).use { BitmapFactory.decodeStream(it, null, opts) }
                     opts.inJustDecodeBounds = false
                     while (maxOf(opts.outHeight, opts.outWidth) / (opts.inSampleSize.coerceAtLeast(1) * 2) >= pixels) {
                         opts.inSampleSize = opts.inSampleSize.coerceAtLeast(1) * 2
                     }
-                    assets.open(path).use { BitmapFactory.decodeStream(it, null, opts)?.asImageBitmap() }
+                    openImage(path).use { BitmapFactory.decodeStream(it, null, opts)?.asImageBitmap() }
                 }.getOrNull()
             }
             if (cacheKey != null) photo?.let { covers.put(cacheKey, it) }

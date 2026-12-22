@@ -875,6 +875,7 @@ internal fun SettingsScreen(
     modifier: Modifier = Modifier,
 ) {
     Column(modifier.verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(16.dp)) {
+        pl.ksiazkakucharska.update.UpdatePanel()
         TabletHome()
         HorizontalDivider()
         Text("Moja książka", style = MaterialTheme.typography.headlineSmall, fontFamily = FontFamily.Serif, fontWeight = FontWeight.Bold)

@@ -25,10 +25,8 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
-import pl.ksiazkakucharska.data.demo.demoRecipes
+import pl.ksiazkakucharska.update.Updates
 import pl.ksiazkakucharska.domain.catalog.forCatalog
-import pl.ksiazkakucharska.data.demo.loadActiveDishPhotos
-import pl.ksiazkakucharska.data.demo.loadStagedRecipes
 import pl.ksiazkakucharska.data.RecipeRepository
 import pl.ksiazkakucharska.data.UserDataRepository
 import pl.ksiazkakucharska.data.local.CookbookDatabase
@@ -43,6 +41,7 @@ class MainActivity : ComponentActivity() {
     @OptIn(androidx.compose.foundation.layout.ExperimentalLayoutApi::class)
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        Updates.schedule(applicationContext)
         window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
         WindowCompat.setDecorFitsSystemWindows(window, false)
         hideSystemBars()
@@ -83,6 +82,11 @@ class MainActivity : ComponentActivity() {
         }
     }
 
+    override fun onUserInteraction() {
+        super.onUserInteraction()
+        Updates.lastTouch = android.os.SystemClock.elapsedRealtime()
+    }
+
     override fun onPostResume() {
         super.onPostResume()
         hideSystemBars()
@@ -110,12 +114,12 @@ private fun CookbookApp() {
     val userData = remember(database) { UserDataRepository(database) }
     var attempt by remember { mutableIntStateOf(0) }
     var failed by remember { mutableStateOf(false) }
-    var ready by remember { mutableStateOf(false) }
-    LaunchedEffect(repository, attempt) {
+    val generation by Updates.revision.collectAsState()
+    var ready by remember(generation) { mutableStateOf(false) }
+    LaunchedEffect(repository, attempt, generation) {
         try {
             withContext(Dispatchers.IO) {
-                val revision = context.packageManager.getPackageInfo(context.packageName, 0).lastUpdateTime.toString()
-                repository.seedBuiltIns(revision) { loadActiveDishPhotos(context, demoRecipes) + loadStagedRecipes(context) }
+                Updates.load(context, repository)
             }
             ready = true
         } catch (e: kotlinx.coroutines.CancellationException) { throw e }

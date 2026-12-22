@@ -248,7 +248,7 @@ private fun StepImages(recipeId: String, variant: PreparationVariant, index: Int
                 val rows = StepIndex.forStep(context, recipeId, variant.device, index)
                 (rows.filter { it.variant == null } + rows.filter { it.variant == variant.id }).distinctBy { it.path }.map { frame ->
                     val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }
-                    runCatching { context.assets.open(frame.path).use { BitmapFactory.decodeStream(it, null, bounds) } }
+                    runCatching { pl.ksiazkakucharska.update.CatalogFiles.open(context,frame.path).use { BitmapFactory.decodeStream(it, null, bounds) } }
                     if (bounds.outWidth > 0 && bounds.outHeight > 0)
                         frame.copy(ratio = bounds.outWidth.toFloat() / bounds.outHeight) else frame
                 }
@@ -305,13 +305,16 @@ private fun GalleryArrow(next: Boolean, enabled: Boolean, action: () -> Unit) {
     }) { Glyph(if (next) Mark.Next else Mark.Back) }
 }
 
+internal fun resetStepIndex() = StepIndex.clear()
+
 private object StepIndex {
+    @Synchronized fun clear() { entries = null }
     private var entries: Map<String, List<Frame>>? = null
 
     @Synchronized
     fun forStep(context: android.content.Context, id: String, device: PreparationDevice, index: Int): List<Frame> {
         val byKey = entries ?: run {
-            val data = context.assets.open("step-photo-assignments.json").bufferedReader().use { JSONArray(it.readText()) }
+            val data = pl.ksiazkakucharska.update.CatalogFiles.open(context,"step-photo-assignments.json").bufferedReader().use { JSONArray(it.readText()) }
             val map = mutableMapOf<String, MutableList<Frame>>()
             for (i in 0 until data.length()) {
                 val row = data.getJSONObject(i)

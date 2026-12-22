@@ -8,7 +8,7 @@ import java.math.BigDecimal
 
 /** Reads the source-controlled recipe batches without requiring a network connection. */
 fun loadStagedRecipes(context: Context): List<Recipe> {
-    val json = context.assets.open("staged-recipes.json").bufferedReader(Charsets.UTF_8).use { it.readText() }
+    val json = pl.ksiazkakucharska.update.CatalogFiles.open(context,"staged-recipes.json").bufferedReader(Charsets.UTF_8).use { it.readText() }
     return parseStagedRecipes(json)
 }
 
