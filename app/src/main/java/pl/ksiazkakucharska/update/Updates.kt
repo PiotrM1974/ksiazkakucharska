@@ -66,7 +66,8 @@ internal object Updates {
             if (!manual && !prefs.getBoolean("enabled",true)) return false
             if (!ctx.wifi()) throw IOException("Wymagane połączenie Wi-Fi")
             status("Sprawdzanie aktualizacji przez Wi-Fi…")
-            val channel = verifyChannel(String(ctx.download("main/updates/stable.json",32_768),Charsets.UTF_8),ctx.releaseKey())
+            val suffix = if (manual) "?check=${System.currentTimeMillis()}" else ""
+            val channel = verifyChannel(String(ctx.download("main/updates/stable.json$suffix",32_768),Charsets.UTF_8),ctx.releaseKey())
             val code = channel.getInt("code")
             val serial = channel.getLong("serial")
             require(serial >= prefs.getLong("highest",0))
@@ -76,7 +77,8 @@ internal object Updates {
                 saveStatus(ctx,"Masz nowszą wersję aplikacji")
                 return false
             }
-            if (!canApply(manual)) throw Busy()
+            currentCoroutineContext().ensureActive()
+            if (code > ctx.code() && !canApply(manual)) throw Busy()
             if (code > ctx.code()) {
                 if (!ctx.packageManager.canRequestPackageInstalls()) {
                     saveStatus(ctx,"Zezwól na aktualizacje Książki w systemie Android")
@@ -94,9 +96,11 @@ internal object Updates {
                 saveStatus(ctx,"Aplikacja i przepisy są aktualne")
                 return false
             }
+            if (!canApply(manual)) throw Busy()
             val ref = channel.getString("ref")
             val target = ctx.fetchIndex(ref,hash)
             ctx.prepareAssets(ref,target,::status)
+            currentCoroutineContext().ensureActive()
             if (!canApply(manual) || (!manual && !prefs.getBoolean("enabled",true))) throw Busy()
             check(prefs.edit().putString("pending$code",hash).commit())
             saveStatus(ctx,"Pobrano zmiany w katalogu")
@@ -149,7 +153,7 @@ internal object Updates {
             apply(pending ?: active)
             if (pending != null) {
                 check(prefs.edit().putString("active$code",pending).putString("previous$code",active)
-                    .remove("pending$code").commit())
+                    .putLong("catalogDate",System.currentTimeMillis()).remove("pending$code").commit())
                 saveStatus(ctx,"Katalog został zaktualizowany")
             }
         } catch (e: CancellationException) { throw e }
@@ -186,7 +190,7 @@ class UpdateJob : JobService() {
 class Replaced : BroadcastReceiver() {
     override fun onReceive(context: Context, intent: Intent) {
         if (intent.action != Intent.ACTION_MY_PACKAGE_REPLACED) return
-        context.prefs().edit().putString("lastState","Zainstalowano wersję " + context.appInfo().versionName).apply()
+        context.prefs().edit().remove("catalogDate").putString("lastState","Zainstalowano wersję " + context.appInfo().versionName).apply()
         Updates.schedule(context)
         Updates.schedule(context,true)
     }

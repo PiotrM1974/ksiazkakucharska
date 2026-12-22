@@ -71,6 +71,12 @@ internal fun UpdatePanel() {
                 }) { Text("Potwierdź instalację") }
             }
             prefs.getString("note",null)?.let { Text("Wydanie " + prefs.getString("available","") + " · " + it,style=MaterialTheme.typography.bodyMedium) }
+            val catalogDate = prefs.getLong("catalogDate",0)
+            val formatter = DateFormat.getDateTimeInstance(DateFormat.SHORT,DateFormat.SHORT)
+            val installed = app.appInfo().lastUpdateTime
+            Text("Instalacja aplikacji · " + formatter.format(java.util.Date(installed)) +
+                if (catalogDate > installed) "\nAktualizacja przepisów · " + formatter.format(java.util.Date(catalogDate)) else "",
+                style = MaterialTheme.typography.bodyMedium)
             Text("GitHub · " + REPO,style=MaterialTheme.typography.bodySmall)
         }
     }

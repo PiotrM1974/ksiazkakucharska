@@ -1,0 +1,7 @@
+updates/** -text
+app/src/main/assets/** -text
+app/src/main/resources/*.json -text
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.png binary

@@ -1,5 +1,5 @@
 """Build the signed update channel without duplicating photos in the APK download."""
-import base64, hashlib, json, pathlib, struct, sys, zipfile
+import base64, hashlib, json, pathlib, struct, subprocess, sys, zipfile
 
 root = pathlib.Path(__file__).resolve().parents[1]
 assets = root / 'app/src/main/assets'
@@ -45,7 +45,17 @@ def check(apk, target, info):
         h.update(src.read())
     if h.hexdigest()!=digest(apk): raise ValueError('APK reconstruction failed')
 mode = sys.argv[1]
-if mode in ('bootstrap','catalog'):
+if mode=='stage':
+    sources=[]
+    for name,(sha,size) in json.loads((updates/'content.json').read_bytes()).items():
+        if '/' not in name: continue
+        if digest(root/'web-preview/assets'/name)!=sha: raise ValueError('Web mismatch: '+name)
+        p=root/'catalog-staging/media/images'/pathlib.Path(name).name
+        if p.is_file() and digest(p)==sha: sources.append(p.relative_to(root).as_posix())
+    if sources:
+        subprocess.run(['git','add','--pathspec-from-file=-','--pathspec-file-nul'],
+                       input=b'\0'.join(s.encode() for s in sources),check=True,cwd=root)
+elif mode in ('bootstrap','catalog'):
     data=index()
     write(updates/'content.json',data)
     if mode=='bootstrap': write(resources/'bundled.json',data)
@@ -53,6 +63,11 @@ elif mode=='pack':
     apk=pathlib.Path(sys.argv[2])
     if (resources/'bundled.json').read_bytes()!=(updates/'content.json').read_bytes():
         raise ValueError('Run bootstrap before assembling a release')
+    with zipfile.ZipFile(apk) as z:
+        for name in ('portion-rules.json','bundled.json'):
+            if z.read(name)!=(resources/name).read_bytes(): raise ValueError('Stale APK resource: '+name)
+        for p in assets.glob('*.json'):
+            if z.read('assets/'+p.name)!=p.read_bytes(): raise ValueError('Stale APK asset: '+p.name)
     target=updates/'android.pack'
     info=dict(apk=digest(apk),size=apk.stat().st_size,spans=pack(apk,target),delta=digest(target),bytes=target.stat().st_size)
     check(apk,target,info)

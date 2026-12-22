@@ -4,6 +4,17 @@ Natywna, polskojęzyczna aplikacja Android dla tabletu Samsung Galaxy Tab A9/A9+
 
 ## Obecny stan
 
+Od wersji 0.3.0 tablet sprawdza aktualizacje przez Wi-Fi raz dziennie. Android dobiera porę. Aplikacja czeka z automatycznym zastosowaniem zmian na co najmniej dwie minuty bezczynności na stronie głównej. W ustawieniach można sprawdzić zmiany od razu, wyłączyć automat i zezwolić na instalowanie aktualizacji. Android może poprosić o potwierdzenie. Gotowanie i dane domowe pozostają lokalne.
+
+### Publikacja na tablet
+
+Każdą zmianę dostarczamy przez `tools/Publish.ps1 -Note "Opis zmiany"` w PowerShell 7.3+ na komputerze z kluczem aplikacji. Najpierw przeglądamy zakres w Git, synchronizujemy źródła katalogu z Androidem i podglądem oraz sprawdzamy prawa do materiałów. Nowe pliki źródłowe poza katalogami obsługiwanymi przez skrypt dodajemy do osobnego lokalnego commitu przed publikacją. Repozytorium jest publiczne. Prywatne dane, raporty urządzenia i klucze pozostają poza nim.
+
+* Przy zmianach aplikacji podnosimy `versionCode` i `versionName` w `app/build.gradle.kts`. Skrypt buduje, testuje i podpisuje aplikację. Tablet odtwarza pakiet z pobranych zmian i lokalnych zdjęć oraz weryfikuje sumę SHA-256 i certyfikat.
+* Przy zmianach samych przepisów, zdjęć lub reguł porcji zostawiamy wersję bez zmian. Tablet pobierze zmienione pliki bez reinstalacji. W razie błędu wczytania wróci do poprzedniego katalogu.
+* Potrzebne są Git, Node.js, Python 3.11+, JDK, Android SDK, Gradle z lokalnym cache projektu i uprawnienie do wysyłania na main. Ustawiamy lokalnie `JAVA_HOME`, `ANDROID_HOME`, `COOKBOOK_KEYSTORE`, `COOKBOOK_SIGN_PASSWORD`. Ścieżki można przekazać przez `-Python`, `-Gradle` i `-KeyStore`.
+* Skrypt publikuje dane i podpisany wskaźnik `updates/stable.json` razem na main. Zwykły push bez aktualizacji podpisanego wskaźnika nie jest wydaniem dla tabletu. Zmiany dokumentacji i podglądu webowego trafiają do repozytorium. Tablet pobiera tylko pliki potrzebne aplikacji. Aby wycofać błędną zmianę, publikujemy poprawiony katalog lub kolejną wersję aplikacji.
+
 Wersja 0.2.7 zawiera 411 dań, 419 wariantów i 2260 kroków. Uwzględnia poprawki przeliczeń porcji, filtrów, dopasowania ze spiżarni i minutników. Pliki aplikacji Android i podglądu webowego zawierają zdjęcia potraw i kroków. Informacje o pochodzeniu materiałów i statusie zgód są w [rejestrze mediów](catalog-staging/media/prawa-inwentarz.csv). Część starszych raportów i materiałów z testów urządzenia pozostaje lokalna.
 
 [Wersja 0.2.6](docs/polska50/README.md) zawiera 411 przepisów, w tym 100 polskich. [Zobacz 50 nowych dań](docs/polska50/index.html) z podziałem na śniadania, obiady, kolacje, przekąski i desery. Podczas budowania katalogu sprawdzana jest unikalność identyfikatorów oraz tytułów w całej bibliotece.
