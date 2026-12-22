@@ -1,0 +1,138 @@
+{
+  "batchId": "thai-07",
+  "purpose": "Siódma partia tajska: som tam, satay, pad pak boong, krewetki z ananasem i deser kluay buat chi.",
+  "cuisine": "Tajska",
+  "recipes": [
+    {
+      "id": "thai-green-papaya-salad-som-tam-01",
+      "title": "Som tam — pikantna sałatka z zielonej papai i fasolki",
+      "category": "Sałatki i przekąski",
+      "yield": {"quantity": 4, "unit": "porcje"}, "servings": 4,
+      "sourceTimesMinutes": {"preparation": 25, "resting": 15},
+      "ingredients": [
+        {"name": "Zielona, niedojrzała papaja", "quantity": 1000, "unit": "g w całości; masa obrana i bez pestek będzie niższa"}, {"name": "Czosnek", "quantity": 9, "unit": "g; 2–3 ząbki"},
+        {"name": "Chili bird’s-eye", "quantity": 2, "unit": "sztuki; regulować ostrość"}, {"name": "Orzeszki ziemne prażone", "quantity": 10, "unit": "g; 1 łyżka plus odrobina do dekoracji"},
+        {"name": "Sól", "quantity": 3, "unit": "g; ½ łyżeczki źródłowej"}, {"name": "Cukier", "quantity": 25, "unit": "g; 2 łyżki"},
+        {"name": "Sok z limonki", "quantity": 45, "unit": "ml; 3 łyżki"}, {"name": "Sos rybny", "quantity": 38, "unit": "ml; 2½ łyżki, dodać do smaku"},
+        {"name": "Fasolka długa", "quantity": 100, "unit": "g; 4 strąki, w krótkich odcinkach"}, {"name": "Pomidor", "quantity": 150, "unit": "g; 1 średni, w kawałkach"}
+      ],
+      "nutrition": {"kcalPerServingSource": 77, "basis": "The Woks of Life: szacunkowo 77 kcal na porcję z czterech; 1008 mg sodu na porcję. Wartość zależy od sosu rybnego i słonych orzeszków; autor zastrzega szacunkowy charakter kalkulacji."},
+      "deviceVariants": [{"device": "Moździerz i tłuczek lub deska, ostry nóż i duża miska", "status": "Wariant źródłowy", "stepTimersMinutes": {"2":15}, "steps": [
+        "Obierz zieloną papaję, przekrój ją wzdłuż i usuń pestki oraz miękki środek. Pokrój miąższ w cienkie, równe zapałki przy użyciu obieraczki julienne, mandoliny z osłoną dłoni albo ostrego noża.",
+        "Włóż papaję do miski z bardzo zimną wodą na 15 minut, aby paski stwardniały i stały się chrupiące. Następnie odcedź je dokładnie i osusz.",
+        "Posiekaj czosnek, chili i orzeszki razem na desce albo rozgnieć je w moździerzu. Dodaj sól, cukier, sok z limonki i sos rybny. Ucieraj krótko, aby uwolnić aromat, ale nie zamieniaj dodatków w gładką pastę.",
+        "Pokrój fasolkę na krótkie odcinki i delikatnie ją rozgnieć płaską stroną noża lub tłuczkiem, tylko do lekkiego pęknięcia włókien. Dodaj do sosu.",
+        "Pokrój pomidora w małe kawałki, dodaj do miski i wymieszaj z dressingiem. Spróbuj małą porcję sosu: powinien być słodko-kwaśny, słony i pikantny; ostrość i sól dostosuj do własnego progu.",
+        "Dodaj dobrze odsączoną papaję i wymieszaj, delikatnie ugniatając, by sos oblepił paski. Posyp pozostałymi orzeszkami i podawaj od razu."
+      ]}],
+      "coverageGaps": ["Som tam jest sałatką z szerszego obszaru Azji Południowo-Wschodniej; odmiany regionalne tajskie, laotańskie i kambodżańskie mogą się różnić.", "77 kcal pochodzi z kalkulatora strony i jest przybliżone; masa papai podana jako cała sztuka, a uzysk miąższu zależy od rozmiaru i dojrzałości.", "1008 mg sodu na porcję to około 2,5 g soli-ekwiwalentu; nie dodawać soli automatycznie i korygować sos rybny.", "Brak wariantów urządzeń cieplnych: danie surowe i nie wymaga ich. Dla gładkich, bezpiecznych pasków konieczna jest osłona mandoliny lub cięcie nożem."],
+      "sources": [{"title": "Thai Green Papaya Salad", "publisher": "The Woks of Life", "url": "https://thewoksoflife.com/thai-green-papaya-salad/", "accessDate": "2026-12-09", "usedFor": ["gramatura papai i składniki", "77 kcal i 1008 mg sodu na porcję", "15-minutowe moczenie oraz ucieranie dressingu"]}]
+    },
+    {
+      "id": "thai-chicken-satay-peanut-01",
+      "title": "Satay z kurczaka z sosem orzechowo-kokosowym i sałatką ogórkową",
+      "category": "Szaszłyki i przekąski",
+      "yield": {"quantity": 12, "unit": "szaszłyków"}, "servings": 12,
+      "sourceTimesMinutes": {"preparation": 30, "cooking": 10, "marinatingOptional": 180},
+      "ingredients": [
+        {"name": "Imbir", "quantity": 15, "unit": "g; mały kawałek, starty"}, {"name": "Czosnek", "quantity": 6, "unit": "g; 2 ząbki, starte"},
+        {"name": "Limonka", "quantity": 45, "unit": "g; skórka i sok z 1 sztuki"}, {"name": "Miód", "quantity": 7, "unit": "g; 1 łyżeczka"},
+        {"name": "Sos sojowy", "quantity": 15, "unit": "ml; 1 łyżka"}, {"name": "Łagodne curry w proszku", "quantity": 7, "unit": "g; 1 łyżka według miary źródła"},
+        {"name": "Gładkie masło orzechowe", "quantity": 48, "unit": "g; 3 łyżki"}, {"name": "Piersi kurczaka bez skóry", "quantity": 500, "unit": "g; źródło podaje paczkę 500 g, zważyć mięso i wpisać faktyczną masę"},
+        {"name": "Mleko kokosowe", "quantity": 165, "unit": "ml; mała puszka"}, {"name": "Olej roślinny", "quantity": 5, "unit": "ml; 1 łyżeczka do blachy"},
+        {"name": "Ogórek", "quantity": 300, "unit": "g; 1 sztuka, wstążki"}, {"name": "Ocet z białego wina", "quantity": 30, "unit": "ml; 2 łyżki"},
+        {"name": "Drobny cukier", "quantity": 12, "unit": "g; 1 łyżka"}, {"name": "Słodki sos chili", "quantity": 0, "unit": "opcjonalny składnik sosu ogórkowego; ilość do smaku"},
+        {"name": "Kolendra", "quantity": 15, "unit": "g; liście z pęczka, opcjonalnie"}, {"name": "Ugotowany ryż", "quantity": 0, "unit": "opcjonalny dodatek; kcal na szaszłyk nie obejmują ryżu"}
+      ],
+      "nutrition": {"kcalPerServingSource": 117, "basis": "BBC Good Food: 117 kcal na jeden z 12 szaszłyków, 12 g białka i 0,3 g soli. Ryż do podania nie jest ujęty; osobno doliczyć sos, jeśli porcja lub marka różni się od źródła."},
+      "deviceVariants": [{"device": "Grill piekarnikowy / górna grzałka", "status": "Wariant źródłowy", "steps": [
+        "Zetrzyj imbir i czosnek. Zetrzyj skórkę z limonki, przekrój ją i wyciśnij sok. Wymieszaj miód, sos sojowy, curry i masło orzechowe; jeżeli masa jest zbyt gęsta, dolej łyżeczkę wody.",
+        "Odmierz około dwóch trzecich mieszanki do małego rondelka — będzie sosem do podania. Pozostałą jedną trzecią zachowaj do marynowania surowego kurczaka. Oddzielnych naczyń nie zamieniaj, by nie zanieczyścić gotowego sosu.",
+        "Zważ piersi. Spłaszcz każdą osobno tłuczkiem pod folią do podobnej grubości, a następnie pokrój w równe, długie paski. Wymieszaj z częścią marynaty, przykryj i schładzaj 30 minut do 3 godzin.",
+        "W rondelku wlej mleko kokosowe do odłożonego sosu orzechowego. Podgrzewaj łagodnie, cały czas mieszając, aż sos będzie gładki i gorący; nie doprowadzaj do gwałtownego wrzenia. Gdy zgęstnieje, rozrzedź wodą lub mlekiem kokosowym.",
+        "Nagrzej grill piekarnikowy do wysokiej mocy. Lekko natłuść blachę i wyłóż folią. Nawlecz paski kurczaka na namoczone patyczki w kształt luźnych liter S, nie upychając mięsa.",
+        "Grilluj około 10 minut, obracając co kilka minut, aż mięso będzie zrumienione i całkowicie upieczone. Zmierz temperaturę w najgrubszym miejscu; osiągnij co najmniej 74°C.",
+        "Obieraczką potnij ogórek w cienkie wstążki, omijając wodnisty środek z pestkami. Wymieszaj ocet z cukrem do rozpuszczenia, dodaj opcjonalnie sos chili i kolendrę, po czym połącz z ogórkiem.",
+        "Podaj szaszłyki z ciepłym sosem orzechowym i sałatką. Ryż jest dodatkiem, którego kalorie należy dodać według faktycznej porcji."
+      ]}],
+      "coverageGaps": ["Przepis jest brytyjską wersją satay z curry w proszku; nie należy nazywać go jedyną tradycyjną recepturą tajską.", "117 kcal na sztukę odnosi się do jednego szaszłyka; źródłowe porcje ryżu są poza wartością. Wielkość kawałków wpływa na liczbę sztuk i kalorie.", "Źródło opisuje grill piekarnikowy; dla grilla zewnętrznego, air fryer i piekarnika z samą dolną grzałką brak zweryfikowanych parametrów.", "Masa każdej piersi musi być edytowalna. Sos orzechowy jest alergenem, a pozostałość marynaty z surowym kurczakiem nie może być podana jako dip."],
+      "sources": [{"title": "Chicken satay", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/cheeky-chicken-satay", "accessDate": "2026-12-09", "usedFor": ["500 g kurczaka, marynata i sos", "117 kcal na szaszłyk", "grillowanie i sałatka ogórkowa"]}]
+    },
+    {
+      "id": "thai-pad-pak-boong-01",
+      "title": "Pad pak boong fai daeng — szpinak wodny z czosnkiem i chili z woka",
+      "category": "Warzywa i dodatki",
+      "yield": {"quantity": 4, "unit": "porcje dodatku"}, "servings": 4,
+      "sourceTimesMinutes": {"preparation": 10, "cooking": 5},
+      "ingredients": [
+        {"name": "Szpinak wodny morning glory / pak boong", "quantity": 454, "unit": "g; 1 funt, umyty, twarde końcówki usunięte"}, {"name": "Czosnek", "quantity": 12, "unit": "g; 4 ząbki grubo posiekane"},
+        {"name": "Chili bird’s-eye", "quantity": 4, "unit": "sztuki, grubo posiekane; można pominąć"}, {"name": "Pasta fermentowanej soi tao jiao", "quantity": 30, "unit": "g; 2 łyżki, sprawdzić słoność marki"},
+        {"name": "Sos ostrygowy", "quantity": 15, "unit": "ml; 1 łyżka"}, {"name": "Sos rybny", "quantity": 15, "unit": "ml; 1 łyżka"},
+        {"name": "Sos sojowy", "quantity": 15, "unit": "ml; 1 łyżka"}, {"name": "Cukier", "quantity": 4, "unit": "g; 1 łyżeczka"},
+        {"name": "Olej roślinny", "quantity": 45, "unit": "ml; 3 łyżki"}, {"name": "Ryż jaśminowy gotowany", "quantity": 0, "unit": "do podania; kcal źródłowe nie rozstrzygają jednoznacznie, czy dodatek jest wliczony"}
+      ],
+      "nutrition": {"kcalPerServingSource": 140, "basis": "Susie Cooks Thai: 140 kcal/porcję dla receptury opisywanej jako cztery porcje; źródło listuje także 2 szklanki ryżu jaśminowego do podania. Energia może obejmować ryż lub olej w sposób niespójny z masami i wymaga niezależnego przeliczenia przed użyciem."},
+      "deviceVariants": [{"device": "Wok lub duża ciężka patelnia", "status": "Wariant źródłowy", "steps": [
+        "Umyj szpinak wodny i odetnij twarde końcówki. Pokrój na odcinki około 7–8 cm. Rozdziel łodygi od liści, bo mają różną grubość i gotują się w innym tempie.",
+        "Przed rozgrzaniem woka wymieszaj tao jiao, sos ostrygowy, rybny, sojowy i cukier. Odstaw w zasięgu ręki. Grubo posiekaj czosnek i chili; odmierz olej. W tym szybkim daniu nie będzie czasu na krojenie podczas smażenia.",
+        "Rozgrzewaj pusty wok na najmocniejszym palniku około 2 minuty. Wlej olej i zawirowuj, by pokrył dno. Gdy olej połyskuje i zaczyna lekko dymić, dodaj czosnek i chili.",
+        "Mieszaj nieustannie 15–20 sekund, tylko do chwili, gdy czosnek uwolni aromat i zacznie złocić się na brzegach. Nie dopuść do ciemnobrązowego koloru ani dymienia czosnku.",
+        "Wrzuć łodygi szpinaku i energicznie podrzucaj 20–30 sekund. Dodaj liście oraz cały przygotowany sos. Mieszaj mocno przez 60–90 sekund, aby sos pokrył wszystkie części i łodygi pozostały lekko chrupiące.",
+        "Zdejmij z ognia natychmiast, gdy liście zwiędną, ale pozostaną jaskrawozielone. Przełóż na talerz i podawaj od razu; opcjonalny ryż licz jako osobną porcję."
+      ]}],
+      "coverageGaps": ["Kalorie 140 kcal/porcję są niepewne, bo strona podaje również ryż, a sama ilość oleju i sosów wskazuje, że potrzebna jest niezależna kalkulacja z faktycznym spożyciem.", "Składniki tao jiao, sos rybny i ostrygowy są słone; nie dodawać soli bez spróbowania, sprawdzić alergeny rybne i skorupiakowe.", "Wok musi być bardzo gorący, a ilość warzyw duża; domowy palnik może nie odtworzyć płomienia restauracyjnego. Smaż partiami, jeżeli patelnia jest zatłoczona.", "Przy braku morning glory źródło dopuszcza zwykły szpinak, ale liście zmiękną znacznie szybciej; trzeba zmienić czas i osobno oznaczyć wariant zastępczy."],
+      "sources": [{"title": "Thai Stir Fried Morning Glory (Pad Pak Boong)", "publisher": "Susie Cooks Thai", "url": "https://susiecooksthai.com/thai-stir-fried-morning-glory-pad-pak-boong-recipe/", "accessDate": "2026-12-09", "usedFor": ["gramatury i skład fermentowanego sosu", "140 kcal źródłowe, oznaczone jako niepewne", "podział łodyg i liści oraz wysokie ciepło woka"]}]
+    },
+    {
+      "id": "thai-prawns-pineapple-green-beans-01",
+      "title": "Krewetki po tajsku z ananasem, fasolką i bazylią",
+      "category": "Dania główne i owoce morza",
+      "yield": {"quantity": 2, "unit": "porcje"}, "servings": 2,
+      "sourceTimesMinutes": {"preparation": 10, "cooking": 15},
+      "ingredients": [
+        {"name": "Olej roślinny", "quantity": 15, "unit": "ml; 1 łyżka"}, {"name": "Trawa cytrynowa", "quantity": 40, "unit": "g; 2 łodygi, twarde zewnętrzne liście usunięte"},
+        {"name": "Imbir", "quantity": 15, "unit": "g; kawałek wielkości kciuka, cienko starty"}, {"name": "Ananas świeży", "quantity": 100, "unit": "g; kawałki"},
+        {"name": "Fasolka zielona", "quantity": 100, "unit": "g; końcówki odcięte"}, {"name": "Pomidorki cherry", "quantity": 100, "unit": "g; całe"},
+        {"name": "Krewetki królewskie surowe", "quantity": 200, "unit": "g; obrane, dokładna masa po obraniu"}, {"name": "Bazylia tajska", "quantity": 20, "unit": "g; małe opakowanie lub duża garść"},
+        {"name": "Sok z limonki", "quantity": 60, "unit": "ml; 4 łyżki"}, {"name": "Bulion drobiowy", "quantity": 30, "unit": "ml; 2 łyżki"},
+        {"name": "Sos rybny", "quantity": 15, "unit": "ml; 1 łyżka"}, {"name": "Cukier trzcinowy jasny", "quantity": 12, "unit": "g; 1 łyżka"},
+        {"name": "Kliny limonki", "quantity": 0, "unit": "do podania"}
+      ],
+      "nutrition": {"kcalPerServingSource": 228, "basis": "BBC Good Food: 228 kcal na porcję z dwóch, 2,6 g soli/porcję. Ryż kokosowy lub makaron ryżowy podane jako dodatki w polecanych daniach nie są doliczone."},
+      "deviceVariants": [{"device": "Duży wok", "status": "Wariant źródłowy", "steps": [
+        "W małej misce wymieszaj sok z limonki, bulion, sos rybny i cukier. Mieszaj, aż cukier się rozpuści, i odstaw.",
+        "Odetnij twarde końcówki trawy cytrynowej, usuń zewnętrzne suche liście i drobno posiekaj miękką część. Zetrzyj imbir. Oczyść fasolkę, większe strąki przetnij ukośnie. Osusz krewetki.",
+        "Rozgrzej wok na średnio mocnym ogniu. Wlej olej i podsmaż trawę cytrynową oraz imbir, mieszając, aż zaczną pachnieć i lekko się zarumienią.",
+        "Dodaj ananas, fasolkę i pomidorki. Smaż 3–5 minut, często przewracając, aż fasolka będzie prawie miękka, ale nadal chrupka, a pomidory zaczną pękać.",
+        "Dodaj krewetki oraz przygotowany sos. Smaż i mieszaj kolejne 3–5 minut, aż krewetki staną się różowe, nieprzezroczyste i całkowicie ugotowane. Nie smaż ich dalej, bo zrobią się gumowate.",
+        "Wyłącz ogień i wmieszaj większość liści bazylii. Podawaj z resztą bazylii i limonką. Dodatkowy ryż trzeba zważyć i doliczyć oddzielnie."
+      ]}],
+      "coverageGaps": ["2,6 g soli na porcję jest wysokie; głównym źródłem jest sos rybny i bulion. Sprawdzić zawartość sodu marek i można zmniejszyć sos po ponownym przeliczeniu.", "228 kcal nie obejmuje dodatku ryżu. Krewetki należy zważyć po obraniu; rozmiar i czas smażenia zależą od ich grubości.", "Brak potwierdzonych wariantów piekarnika, multicookera i air fryer. Szybkie smażenie wymaga woka lub szerokiej patelni.", "Krewetki po ugotowaniu muszą być nieprzezroczyste; nie jeść surowych lub niedogotowanych skorupiaków."],
+      "sources": [{"title": "Thai prawns with pineapple & green beans", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/thai-prawns-pineapple-green-beans", "accessDate": "2026-12-09", "usedFor": ["składniki i masy", "228 kcal i 2,6 g soli na porcję", "sekwencję szybkiego smażenia w woku"]}]
+    },
+    {
+      "id": "thai-kluay-buat-chi-01",
+      "title": "Kluay buat chi — banany gotowane w słodkim mleku kokosowym",
+      "category": "Desery",
+      "yield": {"quantity": 4, "unit": "porcje"}, "servings": 4,
+      "sourceTimesMinutes": {"preparation": 10, "cooking": 15},
+      "ingredients": [
+        {"name": "Banany jędrne, jeszcze niezbyt dojrzałe", "quantity": 6, "unit": "sztuk ze skórką; zważyć po obraniu, masa różni się znacznie między odmianami"},
+        {"name": "Mleko kokosowe pełnotłuste", "quantity": 250, "unit": "ml"}, {"name": "Cukier granulowany", "quantity": 200, "unit": "g; można zmniejszyć do smaku, ale kcal trzeba przeliczyć"},
+        {"name": "Sól morska drobna", "quantity": 1.5, "unit": "g; ¼ łyżeczki"}, {"name": "Woda", "quantity": 0, "unit": "mały chlust do rozrzedzenia mleka, ilość niepodana"},
+        {"name": "Sezam prażony lub wiórki kokosowe", "quantity": 0, "unit": "opcjonalna dekoracja, kcal nieujęte"}
+      ],
+      "nutrition": {"kcalPerServingSource": 474, "basis": "Sainsbury’s Magazine: 474 kcal na porcję z czterech; 79 g węglowodanów i 75 g cukrów. Źródło używa sześciu bananów i 200 g cukru, dlatego wartość jest wysoka."},
+      "deviceVariants": [{"device": "Garnek z wodą i rondel", "status": "Wariant źródłowy", "stepTimersMinutes": {"2":10,"5":10}, "steps": [
+        "Wybierz jędrne banany, które dopiero zaczynają żółknąć. Nie obieraj ich jeszcze. Zagotuj w garnku wodę do łagodnego wrzenia i przygotuj drugi rondel na mleko kokosowe.",
+        "Włóż całe, nieobrane banany do gotującej się wody. Gotuj na średnim ogniu 10 minut, po czym odcedź i pozostaw do ostygnięcia na tyle, aby można było je bezpiecznie obrać.",
+        "Obierz banany i pokrój na kawałki wielkości jednego kęsa. Jeżeli używasz dużych bananów, pokrój je na mniejsze części, by równo ogrzały się w mleku.",
+        "Wlej mleko kokosowe do rondla, dodaj niewielki chlust wody, cukier i sól. Podgrzewaj na średnim ogniu, mieszając, aż cukier się rozpuści i płyn zacznie lekko parować. Nie doprowadzaj do mocnego wrzenia, aby mleko się nie rozwarstwiło.",
+        "Spróbuj mleka i dostosuj smak. Dodaj banany ostrożnie, by się nie połamały. Duś 10 minut na małym ogniu, mieszając delikatnie raz lub dwa, aż banany będą miękkie, ale zachowają kształt.",
+        "Rozłóż do czterech miseczek i podawaj ciepłe. Sezam lub wiórki kokosowe są opcjonalne i zmieniają kaloryczność porcji."
+      ]}],
+      "coverageGaps": ["474 kcal, 75 g cukru na porcję wynika z dużej ilości cukru w źródle; należy pokazać tę informację i umożliwić zmianę ilości cukru z dynamicznym przeliczeniem kcal.", "Źródło podaje banany jako sztuki, bez masy. Użytkownik musi zważyć owoce po obraniu, bo wielkość odmian w Polsce mocno różni się od tajskich bananów Nam Wa.", "Brak źródłowych wariantów multicookera, piekarnika i air fryer; garnek jest wymagany do krótkiego gotowania w mleku kokosowym.", "Mleko kokosowe łatwo się rozwarstwia przy gwałtownym wrzeniu; kontrolować mały ogień i delikatnie mieszać."],
+      "sources": [{"title": "Sweet bananas in coconut milk (Kluay Buat Chi)", "publisher": "Sainsbury’s Magazine; recipe by Saiphin Moore", "url": "https://www.sainsburysmagazine.co.uk/recipes/desserts/sweet-bananas-in-coconut-milk", "accessDate": "2026-12-09", "usedFor": ["tradycyjny tajski deser i masy", "474 kcal na porcję oraz cukry", "obgotowanie bananów i gotowanie w mleku kokosowym"]}]
+    }
+  ]
+}

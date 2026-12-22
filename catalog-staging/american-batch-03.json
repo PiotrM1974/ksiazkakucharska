@@ -1,0 +1,119 @@
+{
+  "batchId": "american-03",
+  "purpose": "Trzecia pula amerykańska: wytrawne pie, smażony kurczak wykańczany w piekarniku oraz ciasto marchewkowe.",
+  "cuisine": "Amerykańska",
+  "recipes": [
+    {
+      "id": "american-chicken-pot-pie-01",
+      "title": "Chicken pot pie z kurczakiem, warzywami i ciastem francuskim",
+      "category": "Dania główne",
+      "yield": {"quantity": 6, "unit": "porcji"},
+      "servings": 6,
+      "sourceTimesMinutes": {"preparation": 20, "cooking": 80},
+      "ingredients": [
+        {"name": "Olej roślinny", "quantity": 30, "unit": "ml, 2 łyżki"},
+        {"name": "Udka kurczaka bez skóry i kości", "quantity": 1000, "unit": "g, 8–10 szt."},
+        {"name": "Cebula", "quantity": 2, "unit": "szt., drobno posiekane"},
+        {"name": "Seler naciowy", "quantity": 2, "unit": "łodygi, drobno posiekane"},
+        {"name": "Marchew", "quantity": 2, "unit": "szt., drobno posiekane"},
+        {"name": "Masło", "quantity": 50, "unit": "g"},
+        {"name": "Mąka pszenna", "quantity": 50, "unit": "g"},
+        {"name": "Mleko", "quantity": 500, "unit": "ml"},
+        {"name": "Kostka bulionu drobiowego", "quantity": 1, "unit": "szt."},
+        {"name": "Woda", "quantity": 250, "unit": "ml"},
+        {"name": "Musztarda Dijon", "quantity": 15, "unit": "ml, 1 łyżka"},
+        {"name": "Tymianek", "quantity": 5, "unit": "g świeżego lub 1 łyżeczka suszonego"},
+        {"name": "Jajko", "quantity": 1, "unit": "szt., roztrzepane do glazury"},
+        {"name": "Ciasto francuskie", "quantity": 375, "unit": "g"}
+      ],
+      "nutrition": {"kcalPerServingSource": 705, "basis": "BBC Good Food: 705 kcal na jedną z 6 porcji; przepis może zostać podzielony na 4–6, a podana wartość dotyczy sześciu."},
+      "deviceVariants": [
+        {"device": "Płyta i piekarnik", "status": "Źródłowy wariant", "steps": [
+          "Rozgrzej 1 łyżkę oleju w dużym żaroodpornym garnku lub głębokiej patelni na mocnym ogniu. Rumień udka partiami z obu stron, doprawiając lekko solą i pieprzem. Przełóż na talerz i powtórz z pozostałym mięsem.",
+          "Zmniejsz ogień do średniego i dolej pozostały olej. Dodaj cebulę, seler i marchew. Smaż 8–10 minut, mieszając i zeskrobując z dna przyrumienione resztki, aż warzywa zmiękną. Przełóż do miski z kurczakiem.",
+          "W tym samym garnku roztop masło. Wsyp mąkę i mieszaj parę minut, aż powstanie gładka, lekko złota zasmażka. Dolewaj mleko małymi porcjami, cały czas energicznie ubijając, aż sos będzie gładki i kremowy.",
+          "Rozkrusz kostkę bulionową do sosu i wlej 250 ml wody. Doprowadź do łagodnego simmeru, dodaj mięso i warzywa, musztardę, tymianek oraz pieprz. Przykryj i duś 15–20 minut na małym ogniu, mieszając co jakiś czas, aż kurczak będzie miękki. Rozdziel go na kęsy dwoma widelcami. Całkowicie ostudź nadzienie, jeśli przygotowujesz je z wyprzedzeniem.",
+          "Rozgrzej piekarnik do 200°C (180°C termoobieg). Przełóż nadzienie do naczynia do pie, nie napełniając go po sam brzeg.",
+          "Posmaruj roztrzepanym jajkiem rant naczynia. Rozwiń ciasto francuskie, nakryj nim farsz i pozostaw lekki zapas na brzegach. Dociśnij i zaciśnij krawędź, posmaruj wierzch jajkiem, a na środku zrób kilka otworów, aby para mogła ujść.",
+          "Piecz 35–40 minut, aż ciasto wyraźnie urośnie i będzie głęboko złote, a farsz będzie bulgotał przy brzegu. Odstaw na kilka minut przed porcjowaniem."
+        ]}
+      ],
+      "coverageGaps": ["Źródło podaje 705 kcal dla porcji przy podziale na 6; przy 4 porcjach wielkość i kcal na osobę będą większe.", "Udka są źródłowo opisane jako około 1 kg, co pozwala ważyć surowy produkt i korygować; rzeczywisty udział mięsa bez skóry jest zmienny.", "Brak źródłowego wariantu air fryer, wolnowaru lub multicookera; osobna próba wymagana przed dodaniem ustawień."],
+      "sources": [{"title": "Chicken pot pie", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/chicken-pot-pie", "accessDate": "2026-12-09", "usedFor": ["gramatury", "kcal/porcję dla 6", "czas i technikę płyta-piekarnik"]}]
+    },
+    {
+      "id": "american-southern-fried-chicken-01",
+      "title": "Southern fried chicken z chrupiącą panierką i piekarnikiem",
+      "category": "Dania główne",
+      "yield": {"quantity": 8, "unit": "porcji"},
+      "servings": 8,
+      "sourceTimesMinutes": {"preparation": 10, "cooking": 40},
+      "ingredients": [
+        {"name": "Udka kurczaka bez skóry", "quantity": 8, "unit": "szt., zważyć rzeczywistą masę"},
+        {"name": "Podudzia kurczaka bez skóry", "quantity": 8, "unit": "szt., zważyć rzeczywistą masę"},
+        {"name": "Mleko", "quantity": 200, "unit": "ml"},
+        {"name": "Ostry sos", "quantity": 10, "unit": "ml, opcjonalnie"},
+        {"name": "Mąka samorosnąca", "quantity": 200, "unit": "g"},
+        {"name": "Granulowana cebula", "quantity": 5, "unit": "g, 2 łyżeczki"},
+        {"name": "Granulowany czosnek", "quantity": 5, "unit": "g, 2 łyżeczki"},
+        {"name": "Kurkuma", "quantity": 1.5, "unit": "g, ½ łyżeczki"},
+        {"name": "Papryka mielona", "quantity": 2, "unit": "g, 1 łyżeczka"},
+        {"name": "Biały pieprz mielony", "quantity": 2, "unit": "g, 1 łyżeczka"},
+        {"name": "Pieprz cayenne", "quantity": 2, "unit": "g, 1 łyżeczka"},
+        {"name": "Olej arachidowy", "quantity": 90, "unit": "ml, 6 łyżek; do częściowego smażenia"},
+        {"name": "Sól", "quantity": 8, "unit": "g, do mleka i panierki łącznie, orientacyjnie"}
+      ],
+      "nutrition": {"kcalPerServingSource": 332, "basis": "BBC Good Food: 332 kcal na jedną z 8 porcji, sam kurczak; surówka, ziemniaki i sosy są dodatkami poza wartością."},
+      "deviceVariants": [
+        {"device": "Patelnia i piekarnik", "status": "Źródłowy wariant", "steps": [
+          "Rozgrzej piekarnik do 200°C (180°C termoobieg). Włóż kawałki kurczaka do miski, zalej mlekiem i dodaj opcjonalny ostry sos. Lekko posól i odstaw, podczas gdy przygotowujesz panierkę.",
+          "Wsyp mąkę, granulowaną cebulę i czosnek, kurkumę, paprykę, biały pieprz oraz cayenne do dużej, czystej torby lub pojemnika z pokrywką. Dodaj sól i czarny pieprz, zamknij i wymieszaj.",
+          "Rozgrzej połowę oleju na dużej patelni na średnim ogniu. Wyjmij połowę kurczaka z mleka, pozwól nadmiarowi spłynąć, włóż kawałki do panierki i potrząśnij, aż pokryją się warstwą mąki. Otrzep tylko luźny nadmiar, nie ścierając panierki.",
+          "Smaż partię kilka minut z każdej strony, tylko do uzyskania złotej, chrupiącej powierzchni; mięso dopiecze się w piekarniku. Obracaj szczypcami, starając się nie zerwać panierki. Nie wlewaj zbyt wielu kawałków naraz, by olej nie ostygł.",
+          "Przełóż kurczaka na kratkę ustawioną nad blachą. Dolej pozostały olej, jeśli potrzeba, i powtórz panierowanie oraz krótkie smażenie z drugą partią.",
+          "Piecz około 30 minut. Sprawdź najgrubszy fragment jednego udka i jednego podudzia; jeśli mięso przy kości nie jest w pełni ugotowane, piecz dalej, kontrolując co kilka minut. Podaj same kawałki kurczaka; surówka i ziemniaki są dodatkami."
+        ]}
+      ],
+      "coverageGaps": ["Źródło nie podaje masy 16 sztuk kurczaka; trzeba wpisać faktyczną wagę udek i podudzi przed przygotowaniem, bo sztuki różnią się rozmiarem.", "Źródłowe 332 kcal dotyczą samego kurczaka, bez surówki, ziemniaków i sosów.", "Olej jest częściowo używany do smażenia; ilość pozostała na patelni różni się, a absorpcja tłuszczu wpływa na rzeczywistą kaloryczność.", "Brak bezpośrednio zweryfikowanego air fryer; nie kopiować czasu piekarnika do koszyka."],
+      "sources": [{"title": "Southern fried chicken", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/us/recipes/southern-fried-chicken", "accessDate": "2026-12-09", "usedFor": ["składniki", "kcal/porcję", "czas i metodę patelnia-piekarnik"]}]
+    },
+    {
+      "id": "american-carrot-cake-01",
+      "title": "Amerykańskie ciasto marchewkowe z kremem z serka",
+      "category": "Desery",
+      "yield": {"quantity": 12, "unit": "porcji"},
+      "servings": 12,
+      "sourceTimesMinutes": {"preparation": 35, "cooking": 30, "coolingMinutes": 90},
+      "ingredients": [
+        {"name": "Olej roślinny", "quantity": 230, "unit": "ml, plus do form"},
+        {"name": "Jogurt naturalny", "quantity": 100, "unit": "g"},
+        {"name": "Jajka", "quantity": 4, "unit": "duże sztuki"},
+        {"name": "Ekstrakt waniliowy", "quantity": 7.5, "unit": "ml, 1½ łyżeczki"},
+        {"name": "Skórka z pomarańczy", "quantity": 1, "unit": "½ pomarańczy"},
+        {"name": "Mąka samorosnąca", "quantity": 265, "unit": "g"},
+        {"name": "Cukier muscovado jasny", "quantity": 335, "unit": "g"},
+        {"name": "Cynamon mielony", "quantity": 6, "unit": "g, 2½ łyżeczki"},
+        {"name": "Gałka muszkatołowa", "quantity": 0.5, "unit": "szt., drobno starta"},
+        {"name": "Marchew", "quantity": 265, "unit": "g, drobno starta"},
+        {"name": "Rodzynki", "quantity": 100, "unit": "g"},
+        {"name": "Orzechy włoskie lub pekany", "quantity": 100, "unit": "g, opcjonalnie, grubo posiekane"},
+        {"name": "Masło lekko solone", "quantity": 100, "unit": "g, miękkie do kremu"},
+        {"name": "Cukier puder", "quantity": 300, "unit": "g"},
+        {"name": "Serek kremowy", "quantity": 100, "unit": "g, miękki"}
+      ],
+      "nutrition": {"kcalPerServingSource": 680, "basis": "BBC Good Food: 680 kcal na 1/12 ciasta z kremem; źródło zezwala na pominięcie opcjonalnych orzechów, co nieco zmieni kcal."},
+      "deviceVariants": [
+        {"device": "Piekarnik i mikser", "status": "Źródłowy wariant", "steps": [
+          "Rozgrzej piekarnik do 180°C (160°C termoobieg). Wyłóż papierem do pieczenia dna i boki dwóch okrągłych form o średnicy 20 cm; cienko natłuść papier.",
+          "W dzbanku ubij olej, jogurt, jajka, wanilię i skórkę pomarańczową. W dużej misce wymieszaj mąkę, cukier muscovado, cynamon, świeżo startą gałkę muszkatołową i szczyptę soli. Rozetrzyj palcami większe grudki cukru.",
+          "Wlej mokre składniki do suchych. Dodaj startą marchew, rodzynki i połowę orzechów, jeśli ich używasz. Mieszaj tylko do równomiernego połączenia; podziel ciasto po równo między formy.",
+          "Piecz 25–30 minut. Wbij drewniany patyczek w środek każdego blatu: powinien wyjść bez mokrego ciasta. Jeśli przykleja się surowa masa, dopiekaj po 5 minut i ponów próbę. Ostudź blaty w formach, a następnie całkowicie na kratce.",
+          "Utrzyj miękkie masło z cukrem pudrem na gładko. Dodawaj serek kremowy w kilku porcjach, miksując krótko po każdej; dodanie stopniowe ogranicza ryzyko rozwarstwienia kremu.",
+          "Wyjmij ostudzone blaty z form. Rozsmaruj połowę kremu na jednym, przykryj drugim i rozprowadź resztę kremu po wierzchu. Posyp pozostałymi orzechami. Schładzaj w lodówce i przechowuj do 5 dni."
+        ]}
+      ],
+      "coverageGaps": ["680 kcal to porcja z 12 i z kremem; wielkość kawałków wpływa na kalorie podane jako porcja.", "Orzechy są opcjonalne, ale źródłowa wartość kaloryczna może zależeć od ich użycia.", "Czas studzenia nie jest częścią aktywnego czasu pieczenia i trzeba odczekać do pełnego ostygnięcia przed kremowaniem.", "Brak zweryfikowanych metod air fryer i multicooker dla dwupoziomowego ciasta z kremem."],
+      "sources": [{"title": "Easy carrot cake", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/carrot-cake", "accessDate": "2026-12-09", "usedFor": ["gramatury", "kcal/porcję", "temperaturę, czas i metodę"]}]
+    }
+  ]
+}

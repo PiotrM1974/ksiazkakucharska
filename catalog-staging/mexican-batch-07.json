@@ -1,0 +1,107 @@
+{
+  "batchId": "mexican-07",
+  "purpose": "Ósma pula meksykańska: gulasz ziemniaczany z papryką, chorizo i jajkiem. Huevos rancheros oraz burger z kurczakiem chipotle zostały wykluczone jako duplikaty partii wcześniejszej.",
+  "cuisine": "Meksykańska",
+  "recipes": [
+    {
+      "id": "mexican-potato-pepper-chorizo-stew-01",
+      "title": "Meksykański gulasz ziemniaczany z papryką, chorizo i jajkiem",
+      "category": "Dania główne",
+      "yield": {
+        "quantity": 4,
+        "unit": "porcje"
+      },
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 15,
+        "cooking": 35
+      },
+      "ingredients": [
+        {
+          "name": "Oliwa",
+          "quantity": 30,
+          "unit": "ml, 2 łyżki"
+        },
+        {
+          "name": "Cebula",
+          "quantity": 150,
+          "unit": "g, 1 duża, pokrojona w piórka"
+        },
+        {
+          "name": "Papryka mieszana",
+          "quantity": 450,
+          "unit": "g, 3 sztuki, pokrojone w duże kawałki"
+        },
+        {
+          "name": "Czosnek",
+          "quantity": 4,
+          "unit": "ząbki, cienko pokrojone"
+        },
+        {
+          "name": "Chorizo",
+          "quantity": 225,
+          "unit": "g, pokrojone w kostkę"
+        },
+        {
+          "name": "Ziemniaki",
+          "quantity": 650,
+          "unit": "g po obraniu, pokrojone w kawałki około 2,5 cm"
+        },
+        {
+          "name": "Bulion drobiowy",
+          "quantity": 600,
+          "unit": "ml; można wybrać warzywny, co zmienia wartości"
+        },
+        {
+          "name": "Jajka",
+          "quantity": 4,
+          "unit": "szt., około 200 g bez skorupki"
+        },
+        {
+          "name": "Natka pietruszki",
+          "quantity": 15,
+          "unit": "g, grubo posiekana"
+        },
+        {
+          "name": "Sól i pieprz",
+          "quantity": 2,
+          "unit": "g soli orientacyjnie oraz pieprz do smaku; źródłowo 1,4 g soli w porcji"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingSource": 493,
+        "basis": "BBC Good Food: 493 kcal i 1,4 g soli na porcję przy podziale na 4. Kalorie obejmują chorizo, ziemniaki, bulion i jajko; użycie bulionu o innej zawartości soli zmieni wynik."
+      },
+      "deviceVariants": [
+        {
+          "device": "Płyta i patelnia z pokrywką",
+          "status": "Źródłowy wariant",
+          "steps": [
+            "Rozgrzej połowę oliwy w szerokim garnku lub głębokiej patelni z pokrywką. Dodaj cebulę i papryki. Smaż 10–15 minut na średnim ogniu, mieszając co kilka minut, aż cebula zmięknie, a papryka zacznie się rumienić na brzegach.",
+            "Dodaj czosnek i chorizo. Smaż kilka minut, mieszając, aż chorizo puści czerwony tłuszcz i lekko się przyrumieni. Jeśli składniki przywierają, zmniejsz ogień i dodaj łyżkę bulionu.",
+            "Wsyp kawałki ziemniaków i mieszaj przez minutę, aby pokryły się tłuszczem z chorizo. Wlej bulion. Doprowadź do łagodnego wrzenia, przykryj pokrywką i gotuj około 15 minut; po 12 minutach nakłuj największy kawałek ziemniaka, by sprawdzić, czy mięknie.",
+            "Zdejmij pokrywkę, dopraw pieprzem i ostrożnie solą, pamiętając, że chorizo i bulion są słone. Zagotuj mocniej i odparuj nadmiar płynu, mieszając delikatnie, aby ziemniaki zachowały kształt. Zdejmij z ognia, gdy sos oblepia składniki.",
+            "Na osobnej patelni rozgrzej pozostałą oliwę i usmaż jajka sadzone do całkowicie ściętego białka. Podziel gulasz na cztery miski, połóż po jajku na każdej i posyp pietruszką."
+          ]
+        }
+      ],
+      "coverageGaps": [
+        "Źródło określa potrawę jako meksykańską wersję inspirowaną huevos rancheros; to współczesny wariant domowy, nie deklaracja tradycyjnej regionalnej receptury.",
+        "Brak ustawień dla air fryer, wolnowaru i multicookera. Ziemniaki i sos wymagają zamkniętego naczynia, więc nie należy przeliczać czasu bez próby."
+      ],
+      "sources": [
+        {
+          "title": "Potato, pepper & chorizo stew with fried eggs",
+          "publisher": "BBC Good Food",
+          "url": "https://www.bbcgoodfood.com/recipes/potato-pepper-chorizo-stew-fried-eggs",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "składniki i masy",
+            "kcal i sól na porcję",
+            "czas i technika gotowania"
+          ]
+        }
+      ]
+    }
+  ]
+}

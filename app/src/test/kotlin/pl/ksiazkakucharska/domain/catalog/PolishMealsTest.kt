@@ -1,0 +1,89 @@
+package pl.ksiazkakucharska.domain.catalog
+
+import java.io.File
+import org.json.JSONArray
+import org.junit.Assert.*
+import org.junit.Test
+import pl.ksiazkakucharska.data.demo.demoRecipes
+import pl.ksiazkakucharska.data.demo.parseStagedRecipes
+import pl.ksiazkakucharska.domain.nutrition.estimateCalories
+import pl.ksiazkakucharska.ui.timerOptions
+
+class PolishMealsTest {
+    private val catalog by lazy {
+        (demoRecipes + parseStagedRecipes(File("src/main/assets/staged-recipes.json").readText())).map { it.forCatalog() }
+    }
+    private val polish = RecipeCatalogFilters(cuisines = setOf(Cuisine.POLISH))
+
+    @Test fun bundledRecipesHaveDistinctIdsAndTitlesAcrossCuisines() {
+        val byId = catalog.groupBy { it.id }
+        val byTitle = catalog.groupBy { searchKey(it.title).filter(Char::isLetterOrDigit) }
+        for (keys in listOf(byId, byTitle)) {
+            val duplicates = keys.filter { (key, recipes) -> key.isBlank() || recipes.size > 1 }
+            assertTrue(duplicates.mapValues { it.value.map(Recipe::id) }.toString(), duplicates.isEmpty())
+        }
+    }
+
+    @Test fun mealNamesWorkBothAsCategoriesAndSearchTerms() {
+        val categories = mapOf(
+            RecipeCategory.BREAKFAST to "sniadanie",
+            RecipeCategory.MAIN to "obiad",
+            RecipeCategory.SUPPER to "kolacja",
+            RecipeCategory.SNACK to "przekaska",
+            RecipeCategory.DESSERT to "deser",
+        )
+        val index = CatalogIndex(catalog)
+        assertTrue(index.find(polish, "").size >= 100)
+        val added = index.find(polish, "").filter { it.id.startsWith("pl50-") }
+        assertEquals(50, added.map { it.title }.distinct().size)
+        for ((category, term) in categories) {
+            val filter = polish.copy(category = category)
+            val group = index.find(filter, term).filter { it.id.startsWith("pl50-") }
+            assertEquals(category.label, 10, group.size)
+            for (r in group) {
+                val method = r.preparationVariants.single()
+                val minutes = r.preparationMinutes + r.cookingMinutes
+                val atLimit = filter.copy(device = method.device, maximumMinutes = minutes)
+                assertTrue(r.id, index.find(atLimit, r.title).any { it.id == r.id })
+                assertFalse(r.id, index.find(atLimit.copy(maximumMinutes = minutes - 1), "").any { it.id == r.id })
+            }
+        }
+    }
+
+    @Test fun deepFryOilStaysOnTheListButIsNotAllEaten() {
+        for (id in listOf("pl50-12", "pl50-40", "pl50-47", "pl50-48")) {
+            val r = catalog.single { it.id == id }
+            val oil = r.ingredients.single { it.preparation == "do głębokiego smażenia" }
+            assertTrue(id, !oil.optional && oil.quantity!!.toInt() >= 500)
+            assertNull(id, estimateCalories(r).kcalPerServing)
+            assertTrue(id, (r.sourceKcalPerServing ?: 0) > 0)
+        }
+    }
+
+    @Test fun coolingTimerUsesTheLastAction() {
+        assertEquals("Schłódź", timerOptions("Dociśnij i schłódź 120 minut.").single().action)
+    }
+
+    @Test fun illustrationsFollowTheParsedDeviceOfEachStep() {
+        val raw = JSONArray(File("src/main/assets/step-photo-assignments.json").readText())
+        val rows = (0 until raw.length()).map { raw.getJSONObject(it) }
+            .filter { it.getString("recipeId").startsWith("pl50-") }
+            .groupBy { Triple(it.getString("recipeId"), it.getString("deviceKind"), it.getInt("stepIndex")) }
+        val added = catalog.filter { it.id.startsWith("pl50-") }
+        assertEquals(50, added.size)
+        assertEquals(added.sumOf { it.preparationVariants.single().steps.size }, rows.size)
+        for (r in added) {
+            val method = r.preparationVariants.single()
+            assertTrue(r.id, method.steps.size >= 3)
+            assertTrue(r.id, r.sources.any { it.url?.startsWith("https://") == true })
+            assertTrue(r.id, (r.sourceKcalPerServing ?: 0) > 0)
+            for ((i, step) in method.steps.withIndex()) {
+                val frames = rows[Triple(r.id, method.device.name, i)].orEmpty()
+                assertTrue(r.id, frames.isNotEmpty())
+                assertTrue(frames.all { File("src/main/assets", it.getString("path")).length() > 0 })
+                val duration = step.durationMinutes ?: continue
+                assertTrue(r.id, timerOptions(step.instruction).any { duration in it.range })
+            }
+        }
+    }
+}

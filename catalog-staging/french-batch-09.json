@@ -1,0 +1,62 @@
+{
+  "batchId": "french-09",
+  "purpose": "Domknięcie 30 kandydatów francuskich: bezglutenowe makaroniki oraz ziemniaki Parmentier jako pieczony dodatek.",
+  "cuisine": "Francuska",
+  "recipes": [
+    {
+      "id": "french-macarons-raspberry-chocolate-01",
+      "title": "Makaroniki francuskie z ganache z gorzkiej czekolady i maliną",
+      "category": "Desery i słodkie wypieki",
+      "yield": {"quantity": 35, "unit": "pojedynczych makaroników, składanych w około 17 kanapek i 1 skorupkę"}, "servings": 35,
+      "sourceTimesMinutes": {"preparation": 35, "dryingMinutes": 30, "cooking": 14, "settingMinutes": 30, "restingHours": 12},
+      "ingredients": [
+        {"name": "Cukier puder", "quantity": 170, "unit": "g"}, {"name": "Mąka migdałowa", "quantity": 160, "unit": "g"},
+        {"name": "Białka jaj", "quantity": 120, "unit": "g, podzielone na dwie równe porcje; około 4 średnich jaj"},
+        {"name": "Cukier drobny", "quantity": 160, "unit": "g"}, {"name": "Woda", "quantity": 50, "unit": "ml, do syropu"},
+        {"name": "Barwnik spożywczy w proszku", "quantity": 1, "unit": "g, około ½ łyżeczki, opcjonalnie; kolor czerwony"},
+        {"name": "Śmietanka 36%", "quantity": 120, "unit": "g"}, {"name": "Czekolada gorzka", "quantity": 110, "unit": "g, drobno posiekana"},
+        {"name": "Masło niesolone", "quantity": 25, "unit": "g, miękkie"}, {"name": "Dżem malinowy", "quantity": 75, "unit": "g"}
+      ],
+      "nutrition": {"kcalPerServingSource": 110, "basis": "BBC Good Food: 110 kcal na pojedynczą skorupkę/makaronik według źródłowej porcji; przepis daje 35 sztuk. Składany deser ma ganache i dżem pomiędzy połówkami, a niektóre źródłowe założenia dotyczą liczby gotowych kanapek — porcję należy wyjaśnić przy ważeniu końcowego wypieku."},
+      "deviceVariants": [{"device": "Robot kuchenny, mikser, termometr cukierniczy i piekarnik", "status": "Wariant źródłowy", "steps": [
+        "Zmiksuj cukier puder z mąką migdałową krótkimi pulsami, około 15 razy. Przesiej do dużej, suchej miski i odrzuć większe grudki, które nie przejdą przez sito.",
+        "Podziel białka jaj na dwie równe porcje po około 60 g. Pierwszą porcję wmieszaj do suchej mieszanki, aż powstanie bardzo gęsta pasta migdałowa. Odstaw.",
+        "Drugą porcję białek wlej do idealnie czystej, odpornej na ciepło misy miksera; przygotuj trzepaczkę, ale na razie nie ubijaj.",
+        "Wsyp cukier drobny do małego rondelka i wlej 50 ml wody. Podgrzewaj, aż cukier się rozpuści i syrop dojdzie do 110°C. W tym momencie zacznij ubijać białka na wysokiej prędkości.",
+        "Gdy syrop osiągnie 118°C, wlewaj go cienkim strumieniem przy wewnętrznej ściance misy, z dala od obracającej się trzepaczki. Ubijaj dalej, aż powstanie lśniąca beza z wyraźnymi szczytami, a misa będzie ciepła, nie gorąca.",
+        "Jeśli używasz barwnika, dodaj niewielką ilość proszku i krótko ubij. Przełóż bezę na pastę migdałową i składaj szpatułką, zgarniając od dna. Zatrzymaj mieszanie, gdy wstążka ciasta opada z łopatki i wtapia się w resztę po około 30 sekundach.",
+        "Rozgrzej piekarnik do 150°C z termoobiegiem lub 170°C bez termoobiegu. Wyłóż trzy blachy papierem do pieczenia. Przełóż masę do rękawa z gładką końcówką około 1 cm.",
+        "Trzymając rękaw pionowo około 1 cm nad blachą, wyciskaj okręgi o średnicy około 2,5 cm. Upuszczaj blachę z niewielkiej wysokości, aby uwolnić duże pęcherze. Zostaw na 30 minut, aż powierzchnia wyschnie i utworzy skórkę.",
+        "Piecz około 14 minut. Czas jest czuły na piekarnik; upiecz najpierw jedną sztukę próbną i sprawdź, czy skorupka odchodzi od papieru. Zsuń papier z gorącej blachy na blat i ostudź makaroniki przed odklejaniem.",
+        "Podgrzej śmietankę w rondelku tuż do wrzenia i zalej nią posiekaną czekoladę. Odstaw na kilka minut, następnie wymieszaj od środka do gładkości. Dodaj masło i mieszaj, aż ganache będzie błyszczący. Odstaw, aż zgęstnieje do konsystencji dającej się wyciskać.",
+        "Na obwód połowy skorupek wyciśnij cienki pierścień ganache, a w środek nałóż odrobinę dżemu. Przykryj drugą skorupką i lekko dociśnij. Schłódź w lodówce przez noc, aby smaki i tekstura się ułożyły."
+      ]}],
+      "coverageGaps": ["Źródło podaje 110 kcal na makaronik, ale deser jest składany w kanapki z nadzieniem; przed wdrożeniem ustalić, czy porcja kcal dotyczy jednej skorupki czy złożonej sztuki i odpowiednio przeliczyć porcjowanie.", "Liczba 35 oznacza sztuki skorup; przy parowaniu ich w kanapki należy ważyć gotowy wypiek i podawać kalorie na jedną złożoną sztukę.", "Temperatura syropu 118°C wymaga termometru cukierniczego; bez niego tekstura bezy nie jest powtarzalna.", "Wilgotność, wielkość wyciskanych krążków i faktyczna temperatura piekarnika wpływają na stopki i zapadanie; zastosować próbę jednej blachy.", "Brak wariantu air fryer ani innego urządzenia niż piekarnik, mikser i kuchenka."],
+      "sources": [{"title": "Macarons", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/macarons", "accessDate": "2026-12-09", "usedFor": ["składniki", "110 kcal na sztukę", "temperatura syropu i bezy włoskiej", "odpoczynek skorupek, pieczenie i ganache"]}]
+    },
+    {
+      "id": "french-parmentier-potatoes-01",
+      "title": "Ziemniaki Parmentier z rozmarynem i czosnkiem",
+      "category": "Dodatki",
+      "yield": {"quantity": 4, "unit": "porcje"}, "servings": 4,
+      "sourceTimesMinutes": {"preparation": 15, "cooking": 45},
+      "ingredients": [
+        {"name": "Ziemniaki mączyste", "quantity": 1000, "unit": "g, obrane i pokrojone w równą kostkę 2 cm"},
+        {"name": "Czosnek", "quantity": 12, "unit": "g, 4 ząbki lekko zgniecione"}, {"name": "Rozmaryn świeży", "quantity": 4, "unit": "g, igły z 2 gałązek, drobno posiekane"},
+        {"name": "Olej roślinny", "quantity": 60, "unit": "ml, 4 łyżki"}, {"name": "Sól", "quantity": 3, "unit": "g, do wstępnej wody i doprawienia"},
+        {"name": "Pieprz czarny", "quantity": 1, "unit": "g, świeżo mielony"}
+      ],
+      "nutrition": {"kcalPerServingSource": 279, "basis": "BBC Good Food: 279 kcal na porcję przy podziale na 4; zawiera podane 60 ml oleju, 1 g soli i 4 g białka. Pieczywo i główne danie są poza podstawą kcal."},
+      "deviceVariants": [{"device": "Garnek i piekarnik", "status": "Wariant źródłowy", "steps": [
+        "Obierz ziemniaki i pokrój w kostkę o boku około 2 cm. Staraj się zachować zbliżony rozmiar, aby zewnętrzne kawałki nie rozmiękły, zanim duże się dopieką.",
+        "Włóż kostkę do dużego garnka i zalej zimną wodą. Dodaj szczyptę soli, doprowadź do wrzenia na mocnym ogniu, a następnie natychmiast odcedź — wstępne blanszowanie ma tylko zmiękczyć i oprószyć skrobią powierzchnię, nie ugotować środka.",
+        "Rozłóż ziemniaki w durszlaku i pozostaw na kilka minut, by para odparowała z powierzchni. Suchsza powierzchnia lepiej się zarumieni.",
+        "Rozgrzej piekarnik do 200°C z termoobiegiem lub 220°C bez termoobiegu. Przełóż ziemniaki na dużą blachę, dodaj zgnieciony czosnek, posiekany rozmaryn i olej.",
+        "Dopraw pieprzem i resztą soli, a następnie dokładnie wymieszaj, aby każdy kawałek był cienko pokryty tłuszczem. Rozłóż w jednej warstwie z odstępami; zatłoczona blacha będzie parzyć ziemniaki zamiast je piec.",
+        "Piecz 30–35 minut, obracając kostki po około 17 minutach. Są gotowe, gdy mają złociste chrupiące brzegi, a widelec łatwo nakłuwa środek. Podawaj od razu jako dodatek do pieczeni, ryby lub warzyw."
+      ]}],
+      "coverageGaps": ["279 kcal na porcję dotyczy wyłącznie ziemniaków z olejem; ewentualne dodatkowe sosy lub główne danie trzeba liczyć osobno.", "Źródło podaje cztery ząbki bez gramatury; przy kaloryczności czosnku jest to drobna różnica, ale można użyć 12 g jako masy startowej.", "Piekarnik powinien mieć dużą powierzchnię blachy i rozłożoną jedną warstwę. W małej komorze trzeba pracować w partiach.", "Brak źródłowego air fryer. Czasu piekarnika nie przenosić bezpośrednio na air fryer ani na konkretne urządzenie."],
+      "sources": [{"title": "Parmentier potatoes", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/parmentier-potatoes", "accessDate": "2026-12-09", "usedFor": ["gramatura ziemniaków, oleju i ziół", "279 kcal na porcję", "blanszowanie i pieczenie w 220/200°C"]}]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "batchId": "japanese-07",
+  "purpose": "Siódma pula japońska: karaage, nikujaga i warzywna tempura; trzy odrębne techniki bez duplikatów wcześniejszych dań.",
+  "cuisine": "Japońska",
+  "recipes": [
+    {
+      "id": "japanese-double-fried-karaage-01",
+      "title": "Karaage — dwukrotnie smażony kurczak w marynacie imbirowo-sojowej",
+      "category": "Dania główne i przekąski",
+      "yield": {"quantity": 3, "unit": "porcje źródłowe"}, "servings": 3,
+      "sourceTimesMinutes": {"preparation": 10, "cooking": 24, "marinatingMinimum": 30},
+      "ingredients": [
+        {"name": "Udka kurczaka bez kości i skóry", "quantity": 350, "unit": "g; wybrać i zważyć faktyczną masę w zakresie 300–400 g"},
+        {"name": "Mąka ziemniaczana", "quantity": 35, "unit": "g; około 3–4 łyżki, do obtoczenia"},
+        {"name": "Olej roślinny", "quantity": 450, "unit": "ml; źródło podaje 400–500 ml do smażenia, większość pozostaje w naczyniu"},
+        {"name": "Sake", "quantity": 15, "unit": "ml; 1 łyżka"}, {"name": "Sos sojowy", "quantity": 30, "unit": "ml; 2 łyżki"},
+        {"name": "Czosnek", "quantity": 3, "unit": "g; 1 ząbek, drobno starty"}, {"name": "Imbir", "quantity": 5, "unit": "g; 1 łyżeczka, starty"},
+        {"name": "Olej sezamowy", "quantity": 5, "unit": "ml; 1 łyżeczka"},
+        {"name": "Cytryna", "quantity": 40, "unit": "g; kliny do podania, orientacyjnie"},
+        {"name": "Majonez japoński i togarashi", "quantity": 0, "unit": "opcjonalny dip do podania; kalorie nieujęte"}
+      ],
+      "nutrition": {"kcalPerServingSource": 367, "basis": "BBC Good Food: 367 kcal na porcję; 29 g białka i 1,71 g soli. Źródło podaje 2–3 porcje; przyjęto 3. Dip jest opcjonalny i nieujęty. Ilość oleju podana do smażenia nie oznacza ilości wchłoniętej."},
+      "deviceVariants": [{"device": "Głęboki rondel lub wok, termometr kuchenny", "status": "Wariant źródłowy", "steps": [
+        "W dużej misce wymieszaj sake, sos sojowy, drobno starty czosnek, imbir i olej sezamowy.",
+        "Zważ udka po usunięciu nadmiaru tłuszczu. Pokrój je na równe kawałki około 4 cm, przełóż do marynaty i dokładnie wymieszaj. Przykryj i schładzaj co najmniej 30 minut, najwyżej przez noc.",
+        "Wyjmuj kawałki łyżką cedzakową i pozwól nadmiarowi marynaty odciec. Oprósz każdy kawałek mąką ziemniaczaną z każdej strony; strząśnij luźny nadmiar.",
+        "Wlej olej do głębokiego rondla lub woka, nie przekraczając bezpiecznej wysokości naczynia. Podgrzej do 170°C i utrzymuj tę temperaturę termometrem. Smaż 4–5 kawałków naraz przez 3–4 minuty, bez stłaczania. Odkładaj na kratkę ustawioną nad ręcznikiem papierowym.",
+        "Po pierwszym smażeniu wszystkich porcji podnieś temperaturę oleju do 180–190°C. Włóż kawałki ponownie na 1–2 minuty, aż panierka będzie wyraźnie chrupiąca i mięso całkowicie upieczone.",
+        "Odsączaj 1–2 minuty na kratce. Sprawdź najgrubszy kawałek termometrem: co najmniej 74°C. Podawaj z cytryną; majonez z togarashi jest dodatkiem opcjonalnym."
+      ]}],
+      "coverageGaps": ["Nie ma zweryfikowanej metody air fryer, piekarnika ani multicookera. Nie wolno przenosić ustawień głębokiego smażenia na te urządzenia.", "Kalorie zależą od ilości oleju wchłoniętego podczas dwóch smażeń; 367 kcal zachowuje wartość źródłową i nie jest indywidualnym przeliczeniem gramatury.", "Źródłowy zakres kurczaka to 300–400 g, a porcja 2–3 osoby; masa faktyczna ma być edytowalna.", "Przy smażeniu partiami kontrolować temperaturę oleju i nie dolewać mokrego mięsa do gorącego tłuszczu."],
+      "sources": [{"title": "Double-fried karaage chicken", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/double-fried-karaage-chicken", "accessDate": "2026-12-09", "usedFor": ["gramatury i marynata", "367 kcal na porcję", "dwukrotne smażenie w 170°C i 180–190°C"]}]
+    },
+    {
+      "id": "japanese-nikujaga-01",
+      "title": "Nikujaga — japoński gulasz wołowy z ziemniakami i shirataki",
+      "category": "Dania główne i jednogarnkowe",
+      "yield": {"quantity": 4, "unit": "porcje"}, "servings": 4,
+      "sourceTimesMinutes": {"preparation": 15, "cooking": 15, "resting": 30},
+      "ingredients": [
+        {"name": "Cebula żółta", "quantity": 250, "unit": "g; 1 sztuka, w cząstkach"}, {"name": "Marchew", "quantity": 127, "unit": "g; 1 sztuka, kawałki ukośne około 2,5 cm"},
+        {"name": "Ziemniaki żółte", "quantity": 546, "unit": "g; 3 sztuki, obrane i pokrojone na ćwiartki"}, {"name": "Groszek cukrowy", "quantity": 80, "unit": "g; około 8 strąków, oczyszczonych"},
+        {"name": "Makaron shirataki", "quantity": 200, "unit": "g po odsączeniu; 1 opakowanie"}, {"name": "Wołowina cienko krojona", "quantity": 227, "unit": "g; około ½ funta, np. antrykot"},
+        {"name": "Olej neutralny", "quantity": 15, "unit": "ml; 1 łyżka"}, {"name": "Dashi", "quantity": 480, "unit": "ml; 2 szklanki, tyle by prawie przykryć składniki"},
+        {"name": "Mirin", "quantity": 60, "unit": "ml; 4 łyżki"}, {"name": "Sos sojowy", "quantity": 60, "unit": "ml; 4 łyżki"},
+        {"name": "Sake", "quantity": 30, "unit": "ml; 2 łyżki"}, {"name": "Cukier", "quantity": 12, "unit": "g; 1 łyżka według miary źródła"},
+        {"name": "Sól", "quantity": 1, "unit": "szczypta do blanszowania groszku"}
+      ],
+      "nutrition": {"kcalPerServingSource": 338, "basis": "Just One Cookbook: szacunkowo 338 kcal na jedną z 4 porcji. Autor informuje, że wartości żywieniowe pochodzą z kalkulatora internetowego. Sód: 737 mg/porcję."},
+      "deviceVariants": [{"device": "Szeroki garnek z pokrywką i wkładką drop-lid (otoshibuta)", "status": "Wariant źródłowy", "steps": [
+        "Pokrój cebulę na grube cząstki. Marchew potnij ukośnie na kawałki około 2,5 cm. Ziemniaki pokrój na ćwiartki, zetnij ostre narożniki i wypłucz w zimnej wodzie, żeby ograniczyć rozpad podczas duszenia.",
+        "Usuń włókna z groszku cukrowego. Zagotuj mały garnek osolonej wody; blanszuj strąki 1 minutę, wyjmij i odstaw. W tej samej wodzie blanszuj odsączone shirataki przez 1 minutę; odcedź i przetnij makaron na krótsze odcinki.",
+        "Rozgrzej szeroki garnek na średnim ogniu i dodaj olej. Zeszklij cebulę, następnie dodaj cienko pokrojoną wołowinę i smaż do utraty różowego koloru.",
+        "Dodaj ziemniaki i delikatnie obtocz je w tłuszczu oraz sokach z garnka. Dodaj marchew i shirataki. Wlej dashi prawie do poziomu składników; w razie potrzeby dolej trochę wody.",
+        "Przykryj garnek i doprowadź do wrzenia. Zbierz szumowiny drobnym sitkiem. Dodaj cukier, sake, sos sojowy i mirin. Wymieszaj tylko raz, po czym połóż na wierzchu otoshibuta lub krążek pergaminu z małym otworem.",
+        "Zmniejsz ogień i duś 12–14 minut bez mieszania, aż cienki patyczek łatwo przejdzie przez ziemniaka. Wyłącz palnik, zdejmij wkładkę i pozostaw gulasz odkryty około 30 minut, by smaki wniknęły w składniki.",
+        "Przed podaniem dodaj blanszowany groszek, przykryj i delikatnie podgrzej do lekkiego wrzenia. Podawaj w miseczkach z częścią płynu."
+      ]}],
+      "coverageGaps": ["Wartość 338 kcal jest obliczeniem autora, nie analizą laboratoryjną; mięso może być wołowe lub wieprzowe, lecz ta wersja zapisuje wołowinę.", "Przepis źródłowy opiera się na garnku i otoshibuta; brak potwierdzonych wariantów multicookera, piekarnika i air fryer.", "Czas 15 minut gotowania zakłada cienko krojone mięso i równe kawałki ziemniaków; grubsze mięso wymaga osobnego, dłuższego duszenia.", "Sos sojowy, dashi i mirin różnią się składem i zawartością sodu/cukru między markami; 737 mg sodu na porcję jest wartością orientacyjną."],
+      "sources": [{"title": "Nikujaga (Japanese Meat and Potato Stew)", "publisher": "Just One Cookbook", "url": "https://www.justonecookbook.com/nikujaga/", "accessDate": "2026-12-09", "usedFor": ["gramatury na 4 porcje", "338 kcal i sód na porcję", "technika drop-lid, duszenie i odpoczynek"]}]
+    },
+    {
+      "id": "japanese-vegetable-tempura-01",
+      "title": "Warzywna tempura z sosem sojowo-cytrynowym",
+      "category": "Dania wegetariańskie i przekąski",
+      "yield": {"quantity": 4, "unit": "porcje"}, "servings": 4,
+      "sourceTimesMinutes": {"preparation": 10, "cookingMin": 10, "cookingMax": 15},
+      "ingredients": [
+        {"name": "Mieszanka jędrnych warzyw", "quantity": 600, "unit": "g; około 100 g każdego z 6 rodzajów, np. bakłażan, brokuł, cukinia, grzyby, czerwona papryka, batat"},
+        {"name": "Mąka pszenna", "quantity": 85, "unit": "g"}, {"name": "Skrobia kukurydziana", "quantity": 8, "unit": "g; 1 łyżka"},
+        {"name": "Drobna sól morska", "quantity": 3, "unit": "g; ½ łyżeczki"}, {"name": "Woda gazowana mineralna", "quantity": 200, "unit": "ml; bardzo zimna"},
+        {"name": "Kostki lodu", "quantity": 30, "unit": "g; kilka do schłodzenia ciasta, wyjąć przed smażeniem jeśli się nie rozpuszczą"},
+        {"name": "Olej arachidowy lub słonecznikowy", "quantity": 1200, "unit": "ml; ilość do naczynia, wchłonięta masa nieznana"},
+        {"name": "Sos sojowy", "quantity": 45, "unit": "ml; 3 łyżki"}, {"name": "Wytrawne sherry", "quantity": 45, "unit": "ml; 3 łyżki"},
+        {"name": "Cukier", "quantity": 12, "unit": "g; 1 łyżka"}, {"name": "Skórka z cytryny", "quantity": 2, "unit": "g; otarta z 1 cytryny"}
+      ],
+      "nutrition": {"kcalPerServingSource": 471, "basis": "BBC Good Food: 471 kcal na porcję z 4. Źródło podaje 35 g tłuszczu i 2,08 g soli; wartość obejmuje smażoną panierkę i nie rozdziela ilości oleju pozostałej na warzywach."},
+      "deviceVariants": [{"device": "Wok lub frytownica, piekarnik do podtrzymania temperatury", "status": "Wariant źródłowy", "steps": [
+        "Pokrój warzywa na kawałki wielkości jednego kęsa. Osusz je starannie, szczególnie grzyby, cukinię i bakłażan. Rozgrzej piekarnik do 150°C (termoobieg 130°C) i wyłóż blachę papierem kuchennym.",
+        "Przygotuj sos: wymieszaj sos sojowy, sherry, cukier i skórkę cytrynową. Odstaw w małej miseczce.",
+        "Dopiero tuż przed smażeniem przesiej do dużej miski mąkę, skrobię i sól. Wlej lodowatą wodę gazowaną, dodaj kilka kostek lodu i krótko zamieszaj. Zostaw grudki; długie mieszanie rozwija gluten i powoduje cięższą panierkę.",
+        "Napełnij wok lub głębokie naczynie olejem najwyżej do jednej trzeciej jego wysokości. Podgrzej do 190°C i używaj termometru. Zanurz tylko kilka kawałków warzyw na raz w cieście, pozwól nadmiarowi spłynąć i ostrożnie opuść do oleju.",
+        "Smaż około 2 minuty, obracając kawałki w razie potrzeby, aż panierka będzie blada, lekka i chrupiąca. Nie zatłaczaj naczynia: temperatura oleju musi szybko wrócić do 190°C między porcjami.",
+        "Wyjmij tempurę łyżką cedzakową i odsącz na papierze. Odkładaj w jednej warstwie na ciepłą blachę w piekarniku z lekko uchylonymi drzwiczkami. Powtarzaj partiami i podawaj natychmiast z sosem."
+      ]}],
+      "coverageGaps": ["W źródłowej gramaturze jest około 100 g każdego z kilku typów warzyw; przyjęte 6 × 100 g to czytelna wartość robocza, nie gwarantowana masa zestawu.", "471 kcal i 35 g tłuszczu na porcję silnie zależą od absorpcji oleju; nie są podstawą do dokładnego przeliczenia dla użytkownika bez ważenia przed i po smażeniu.", "Brak zweryfikowanych wariantów dla air fryer, piekarnika bez smażenia, multicookera i patelni z małą ilością oleju.", "Źródło sosu zawiera 2,08 g soli na porcję; sos można podawać osobno, lecz zmienia to spożytą ilość i kalorie/sól."],
+      "sources": [{"title": "Vegetable tempura with soy & dipping sauce", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/vegetable-tempura-soy-dipping-sauce", "accessDate": "2026-12-09", "usedFor": ["gramatury warzyw, ciasta i sosu", "471 kcal i sól na porcję", "smażenie w 190°C i utrzymywanie chrupkości"]}]
+    }
+  ]
+}

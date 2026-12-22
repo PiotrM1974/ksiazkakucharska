@@ -17,6 +17,9 @@ import pl.ksiazkakucharska.domain.catalog.RecipeStep
 
 private const val TEFAL_MANUAL =
     "https://tefal.ru/sites/default/files/product_instructions/documents/5759_aerogril-tefal-easy-fry-infrared-ey8328e0_instrukciya-po-ispolzovaniyu.pdf"
+private const val USDA_POULTRY_TEMPERATURE =
+    "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart"
+private const val USDA_FOODDATA = "https://fdc.nal.usda.gov/"
 
 private fun amount(
     name: String,
@@ -34,7 +37,23 @@ private fun tefalSource(section: String) = RecipeSource(
     url = TEFAL_MANUAL,
     publisher = "Tefal",
     accessDate = "2026-12-08",
-    verificationNote = "Ustawienia przepisano z tabeli producenta; nie testowano na domowym egzemplarzu.",
+    verificationNote = "Ustawienia przepisano z tabeli producenta. Producent zaznacza, że czasy są orientacyjne i zależą od kształtu oraz partii; tabela nie podaje masy pojedynczych filetów ani udek. Nie testowano na domowym egzemplarzu.",
+)
+
+private val usdaPoultrySource = RecipeSource(
+    title = "USDA FSIS — bezpieczna temperatura wewnętrzna drobiu",
+    url = USDA_POULTRY_TEMPERATURE,
+    publisher = "USDA Food Safety and Inspection Service",
+    accessDate = "2026-12-09",
+    verificationNote = "Dla wszystkich części drobiu zaleca co najmniej 165°F (73,9°C), mierzone termometrem.",
+)
+
+private val nutritionReferenceSource = RecipeSource(
+    title = "USDA FoodData Central — ogólne wartości energetyczne składników",
+    url = USDA_FOODDATA,
+    publisher = "USDA Agricultural Research Service",
+    accessDate = "2026-12-09",
+    verificationNote = "Kalorie są szacunkiem z typowych wartości na 100 g/ml i domyślnych mas sztuk. Marka, odmiana, część jadalna oraz faktycznie zważony produkt mogą zmienić wynik.",
 )
 
 
@@ -242,7 +261,7 @@ private val baseDemoRecipes = listOf(
     ),
     Recipe(
         id = "ey8328-chicken", title = "Filety z kurczaka",
-        description = "Porcja sześciu filetów z czasem i programem z instrukcji EY8328E0.",
+        description = "Filety z piersi kurczaka z solą, pieprzem i odrobiną oleju.",
         category = RecipeCategory.MAIN, cuisines = setOf(Cuisine.OTHER), servings = 6,
         preparationMinutes = 10, cookingMinutes = 25,
         ingredients = listOf(
@@ -254,19 +273,33 @@ private val baseDemoRecipes = listOf(
             id = "ey8328-chicken-air-fryer", title = "Tefal EY8328E0 — Roast", mode = "Roast",
             quantity = "6 filetów", minutes = 25, temperature = 180, section = "filety z kurczaka",
             crispyFinish = "Tak",
+            flipOrShake = "Odwróć w połowie czasu",
             steps = listOf(
                 step(1, "Osusz filety i lekko posmaruj olejem. Dopraw solą i pieprzem."),
-                step(2, "Ułóż filety w koszu bez nakładania ich na siebie."),
+                step(2, "Ułóż filety w jednej warstwie, bez nakładania. Wpisana masa jednej sztuki służy do kalorii; instrukcja producenta nie podaje gramatury filetów."),
                 step(3, "Wybierz Roast, ustaw 180°C i 25 minut zgodnie z tabelą producenta. Crispy Finish: Tak.", 25),
-                step(4, "Przed podaniem sprawdź najgrubszy filet termometrem: mięso drobiowe powinno osiągnąć co najmniej 74°C w środku. W razie potrzeby dopiecz i ponownie zmierz."),
+                step(4, "Odwróć filety w połowie czasu. Mniejsze sztuki kontroluj wcześniej; tabela nie określa czasu dla ich masy. Sprawdź najgrubszy filet termometrem: drób powinien osiągnąć co najmniej 74°C w środku. W razie potrzeby dopiecz i ponownie zmierz."),
+            ),
+        ), PreparationVariant(
+            id = "ey8328-chicken-pan", title = "Patelnia", device = PreparationDevice.PAN,
+            totalMinutes = 18, temperatureCelsius = null, verification = PreparationVerification.NEEDS_HOME_TRIAL,
+            steps = listOf(
+                step(1, "Osusz filety i dopraw solą oraz pieprzem. Grubsze sztuki rozkrój na dwa cieńsze kawałki."),
+                step(2, "Rozgrzej olej na patelni na średnim ogniu."),
+                step(3, "Smaż w jednej warstwie, partiami. Odwróć po zrumienieniu spodu i dosmaż drugą stronę."),
+                step(4, "Zmierz temperaturę w najgrubszym miejscu. Zdejmij filet z patelni, gdy osiągnie co najmniej 74°C."),
+            ),
+        ), PreparationVariant(
+            id = "ey8328-chicken-oven", title = "Piekarnik", device = PreparationDevice.OVEN,
+            totalMinutes = 25, temperatureCelsius = 200, verification = PreparationVerification.NEEDS_HOME_TRIAL,
+            steps = listOf(
+                step(1, "Rozgrzej piekarnik do 200°C (góra–dół)."),
+                step(2, "Osusz filety, natrzyj olejem, dopraw solą i pieprzem."),
+                step(3, "Ułóż filety obok siebie w naczyniu żaroodpornym i wstaw do nagrzanego piekarnika."),
+                step(4, "Zacznij sprawdzać po około 18 minutach. Piecz, aż każdy filet osiągnie co najmniej 74°C w najgrubszym miejscu."),
             ),
         )),
-        sources = listOf(tefalSource("filety z kurczaka"), RecipeSource(
-            title = "USDA FSIS — bezpieczne temperatury wewnętrzne",
-            url = "https://ask.fsis.usda.gov/article/What-is-a-safe-internal-temperature-for-cooking-meat-and-poultry",
-            publisher = "USDA Food Safety and Inspection Service", accessDate = "2026-12-08",
-            verificationNote = "Podaje bezpieczną temperaturę wewnętrzną drobiu 165°F (73,9°C).",
-        )),
+        sources = listOf(tefalSource("filety z kurczaka"), usdaPoultrySource),
         mediaSources = listOf(MediaSource("ey8328-chicken-placeholder", "Brak zdjęcia potrawy", permissionStatus = MediaUsageStatus.UNVERIFIED, usageNote = "Wyświetlaj oznaczoną grafikę zastępczą.")),
     ),
     Recipe(
@@ -278,14 +311,15 @@ private val baseDemoRecipes = listOf(
         preparationVariants = listOf(tefalVariant(
             id = "ey8328-drumsticks-air-fryer", title = "Tefal EY8328E0 — Roast", mode = "Roast",
             quantity = "12 sztuk", minutes = 25, temperature = 200, section = "udka kurczaka",
+            flipOrShake = "Odwróć w połowie czasu",
             steps = listOf(
                 step(1, "Osusz udka i dopraw."),
                 step(2, "Ułóż je w koszu, pozostawiając miejsce na przepływ powietrza."),
-                step(3, "Ustaw Roast, 200°C i 25 minut według tabeli producenta.", 25),
-                step(4, "Sprawdź temperaturę wewnętrzną w najgrubszej części przy kości; nie podawaj niedopieczonego drobiu."),
+                step(3, "Ustaw Roast, 200°C i 25 minut dla 12 sztuk według tabeli producenta.", 25),
+                step(4, "Odwróć udka w połowie czasu. Wpisana masa nie daje dokładnego przelicznika czasu, bo producent nie podaje masy sztuki. Sprawdź termometrem najgrubszą część mięsa; drób powinien osiągnąć co najmniej 74°C."),
             ),
         )),
-        sources = listOf(tefalSource("udka z kurczaka")),
+        sources = listOf(tefalSource("udka z kurczaka"), usdaPoultrySource),
     ),
     Recipe(
         id = "ey8328-salmon", title = "Filety z łososia",
@@ -433,7 +467,7 @@ private val secondDraftRecipes = listOf(
         source = RecipeSource("Fluffy American pancakes", "https://www.bbcgoodfood.com/recipes/american-pancakes", "BBC Good Food", "2026-12-08", "4 porcje, 25 min przygotowania, 30 min smażenia, proporcje i kolejność oparte na źródle; instrukcje sparafrazowano. Waga proszku, cukru i tłuszczu do smażenia została przeliczona przybliżeniowo."),
         verification = PreparationVerification.SOURCE_SUPPORTED),
     localDraft("thai-coconut-chicken-curry", "Tajskie curry z kurczakiem i mlekiem kokosowym", "Czerwone curry z trawą cytrynową, limonką i kolendrą; ryż podawaj osobno.", RecipeCategory.MAIN, Cuisine.THAI, 4, 15, 20, PreparationDevice.POT,
-        listOf(amount("Filety z piersi kurczaka", "500", IngredientUnit.GRAM), amount("Mała cebula", "1", IngredientUnit.PIECE), amount("Trawa cytrynowa", "1", IngredientUnit.CUSTOM), amount("Olej roślinny", "15", IngredientUnit.MILLILITER), amount("Czerwona pasta curry", "4", IngredientUnit.TEASPOON), amount("Sos rybny", "15", IngredientUnit.MILLILITER), amount("Cukier brązowy", "4", IngredientUnit.GRAM), amount("Liście limonki kaffir", "4", IngredientUnit.CUSTOM), amount("Mleko kokosowe", "400", IngredientUnit.MILLILITER), amount("Kolendra świeża", "20", IngredientUnit.GRAM), amount("Ryż jaśminowy", "250", IngredientUnit.GRAM)),
+        listOf(amount("Filety z piersi kurczaka", "500", IngredientUnit.GRAM), amount("Mała cebula", "1", IngredientUnit.PIECE), amount("Trawa cytrynowa", "1", IngredientUnit.PIECE), amount("Olej roślinny", "15", IngredientUnit.MILLILITER), amount("Czerwona pasta curry", "4", IngredientUnit.TEASPOON), amount("Sos rybny", "15", IngredientUnit.MILLILITER), amount("Cukier brązowy", "4", IngredientUnit.GRAM), amount("Liście limonki kaffir", "4", IngredientUnit.PIECE), amount("Mleko kokosowe", "400", IngredientUnit.MILLILITER), amount("Kolendra świeża", "20", IngredientUnit.GRAM), amount("Ryż jaśminowy", "250", IngredientUnit.GRAM)),
         listOf("Ugotuj ryż według instrukcji na opakowaniu i trzymaj go pod przykryciem.", "Cebulę pokrój cienko, a miękką część trawy cytrynowej posiekaj bardzo drobno.", "Rozgrzej olej w garnku. Zmiękczaj cebulę przez 3–5 minut, dodaj pastę curry i mieszaj jeszcze minutę.", "Pokrój kurczaka na kęsy i wymieszaj w garnku z pastą.", "Dodaj trawę cytrynową, sos rybny, cukier, liście limonki i mleko kokosowe. Doprowadź powoli do wrzenia, potem gotuj bez przykrycia około 15 minut, mieszając.", "Sprawdź termometrem najgrubszą część kurczaka: powinna osiągnąć co najmniej 74°C. Dopraw, wmieszaj połowę posiekanej kolendry i resztę posyp na wierzchu. Podawaj z ryżem."),
         source = RecipeSource("Thai chicken curry", "https://www.bbcgoodfood.com/recipes/thai-chicken-curry", "BBC Good Food", "2026-12-08", "4 porcje, zakres 10–20 min przygotowania, 20 min gotowania i główne składniki oparte na źródle. Cztery piersi przyjęto jako około 500 g, a ryż jako osobny dodatek 250 g; ilości dodatków i polskie kroki są parafrazą. Dla drobiu dodano temperaturę bezpieczeństwa USDA FSIS."),
         additionalSources = listOf(RecipeSource("Safe minimum internal temperature for meat and poultry", "https://ask.fsis.usda.gov/article/What-is-a-safe-internal-temperature-for-cooking-meat-and-poultry", "USDA Food Safety and Inspection Service", "2026-12-08", "Dla drobiu zaleca 165°F (73,9°C), zaokrąglone w aplikacji do 74°C.")),
@@ -444,7 +478,7 @@ private val secondDraftRecipes = listOf(
         source = RecipeSource("Chickpea curry (Kadala curry)", "https://www.bbcgoodfood.com/recipes/kadala-curry", "BBC Good Food", "2026-12-08", "4 porcje, 15 min przygotowania, 25 min gotowania oraz składniki i kolejność oparte na źródle. Masę odsączonej ciecierzycy przyjęto na około 480 g z dwóch puszek po 400 g; sprawdź masę po odsączeniu na opakowaniu. 250 g suchego ryżu to osobno dodany dodatek, a gramy przypraw są przybliżonym przeliczeniem łyżek. Kroki sparafrazowano."),
         verification = PreparationVerification.SOURCE_SUPPORTED),
     localDraft("japanese-miso-tofu-soup", "Zupa miso z tofu", "Lekka zupa z pastą miso, tofu i glonami wakame.", RecipeCategory.SOUP, Cuisine.JAPANESE, 4, 10, 10, PreparationDevice.POT,
-        listOf(amount("Woda", "960", IngredientUnit.MILLILITER), amount("Kombu suszone", "10", IngredientUnit.GRAM), amount("Katsuobushi (suszone płatki bonito, 1 szklanka)", unit = IngredientUnit.CUSTOM), amount("Tofu jedwabiste", "200", IngredientUnit.GRAM), amount("Pasta miso", "72", IngredientUnit.GRAM), amount("Wakame suszone", "2", IngredientUnit.GRAM), amount("Cebula dymka", "1", IngredientUnit.PIECE)),
+        listOf(amount("Woda", "960", IngredientUnit.MILLILITER), amount("Kombu suszone", "10", IngredientUnit.GRAM), amount("Katsuobushi (suszone płatki bonito)", "10", IngredientUnit.GRAM, preparation = "około 1 szklanki płatków; masa zależy od upakowania"), amount("Tofu jedwabiste", "200", IngredientUnit.GRAM), amount("Pasta miso", "72", IngredientUnit.GRAM), amount("Wakame suszone", "2", IngredientUnit.GRAM), amount("Cebula dymka", "1", IngredientUnit.PIECE)),
         listOf("Do garnka wlej wodę i dodaj kawałek kombu. Jeśli masz czas, namaczaj go przez 30 minut.", "Powoli podgrzewaj wodę z kombu; zanim zacznie mocno wrzeć, wyjmij glony.", "Wsyp płatki bonito, gotuj łagodnie około 5 minut i przecedź wywar dashi.", "Pokrój tofu w kostkę, a wakame nawodnij według opisu na opakowaniu. Dodaj do dashi i krótko podgrzej.", "W chochli rozprowadź miso w gorącym wywarze, wlej z powrotem do garnka i nie gotuj już zupy.", "Podawaj od razu z pokrojoną cebulą dymką."),
         source = RecipeSource("Homemade Miso Soup with Tofu", "https://www.justonecookbook.com/homemade-miso-soup/", "Just One Cookbook", "2026-12-08", "Wariant z domowym dashi: 4 cups wody, kombu, katsuobushi, tofu, miso i wakame; źródłowy czas 5 min przygotowania i 15 min gotowania. 4 porcje odpowiadają objętości około 4 cups wywaru. Kroki sparafrazowano."),
         verification = PreparationVerification.SOURCE_SUPPORTED),
@@ -454,7 +488,7 @@ private val secondDraftRecipes = listOf(
         source = RecipeSource("Quiche Lorraine", "https://www.bbcgoodfood.com/recipes/quiche-lorraine", "BBC Good Food", "2026-12-08", "6 porcji, 10 min przygotowania, 45 min łącznego pieczenia oraz składniki i 180°C oparte na źródle. Użyto źródłowego gotowego podpieczonego spodu 24 cm; 6 plastrów boczku zapisano w sztukach. Kroki sparafrazowano."),
         verification = PreparationVerification.SOURCE_SUPPORTED),
     localDraft("italian-caprese-salad", "Sałatka Caprese", "Prosta sałatka z dojrzałych pomidorów, mozzarelli i bazylii z oliwą oraz balsamico.", RecipeCategory.SALAD, Cuisine.ITALIAN, 4, 10, 0, PreparationDevice.NO_COOKING,
-        listOf(amount("Dojrzałe pomidory śliwkowe", "8", IngredientUnit.PIECE), amount("Mozzarella", "2", IngredientUnit.PIECE), amount("Bazylia świeża", unit = IngredientUnit.CUSTOM), amount("Oliwa z oliwek", "30", IngredientUnit.MILLILITER), amount("Ocet balsamiczny", "30", IngredientUnit.MILLILITER), amount("Sól i pieprz", unit = IngredientUnit.TO_TASTE)),
+        listOf(amount("Dojrzałe pomidory śliwkowe", "8", IngredientUnit.PIECE), amount("Mozzarella", "2", IngredientUnit.PIECE), amount("Bazylia świeża", "5", IngredientUnit.GRAM), amount("Oliwa z oliwek", "30", IngredientUnit.MILLILITER), amount("Ocet balsamiczny", "30", IngredientUnit.MILLILITER), amount("Sól i pieprz", unit = IngredientUnit.TO_TASTE)),
         listOf("Umyj i osusz pomidory oraz bazylię. Pomidory i mozzarellę pokrój w równe plastry.", "Na półmisku ułóż naprzemiennie plastry pomidora i mozzarelli.", "Rozsyp liście bazylii i dopraw solą oraz świeżo mielonym pieprzem.", "Skrop oliwą i octem balsamicznym. Podawaj od razu, zanim pomidory puszczą sok."),
         source = RecipeSource("Caprese salad", "https://www.bbcgoodfoodme.com/recipes/caprese-salad/", "BBC Good Food Middle East", "2026-12-08", "4 porcje, 10 min przygotowania oraz składniki podstawowe oparte na źródle. Źródło podaje także 242 kcal na porcję; aplikacja wylicza własny przybliżony wynik z tabeli składników. Polskie kroki są parafrazą."),
         verification = PreparationVerification.SOURCE_SUPPORTED),
@@ -474,4 +508,113 @@ private val secondDraftRecipes = listOf(
         source = RecipeSource("Chilli con carne recipe", "https://www.bbcgoodfood.com/recipes/chilli-con-carne-recipe", "BBC Good Food", "2026-12-08", "Porcje, składniki podstawowe i około 10/60 minut na podstawie źródła; polskie kroki są parafrazą."), verification = PreparationVerification.SOURCE_SUPPORTED),
 )
 
-val demoRecipes = baseDemoRecipes + additionalDraftRecipes + secondDraftRecipes
+private val canvaFreePhotoIds = mapOf(
+    "tomato-soup-demo" to "Zupa pomidorowa — zdjęcie bezpłatne z biblioteki Canva",
+    "aglio-olio-demo" to "Spaghetti aglio e olio — zdjęcie bezpłatne z biblioteki Canva",
+    "crepes-demo" to "Naleśniki — zdjęcie bezpłatne z biblioteki Canva",
+    "ratatouille-demo" to "Ratatouille — zdjęcie bezpłatne z biblioteki Canva",
+    "ey8328-fries" to "Frytki — zdjęcie bezpłatne z biblioteki Canva",
+    "ey8328-chicken" to "Pierś kurczaka — zdjęcie bezpłatne z biblioteki Canva",
+    "ey8328-drumsticks" to "Udka kurczaka — zdjęcie bezpłatne z biblioteki Canva",
+    "ey8328-salmon" to "Łosoś — zdjęcie bezpłatne z biblioteki Canva",
+    "ey8328-sausages" to "Kiełbaski — zdjęcie bezpłatne z biblioteki Canva",
+    "ey8328-muffins" to "Muffiny — zdjęcie bezpłatne z biblioteki Canva",
+    "polish-potato-pancakes" to "Placki ziemniaczane — zdjęcie bezpłatne z biblioteki Canva",
+)
+
+private fun canvaPhoto(recipeId: String, title: String) = MediaSource(
+    id = "$recipeId-canva-free-photo", title = title, localPath = "recipes/$recipeId.png",
+    publisher = "Canva", license = "Canva Free Content",
+    permissionStatus = MediaUsageStatus.PERMISSION_CONFIRMED,
+    usageNote = "Eksport bezpłatnego zdjęcia z biblioteki Canva; materiał lokalny.",
+    accessDate = "2026-12-09",
+)
+
+private val otherLicensedPhotos = mapOf(
+    "indian-red-lentil-dal" to MediaSource(
+        id = "indian-red-lentil-dal-dish-photo",
+        title = "Dal z czerwonej soczewicy — zdjęcie poglądowe",
+        localPath = "recipes/pexels-35375003.jpg",
+        url = "https://www.pexels.com/photo/delicious-indian-lentil-soup-with-bread-35375003/",
+        publisher = "Justin Thompson",
+        license = "Pexels License; https://www.pexels.com/license/",
+        permissionStatus = MediaUsageStatus.PERMISSION_CONFIRMED,
+        usageNote = "Poglądowy jasny dal z soczewicy",
+        accessDate = "2026-12-11",
+    ),
+    "chinese-egg-fried-rice" to MediaSource(
+        id = "chinese-egg-fried-rice-dish-photo",
+        title = "Ryż smażony z jajkiem — zdjęcie poglądowe",
+        localPath = "recipes/pexels-28503581.jpg",
+        url = "https://www.pexels.com/photo/delicious-egg-fried-rice-in-blue-ceramic-bowl-28503581/",
+        publisher = "Nano Erdozain",
+        license = "Pexels License; https://www.pexels.com/license/",
+        permissionStatus = MediaUsageStatus.PERMISSION_CONFIRMED,
+        usageNote = "Ryż smażony z jajkiem",
+        accessDate = "2026-12-11",
+    ),
+    "indian-chickpea-curry" to MediaSource(
+        id = "indian-chickpea-curry-dish-photo",
+        title = "Curry z ciecierzycy — zdjęcie poglądowe",
+        localPath = "recipes/pexels-9287035.jpg",
+        url = "https://www.pexels.com/photo/close-up-of-chana-masala-9287035/",
+        publisher = "Muhammad Khawar Nazir",
+        license = "Pexels License; https://www.pexels.com/license/",
+        permissionStatus = MediaUsageStatus.PERMISSION_CONFIRMED,
+        usageNote = "Poglądowe curry z ciecierzycy.",
+        accessDate = "2026-12-11",
+    ),
+    "japanese-miso-tofu-soup" to MediaSource(
+        id = "japanese-miso-tofu-soup-dish-photo",
+        title = "Zupa miso z tofu — zdjęcie poglądowe",
+        localPath = "recipes/pexels-35559953.jpg",
+        url = "https://www.pexels.com/photo/delicious-traditional-japanese-miso-soup-in-red-bowl-35559953/",
+        publisher = "Valeria Boltneva",
+        license = "Pexels License; https://www.pexels.com/license/",
+        permissionStatus = MediaUsageStatus.PERMISSION_CONFIRMED,
+        usageNote = "Poglądowa miso soup z tofu i zielonymi dodatkami.",
+        accessDate = "2026-12-11",
+    ),
+    "polish-beet-soup" to MediaSource(
+        id = "polish-beet-soup-dish-photo",
+        title = "Zupa buraczkowa — zdjęcie poglądowe",
+        localPath = "recipes/pexels-polish-barszcz-15389366.jpg",
+        url = "https://www.pexels.com/photo/borscht-in-bowl-15389366/",
+        publisher = "Valeria Boltneva",
+        license = "Pexels License; https://www.pexels.com/license/",
+        permissionStatus = MediaUsageStatus.PERMISSION_CONFIRMED,
+        usageNote = "Poglądowa zupa buraczana; na zdjęciu ma kawałki warzyw.",
+        accessDate = "2026-12-11",
+    ),
+    "american-pancakes" to MediaSource(
+        id = "american-pancakes-dish-photo",
+        title = "Puszyste pancakes — zdjęcie poglądowe",
+        localPath = "recipes/pexels-american-pancakes-2516025.jpg",
+        url = "https://www.pexels.com/photo/person-pouring-syrup-on-pancake-2516025/",
+        publisher = "Desativado",
+        license = "Pexels License; https://www.pexels.com/license/",
+        permissionStatus = MediaUsageStatus.PERMISSION_CONFIRMED,
+        usageNote = "Poglądowe amerykańskie pancakes z masłem i syropem; dodatki są opcjonalne.",
+        accessDate = "2026-12-11",
+    ),
+    "french-onion-soup" to MediaSource(
+        id = "french-onion-soup-dish-photo",
+        title = "Francuska zupa cebulowa — zdjęcie poglądowe",
+        localPath = "recipes/pexels-29653176.jpg",
+        url = "https://www.pexels.com/photo/delicious-french-onion-soup-in-white-bowl-29653176/",
+        publisher = "Valeria Boltneva",
+        license = "Pexels License; https://www.pexels.com/license/",
+        permissionStatus = MediaUsageStatus.PERMISSION_CONFIRMED,
+        usageNote = "Zupa cebulowa z serową grzanką; w przepisie ser jest opcjonalny.",
+        accessDate = "2026-12-11",
+    ),
+)
+
+val demoRecipes = (baseDemoRecipes + additionalDraftRecipes + secondDraftRecipes).map { recipe ->
+    val photoTitle = canvaFreePhotoIds[recipe.id]
+    recipe.copy(
+        mediaSources = otherLicensedPhotos[recipe.id]?.let { listOf(it) }
+            ?: if (photoTitle == null) recipe.mediaSources else listOf(canvaPhoto(recipe.id, photoTitle)),
+        sources = (recipe.sources + nutritionReferenceSource).distinctBy { it.title },
+    )
+}

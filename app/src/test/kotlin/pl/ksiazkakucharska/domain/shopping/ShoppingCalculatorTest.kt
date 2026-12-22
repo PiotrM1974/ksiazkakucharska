@@ -15,6 +15,49 @@ import pl.ksiazkakucharska.domain.matching.PantryStock
 
 class ShoppingCalculatorTest {
     @Test
+    fun omittedIngredientOnlyStaysOutOfRecipesThatContributedToIt() {
+        val first = recipe("Zupa", 2, listOf(ingredient("Mleko", "1", IngredientUnit.LITER)))
+        val second = recipe("Kasza", 2, listOf(ingredient("Mleko", "125", IngredientUnit.MILLILITER)))
+        val need = calculateShoppingNeeds(listOf(RecipePortion(first)), emptyList()).single()
+        val left = calculateShoppingNeeds(
+            listOf(RecipePortion(first), RecipePortion(second)),
+            listOf(PantryStock("Mleko", BigDecimal("25"), IngredientUnit.MILLILITER)),
+            omitted = setOf(first.id to need.id)
+        ).single()
+        assertEquals(need.id, left.id)
+        assertEquals(setOf(second.id), left.recipeIds)
+        assertEquals(0, BigDecimal("100").compareTo(left.quantity))
+    }
+
+    @Test
+    fun correctionIsAppliedBeforePantryAndSurvivesPortionChanges() {
+        val first = recipe("Placki", 3, listOf(ingredient("Mąka", "300", IngredientUnit.GRAM)))
+        val id = calculateShoppingNeeds(listOf(RecipePortion(first)), emptyList()).single().id
+        val correction = mapOf(id to ShoppingAdjustment(first.id, BigDecimal("50"), IngredientUnit.KILOGRAM))
+        fun plan(portions: Int, stock: String) = calculateShoppingNeeds(listOf(RecipePortion(first, portions)),
+            listOf(PantryStock("Mąka", BigDecimal(stock), IngredientUnit.GRAM)), adjustments = correction)
+        assertEquals(0, BigDecimal("0.15").compareTo(plan(1, "0").single().quantity))
+        assertEquals(0, BigDecimal("0.2").compareTo(plan(3, "150").single().quantity))
+        assertEquals(0, plan(3, "350").size)
+        assertEquals(0, plan(1, "150").size)
+    }
+
+    @Test
+    fun clovesCannotUseWholeHeadsOrGenericPiecesAndUnspecifiedUnitsStaySeparate() {
+        val first = recipe("Zupa", 2, listOf(
+            ingredient("Czosnek", "2", IngredientUnit.CLOVE), ingredient("Czosnek", "1", IngredientUnit.HEAD),
+            ingredient("Bulion", "1", IngredientUnit.CUSTOM), ingredient("Bulion", "2", IngredientUnit.CUSTOM),
+        ))
+        val needs = calculateShoppingNeeds(listOf(RecipePortion(first)), listOf(
+            PantryStock("Czosnek", BigDecimal.ONE, IngredientUnit.HEAD),
+            PantryStock("Czosnek", BigDecimal.TEN, IngredientUnit.PIECE),
+            PantryStock("Czosnek", BigDecimal.ONE, IngredientUnit.CLOVE),
+        ))
+        assertEquals(3, needs.map { it.id }.distinct().size)
+        assertEquals(BigDecimal.ONE, needs.single { it.unit == IngredientUnit.CLOVE }.quantity)
+    }
+
+    @Test
     fun combinesRecipesScalesServingsAndSubtractsPantryInConvertibleMassUnits() {
         val first = recipe("Placki", 2, listOf(ingredient("Mąka pszenna", "250", IngredientUnit.GRAM)))
         val second = recipe("Naleśniki", 2, listOf(ingredient("mąka", "0.25", IngredientUnit.KILOGRAM)))

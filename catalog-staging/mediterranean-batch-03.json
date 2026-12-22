@@ -1,0 +1,203 @@
+{
+  "batchId": "mediterranean-03",
+  "purpose": "Trzecia pula śródziemnomorska: sałatka z grillowaną cukinią i halloumi, komosa z serem oraz śniadaniowa shakshuka z akcentami brytyjskimi.",
+  "cuisine": "Śródziemnomorska",
+  "recipes": [
+    {
+      "id": "mediterranean-courgette-halloumi-salad-01",
+      "title": "Grillowana cukinia z halloumi, kaparami i cytryną",
+      "category": "Sałatki",
+      "yield": {
+        "quantity": 4,
+        "unit": "porcje"
+      },
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 10,
+        "cooking": 20
+      },
+      "ingredients": [
+        {
+          "name": "Małe cukinie",
+          "quantity": 12,
+          "unit": "szt., przekrojone wzdłuż"
+        },
+        {
+          "name": "Oliwa do cukinii",
+          "quantity": 15,
+          "unit": "ml, 1 łyżka"
+        },
+        {
+          "name": "Halloumi",
+          "quantity": 225,
+          "unit": "g, cienko pokrojone"
+        },
+        {
+          "name": "Szalotka",
+          "quantity": 1,
+          "unit": "duża, drobno posiekana"
+        },
+        {
+          "name": "Czerwona papryczka chili",
+          "quantity": 1,
+          "unit": "szt., drobno posiekana"
+        },
+        {
+          "name": "Czosnek",
+          "quantity": 1,
+          "unit": "ząbek, zgnieciony"
+        },
+        {
+          "name": "Cytryna",
+          "quantity": 1,
+          "unit": "szt., starta skórka i sok"
+        },
+        {
+          "name": "Kapary",
+          "quantity": 30,
+          "unit": "g, 2 łyżki"
+        },
+        {
+          "name": "Oliwa do dressingu",
+          "quantity": 45,
+          "unit": "ml, 3 łyżki"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingSource": 311,
+        "basis": "BBC Good Food: 311 kcal na jedną z 4 porcji; przepis uwzględnia cały cytrynowo-kaparowy dressing."
+      },
+      "deviceVariants": [
+        {
+          "device": "Patelnia grillowa i patelnia nieprzywierająca",
+          "status": "Źródłowy wariant",
+          "steps": [
+            "W misce wymieszaj szalotkę, chili, czosnek, skórkę i sok z cytryny, kapary, oliwę dressingową oraz 1 łyżkę zimnej wody. Dopraw tylko szczyptą soli, ponieważ halloumi i kapary są słone. Odstaw dressing.",
+            "Włóż połówki cukinii do miski, polej oliwą, dodaj szczyptę soli i wymieszaj, aby pokryły się cienką warstwą tłuszczu.",
+            "Rozgrzej patelnię grillową do wysokiej temperatury. Układaj cukinię przecięciem w dół, najlepiej w kilku partiach. Grilluj 4–5 minut, aż pojawią się ciemne prążki, a miąższ zacznie mięknąć. Odwróć i smaż jeszcze około 3 minuty.",
+            "Przekładaj cukinię do płytkiej miski i przykrywaj luźno folią, by utrzymać ciepło. Nie układaj zbyt wielu połówek naraz, bo zaczną się dusić zamiast grillować.",
+            "Na osobnej, suchej patelni nieprzywierającej usmaż plastry halloumi po kilka minut, aż będą złote z obu stron.",
+            "Rozłóż ciepłą cukinię i ser na dużym talerzu. Polej dressingiem z kaparami i podawaj, póki warzywa są jeszcze ciepłe."
+          ]
+        }
+      ],
+      "coverageGaps": [
+        "Źródło podaje 10–12 cukinii bez gramatury; przy zakupie zważ je lub określ masę jednej sztuki, bo rozmiary znacząco się różnią.",
+        "311 kcal na porcję zależy od ilości użytej oliwy i masy jadalnej cukinii.",
+        "Źródło zaleca grillowanie; brak zweryfikowanego czasu i ustawień air fryer lub piekarnika.",
+        "Sól ograniczyć, ponieważ halloumi i kapary już wnoszą jej dużo; źródłowo 2 g soli na porcję."
+      ],
+      "sources": [
+        {
+          "title": "Grilled courgette & halloumi salad with caper & lemon dressing",
+          "publisher": "BBC Good Food",
+          "url": "https://www.bbcgoodfood.com/recipes/grilled-courgette-halloumi-salad-with-caper-lemon-dressing",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "kcal/porcję",
+            "składniki",
+            "czasy i metodę"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mediterranean-quinoa-halloumi-salad-01",
+      "title": "Sałatka z komosą ryżową, pieczoną papryką i grillowanym halloumi",
+      "category": "Dania główne",
+      "yield": {
+        "quantity": 3,
+        "unit": "porcje"
+      },
+      "servings": 3,
+      "sourceTimesMinutes": {
+        "preparation": 15,
+        "cooking": 25
+      },
+      "ingredients": [
+        {
+          "name": "Oliwa extra virgin",
+          "quantity": 45,
+          "unit": "ml, 3 łyżki"
+        },
+        {
+          "name": "Czerwona cebula",
+          "quantity": 1,
+          "unit": "mała sztuka, pokrojona"
+        },
+        {
+          "name": "Papryka pieczona ze słoika",
+          "quantity": 1,
+          "unit": "duża, pokrojona"
+        },
+        {
+          "name": "Komosa ryżowa sucha",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "name": "Bulion warzywny",
+          "quantity": 500,
+          "unit": "ml"
+        },
+        {
+          "name": "Natka pietruszki",
+          "quantity": 15,
+          "unit": "g, posiekana"
+        },
+        {
+          "name": "Cytryna",
+          "quantity": 1,
+          "unit": "szt., skórka i sok"
+        },
+        {
+          "name": "Cukier",
+          "quantity": 4,
+          "unit": "g, duża szczypta"
+        },
+        {
+          "name": "Halloumi",
+          "quantity": 250,
+          "unit": "g, pokrojone na 6 plastrów"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingSource": 603,
+        "basis": "BBC Good Food: 603 kcal na jedną z 3 porcji; wartość obejmuje komosę, bulion i halloumi."
+      },
+      "deviceVariants": [
+        {
+          "device": "Rondel i grill piekarnika",
+          "status": "Źródłowy wariant",
+          "steps": [
+            "Rozgrzej 1 łyżkę oliwy w średnim rondlu. Dodaj cebulę i pieczoną paprykę, smaż kilka minut, aż cebula zmięknie. Wsyp suchą komosę i mieszaj około 3 minut, aby ziarna pokryły się oliwą.",
+            "Wlej bulion. Doprowadź do wrzenia, przykryj, zmniejsz ogień do małego simmeru i gotuj 15 minut lub do chwili, gdy ziarna będą miękkie i wchłoną płyn.",
+            "Zdejmij rondelek z ognia i wmieszaj połowę natki. Pozostaw pod przykryciem na kilka minut, a następnie spulchnij widelcem.",
+            "Wymieszaj skórkę i sok z cytryny z pozostałą natką, resztą oliwy, dużą szczyptą cukru i odrobiną soli oraz pieprzu.",
+            "Rozgrzej grill piekarnika. Ułóż plastry halloumi na blasze i grilluj z obu stron, aż będą złote i chrupiące na krawędziach; obserwuj je, bo szybko się rumienią.",
+            "Podziel ciepłą komosę na talerze, nałóż grillowane halloumi i polej cytrynowym dressingiem."
+          ]
+        }
+      ],
+      "coverageGaps": [
+        "Źródło nie podaje masy pieczonej papryki ani soli bulionu; różna marka bulionu może zmienić kcal i sól.",
+        "Wartość źródłowa 3,1 g soli na porcję jest wysoka; do aplikacji należy wybierać mniej słony bulion i przeliczać sól na etykiecie.",
+        "Źródło stosuje grill piekarnika do halloumi; brak potwierdzonego air fryer lub innych urządzeń.",
+        "Komosa i halloumi powinny być ważone w postaci suchej i przed smażeniem, zgodnie z ilościami przepisu."
+      ],
+      "sources": [
+        {
+          "title": "Quinoa salad with grilled halloumi",
+          "publisher": "BBC Good Food",
+          "url": "https://www.bbcgoodfood.com/recipes/quinoa-salad-grilled-halloumi",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "gramatury",
+            "kcal/porcję",
+            "czasy i metodę"
+          ]
+        }
+      ]
+    }
+  ]
+}

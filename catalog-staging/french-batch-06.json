@@ -1,0 +1,69 @@
+{
+  "batchId": "french-06",
+  "purpose": "Uzupełnienie francuskich propozycji po scaleniu i deduplikacji; rybna zupa prowansalska oraz ciepła kanapka z beszamelem.",
+  "cuisine": "Francuska",
+  "recipes": [
+    {
+      "id": "french-bouillabaisse-01",
+      "title": "Bouillabaisse z rouille i grzankami",
+      "category": "Zupy i dania główne",
+      "yield": {"quantity": 6, "unit": "porcji"},
+      "servings": 6,
+      "sourceTimesMinutes": {"preparation": 60, "cooking": 60},
+      "ingredients": [
+        {"name": "Por", "quantity": 2, "unit": "szt., jeden zielony liść zachować"},
+        {"name": "Tymianek", "quantity": 15, "unit": "g"}, {"name": "Liście laurowe", "quantity": 3, "unit": "szt."},
+        {"name": "Natka pietruszki", "quantity": 30, "unit": "g"}, {"name": "Skórka pomarańczowa", "quantity": 2, "unit": "paski"},
+        {"name": "Chili", "quantity": 1, "unit": "łagodna sztuka"}, {"name": "Oliwa", "quantity": 60, "unit": "ml"},
+        {"name": "Cebula", "quantity": 2, "unit": "szt., posiekane"}, {"name": "Koper włoski", "quantity": 1, "unit": "szt."},
+        {"name": "Czosnek", "quantity": 4, "unit": "ząbki"}, {"name": "Koncentrat pomidorowy", "quantity": 15, "unit": "ml"},
+        {"name": "Anyż gwiazdkowy", "quantity": 1, "unit": "szt."}, {"name": "Pernod", "quantity": 30, "unit": "ml, opcjonalnie"},
+        {"name": "Pomidory", "quantity": 4, "unit": "duże, sztuki"}, {"name": "Szafran", "quantity": 0.3, "unit": "g"},
+        {"name": "Bulion rybny", "quantity": 1500, "unit": "ml"}, {"name": "Ziemniak", "quantity": 100, "unit": "g"},
+        {"name": "Filety mieszanych ryb śródziemnomorskich", "quantity": 1000, "unit": "g, bez ości"},
+        {"name": "Małże", "quantity": 300, "unit": "g, opcjonalnie"}, {"name": "Żółtko", "quantity": 1, "unit": "szt. do rouille"},
+        {"name": "Oliwa do rouille", "quantity": 100, "unit": "ml"}, {"name": "Sok z cytryny", "quantity": 15, "unit": "ml"},
+        {"name": "Bagietka", "quantity": 0.5, "unit": "szt."}
+      ],
+      "nutrition": {"kcalPerServingSource": 608, "basis": "BBC Good Food: 608 kcal na porcję z rouille i grzankami; dodatki oraz ilość Pernod mogą się różnić."},
+      "deviceVariants": [{"device": "Piekarnik, garnek i blender", "status": "Źródłowy wariant", "stepTimersMinutes": {"1":15,"5":30}, "steps": [
+        "Rozgrzej piekarnik do 200°C (180°C termoobieg). Pokrój pół bagietki cienko, ułóż w jednej warstwie, skrop łyżką oliwy i piecz 15 minut, aż kromki będą złote. Odstaw.",
+        "Zawiń zielony liść pora, tymianek, liście laurowe, łodygi pietruszki, skórkę pomarańczy i chili w ciasny bukiet i zwiąż sznurkiem.",
+        "W dużym garnku rozgrzej oliwę. Dodaj posiekaną cebulę, biały por i koper włoski; smaż około 10 minut do miękkości. Dodaj czosnek i smaż kolejne 2 minuty.",
+        "Dodaj bukiet, koncentrat, anyż, opcjonalny Pernod, pomidory oraz szafran. Mieszaj chwilę, wlej bulion, dopraw oszczędnie i doprowadź do lekkiego simmeru.",
+        "Dodaj kawałek ziemniaka i gotuj delikatnie 30 minut. Gdy ziemniak będzie bardzo miękki, wyjmij go i wykorzystaj do rouille.",
+        "Utrzyj czosnek, opcjonalne chili i szafran ze szczyptą soli. Dodaj ziemniak i rozgnieć na pastę. Ubij żółtko, po czym bardzo powoli wlewaj oliwę, aż zgęstnieje jak majonez; dodaj sok z cytryny i trzymaj sos w chłodzie.",
+        "Wybierz wersję rustykalną i gotuj kawałki ryb oraz opcjonalne małże w bulionie do dogotowania ryby i otwarcia muszli; albo usuń zioła i anyż, zmiksuj oraz przetrzyj bulion i dodawaj kolejno najtwardsze filety, co około minutę, po czym gotuj z małżami jeszcze 5 minut.",
+        "Odrzuć małże, które po gotowaniu pozostają zamknięte. Wyłóż ryby i małże na ciepły półmisek, posyp pietruszką i podaj bulion z grzankami oraz rouille."
+      ]}],
+      "coverageGaps": ["Kalorie obejmują rouille i grzanki, ale ilość oliwy zjedzona w sosie może się różnić.", "Filety należy zważyć bez ości; grubość i gatunek wpływają na czas gotowania.", "Małże po gotowaniu, które pozostają zamknięte, wyrzucić. Rouille zawiera surowe żółtko; użyć jajka pasteryzowanego lub bardzo świeżego i przechowywać w lodówce.", "Brak wariantu urządzenia innego niż piekarnik, garnek i blender."],
+      "sources": [{"title": "Bouillabaisse", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/bouillabaisse", "accessDate": "2026-12-09", "usedFor": ["gramatury", "kcal/porcję", "metodę i czasy"]}]
+    },
+    {
+      "id": "french-croque-monsieur-01",
+      "title": "Croque-monsieur z beszamelem, szynką i serem Gruyère",
+      "category": "Kanapki i śniadania",
+      "yield": {"quantity": 2, "unit": "kanapki"}, "servings": 2,
+      "sourceTimesMinutes": {"preparation": 20, "cooking": 30},
+      "ingredients": [
+        {"name": "Chleb na zakwasie lub biały", "quantity": 4, "unit": "kromki"}, {"name": "Masło", "quantity": 40, "unit": "g, podzielone"},
+        {"name": "Musztarda Dijon", "quantity": 10, "unit": "g"}, {"name": "Gruyère", "quantity": 100, "unit": "g, starty"},
+        {"name": "Szynka wędzona", "quantity": 4, "unit": "cienkie plasterki, zważ do kalkulacji"}, {"name": "Mleko", "quantity": 125, "unit": "ml"},
+        {"name": "Śmietanka", "quantity": 125, "unit": "ml"}, {"name": "Czosnek", "quantity": 1, "unit": "ząbek"},
+        {"name": "Liście laurowe", "quantity": 2, "unit": "szt."}, {"name": "Cebula", "quantity": 1, "unit": "mała sztuka"},
+        {"name": "Mąka pszenna", "quantity": 20, "unit": "g"}, {"name": "Gałka muszkatołowa", "quantity": 0.5, "unit": "g"},
+        {"name": "Majonez", "quantity": 15, "unit": "ml"}
+      ],
+      "nutrition": {"kcalPerServingSource": 876, "basis": "BBC Good Food: 876 kcal na jedną z 2 porcji z beszamelem oraz majonezem musztardowym."},
+      "deviceVariants": [{"device": "Rondelek, grill piekarnika i piekarnik", "status": "Źródłowy wariant", "stepTimersMinutes": {"1":10}, "steps": [
+        "W rondelku podgrzej mleko i śmietankę z czosnkiem, liśćmi laurowymi oraz posiekaną cebulą, aż płyn będzie prawie wrzał. Zdejmij z ognia, przykryj i pozostaw na 10 minut, następnie przecedź.",
+        "W drugim rondelku roztop 20 g masła, wsyp mąkę i mieszaj na małym ogniu, aż zasmażka zacznie pachnieć biszkoptowo. Stopniowo wlewaj ciepłe mleko ze śmietanką, ubijając trzepaczką. Doprowadź do delikatnego wrzenia, aby sos zgęstniał, po czym wmieszaj łyżeczkę musztardy, gałkę, pieprz i odrobinę soli.",
+        "Posmaruj kromki pozostałym roztopionym masłem i opiecz jedną stronę pod grillem, masłem do góry, aż będzie złota. Wyjmij, ustaw piekarnik na 220°C (200°C termoobieg).",
+        "Odwróć kromki. Posmaruj każdą cienko Dijon i beszamelem, dodaj ser i szynkę na dwóch kromkach. Złóż kanapki, posmaruj wierzchy cienko beszamelem i posyp resztą sera.",
+        "Piecz 10–15 minut, aż ser będzie roztopiony, bąbelkujący, a wierzch złoty. Wymieszaj majonez z pozostałą musztardą i podaj obok."
+      ]}],
+      "coverageGaps": ["Źródłowe 876 kcal to porcja z beszamelem i dipem; szynkę należy zważyć, bo źródło podaje tylko liczbę plasterków.", "Sól źródłowa wynosi 3,7 g na porcję; szynka i ser mają różne wartości zależnie od marki.", "Brak potwierdzonego wariantu air fryer lub multicooker."],
+      "sources": [{"title": "Croque monsieur", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/perfect-croque-monsieur", "accessDate": "2026-12-09", "usedFor": ["gramatury", "kcal/porcję", "czasy i metodę"]}]
+    }
+  ]
+}

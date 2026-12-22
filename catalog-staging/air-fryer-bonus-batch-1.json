@@ -1,0 +1,1166 @@
+{
+  "batchId": "air-fryer-bonus-01",
+  "purpose": "Pierwsza partia osobnego katalogu źródłowego; nie jest jeszcze podłączona do aplikacji.",
+  "catalogTarget": "10 dodatkowych dań air fryer ponad 300 dań kuchni świata",
+  "status": "10 rekordów ma zebrane źródła i dane bazowe; media oraz zgodność z Tefal EY8328E0 wymagają dalszej pracy.",
+  "recipes": [
+    {
+      "id": "bonus-airfryer-roast-potatoes",
+      "title": "Ziemniaki pieczone z air fryera",
+      "cuisine": "Inna",
+      "category": "Dodatki",
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 10,
+        "cookingMin": 22,
+        "cookingMax": 40
+      },
+      "ingredients": [
+        {
+          "name": "Ziemniaki",
+          "quantity": 500,
+          "unit": "g",
+          "preparation": "pokrojone na równe kawałki"
+        },
+        {
+          "name": "Olej",
+          "quantity": 15,
+          "unit": "ml"
+        },
+        {
+          "name": "Sól",
+          "quantity": null,
+          "unit": "do smaku"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingSource": null,
+        "status": "Szacunek z danych USDA dla surowych ziemniaków i oleju; sól ma 0 kcal.",
+        "kcalPerServingEstimate": 126,
+        "basis": "Szacunek własny: 500 g surowych ziemniaków (USDA 77 kcal/100 g = 385 kcal) + 15 ml oleju, przyjęte 13,5 g (USDA 884 kcal/100 g = 119 kcal), razem ok. 504 kcal / 4 = 126 kcal na porcję. Rzeczywiste wchłonięcie oleju i odmiana ziemniaka zmieniają wynik."
+      },
+      "variants": [
+        {
+          "id": "tefal-ey8328e0",
+          "device": "Tefal Easy Fry Infrared EY8328E0",
+          "deviceModel": "EY8328E0",
+          "program": "Air Fry",
+          "temperatureCelsius": 180,
+          "timeMinutes": {
+            "min": 22,
+            "max": 40
+          },
+          "batchMassGrams": {
+            "min": 500,
+            "max": 1200
+          },
+          "verification": "Ustawienia ilości, temperatury, programu i czasu z tabeli producenta dla ziemniaków pieczonych; zależne od kawałków i partii.",
+          "steps": [
+            "Umyj ziemniaki i pokrój je na kawałki o zbliżonej wielkości. Dokładnie osusz.",
+            "Wymieszaj z łyżką oleju i solą. Rozłóż w koszu zgodnie z ilością z tabeli producenta.",
+            "Ustaw Air Fry, 180°C. Tabela dla 500 g–1,2 kg podaje 22–40 minut; nie interpoluj dokładnego czasu tylko z wagi.",
+            "W trakcie potrząśnij koszem 4 razy. Sprawdź miękkość środka i zarumienienie; w razie potrzeby dodawaj krótkie odcinki czasu."
+          ]
+        },
+        {
+          "id": "oven",
+          "device": "Piekarnik",
+          "deviceModel": null,
+          "verification": "Wariant redakcyjny oparty na technice BBC Good Food; czas należy sprawdzać po zrumienieniu i miękkości.",
+          "stepTimersMinutes": {"2":2},
+          "steps": [
+            "Obierz ziemniaki lub wyszoruj skórkę. Pokrój na równe kawałki około 4 cm. Włóż do osolonej, wrzącej wody i podgotuj około 8–10 minut, aż zewnętrzna warstwa zmięknie, ale środek pozostanie twardawy.",
+            "Odcedź i pozostaw na sicie 2 minuty, aby odparowały. Potrząśnij sitem lekko, by powierzchnia kawałków się postrzępiła; to pomaga uzyskać chrupiącą skórkę.",
+            "Rozgrzej piekarnik do 200°C (180°C termoobieg). Rozprowadź całe odmierzone 15 ml oleju na metalowej blasze i nagrzej ją kilka minut. Ostrożnie dodaj ziemniaki, obracając je w oleju.",
+            "Piecz około 35–40 minut. Obróć kawałki, podnieś temperaturę do 220°C (200°C termoobieg) i dopiekaj 10–20 minut, aż będą złote i chrupiące. Mniejsza porcja może być gotowa szybciej niż źródłowa; kontroluj kolor i miękkość.",
+            "Wyjmij blachę rękawicami, dopraw solą i podawaj."
+          ],
+          "timeMinutes": {
+            "min": 45,
+            "max": 60
+          },
+          "temperatureCelsius": 200
+        }
+      ],
+      "media": {
+        "dishPhoto": {
+          "status": "Zebrano — zdjęcie poglądowe z dodatkami spoza przepisu",
+          "path": "media/images/pexels-roast-potatoes-37202822.jpg",
+          "source": "https://www.pexels.com/photo/golden-crispy-roasted-potatoes-on-plate-37202822/",
+          "author": "Jonathan Woody",
+          "license": "Pexels License; Free download",
+          "sha256": "A0D0F6C37E0DC3DD9F3486A8043DB8758CAA506794CF8CF8AA76F0CF7AE6B4A7",
+          "usage": "Zdjęcie poglądowe; rzodkiewka i widoczne przyprawy nie są składnikami przepisu, urządzenie niepotwierdzone"
+        },
+        "stepVisuals": {
+          "required": 4,
+          "status": "Brak dopasowanych materiałów; bez dźwięku"
+        }
+      },
+      "sources": [
+        {
+          "title": "Instrukcja producenta Tefal Easy Fry Infrared EY8328E0 — tabela produktów ziemniaczanych",
+          "publisher": "Tefal",
+          "url": "https://tefal.ru/sites/default/files/product_instructions/documents/5759_aerogril-tefal-easy-fry-infrared-ey8328e0_instrukciya-po-ispolzovaniyu.pdf",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "Air Fry, 180°C, 500 g–1,2 kg, 22–40 min, 4 potrząśnięcia"
+          ]
+        },
+        {
+          "title": "Best ever roast potatoes",
+          "publisher": "BBC Good Food",
+          "url": "https://www.bbcgoodfood.com/recipes/roast-potatoes",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "podgotowanie i osuszenie ziemniaków",
+            "200°C/180°C termoobieg, potem 220°C/200°C i kontrola chrupkości"
+          ]
+        },
+        {
+          "title": "Potatoes, flesh and skin, raw (FDC 170026) and Oil, olive (FDC 171413)",
+          "publisher": "USDA FoodData Central",
+          "url": "https://fdc.nal.usda.gov/food-details/170026/nutrients",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "77 kcal/100 g ziemniaków surowych; olive oil 884 kcal/100 g used for estimate"
+          ]
+        },
+        {
+          "title": "Oil, olive, salad or cooking (FDC 171413)",
+          "publisher": "USDA FoodData Central",
+          "url": "https://fdc.nal.usda.gov/food-details/171413/nutrients",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "884 kcal/100 g olive oil for estimated calculation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bonus-airfryer-frozen-stirfry-vegetables",
+      "title": "Mrożona mieszanka warzyw na patelnię z air fryera",
+      "cuisine": "Inna",
+      "category": "Dodatki",
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 10,
+        "cookingMin": 12,
+        "cookingMax": 12
+      },
+      "ingredients": [
+        {
+          "name": "Mrożona mieszanka warzyw na patelnię",
+          "quantity": 283,
+          "unit": "g",
+          "preparation": "1 opakowanie 10 oz; skład zależy od producenta"
+        },
+        {
+          "name": "Oliwa z oliwek",
+          "quantity": 15,
+          "unit": "ml"
+        },
+        {
+          "name": "Sól i pieprz",
+          "quantity": null,
+          "unit": "do smaku",
+          "optional": true
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingSource": 75,
+        "status": "Wartość źródłowa dla 1/4 opakowania; sprawdź etykietę konkretnej mieszanki i oleju."
+      },
+      "variants": [
+        {
+          "id": "generic-air-fryer",
+          "device": "Frytkownica beztłuszczowa",
+          "deviceModel": null,
+          "temperatureCelsius": 191,
+          "timeMinutes": {
+            "min": 12,
+            "max": 12
+          },
+          "verification": "Sprawdź czas w swoim urządzeniu. Nie rozmrażać przed pieczeniem.",
+          "steps": [
+            "Wsyp zamrożone warzywa do miski, dodaj oliwę i wymieszaj, nie rozmrażaj.",
+            "Rozłóż warzywa w koszu tak, aby powietrze miało dostęp do większości powierzchni. Przy małym koszu piecz partiami.",
+            "Piecz w 191°C przez około 12 minut. W połowie programu wysuń kosz i potrząśnij.",
+            "Sprawdź miękkość i zrumienienie. Skład mieszanki i wielkość kawałków różnią się między opakowaniami; koryguj czas krótkimi odcinkami. Dopraw i podawaj."
+          ]
+        },
+        {
+          "id": "pan",
+          "device": "Patelnia",
+          "deviceModel": null,
+          "verification": "Metoda oparta na instrukcjach dla konkretnej mieszanki: czas zależy od składu i wielkości opakowania. Pierwszeństwo ma etykieta posiadanej torebki.",
+          "steps": [
+            "Sprawdź opakowanie mieszanki: skład i sposób przygotowania różnią się między producentami. Jeśli etykieta dopuszcza smażenie na patelni, użyj dużej patelni lub woka.",
+            "Rozgrzej 10 ml oleju na średnio wysokim ogniu. Wsyp 283 g warzyw bez rozmrażania, o ile opakowanie nie zaleca inaczej.",
+            "Smaż 6–8 minut, często mieszając, aż warzywa będą gorące i miękkie, ale nadal jędrne. Dla tej ilości nie przykrywaj szczelnie, aby nadmiar pary mógł uchodzić. Jeśli etykieta podaje inny czas, zastosuj jej instrukcję.",
+            "Dopraw dopiero po spróbowaniu, szczególnie gdy mieszanka zawiera sos lub przyprawy. Podawaj od razu."
+          ],
+          "temperatureCelsius": null,
+          "timeMinutes": {
+            "min": 6,
+            "max": 8
+          }
+        }
+      ],
+      "media": {
+        "dishPhoto": {
+          "status": "Do znalezienia w bezpłatnej bibliotece Canva"
+        },
+        "stepVisuals": {
+          "required": 4,
+          "status": "1/4 gotowe: klip procesu do kroku 3 wariantu patelniowego; pozostałe kroki bez dopasowanych materiałów.",
+          "videos": [
+            {
+              "id": "pexels-stir-fry-vegetables-5452068",
+              "variantId": "pan",
+              "stepIndex": 2,
+              "path": "media/videos/pexels-stir-fry-vegetables-5452068.mp4",
+              "source": "https://www.pexels.com/video/a-person-sauteing-vegetables-on-a-pan-5452068/",
+              "author": "MARYGRACE CANEBA",
+              "license": "Pexels License; Free download",
+              "sha256": "18F9104E23BF5FF49DE44BB2EC262F01C3F2066A4FA18B0265088C4BFDF9DBF3",
+              "durationSeconds": 28,
+              "resolution": "2560x1440",
+              "audio": "No audio track (MP4 handler vide only)",
+              "usage": "Procesowe ujęcie mieszania kolorowych warzyw w woku/patelni na palniku; dotyczy kroku smażenia warzyw w wariancie patelniowym, nie przedstawia air fryera ani dokładnej mieszanki."
+            }
+          ]
+        }
+      },
+      "sources": [
+        {
+          "title": "Air Fryer Frozen Stir-Fry Vegetables",
+          "publisher": "Clean Eating Kitchen",
+          "url": "https://www.cleaneatingkitchen.com/air-fryer-frozen-vegetables/",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "porcja 10 oz",
+            "olej",
+            "375°F przez 12 min",
+            "potrząśnięcie raz",
+            "orientacyjne 75 kcal/porcję"
+          ]
+        },
+        {
+          "title": "Frozen Far East Stir-Fry Blend — package cooking instructions",
+          "publisher": "Wegmans",
+          "url": "https://www.wegmans.com/shop/product/44334-Frozen-Far-East-Stir-Fry-Blend",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "przykładowy wariant patelniowy: olej, średnio wysoki ogień, 7–8 min, zamieszać po 4 min; pełne opakowanie produktu Wegmans"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bonus-airfryer-lemon-drizzle-cake",
+      "title": "Ciasto cytrynowe z lukrem z air fryera",
+      "cuisine": "Inna",
+      "category": "Ciasta i wypieki",
+      "servings": 10,
+      "sourceTimesMinutes": {
+        "preparation": 10,
+        "cookingMin": 60,
+        "cookingMax": 70
+      },
+      "ingredients": [
+        {
+          "name": "Masło",
+          "quantity": 250,
+          "unit": "g",
+          "preparation": "w temperaturze pokojowej"
+        },
+        {
+          "name": "Cukier drobny",
+          "quantity": 250,
+          "unit": "g"
+        },
+        {
+          "name": "Jajka",
+          "quantity": 4,
+          "unit": "szt."
+        },
+        {
+          "name": "Mąka samorosnąca",
+          "quantity": 250,
+          "unit": "g"
+        },
+        {
+          "name": "Cytryny",
+          "quantity": 3,
+          "unit": "szt.",
+          "preparation": "skórka i sok"
+        },
+        {
+          "name": "Cukier puder",
+          "quantity": 100,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingSource": 406,
+        "status": "Wartość źródłowa na 1 z 10 porcji."
+      },
+      "variants": [
+        {
+          "id": "generic-air-fryer",
+          "device": "Frytkownica beztłuszczowa",
+          "deviceModel": null,
+          "temperatureCelsius": 160,
+          "timeMinutes": {
+            "min": 60,
+            "max": 70
+          },
+          "verification": "Źródło podaje temperaturę i zakres; potrzebna foremka keksowa zgodna z wymiarem kosza.",
+          "stepTimersMinutes": {"4":5},
+          "steps": [
+            "Wyłóż papierem keksówkę mieszczącą się w koszu urządzenia.",
+            "Ubij masło, cukier, jajka, mąkę, szczyptę soli i dwie trzecie skórki z cytryny przez 4–5 minut, aż masa będzie jasna i puszysta.",
+            "Przełóż ciasto do foremki, wyrównaj i piecz w 160°C przez 60–70 minut. Jeśli powierzchnia za szybko ciemnieje, luźno osłoń ją folią dopuszczoną do użycia w urządzeniu.",
+            "Sprawdź środek suchym patyczkiem. Ostudź 5 minut w foremce.",
+            "Wymieszaj cukier puder z pozostałą skórką i ilością soku potrzebną do uzyskania lejącego lukru. Nakłuj ciepłe ciasto, polej i pozostaw do zastygnięcia."
+          ]
+        },
+        {
+          "id": "tefal-ey8328e0",
+          "device": "Tefal Easy Fry Infrared EY8328E0",
+          "deviceModel": "EY8328E0",
+          "verification": "Wariant rozpisany z tabeli producenta dla ciasta 500 g: Bake 150°C/35 min; partię trzeba odważyć, a gotowość potwierdzić patyczkiem. Parametr źródłowy, nie próba fizyczna.",
+          "steps": [
+            "Ubij masło, cukier, jajka, mąkę, szczyptę soli i dwie trzecie skórki z cytryny przez 4–5 minut na puszystą masę. Zważ ją i podziel na porcje do 500 g. Z podstawowej ilości wyjdą dwie partie.",
+            "Wyłóż papierem lub natłuść niską formę dozwoloną przez instrukcję urządzenia. Wlej jedną porcję ciasta, nie napełniaj naczynia powyżej połowy i umieść je w szufladzie.",
+            "Ustaw program Bake i piecz w 150°C przez 35 minut dla porcji 500 g. Pod koniec wbij patyczek w środek. Jeśli jest na nim mokre ciasto, dopiekaj po 3–5 minut i ponownie sprawdź.",
+            "Wyjmij pierwszy wypiek na kratkę i poczekaj, aż forma ostygnie. Jeśli została masa, napełnij formę do połowy i piecz następną partię w 150°C przez 35 minut dla 500 g. Sprawdź patyczkiem.",
+            "Wymieszaj cukier puder z resztą skórki z cytryny. Dolewaj po trochu soku z cytryny, aż lukier będzie płynny. Połącz ostudzone wypieki, polej lukrem i pozostaw do zastygnięcia."
+          ],
+          "temperatureCelsius": 150,
+          "timeMinutes": {
+            "min": 35,
+            "max": 35
+          },
+          "program": "Bake"
+        }
+      ],
+      "media": {
+        "dishPhoto": {
+          "status": "Zebrano — gotowe zdjęcie bezpłatne",
+          "path": "media/images/pixabay-airfryer-lemon-cake-8274419.jpg",
+          "source": "https://pixabay.com/photos/lemon-cake-cake-dessert-lemon-8274419/",
+          "author": "moiranazzari",
+          "license": "Pixabay Content License; Free for use",
+          "sha256": "4380CF738EC35367D8C9ED581B6A21DD75ED67B4286E355367CE282AE66A4590",
+          "usage": "Zdjęcie dania dla obu wariantów; nie ilustruje nakładania lukru"
+        },
+        "stepVisuals": {
+          "required": 5,
+          "status": "Brak dopasowanych materiałów; bez dźwięku"
+        }
+      },
+      "sources": [
+        {
+          "title": "Air fryer lemon drizzle cake recipe",
+          "publisher": "BBC Good Food",
+          "url": "https://www.bbcgoodfood.com/recipes/air-fryer-lemon-drizzle-cake",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "porcje",
+            "składniki",
+            "kcal",
+            "temperatura, zakres czasu, forma i metoda"
+          ]
+        },
+        {
+          "title": "Instruction manual Tefal Easy Fry Infrared EY8328E0, baking table",
+          "publisher": "Tefal / Groupe SEB",
+          "url": "https://tefal.ru/sites/default/files/product_instructions/documents/5759_aerogril-tefal-easy-fry-infrared-ey8328e0_instrukciya-po-ispolzovaniyu.pdf",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "program Bake, cake mass 500 g, 150°C, 35 min; ovenproof dish placement and fill limit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bonus-airfryer-crispy-chickpeas",
+      "title": "Chrupiąca ciecierzyca paprykowa z air fryera",
+      "cuisine": "Bliskowschodnia",
+      "category": "Przekąski",
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 5,
+        "cookingMin": 15,
+        "cookingMax": 20
+      },
+      "ingredients": [
+        {
+          "name": "Ciecierzyca z puszki",
+          "quantity": 400,
+          "unit": "g",
+          "preparation": "odsączona i dokładnie osuszona"
+        },
+        {
+          "name": "Oliwa lub olej roślinny",
+          "quantity": 7.5,
+          "unit": "ml"
+        },
+        {
+          "name": "Papryka wędzona",
+          "quantity": 1,
+          "unit": "łyżeczka"
+        },
+        {
+          "name": "Czosnek granulowany",
+          "quantity": 0.5,
+          "unit": "łyżeczki"
+        },
+        {
+          "name": "Cebula granulowana",
+          "quantity": 0.5,
+          "unit": "łyżeczki"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingSource": 65,
+        "status": "Wartość źródłowa; liczba porcji w źródle to 4–6 jako przekąska. Własne kcal przeliczyć z masy odsączonej ciecierzycy i oleju."
+      },
+      "variants": [
+        {
+          "id": "generic-air-fryer",
+          "device": "Frytkownica beztłuszczowa",
+          "temperatureCelsius": 200,
+          "timeMinutes": {
+            "min": 15,
+            "max": 20
+          },
+          "verification": "Ciecierzyca powinna być rozłożona bez piętrzenia.",
+          "steps": [
+            "Odsącz ciecierzycę, przepłucz i bardzo dokładnie osusz ręcznikiem; wilgotna będzie miękka zamiast chrupiąca.",
+            "Wymieszaj z olejem, wędzoną papryką, czosnkiem i cebulą. Rozgrzej urządzenie do 200°C, jeśli instrukcja modelu tego wymaga.",
+            "Rozłóż ziarna w koszu możliwie pojedynczą warstwą. Piecz w 200°C przez 15–20 minut. W połowie potrząśnij koszem.",
+            "Sprawdź chrupkość; po wyjęciu odstaw na około 5 minut, bo ziarna twardnieją podczas stygnięcia."
+          ]
+        }
+      ],
+      "media": {
+        "dishPhoto": {
+          "status": "Zebrano — zdjęcie poglądowe pieczonej ciecierzycy",
+          "path": "media/images/pexels-crispy-chickpeas-6541648.jpg",
+          "source": "https://www.pexels.com/photo/close-up-of-chickpeas-6541648/",
+          "author": "Alesia Kozik",
+          "license": "Pexels License; Free download",
+          "sha256": "95C0A4A4CC97F92438C99ADA7C0E8B2BC82FFAAD529138C417982328B3A750C2",
+          "usage": "Poglądowe zdjęcie chrupiącej, pieczonej ciecierzycy na blasze; dokładne przyprawy i urządzenie nie są widoczne.",
+          "canvaMediaId": "MAHdyKKRLck"
+        },
+        "stepVisuals": {
+          "required": 4,
+          "status": "Do uzupełnienia; ciche media"
+        }
+      },
+      "sources": [
+        {
+          "title": "Air fryer chickpeas",
+          "publisher": "BBC Good Food",
+          "url": "https://www.bbcgoodfood.com/premium/air-fryer-chickpeas",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "składniki",
+            "kcal",
+            "temperatura i czas",
+            "metoda"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bonus-airfryer-buffalo-cauliflower",
+      "title": "Kalafiorowe kąski buffalo z air fryera",
+      "cuisine": "Amerykańska",
+      "category": "Przekąski",
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 10,
+        "cookingMin": 24,
+        "cookingMax": 49
+      },
+      "ingredients": [
+        {
+          "name": "Papryka wędzona",
+          "quantity": 1,
+          "unit": "łyżka"
+        },
+        {
+          "name": "Kmin rzymski mielony",
+          "quantity": 1,
+          "unit": "łyżka"
+        },
+        {
+          "name": "Czosnek granulowany",
+          "quantity": 0.5,
+          "unit": "łyżki"
+        },
+        {
+          "name": "Mąka pszenna",
+          "quantity": 50,
+          "unit": "g"
+        },
+        {
+          "name": "Maślanka",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "name": "Kalafior",
+          "quantity": 750,
+          "unit": "g",
+          "preparation": "liście usunięte, różyczki"
+        },
+        {
+          "name": "Ostry sos",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Oliwa",
+          "quantity": 15,
+          "unit": "ml"
+        },
+        {
+          "name": "Miód lub syrop klonowy",
+          "quantity": 1,
+          "unit": "łyżka",
+          "optional": true
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingSource": 188,
+        "status": "Wartość źródłowa; porcja w źródle 2–4 osoby. Kcal zależą od sosu i użytego słodzidła."
+      },
+      "variants": [
+        {
+          "id": "generic-air-fryer",
+          "device": "Frytkownica beztłuszczowa",
+          "temperatureCelsius": 200,
+          "timeMinutes": {
+            "min": 24,
+            "max": 29
+          },
+          "verification": "Czas łączny obejmuje 18–20 minut pierwszego pieczenia i 6–9 minut po dodaniu sosu; przy partiach może być dłuższy. Sprawdź czas w swoim urządzeniu.",
+          "steps": [
+            "Wymieszaj paprykę, kmin, czosnek, mąkę, maślankę, sól i pieprz na gładkie ciasto. Obtocz różyczki kalafiora.",
+            "Rozgrzej air fryer do 200°C. Układaj różyczki w jednej warstwie, strząsając nadmiar panierki; smaż partiami 18–20 minut, obracając w połowie.",
+            "W misce połącz ostry sos, oliwę i opcjonalnie miód lub syrop. Przełóż upieczony kalafior do miski i delikatnie obtocz.",
+            "Włóż wszystkie porcje do kosza, jeśli mieszczą się luźno, i dopiekaj w 200°C przez 6–9 minut, aż sos będzie gorący i przylgnie do kąsków."
+          ]
+        }
+      ],
+      "media": {
+        "dishPhoto": {
+          "status": "Zebrano — zdjęcie poglądowe z dodatkami spoza przepisu",
+          "path": "media/images/pexels-buffalo-cauliflower-5215873.jpg",
+          "source": "https://www.pexels.com/photo/cooked-food-on-a-red-tray-5215873/",
+          "author": "Rodrigo Morelos Oseguera",
+          "license": "Pexels License; Free download",
+          "sha256": "D80A82A82A647C772FD5B0F84BF69551A03CEED9A72C247711976F3B888C3AC3",
+          "usage": "Zdjęcie poglądowe; dip, marchew i seler nie są składnikami przepisu, urządzenie niepotwierdzone"
+        },
+        "stepVisuals": {
+          "required": 4,
+          "status": "Do uzupełnienia; ciche media"
+        }
+      },
+      "sources": [
+        {
+          "title": "Air fryer buffalo cauliflower wings",
+          "publisher": "BBC Good Food",
+          "url": "https://www.bbcgoodfood.com/recipes/air-fryer-buffalo-cauliflower-wings",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "składniki",
+            "kcal",
+            "temperatura, czasy i metoda"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bonus-airfryer-apple-cinnamon-tarts",
+      "title": "Tartaletki z jabłkiem i cynamonem z air fryera",
+      "cuisine": "Brytyjska",
+      "category": "Desery",
+      "servings": 6,
+      "sourceTimesMinutes": {
+        "preparation": 20,
+        "cookingMin": 25,
+        "cookingMax": 30
+      },
+      "ingredients": [
+        {
+          "name": "Ciasto francuskie gotowe",
+          "quantity": 320,
+          "unit": "g"
+        },
+        {
+          "name": "Jabłka",
+          "quantity": 3,
+          "unit": "szt.",
+          "edibleMassPerPieceGrams": null,
+          "weightStatus": "Waga owoców zależy od sztuki; umożliwić wpisanie gramatury."
+        },
+        {
+          "name": "Sok z cytryny",
+          "quantity": 1,
+          "unit": "łyżeczka"
+        },
+        {
+          "name": "Cynamon",
+          "quantity": 1.5,
+          "unit": "łyżeczki"
+        },
+        {
+          "name": "Cukier drobny",
+          "quantity": 40,
+          "unit": "g"
+        },
+        {
+          "name": "Jajko",
+          "quantity": 1,
+          "unit": "szt.",
+          "optionalAlternative": "3 łyżki mleka do posmarowania"
+        },
+        {
+          "name": "Cukier puder",
+          "quantity": null,
+          "unit": "do dekoracji",
+          "optional": true
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingSource": 267,
+        "status": "Wartość źródłowa na tartaletkę; masa jabłek może zmienić wyliczenie."
+      },
+      "variants": [
+        {
+          "id": "generic-air-fryer",
+          "device": "Frytkownica beztłuszczowa",
+          "temperatureCelsius": 180,
+          "timeMinutes": {
+            "min": 25,
+            "max": 30
+          },
+          "verification": "Źródło dla air fryer; konieczna kontrola odległości od grzałki i rozmiaru porcji dla modelu użytkownika.",
+          "stepTimersMinutes": {"3":20},
+          "steps": [
+            "Wyłóż dno kosza folią dopuszczoną przez instrukcję urządzenia. Potnij ciasto na sześć prostokątów i natnij obramowanie około 2 cm, nie przecinając ciasta do końca. Schłodź.",
+            "Wydrąż jabłka i pokrój w cienkie plasterki. Wymieszaj z sokiem z cytryny, cynamonem i cukrem.",
+            "Ułóż jabłka na środkach prostokątów, pozostawiając nacięte brzegi wolne. Schłodź jeszcze 20 minut.",
+            "Posmaruj brzegi roztrzepanym jajkiem lub mlekiem. Piecz w 180°C przez 25–30 minut do upieczenia i lekkiego zezłocenia; sprawdź wcześniej, jeśli urządzenie mocno grzeje. Ostudź i opcjonalnie oprósz cukrem pudrem."
+          ]
+        }
+      ],
+      "media": {
+        "dishPhoto": {
+          "status": "Do uzupełnienia po zakończeniu bazy"
+        },
+        "stepVisuals": {
+          "required": 4,
+          "status": "Do uzupełnienia; ciche media"
+        }
+      },
+      "sources": [
+        {
+          "title": "Air fryer apple & cinnamon tarts",
+          "publisher": "BBC Good Food",
+          "url": "https://www.bbcgoodfood.com/recipes/air-fryer-apple-cinnamon-tarts",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "składniki",
+            "kcal",
+            "porcje",
+            "czasy i metoda"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bonus-airfryer-apple-crumble",
+      "title": "Jabłkowa kruszonka z air fryera",
+      "cuisine": "Brytyjska",
+      "category": "Desery",
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 10,
+        "cookingMin": 20,
+        "cookingMax": 22
+      },
+      "ingredients": [
+        {
+          "name": "Jabłka Bramley lub kwaśne",
+          "quantity": 600,
+          "unit": "g",
+          "preparation": "obrane, bez gniazd nasiennych, pokrojone"
+        },
+        {
+          "name": "Cynamon mielony",
+          "quantity": 1,
+          "unit": "łyżeczka"
+        },
+        {
+          "name": "Cukier drobny",
+          "quantity": 2,
+          "unit": "łyżki"
+        },
+        {
+          "name": "Suszone owoce",
+          "quantity": 2,
+          "unit": "łyżki",
+          "optional": true
+        },
+        {
+          "name": "Masło",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Mąka pszenna",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "Cukier demerara",
+          "quantity": 75,
+          "unit": "g"
+        },
+        {
+          "name": "Płatki owsiane",
+          "quantity": 2,
+          "unit": "łyżki"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingSource": 533,
+        "status": "Wartość źródłowa bez śmietany, kremu lub lodów do podania."
+      },
+      "variants": [
+        {
+          "id": "generic-air-fryer",
+          "device": "Frytkownica beztłuszczowa",
+          "temperatureCelsius": 180,
+          "timeMinutes": {
+            "min": 20,
+            "max": 22
+          },
+          "verification": "Ogólny air fryer; potrzebne naczynie żaroodporne mieszczące się w koszu. Sprawdź czas w swoim urządzeniu.",
+          "stepTimersMinutes": {"4":10},
+          "steps": [
+            "Włóż jabłka do naczynia żaroodpornego, wymieszaj z cynamonem, cukrem i opcjonalnymi suszonymi owocami. Dolej 2 łyżki wody.",
+            "Przykryj naczynie i piecz w 180°C przez 10–12 minut, aż jabłka zmiękną.",
+            "W międzyczasie rozetrzyj palcami masło z mąką, następnie wymieszaj z cukrem demerara, płatkami owsianymi i szczyptą soli, aż powstaną grudki.",
+            "Wymieszaj jabłka, rozsyp kruszonkę równą warstwą i piecz jeszcze 10 minut w 180°C, aż wierzch będzie złoty. Ostudź chwilę przed podaniem."
+          ]
+        }
+      ],
+      "media": {
+        "dishPhoto": {
+          "status": "Do uzupełnienia po zakończeniu bazy"
+        },
+        "stepVisuals": {
+          "required": 4,
+          "status": "Do uzupełnienia; ciche media"
+        }
+      },
+      "sources": [
+        {
+          "title": "Air fryer Bramley apple crumble",
+          "publisher": "BBC Good Food",
+          "url": "https://www.bbcgoodfood.com/recipes/air-fryer-bramley-apple-crumble",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "składniki",
+            "kcal",
+            "czasy i metoda"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bonus-airfryer-sticky-toffee-pudding",
+      "title": "Daktylowy pudding toffi z air fryera",
+      "cuisine": "Brytyjska",
+      "category": "Desery",
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 15,
+        "cookingMin": 22,
+        "cookingMax": 22
+      },
+      "ingredients": [
+        {
+          "name": "Daktyle bez pestek",
+          "quantity": 80,
+          "unit": "g"
+        },
+        {
+          "name": "Masło solone",
+          "quantity": 100,
+          "unit": "g",
+          "preparation": "miękkie, plus do formy"
+        },
+        {
+          "name": "Cukier muscovado ciemny",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Jajka",
+          "quantity": 2,
+          "unit": "szt."
+        },
+        {
+          "name": "Ekstrakt waniliowy",
+          "quantity": 1,
+          "unit": "łyżeczka"
+        },
+        {
+          "name": "Mąka samorosnąca",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Soda oczyszczona",
+          "quantity": 0.5,
+          "unit": "łyżeczki"
+        },
+        {
+          "name": "Przyprawa korzenna",
+          "quantity": 1,
+          "unit": "łyżeczka"
+        },
+        {
+          "name": "Cukier muscovado do sosu",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Masło do sosu",
+          "quantity": 25,
+          "unit": "g"
+        },
+        {
+          "name": "Śmietanka kremówka",
+          "quantity": 200,
+          "unit": "ml"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingSource": 865,
+        "status": "Wartość źródłowa obejmuje sos, bez dodatkowej porcji lodów lub śmietany."
+      },
+      "variants": [
+        {
+          "id": "generic-air-fryer",
+          "device": "Frytkownica beztłuszczowa",
+          "temperatureCelsius": 180,
+          "timeMinutes": {
+            "min": 22,
+            "max": 22
+          },
+          "verification": "Źródło podaje naczynie 20×15×7 cm. Należy potwierdzić jego dopasowanie i odstęp od grzałki w konkretnym urządzeniu.",
+          "stepTimersMinutes": {"3":20},
+          "steps": [
+            "Zalej daktyle wrzątkiem i pozostaw na godzinę do zmięknięcia. Odsącz.",
+            "Zmiksuj daktyle z miękkim masłem, cukrem, jajkami, wanilią, mąką, sodą i przyprawą korzenną na gładkie ciasto.",
+            "Przełóż do natłuszczonego naczynia żaroodpornego odpowiedniego do kosza. Piecz w 180°C przez 20 minut; sprawdź patyczkiem środek.",
+            "Podgrzewaj w rondelku składniki sosu 2–3 minuty, mieszając do rozpuszczenia cukru. Polej pudding częścią sosu i dopiekaj jeszcze 2 minuty w 180°C. Podawaj z resztą sosu."
+          ]
+        }
+      ],
+      "media": {
+        "dishPhoto": {
+          "status": "Do uzupełnienia po zakończeniu bazy"
+        },
+        "stepVisuals": {
+          "required": 4,
+          "status": "Do uzupełnienia; ciche media"
+        }
+      },
+      "sources": [
+        {
+          "title": "Air fryer sticky toffee pudding",
+          "publisher": "BBC Good Food",
+          "url": "https://www.bbcgoodfood.com/recipes/air-fryer-sticky-toffee-pudding",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "składniki",
+            "kcal",
+            "czasy, wymiary formy i metoda"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bonus-airfryer-cinnamon-rolls",
+      "title": "Drożdżowe ślimaczki cynamonowe z air fryera",
+      "cuisine": "Brytyjska",
+      "category": "Ciasta i wypieki",
+      "servings": 6,
+      "sourceTimesMinutes": {
+        "preparation": 15,
+        "proofing": 90,
+        "cooking": 17
+      },
+      "ingredients": [
+        {
+          "name": "Mąka pszenna",
+          "quantity": 125,
+          "unit": "g"
+        },
+        {
+          "name": "Mąka chlebowa mocna",
+          "quantity": 125,
+          "unit": "g"
+        },
+        {
+          "name": "Drożdże instant",
+          "quantity": 3.5,
+          "unit": "g"
+        },
+        {
+          "name": "Cukier drobny",
+          "quantity": 12,
+          "unit": "g"
+        },
+        {
+          "name": "Sól",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "name": "Mleko pełne",
+          "quantity": 125,
+          "unit": "ml"
+        },
+        {
+          "name": "Masło",
+          "quantity": 90,
+          "unit": "g; 25 g do ciasta, 25 g do nadzienia, 40 g do lukru"
+        },
+        {
+          "name": "Jajko",
+          "quantity": 50,
+          "unit": "g bez skorupki"
+        },
+        {
+          "name": "Cukier brązowy",
+          "quantity": 50,
+          "unit": "g"
+        },
+        {
+          "name": "Ekstrakt waniliowy",
+          "quantity": 5,
+          "unit": "ml"
+        },
+        {
+          "name": "Cynamon mielony",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "name": "Serek kremowy",
+          "quantity": 50,
+          "unit": "g"
+        },
+        {
+          "name": "Cukier puder",
+          "quantity": 75,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingSource": 267,
+        "status": "BBC Good Food: 267 kcal na 1 z 6 ślimaczków, wliczając lukier."
+      },
+      "variants": [
+        {
+          "id": "generic-air-fryer",
+          "device": "Frytkownica beztłuszczowa",
+          "deviceModel": null,
+          "temperatureCelsius": 170,
+          "timeMinutes": {
+            "min": 15,
+            "max": 20
+          },
+          "verification": "Wariant źródłowy BBC; wymiar partii musi pasować do tacy urządzenia.",
+          "steps": [
+            "Wymieszaj obie mąki, drożdże, cukier i sól w misie. Podgrzej mleko z 25 g masła tylko do ciepła; nie doprowadzaj do wrzenia. Zdejmij z ognia, wbij jajko i energicznie roztrzep.",
+            "Wlej mieszaninę do mąki. Wyrabiaj mikserem z hakiem 8–10 minut albo ręcznie 10–12 minut, aż ciasto będzie gładkie i sprężyste. Przykryj i zostaw w ciepłym miejscu na około godzinę, aż podwoi objętość.",
+            "Utrzyj 25 g miękkiego masła z brązowym cukrem, wanilią i cynamonem. Rozwałkuj ciasto na kwadrat 25 × 25 cm i rozsmaruj nadzienie aż do brzegów. Zwiń ciasno, pokrój na 6 równych plastrów.",
+            "Ułóż ślimaczki spiralą do góry na papierze do pieczenia przyciętym do tacy. Zostaw między nimi przestrzeń. Przykryj i ponownie odstaw na 20–30 minut do napuszenia.",
+            "Rozgrzej air fryer do 170°C. Ostrożnie umieść papier z bułeczkami na tacy, nie zasłaniając obiegu powietrza. Piecz 15–20 minut; sprawdź po 15 minutach, czy środek ciasta jest upieczony.",
+            "W trakcie pieczenia utrzyj pozostałe 40 g masła z serkiem, cukrem pudrem i wanilią na gładki lukier. Po wyjęciu przykryj ślimaczki czystą ściereczką i lekko przestudź.",
+            "Rozsmaruj lukier, odczekaj około 30 minut i podawaj. Nie wkładaj papieru ani lekkich składników do pustego, rozgrzanego urządzenia."
+          ]
+        }
+      ],
+      "media": {
+        "dishPhoto": {
+          "status": "Zebrano — gotowe zdjęcie bezpłatne",
+          "path": "media/images/pexels-cinnamon-rolls-5507698.jpg",
+          "source": "https://www.pexels.com/photo/cinnamon-rolls-with-icing-5507698/",
+          "author": "Jess Loiterton",
+          "license": "Pexels License; Free download",
+          "sha256": "3A1A0BBAD149130F49BBE493E7300078A6975B4D091D8E582539505A1C9777B8",
+          "usage": "Zdjęcie gotowego dania"
+        },
+        "stepVisuals": {
+          "required": 7,
+          "status": "Do uzupełnienia; ciche media"
+        }
+      },
+      "sources": [
+        {
+          "title": "Air fryer cinnamon rolls",
+          "publisher": "BBC Good Food",
+          "url": "https://www.bbcgoodfood.com/recipes/air-fryer-cinnamon-rolls",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "składniki i kcal",
+            "wyrastanie ciasta",
+            "170°C i czas 15–20 minut"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bonus-airfryer-chocolate-lava-cakes",
+      "title": "Czekoladowe fondanty z płynnym środkiem z air fryera",
+      "cuisine": "Amerykańska",
+      "category": "Desery",
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 15,
+        "cooking": 15,
+        "resting": 5
+      },
+      "ingredients": [
+        {
+          "name": "Masło niesolone",
+          "quantity": 113,
+          "unit": "g; plus do foremek"
+        },
+        {
+          "name": "Czekolada półsłodka",
+          "quantity": 170,
+          "unit": "g; posiekana"
+        },
+        {
+          "name": "Jajka",
+          "quantity": 100,
+          "unit": "g; 2 duże bez skorupek"
+        },
+        {
+          "name": "Żółtka",
+          "quantity": 36,
+          "unit": "g; około 2 duże"
+        },
+        {
+          "name": "Ekstrakt waniliowy",
+          "quantity": 2.5,
+          "unit": "ml"
+        },
+        {
+          "name": "Cukier drobny",
+          "quantity": 50,
+          "unit": "g"
+        },
+        {
+          "name": "Kawa espresso instant",
+          "quantity": 1,
+          "unit": "g; ½ łyżeczki"
+        },
+        {
+          "name": "Sól",
+          "quantity": 1.5,
+          "unit": "g"
+        },
+        {
+          "name": "Mąka pszenna",
+          "quantity": 16,
+          "unit": "g"
+        },
+        {
+          "name": "Kakao",
+          "quantity": 5,
+          "unit": "g; do oprószenia foremek"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingSource": 689,
+        "status": "Cuisinart: 689 kcal na 1 z 4 porcji. Gramatury przeliczone z miar źródłowych; dokładna marka czekolady zmienia wynik."
+      },
+      "variants": [
+        {
+          "id": "generic-air-fryer",
+          "device": "Air fryer Cuisinart z dolną pozycją tacy",
+          "deviceModel": null,
+          "temperatureCelsius": 177,
+          "timeMinutes": {
+            "min": 15,
+            "max": 15
+          },
+          "verification": "Temperatura przeliczona z 350°F. Użyj dolnej pozycji tacy, jeśli urządzenie ją ma.",
+          "stepTimersMinutes": {"5":15},
+          "steps": [
+            "Umieść masło i posiekaną czekoladę w misce nad lekko gotującą się wodą. Dno miski nie może dotykać wody. Mieszaj, aż prawie całkowicie się rozpuszczą, zdejmij i przestudź kilka minut.",
+            "Utrzyj lub ubij jajka, żółtka, wanilię i cukier do połączenia. Wlej letnią czekoladę z masłem, dodaj espresso, sól i mąkę. Mieszaj tylko do gładkiej masy, bez długiego napowietrzania.",
+            "Posmaruj cztery kokilki o pojemności około 150 ml miękkim masłem i oprósz kakao. Strząśnij nadmiar. Rozdziel masę równo między foremki i lekko stuknij każdą o blat, aby uwolnić duże pęcherzyki powietrza.",
+            "Ustaw air fryer z tacą w dolnej pozycji i nagrzej do 177°C. Umieść kokilki na tacy, zachowując odstęp i stabilne ustawienie.",
+            "Piecz w 177°C przez 15 minut, aż brzegi będą suche i ścięte, a środek pozostanie lekko drżący. Nie wydłużaj czasu, bo płynne wnętrze się zetnie. Używaj rękawic, kokilki będą bardzo gorące.",
+            "Odstaw w urządzeniu na 2–5 minut. Ostrożnie oddziel brzegi cienkim nożem, przykryj kokilkę talerzykiem i odwróć. Podawaj natychmiast."
+          ]
+        }
+      ],
+      "media": {
+        "dishPhoto": {
+          "status": "Zebrano — zdjęcie poglądowe fondantu",
+          "path": "media/images/pexels-chocolate-lava-33813614.jpg",
+          "source": "https://www.pexels.com/photo/decadent-chocolate-lava-cake-on-elegant-plate-33813614/",
+          "author": "Ashwin Kumar",
+          "license": "Pexels License; Free download",
+          "sha256": "4C2B6068448E2ADA3699E7DBC06494DF102A91FA8394B7F1DF55399F926D802D",
+          "usage": "Zdjęcie poglądowe gotowego fondantu; urządzenie wykonania niepotwierdzone"
+        },
+        "stepVisuals": {
+          "required": 6,
+          "status": "Do uzupełnienia; ciche media"
+        }
+      },
+      "sources": [
+        {
+          "title": "Chocolate Lava Cake",
+          "publisher": "Cuisinart Canada",
+          "url": "https://www.cuisinart.ca/en/recipes/desserts/cakes/chocolate-lava-cake2-recipe.html",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "składniki na 4 kokilki",
+            "689 kcal na porcję",
+            "ustawienie air fry 350°F/15 minut i stan płynnego środka"
+          ]
+        }
+      ]
+    }
+  ],
+  "remainingBonusCandidates": [],
+  "mediaStatus": {
+    "dishPhotosReady": 0,
+    "dishPhotosNeededForBatch": 10,
+    "stepVisualsReady": 0,
+    "stepVisualsNeededForAllTen": 43,
+    "audio": "none"
+  }
+}

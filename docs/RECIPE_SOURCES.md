@@ -1,5 +1,9 @@
 # Źródła i status katalogu
 
+## Media — aktualizacja 2026-12-09
+
+Wyeksportowano z biblioteki Canva 11 bezpłatnych zdjęć i zapisano lokalnie dla: zupy pomidorowej, spaghetti aglio e olio, naleśników, ratatouille, frytek, piersi kurczaka, udek kurczaka, łososia, kiełbasek, muffinów oraz placków ziemniaczanych. Źródło i stan uprawnienia są zapisane w polu `mediaSources`; zdjęcia są w `app/src/main/assets/recipes/` i `web-preview/assets/recipes/`. W aktualnym katalogu 11/33 dań ma zdjęcie, 22 nie mają. Do docelowych 310 dań potrzeba minimum 299 kolejnych zdjęć. Wciąż nie ma pełnego, zweryfikowanego dopasowania wideo/animacji do każdego kroku.
+
 Stan: 2026-12-08. Katalog zawiera 33 wpisy: 22 ze statusem opartym na źródłach oraz 11 wymagających domowej próby. Status „oparty na źródle” oznacza przypisane źródło dla składników, metody lub ustawień; nie oznacza testu na tablecie ani domowym urządzeniu.
 
 ## Przepisy kulinarne oparte na źródłach
@@ -31,7 +35,9 @@ Kolejne cztery wpisy opierają się na źródłach i mają pełniejszą metodę:
 
 ## Warianty Tefal EY8328E0
 
-Sześć wariantów — frytki, filety z kurczaka, udka, łosoś, kiełbaski i muffiny — oparto na tabeli ustawień producenta [Tefal Easy Fry Infrared EY8328E0](https://tefal.ru/sites/default/files/product_instructions/documents/5759_aerogril-tefal-easy-fry-infrared-ey8328e0_instrukciya-po-ispolzovaniyu.pdf). Nie są sprawdzone na domowym egzemplarzu. Wpis dla kurczaka dodatkowo zawiera zalecenie USDA FSIS dotyczące bezpiecznej temperatury wewnętrznej.
+Sześć wariantów — frytki, filety z kurczaka, udka, łosoś, kiełbaski i muffiny — oparto na tabeli ustawień producenta [Tefal Easy Fry Infrared EY8328E0](https://tefal.ru/sites/default/files/product_instructions/documents/5759_aerogril-tefal-easy-fry-infrared-ey8328e0_instrukciya-po-ispolzovaniyu.pdf). Uzupełniono kroki o obracanie filetów i udek w połowie czasu zgodnie z tabelą. Wpisy drobiowe dodatkowo odsyłają do zalecenia USDA FSIS: co najmniej 73,9°C wewnątrz. Nie są sprawdzone na domowym egzemplarzu.
+
+Pełną, sprawdzoną tabelę urządzenia i ograniczenia danych wagowych zapisano w [Tefal EY8328E0 — tabela producenta](TEFAL-EY8328E0-cooking-guide.md). Tabela obejmuje 23 pozycje, ale tylko część ma gramaturę; dla filetów i udek podaje liczbę sztuk, nie ich wagę. Czasy są orientacyjne i nie tworzą dokładnego przelicznika „gramy → minuty”. Aplikacja nie ekstrapoluje takich czasów.
 
 ## Szkice do sprawdzenia
 

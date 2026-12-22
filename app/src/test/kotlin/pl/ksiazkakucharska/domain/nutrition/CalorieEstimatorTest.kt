@@ -22,15 +22,29 @@ class CalorieEstimatorTest {
     }
 
     @Test
-    fun reportsIngredientsThatCannotBeEstimated() {
+    fun saltToTasteDoesNotHideTheCalorieLabel() {
         val estimate = estimateCalories(recipe(listOf(
             RecipeIngredient("Mąka pszenna", BigDecimal("100"), IngredientUnit.GRAM),
             RecipeIngredient("Sól", unit = IngredientUnit.TO_TASTE),
         )))
 
         assertEquals(364, estimate.totalKcal)
+        assertEquals(182, estimate.kcalPerServing)
+        assertEquals(true, estimate.isComplete)
+        assertEquals(emptyList<String>(), estimate.omittedIngredients)
+    }
+
+    @Test
+    fun reportsIngredientsThatCannotBeEstimated() {
+        val estimate = estimateCalories(recipe(listOf(
+            RecipeIngredient("Mąka pszenna", BigDecimal("100"), IngredientUnit.GRAM),
+            RecipeIngredient("Cukier", unit = IngredientUnit.TO_TASTE),
+        )))
+
+        assertEquals(null, estimate.totalKcal)
+        assertEquals(null, estimate.kcalPerServing)
         assertFalse(estimate.isComplete)
-        assertEquals(listOf("Sól"), estimate.omittedIngredients)
+        assertEquals(listOf("Cukier"), estimate.omittedIngredients)
     }
 
     @Test

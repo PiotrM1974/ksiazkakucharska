@@ -1,0 +1,98 @@
+{
+  "batchId": "thai-05",
+  "purpose": "Piąta pula tajska: panang gai z domową pastą, placuszki krewetkowo-kukurydziane i smażone banany z kokosem.",
+  "cuisine": "Tajska",
+  "recipes": [
+    {
+      "id": "thai-panang-gai-curry-01",
+      "title": "Panang gai — kurczak w czerwonym curry orzechowo-kokosowym",
+      "category": "Dania główne",
+      "yield": {"quantity": 2, "unit": "porcje"}, "servings": 2,
+      "sourceTimesMinutes": {"preparation": 20, "cooking": 15},
+      "ingredients": [
+        {"name": "Mleko kokosowe pełnotłuste", "quantity": 400, "unit": "ml, puszka; nie wstrząsać, oddzielić gęstą śmietankę od płynu"},
+        {"name": "Pasta curry panang", "quantity": 30, "unit": "g, 1–2 łyżki; domowa porcja poniżej lub gotowa marka do zważenia"},
+        {"name": "Pierś kurczaka", "quantity": 200, "unit": "g, cienko pokrojona; ważyć po oczyszczeniu"},
+        {"name": "Fasolka francuska", "quantity": 100, "unit": "g, przekrojona na pół"},
+        {"name": "Sos rybny", "quantity": 30, "unit": "ml, 2 łyżki; źródło dopuszcza 2–3 łyżki"},
+        {"name": "Cukier palmowy lub brązowy", "quantity": 20, "unit": "g, 1–2 łyżki"}, {"name": "Liście limonki makrut", "quantity": 2, "unit": "szt., bez twardego nerwu, cienko poszatkowane"},
+        {"name": "Bazylia tajska", "quantity": 10, "unit": "g, garść liści"}, {"name": "Ryż jaśminowy ugotowany", "quantity": 0, "unit": "do podania; ilość i kcal poza podstawą źródłową"},
+        {"name": "Chili czerwone", "quantity": 10, "unit": "g, ½ dużej sztuki, cienko do podania"},
+        {"name": "Chili czerwone suszone", "quantity": 20, "unit": "g orientacyjnie, 4 duże sztuki pokrojone do pasty"},
+        {"name": "Chili czerwone świeże", "quantity": 30, "unit": "g, 6 large, sliced for curry paste"},
+        {"name": "Pasta krewetkowa", "quantity": 5, "unit": "g, 1 łyżeczka; alternatywa: miso"},
+        {"name": "Czosnek", "quantity": 12, "unit": "g, 4 ząbki"}, {"name": "Galangal", "quantity": 15, "unit": "g, 1 łyżka cienko pokrojona"},
+        {"name": "Trawa cytrynowa", "quantity": 10, "unit": "g, 1 łyżka cienko pokrojona"}, {"name": "Skórka z limonki", "quantity": 2, "unit": "szt., około 1 łyżeczka"},
+        {"name": "Pieprz biały mielony", "quantity": 2, "unit": "g, 1 łyżeczka"}, {"name": "Kolendra mielona", "quantity": 2, "unit": "g, 1 łyżeczka"},
+        {"name": "Kumin mielony", "quantity": 2, "unit": "g, 1 łyżeczka"}, {"name": "Gałka muszkatołowa", "quantity": 2, "unit": "g, 1 łyżeczka"},
+        {"name": "Orzeszki ziemne", "quantity": 16, "unit": "g, 2 łyżki do pasty"}, {"name": "Sól", "quantity": 5, "unit": "g, 1 łyżeczka do domowej pasty"}
+      ],
+      "nutrition": {"kcalPerServingSource": 555, "basis": "BBC Good Food: 555 kcal na porcję przy podziale na 2; 4,6 g soli na porcję. Źródło nie podaje masy ryżu do podania ani nie rozstrzyga, czy liczy pełną porcję ryżu. Mleko kokosowe i ilość pasty wpływają na wynik."},
+      "deviceVariants": [{"device": "Moździerz lub robot kuchenny i rondel", "status": "Wariant źródłowy", "steps": [
+        "Aby zrobić pastę curry, namocz suszone chili krótko w gorącej wodzie, jeśli są bardzo twarde, następnie odcedź. W moździerzu utrzyj suszone i świeże chili z pastą krewetkową, czosnkiem, galangalem, trawą cytrynową, skórką z limonki, pieprzem, kolendrą, kuminem, gałką muszkatołową, orzeszkami i solą.",
+        "Ucieraj małymi porcjami, aż powstanie wilgotna, gruboziarnista pasta bez dużych kawałków. Alternatywnie zmiksuj składniki w robocie z 30–45 ml mleka kokosowego, pulsując, aby masa nie nagrzała się. Porcja daje około 225 g; odważ 30 g do curry, a resztę przechowuj szczelnie w lodówce do 2 tygodni.",
+        "Otwórz puszkę mleka kokosowego bez potrząsania. Zbierz 30–45 ml gęstej warstwy z wierzchu i włóż do rondla na średnio wysokim ogniu.",
+        "Gdy gęsta śmietanka kokosowa zacznie bulgotać, dodaj 30 g pasty panang. Mieszaj około minuty, aż aromat przypraw się uwolni. Nie przypalaj pasty.",
+        "Dodaj cienko pokrojonego kurczaka. Mieszaj 3–4 minuty, aż powierzchnia przestanie być surowa i mięso zacznie się rumienić. Dodaj przekrojoną fasolkę i wymieszaj.",
+        "Wlej sos rybny i wsyp cukier palmowy. Dodaj pozostałe mleko kokosowe i połowę poszatkowanych liści makrut. Doprowadź do spokojnego simmeru i gotuj 3–5 minut, aż kurczak będzie ugotowany w środku.",
+        "Sprawdź najgrubszy kawałek kurczaka; powinien osiągnąć co najmniej 74°C. Spróbuj sosu: powinien być słony i orzechowy, ale słodycz ma równoważyć ostrość. Dopraw tylko niewielkimi ilościami sosu rybnego lub cukru.",
+        "Zdejmij z ognia, wmieszaj bazylię tajską. Podawaj z ryżem jaśminowym, świeżym chili i resztą liści makrut."
+      ]}],
+      "coverageGaps": ["555 kcal i 4,6 g soli na porcję są wysokie; 2–3 łyżki sosu rybnego znacząco wpływają na sód.", "Źródło obejmuje przepis na dużą porcję pasty (225 g), ale do curry zużywa tylko 1–2 łyżki. Nie wliczać całej ilości pasty do curry ani nie usuwać jej składników z obliczeń bez zapisania, że nadwyżka zostaje.", "Ryż jaśminowy jest wspomniany do podania bez masy; jego kalorie należy dodać osobno. Nie wiadomo, czy 555 kcal zawiera ryż.", "Pasta z krewetek zawiera skorupiaki; wariant z miso ma inny smak i zawartość sodu.", "Brak wariantu urządzenia innego niż moździerz/robot i rondel."],
+      "sources": [{"title": "Panang chicken curry (kaeng panang gai)", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/panang-chicken-curry-kaeng-panang-gai", "accessDate": "2026-12-09", "usedFor": ["składniki curry i pasty", "555 kcal i sód", "ucieranie pasty, podsmażanie mleka kokosowego i simmer"]}]
+    },
+    {
+      "id": "thai-prawn-sweetcorn-fritters-01",
+      "title": "Tajskie placuszki z krewetkami, kukurydzą i curry",
+      "category": "Przekąski i przystawki",
+      "yield": {"quantity": 8, "unit": "dużych placuszków orientacyjnie"}, "servings": 4,
+      "sourceTimesMinutes": {"preparation": 10, "cooking": 15},
+      "ingredients": [
+        {"name": "Mąka pszenna", "quantity": 140, "unit": "g"}, {"name": "Proszek do pieczenia", "quantity": 4, "unit": "g, 1 łyżeczka"},
+        {"name": "Sól", "quantity": 3, "unit": "g, ½ łyżeczki"}, {"name": "Jajka", "quantity": 2, "unit": "szt., około 100 g bez skorupek"},
+        {"name": "Mleko", "quantity": 125, "unit": "ml"}, {"name": "Pasta curry tajska żółta lub czerwona", "quantity": 30, "unit": "g, 2 łyżki"},
+        {"name": "Ziarna kukurydzy mrożone", "quantity": 140, "unit": "g, rozmrożone i dobrze odsączone"},
+        {"name": "Dymka", "quantity": 60, "unit": "g, mały pęczek, posiekany"}, {"name": "Kolendra świeża", "quantity": 15, "unit": "g, mały pęczek liści posiekany"},
+        {"name": "Krewetki surowe", "quantity": 140, "unit": "g, obrane, oczyszczone i posiekane"},
+        {"name": "Olej roślinny", "quantity": 30, "unit": "ml do smażenia; rzeczywiste wchłonięcie do pomiaru"},
+        {"name": "Sos sweet chili", "quantity": 0, "unit": "do podania, nieujęty w kaloriach źródłowych"}
+      ],
+      "nutrition": {"kcalPerServingSource": 399, "basis": "BBC Good Food: 399 kcal na porcję przy podziale na 4; 1,04 g soli. Przepis daje około 8–10 placuszków i kalorie nie obejmują dowolnej ilości sosu sweet chili."},
+      "deviceVariants": [{"device": "Miska i nieprzywierająca patelnia", "status": "Wariant źródłowy", "steps": [
+        "Wsyp mąkę, proszek do pieczenia i sól do średniej miski. W osobnym naczyniu roztrzep jajka z mlekiem, a potem wlej do mąki, mieszając do gładkiej, dość gęstej masy bez suchych kieszeni.",
+        "Dodaj pastę curry i wymieszaj, aż równomiernie zabarwi całe ciasto. Nie dodawaj pasty prosto z ostrego opakowania bez spróbowania — niektóre marki są bardzo słone i pikantne.",
+        "W większej misce połącz rozmrożoną kukurydzę, posiekaną dymkę, kolendrę i posiekane krewetki. Wlej ciasto i złóż szpatułką, aby dodatki zostały rozłożone równomiernie.",
+        "Rozgrzej kilka łyżek oleju na dużej nieprzywierającej patelni do średnio wysokiej temperatury. Nakładaj duże łyżki masy, pozostawiając odstępy. Nie przepełniaj patelni, aby nie obniżyć temperatury.",
+        "Smaż około 2 minut, aż spód będzie równomiernie złocisty i krawędzie zaczną się ścinać. Przewróć szeroką łopatką i smaż kolejne około 2 minuty. Wnętrze musi być gorące, a krewetka całkowicie nieprzezroczysta.",
+        "Przenieś placuszki na kratkę ustawioną nad blachą i trzymaj w piekarniku około 90°C, podczas gdy smażysz kolejne partie. Podawaj ciepłe z sosem sweet chili, który licz osobno."
+      ]}],
+      "coverageGaps": ["399 kcal na porcję uwzględnia wartość źródłową, ale ilość wchłoniętego oleju podczas smażenia zmienia wynik; sos sweet chili jest dodatkowy.", "Źródło podaje 8–10 sztuk bez dokładnej masy placuszka; podział na porcje zależy od wielkości łyżki. W próbie domowej należy ważyć porcję ciasta.", "Surowe krewetki muszą być świeże lub prawidłowo rozmrożone; sprawdzić pełne dogrzanie środka i oddzielne użycie deski do surowych owoców morza.", "Brak sprawdzonego wariantu air fryer; smażenie na patelni daje inną wilgotność i ilość tłuszczu."],
+      "sources": [{"title": "Prawn & sweetcorn fritters", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/1165634/prawn-and-sweetcorn-fritters", "accessDate": "2026-12-09", "usedFor": ["gramatury i wydajność", "399 kcal i sól", "łączenie ciasta i smażenie partiami"]}]
+    },
+    {
+      "id": "thai-fried-coconut-bananas-01",
+      "title": "Smażone banany po tajsku z karmelem kokosowym",
+      "category": "Desery",
+      "yield": {"quantity": 2, "unit": "porcje"}, "servings": 2,
+      "sourceTimesMinutes": {"preparation": 10, "cooking": 10},
+      "ingredients": [
+        {"name": "Cukier palmowy", "quantity": 30, "unit": "g, 2 łyżki; można zastąpić jasnym cukrem brązowym"},
+        {"name": "Banany do smażenia", "quantity": 2, "unit": "szt., obrane i podzielone wzdłuż na połówki, a następnie na ćwiartki"},
+        {"name": "Mleko kokosowe", "quantity": 150, "unit": "ml"}, {"name": "Sól", "quantity": 0.5, "unit": "g, szczypta"},
+        {"name": "Lody kokosowe", "quantity": 0, "unit": "opcjonalna gałka do podania, kalorie dodatkowe"},
+        {"name": "Wiórki kokosowe prażone", "quantity": 0, "unit": "opcjonalnie do posypania, masa i kalorie do wpisania"}
+      ],
+      "nutrition": {"kcalPerServingSource": 272, "basis": "BBC Good Food: 272 kcal na porcję, 2 porcje; 0,22 g soli. Opcjonalne lody i prażony kokos wspomniane do podania nie są ilościowo podane, więc ich kcal trzeba doliczyć."},
+      "deviceVariants": [{"device": "Patelnia", "status": "Wariant źródłowy", "steps": [
+        "Podziel banany wzdłuż, a następnie każdy kawałek przekrój na pół. Ułóż je obok patelni, aby móc szybko dodać, gdy cukier się rozpuści.",
+        "Wsyp cukier palmowy do małej suchej patelni i podgrzewaj na średnio małym ogniu. Nie mieszaj agresywnie; poruszaj patelnią, aż kryształki się rozpuszczą i powstanie bursztynowy karmel.",
+        "Dodaj kawałki banana ostrożnie, pojedynczą warstwą. Karmelizuj około 3–4 minut z pierwszej strony, aż powierzchnia nabierze złotej barwy i błyszczącej glazury.",
+        "Odwróć banany szczypcami i karmelizuj kolejne 3–4 minuty. Jeśli cukier twardnieje, zmniejsz ogień i dodaj łyżeczkę mleka kokosowego, nie wody.",
+        "Przełóż banany na dwa talerze lub do miseczek. Wlej mleko kokosowe na patelnię z karmelem, dodaj szczyptę soli i mieszaj na małym ogniu, aż powstanie gładki, lejący sos.",
+        "Podziel sos kokosowo-karmelowy między miseczki i polej nim banany. Jeśli używasz lodów kokosowych lub prażonych wiórków, dodaj je na końcu i dopisz ich masę oraz kalorie."
+      ]}],
+      "coverageGaps": ["272 kcal na porcję jest wartością źródłową dla bananów i sosu kokosowego; opcjonalne lody i wiórki kokosowe nie mają podanej gramatury.", "Banany różnią się masą i dojrzałością; masę jadalną należy wprowadzić, jeśli system przelicza kalorie po wadze.", "Karmel łatwo się przypala i może powodować oparzenia; trzeba ogrzewać łagodnie i nie dotykać gorącego cukru.", "Brak wariantu air fryer ani innego urządzenia niż patelnia."],
+      "sources": [{"title": "Fried coconut bananas", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/471630/fried-coconut-bananas", "accessDate": "2026-12-09", "usedFor": ["składniki i kcal", "karmelizowanie bananów", "redukowanie mleka kokosowego do sosu"]}]
+    }
+  ]
+}

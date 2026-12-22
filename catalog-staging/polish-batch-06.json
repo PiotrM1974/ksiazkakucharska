@@ -1,0 +1,4533 @@
+{
+  "batchId": "polish-06",
+  "cuisine": "Polska",
+  "recipes": [
+    {
+      "id": "pl50-01",
+      "title": "Omlet biszkoptowy z jogurtem i owocami",
+      "category": "Śniadania",
+      "servings": 1,
+      "sourceTimesMinutes": {
+        "preparation": 10,
+        "cooking": 7
+      },
+      "ingredients": [
+        {
+          "name": "Jajka",
+          "quantity": 2,
+          "unit": "szt."
+        },
+        {
+          "name": "Mąka pszenna",
+          "quantity": 25,
+          "unit": "g"
+        },
+        {
+          "name": "Cukier",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "name": "Masło",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "name": "Jogurt grecki",
+          "quantity": 50,
+          "unit": "g"
+        },
+        {
+          "name": "Borówki",
+          "quantity": 30,
+          "unit": "g"
+        },
+        {
+          "name": "Maliny",
+          "quantity": 30,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 400,
+        "basis": "Dwa jajka, 25 g mąki, owoce i jogurt na jeden omlet. Uwzględniono masło do smażenia.",
+        "status": "Wartość orientacyjna na porcję."
+      },
+      "variants": [
+        {
+          "id": "pan",
+          "device": "Patelnia",
+          "timeMinutes": {
+            "min": 7,
+            "max": 7
+          },
+          "verification": "Wersja do próby w domu. Czasy i porcje są orientacyjne.",
+          "stepTimersMinutes": {
+            "2": 4,
+            "3": 3
+          },
+          "steps": [
+            "Oddziel białka od żółtek. Białka ubij na pianę, stopniowo dosypując cukier. Krótko zmiksuj z żółtkami. Przesiej na wierzch mąkę i delikatnie wmieszaj ją łopatką.",
+            "Na patelni o średnicy 20 cm roztop masło. Rozłóż masę, wyrównaj i smaż pod przykryciem na małym ogniu przez 4 minuty.",
+            "Zsuń omlet na talerz i odwróć na patelnię. Smaż jeszcze 3 minuty, aż środek się zetnie. Wyłóż na talerz, dodaj jogurt i umyte owoce. Złóż na pół."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Omlet",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/perfekcyjny-omlet",
+          "usedFor": [
+            "Ubijanie jajek i delikatne łączenie piany z mąką."
+          ],
+          "accessDate": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "pl50-02",
+      "title": "Bułki poznańskie z przedziałkiem",
+      "category": "Śniadania",
+      "servings": 6,
+      "sourceTimesMinutes": {
+        "preparation": 100,
+        "cooking": 20
+      },
+      "ingredients": [
+        {
+          "name": "Mąka pszenna typ 550",
+          "quantity": 330,
+          "unit": "g"
+        },
+        {
+          "name": "Woda",
+          "quantity": 200,
+          "unit": "ml"
+        },
+        {
+          "name": "Drożdże suszone instant",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "name": "Masło",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "name": "Cukier",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "name": "Sól",
+          "quantity": 6,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 210,
+        "basis": "Jedna porcja to jedna z sześciu bułek. Do ciasta użyto 330 g mąki i 10 g masła.",
+        "status": "Wartość orientacyjna na porcję."
+      },
+      "variants": [
+        {
+          "id": "oven",
+          "device": "Piekarnik",
+          "program": "Góra i dół",
+          "temperatureCelsius": 210,
+          "timeMinutes": {
+            "min": 20,
+            "max": 20
+          },
+          "verification": "Wersja do próby w domu. Czasy i porcje są orientacyjne.",
+          "stepTimersMinutes": {
+            "1": 60,
+            "2": 25,
+            "3": 20
+          },
+          "steps": [
+            "Odłóż łyżeczkę mąki do oprószenia bułek. Resztę połącz z drożdżami, cukrem i solą. Wlej letnią wodę i dodaj miękkie masło. Wyrabiaj, aż ciasto będzie sprężyste. Przykryj i zostaw w ciepłym miejscu na 60 minut, do podwojenia objętości.",
+            "Podziel ciasto na sześć części. Z każdej uformuj kulkę, podwijając brzegi pod spód. Ułóż na papierze do pieczenia, oprósz odłożoną mąką, przykryj i odstaw na 25 minut.",
+            "Nagrzej piekarnik do 210°C. Natnij każdą bułkę przez środek ostrym nożem, tworząc głęboki przedziałek. Piecz około 20 minut na środkowym poziomie, z grzaniem góra i dół.",
+            "Gdy skórka się zrumieni, przełóż bułki na kratkę, żeby spody pozostały chrupiące. Podaj po przestudzeniu."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Bułki poznańskie",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/bulki-poznanskie",
+          "usedFor": [
+            "Formowanie sześciu bułek z głębokim przedziałkiem i pieczenie."
+          ],
+          "accessDate": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "pl50-03",
+      "title": "Jajecznica z kurkami na maśle",
+      "category": "Śniadania",
+      "servings": 2,
+      "sourceTimesMinutes": {
+        "preparation": 10,
+        "cooking": 12
+      },
+      "ingredients": [
+        {
+          "name": "Jajka",
+          "quantity": 4,
+          "unit": "szt."
+        },
+        {
+          "name": "Kurki",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "name": "Cebula",
+          "quantity": 50,
+          "unit": "g"
+        },
+        {
+          "name": "Masło",
+          "quantity": 15,
+          "unit": "g"
+        },
+        {
+          "name": "Natka pietruszki",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "name": "Sól",
+          "quantity": 2,
+          "unit": "szczypty"
+        },
+        {
+          "name": "Pieprz",
+          "quantity": 1,
+          "unit": "szczypta"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 245,
+        "basis": "Dwa jajka, 100 g kurek i 7,5 g masła na osobę. Bez pieczywa.",
+        "status": "Wartość orientacyjna na porcję."
+      },
+      "variants": [
+        {
+          "id": "pan",
+          "device": "Patelnia",
+          "timeMinutes": {
+            "min": 12,
+            "max": 12
+          },
+          "verification": "Wersja do próby w domu. Czasy i porcje są orientacyjne.",
+          "stepTimersMinutes": {
+            "2": 9,
+            "3": 3
+          },
+          "steps": [
+            "Odetnij zabrudzone końcówki kurek, oczyść grzyby z piasku, krótko opłucz i osusz. Większe kurki pokrój. Drobno posiekaj cebulę i natkę.",
+            "Rozpuść masło na patelni. Zeszklij cebulę, dodaj kurki i smaż około 9 minut na średnim ogniu. Mieszaj, aż odparuje woda, a grzyby zmiękną.",
+            "Roztrzep jajka z solą i pieprzem. Wlej na patelnię i smaż na małym ogniu około 3 minuty. Delikatnie przesuwaj jajka łopatką od brzegów ku środkowi. Kiedy się zetną, posyp natką i podaj."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Jajecznica z kurkami",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/jajecznica-z-kurkami",
+          "usedFor": [
+            "Podsmażanie kurek przed wlaniem jajek."
+          ],
+          "accessDate": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "pl50-04",
+      "title": "Chleb w jajku z natką pietruszki",
+      "category": "Śniadania",
+      "servings": 2,
+      "sourceTimesMinutes": {
+        "preparation": 5,
+        "cooking": 8
+      },
+      "ingredients": [
+        {
+          "name": "Chleb pszenno-żytni",
+          "quantity": 140,
+          "unit": "g",
+          "preparation": "4 kromki"
+        },
+        {
+          "name": "Jajka",
+          "quantity": 2,
+          "unit": "szt."
+        },
+        {
+          "name": "Mleko",
+          "quantity": 30,
+          "unit": "ml"
+        },
+        {
+          "name": "Olej rzepakowy",
+          "quantity": 12,
+          "unit": "ml"
+        },
+        {
+          "name": "Natka pietruszki",
+          "quantity": 4,
+          "unit": "g"
+        },
+        {
+          "name": "Sól",
+          "quantity": 1,
+          "unit": "szczypta"
+        },
+        {
+          "name": "Pieprz",
+          "quantity": 1,
+          "unit": "szczypta"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 315,
+        "basis": "Porcja to dwie kromki po 35 g, jedno jajko i połowa tłuszczu użytego do smażenia.",
+        "status": "Wartość orientacyjna na porcję."
+      },
+      "variants": [
+        {
+          "id": "pan",
+          "device": "Patelnia",
+          "timeMinutes": {
+            "min": 8,
+            "max": 8
+          },
+          "verification": "Wersja do próby w domu. Czasy i porcje są orientacyjne.",
+          "stepTimersMinutes": {
+            "2": 2
+          },
+          "steps": [
+            "W płaskim naczyniu roztrzep jajka z mlekiem, solą i pieprzem. Krótko zanurz pierwsze dwie kromki z obu stron. Pozwól, by nadmiar jajka spłynął do naczynia.",
+            "Rozgrzej połowę oleju na patelni. Smaż kromki na średnim ogniu po 2 minuty z każdej strony, aż jajko całkowicie się zetnie, a brzegi będą złote.",
+            "Przełóż chleb na talerz. Obtocz w jajku pozostałe kromki i usmaż tak samo na reszcie oleju. Posyp listkami natki i podawaj na gorąco."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Chleb w jajku",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/chleb-w-jajku",
+          "usedFor": [
+            "Zanurzanie kromek w masie jajecznej i rumienienie na patelni."
+          ],
+          "accessDate": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "pl50-05",
+      "title": "Placuszki z serka wiejskiego z jeżynami",
+      "category": "Śniadania",
+      "servings": 2,
+      "sourceTimesMinutes": {
+        "preparation": 10,
+        "cooking": 10
+      },
+      "ingredients": [
+        {
+          "name": "Serek wiejski",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "name": "Jajka",
+          "quantity": 2,
+          "unit": "szt."
+        },
+        {
+          "name": "Mąka pszenna",
+          "quantity": 80,
+          "unit": "g"
+        },
+        {
+          "name": "Cukier waniliowy",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "name": "Proszek do pieczenia",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "name": "Olej rzepakowy",
+          "quantity": 10,
+          "unit": "ml"
+        },
+        {
+          "name": "Jeżyny",
+          "quantity": 80,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 400,
+        "basis": "Szacunek dla dwóch porcji po cztery placuszki z owocami. Wliczono 10 ml oleju.",
+        "status": "Wartość orientacyjna na porcję."
+      },
+      "variants": [
+        {
+          "id": "pan",
+          "device": "Patelnia",
+          "timeMinutes": {
+            "min": 10,
+            "max": 10
+          },
+          "verification": "Wersja do próby w domu. Czasy i porcje są orientacyjne.",
+          "stepTimersMinutes": {
+            "2": 3,
+            "3": 2
+          },
+          "steps": [
+            "Roztrzep jajka z cukrem waniliowym. Dodaj serek razem ze śmietanką, mąkę i proszek do pieczenia. Wymieszaj tylko do połączenia, zostawiając grudki serka.",
+            "Rozgrzej dużą patelnię i posmaruj połową oleju. Nałóż łyżką cztery niewielkie placuszki, zostawiając odstępy. Smaż na umiarkowanym ogniu około 3 minuty, aż brzegi się zetną.",
+            "Odwróć placuszki i smaż jeszcze 2 minuty. Sprawdź, czy w środku nie ma surowego ciasta. Na reszcie oleju usmaż drugą partię tak samo. Podaj z umytymi jeżynami."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Placuszki z serka wiejskiego",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/placuszki-z-serka-wiejskiego",
+          "usedFor": [
+            "Ciasto z serka wiejskiego i jajek oraz smażenie niedużych porcji."
+          ],
+          "accessDate": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "pl50-06",
+      "title": "Naleśniki z twarogiem i owocami",
+      "category": "Śniadania",
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 25,
+        "cooking": 16
+      },
+      "ingredients": [
+        {
+          "name": "Mąka pszenna",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "Jajka",
+          "quantity": 2,
+          "unit": "szt."
+        },
+        {
+          "name": "Mleko 2%",
+          "quantity": 250,
+          "unit": "ml"
+        },
+        {
+          "name": "Woda",
+          "quantity": 100,
+          "unit": "ml"
+        },
+        {
+          "name": "Olej rzepakowy",
+          "quantity": 15,
+          "unit": "ml"
+        },
+        {
+          "name": "Sól",
+          "quantity": 1,
+          "unit": "szczypta"
+        },
+        {
+          "name": "Twaróg półtłusty",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "name": "Jogurt naturalny",
+          "quantity": 60,
+          "unit": "g"
+        },
+        {
+          "name": "Cukier waniliowy",
+          "quantity": 25,
+          "unit": "g"
+        },
+        {
+          "name": "Truskawki",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Borówki",
+          "quantity": 60,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 385,
+        "basis": "Na porcję przypadają dwa naleśniki i 75 g półtłustego twarogu z dodatkami.",
+        "status": "Wartość orientacyjna na porcję."
+      },
+      "variants": [
+        {
+          "id": "pan",
+          "device": "Patelnia",
+          "timeMinutes": {
+            "min": 16,
+            "max": 16
+          },
+          "verification": "Wersja do próby w domu. Czasy i porcje są orientacyjne.",
+          "stepTimersMinutes": {
+            "1": 10,
+            "2": 2
+          },
+          "steps": [
+            "Wymieszaj jajka, mleko i wodę. Dodaj mąkę i sól, roztrzep na gładko. Dolej 10 ml oleju, wymieszaj i odstaw na 10 minut.",
+            "Rozgrzej patelnię o średnicy 22 cm. Smaruj ją cienko pozostałym olejem. Rozlewaj ciasto cienką warstwą i smaż każdy naleśnik około 2 minuty łącznie, obracając po ścięciu wierzchu. Usmaż osiem sztuk.",
+            "Rozetrzyj twaróg z jogurtem i cukrem waniliowym. Rozprowadź nadzienie na naleśnikach, zostawiając wąski brzeg.",
+            "Każdy naleśnik złóż na pół i jeszcze raz na pół. Umyj owoce, usuń szypułki truskawek. Ułóż po dwa trójkąty na talerzu i dodaj owoce."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Naleśniki z serem",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/nalesniki-z-serem-i-owocami",
+          "usedFor": [
+            "Twarogowe nadzienie i składanie naleśników w trójkąty."
+          ],
+          "accessDate": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "pl50-07",
+      "title": "Jaglanka z bananem i owocami jagodowymi",
+      "category": "Śniadania",
+      "servings": 2,
+      "sourceTimesMinutes": {
+        "preparation": 10,
+        "cooking": 18
+      },
+      "ingredients": [
+        {
+          "name": "Kasza jaglana",
+          "quantity": 80,
+          "unit": "g"
+        },
+        {
+          "name": "Mleko 2%",
+          "quantity": 500,
+          "unit": "ml"
+        },
+        {
+          "name": "Banan",
+          "quantity": 100,
+          "unit": "g",
+          "preparation": "po obraniu"
+        },
+        {
+          "name": "Borówki",
+          "quantity": 60,
+          "unit": "g"
+        },
+        {
+          "name": "Maliny",
+          "quantity": 60,
+          "unit": "g"
+        },
+        {
+          "name": "Miód",
+          "quantity": 12,
+          "unit": "g"
+        },
+        {
+          "name": "Sól",
+          "quantity": 1,
+          "unit": "szczypta"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 365,
+        "basis": "Na porcję przypada 40 g suchej kaszy, 250 ml mleka i połowa owoców z miodem.",
+        "status": "Wartość orientacyjna na porcję."
+      },
+      "variants": [
+        {
+          "id": "pot",
+          "device": "Garnek",
+          "timeMinutes": {
+            "min": 18,
+            "max": 18
+          },
+          "verification": "Wersja do próby w domu. Czasy i porcje są orientacyjne.",
+          "stepTimersMinutes": {
+            "2": 18
+          },
+          "steps": [
+            "Przepłucz kaszę na drobnym sicie ciepłą wodą, aż spływająca woda będzie przejrzysta. Odsącz, przełóż do garnka z grubym dnem i zalej mlekiem. Dodaj sól.",
+            "Doprowadź mleko do lekkiego wrzenia. Zmniejsz ogień i gotuj pod uchyloną pokrywką około 18 minut. Mieszaj od dna, szczególnie pod koniec, aż ziarenka zmiękną.",
+            "Przełóż ciepłą jaglankę do miseczek. Dodaj banana pokrojonego w plasterki, umyte borówki i maliny. Polej miodem."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Jaglanka",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/jaglanka",
+          "usedFor": [
+            "Gotowanie kaszy jaglanej w mleku i podanie ze świeżymi owocami."
+          ],
+          "accessDate": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "pl50-08",
+      "title": "Kasza manna na mleku z malinami i bananem",
+      "category": "Śniadania",
+      "servings": 2,
+      "sourceTimesMinutes": {
+        "preparation": 5,
+        "cooking": 5
+      },
+      "ingredients": [
+        {
+          "name": "Mleko 2%",
+          "quantity": 500,
+          "unit": "ml"
+        },
+        {
+          "name": "Kasza manna",
+          "quantity": 50,
+          "unit": "g",
+          "preparation": "tradycyjna"
+        },
+        {
+          "name": "Cukier",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "name": "Maliny",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Banan",
+          "quantity": 80,
+          "unit": "g",
+          "preparation": "po obraniu"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 295,
+        "basis": "Na porcję przypada 25 g kaszy, 250 ml mleka, owoce i 5 g cukru.",
+        "status": "Wartość orientacyjna na porcję."
+      },
+      "variants": [
+        {
+          "id": "pot",
+          "device": "Garnek",
+          "timeMinutes": {
+            "min": 5,
+            "max": 5
+          },
+          "verification": "Wersja do próby w domu. Czasy i porcje są orientacyjne.",
+          "stepTimersMinutes": {
+            "2": 5
+          },
+          "steps": [
+            "Odmierz kaszę i cukier. Wlej do rondla 400 ml mleka, dodaj cukier i podgrzej. W pozostałych 100 ml zimnego mleka rozmieszaj kaszę.",
+            "Gdy mleko zacznie się podnosić, zmniejsz ogień. Wymieszaj ponownie kaszę i wlej cienkim strumieniem. Gotuj około 5 minut na małym ogniu, mieszając trzepaczką, aż kaszka zgęstnieje.",
+            "Rozgnieć umyte maliny widelcem, a banana pokrój w plasterki. Rozdziel kaszkę do miseczek, polej malinami i dodaj banana."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Kasza manna",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/kasza-manna",
+          "usedFor": [
+            "Rozprowadzanie kaszy w mleku i mieszanie jej trzepaczką."
+          ],
+          "accessDate": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "pl50-09",
+      "title": "Pasta z wędzonej makreli i ogórka kiszonego",
+      "category": "Śniadania",
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 15,
+        "cooking": 10
+      },
+      "ingredients": [
+        {
+          "name": "Jajka",
+          "quantity": 2,
+          "unit": "szt."
+        },
+        {
+          "name": "Makrela wędzona",
+          "quantity": 180,
+          "unit": "g",
+          "preparation": "mięso bez skóry i ości"
+        },
+        {
+          "name": "Ogórek kiszony",
+          "quantity": 80,
+          "unit": "g"
+        },
+        {
+          "name": "Cebula czerwona",
+          "quantity": 35,
+          "unit": "g"
+        },
+        {
+          "name": "Szczypiorek",
+          "quantity": 12,
+          "unit": "g"
+        },
+        {
+          "name": "Majonez",
+          "quantity": 30,
+          "unit": "g"
+        },
+        {
+          "name": "Musztarda",
+          "quantity": 8,
+          "unit": "g"
+        },
+        {
+          "name": "Pieprz",
+          "quantity": 1,
+          "unit": "szczypta"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 215,
+        "basis": "Uwzględniono 180 g mięsa wędzonej makreli bez skóry i ości oraz dwa jajka. Bez pieczywa.",
+        "status": "Wartość orientacyjna na porcję."
+      },
+      "variants": [
+        {
+          "id": "pot",
+          "device": "Garnek",
+          "timeMinutes": {
+            "min": 10,
+            "max": 10
+          },
+          "verification": "Wersja do próby w domu. Czasy i porcje są orientacyjne.",
+          "stepTimersMinutes": {
+            "1": 10
+          },
+          "steps": [
+            "Jajka zalej wodą i gotuj na małym ogniu 10 minut od zagotowania. Schłódź w zimnej wodzie, obierz i drobno posiekaj.",
+            "Rozdziel makrelę palcami na małe kawałki, sprawdzając, czy nie zostały ości. Ogórek i cebulę pokrój w drobną kostkę. Odsącz ogórek, posiekaj szczypiorek. Wymieszaj majonez z musztardą i pieprzem.",
+            "Połącz rybę, jajka, warzywa i szczypiorek. Dodawaj sos po łyżce i rozcieraj widelcem, aż pasta da się łatwo rozsmarować. Podaj w miseczce."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Pasta z makreli",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/szybka-pasta-z-wedzonej-makreli",
+          "usedFor": [
+            "Przygotowanie wędzonej ryby i dodatków do pasty."
+          ],
+          "accessDate": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "pl50-10",
+      "title": "Ryż na mleku z masłem i cynamonem",
+      "category": "Śniadania",
+      "servings": 2,
+      "sourceTimesMinutes": {
+        "preparation": 5,
+        "cooking": 25
+      },
+      "ingredients": [
+        {
+          "name": "Ryż biały krótkoziarnisty",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Mleko 2%",
+          "quantity": 500,
+          "unit": "ml"
+        },
+        {
+          "name": "Masło",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "name": "Cukier",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "name": "Cynamon mielony",
+          "quantity": 1,
+          "unit": "g"
+        },
+        {
+          "name": "Sól",
+          "quantity": 1,
+          "unit": "szczypta"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 360,
+        "basis": "Porcja zawiera 50 g suchego ryżu, 250 ml mleka, 5 g masła i 5 g cukru.",
+        "status": "Wartość orientacyjna na porcję."
+      },
+      "variants": [
+        {
+          "id": "pot",
+          "device": "Garnek",
+          "timeMinutes": {
+            "min": 25,
+            "max": 25
+          },
+          "verification": "Wersja do próby w domu. Czasy i porcje są orientacyjne.",
+          "stepTimersMinutes": {
+            "2": 25
+          },
+          "steps": [
+            "Wsyp ryż do garnka z grubym dnem. Dodaj sól, wlej mleko i mieszając, powoli doprowadź do wrzenia.",
+            "Gotuj na małym ogniu pod uchyloną pokrywką około 25 minut, często mieszając od dna. Gdy ryż będzie miękki, a mleko kremowe, zdejmij garnek z ognia i dodaj masło.",
+            "Wsyp cukier i wymieszaj, aż masło i cukier się rozpuszczą. Przełóż do miseczek i oprósz cynamonem. Podaj na ciepło."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Ryż na mleku",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/ryz-na-mleku",
+          "usedFor": [
+            "Powolne gotowanie ryżu w mleku i dodanie masła pod koniec."
+          ],
+          "accessDate": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "category": "Dania główne",
+      "servings": 4,
+      "ingredients": [
+        {
+          "quantity": 700,
+          "name": "Wołowina zrazowa",
+          "unit": "g"
+        },
+        {
+          "quantity": 100,
+          "name": "Ogórki kiszone",
+          "unit": "g"
+        },
+        {
+          "quantity": 100,
+          "name": "Boczek wędzony",
+          "unit": "g"
+        },
+        {
+          "quantity": 150,
+          "name": "Cebula",
+          "unit": "g"
+        },
+        {
+          "quantity": 20,
+          "name": "Musztarda",
+          "unit": "g"
+        },
+        {
+          "quantity": 20,
+          "name": "Olej",
+          "unit": "ml"
+        },
+        {
+          "quantity": 500,
+          "name": "Bulion",
+          "unit": "ml"
+        },
+        {
+          "quantity": 2,
+          "name": "Liść laurowy",
+          "unit": "szt."
+        },
+        {
+          "quantity": 4,
+          "name": "Sól",
+          "unit": "g"
+        },
+        {
+          "quantity": 2,
+          "name": "Pieprz",
+          "unit": "g"
+        }
+      ],
+      "sourceTimesMinutes": {
+        "cooking": 126,
+        "preparation": 35
+      },
+      "title": "Zrazy wołowe zawijane",
+      "sources": [
+        {
+          "title": "Zrazy wołowe zawijane",
+          "usedFor": [
+            "Składniki i technika przygotowania dania."
+          ],
+          "publisher": "AniaGotuje.pl",
+          "accessDate": "2026-12-22",
+          "url": "https://aniagotuje.pl/przepis/zrazy"
+        }
+      ],
+      "variants": [
+        {
+          "device": "Garnek",
+          "steps": [
+            "Pokrój wołowinę w 8 plastrów grubości około 1 cm i rozbij cienko. Pokrój ogórki oraz boczek w paski, cebulę w kostkę. Posmaruj mięso musztardą, ułóż boczek i ogórek, zwiń ciasno i zabezpiecz wykałaczką.",
+            "Obsmaż zrazy na oleju po 3 minuty z każdej strony, 6 minut łącznie. Dodaj cebulę, bulion i liść laurowy. Duś pod przykryciem 120 minut, aż mięso będzie miękkie.",
+            "Wyjmij zrazy i usuń wykałaczki oraz liść laurowy. Spróbuj sosu i dopraw solą oraz pieprzem. Polej zrazy sosem i podaj."
+          ],
+          "timeMinutes": {
+            "min": 126,
+            "max": 126
+          },
+          "id": "pot",
+          "verification": "Wersja do próby w domu. Czas zależy od wielkości porcji i urządzenia.",
+          "stepTimersMinutes": {
+            "2": 120
+          }
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 540,
+        "basis": "Szacunek na porcję; zależy od użytych produktów i ilości tłuszczu."
+      },
+      "id": "pl50-11"
+    },
+    {
+      "category": "Dania główne",
+      "servings": 4,
+      "ingredients": [
+        {
+          "quantity": 600,
+          "name": "Piersi kurczaka",
+          "unit": "g"
+        },
+        {
+          "quantity": 60,
+          "name": "Masło",
+          "unit": "g"
+        },
+        {
+          "quantity": 15,
+          "name": "Natka pietruszki",
+          "unit": "g"
+        },
+        {
+          "quantity": 2,
+          "name": "Jajka",
+          "unit": "szt."
+        },
+        {
+          "quantity": 60,
+          "name": "Mąka pszenna",
+          "unit": "g"
+        },
+        {
+          "quantity": 100,
+          "name": "Bułka tarta",
+          "unit": "g"
+        },
+        {
+          "quantity": 500,
+          "name": "Olej",
+          "unit": "ml",
+          "preparation": "do głębokiego smażenia"
+        },
+        {
+          "quantity": 4,
+          "name": "Sól",
+          "unit": "g"
+        },
+        {
+          "quantity": 2,
+          "name": "Pieprz",
+          "unit": "g"
+        }
+      ],
+      "sourceTimesMinutes": {
+        "cooking": 25,
+        "preparation": 30
+      },
+      "title": "Kotlet de volaille",
+      "sources": [
+        {
+          "title": "Kotlet de volaille",
+          "usedFor": [
+            "Składniki i technika przygotowania dania."
+          ],
+          "publisher": "AniaGotuje.pl",
+          "accessDate": "2026-12-22",
+          "url": "https://aniagotuje.pl/przepis/devolay"
+        },
+        {
+          "usedFor": [
+            "Minimalna temperatura wewnętrzna mięsa, drobiu lub ryby."
+          ],
+          "publisher": "FoodSafety.gov",
+          "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+          "title": "Safe Minimum Internal Temperatures",
+          "accessDate": "2026-12-22"
+        }
+      ],
+      "variants": [
+        {
+          "device": "Patelnia",
+          "steps": [
+            "Wymieszaj miękkie masło z posiekaną natką, solą i pieprzem. Podziel na 4 wałeczki i schłódź. Oczyść piersi i rozbij na cienkie płaty.",
+            "Zawiń masło w mięso, zamknij brzegi. Obtocz kolejno w mące, jajku i bułce tartej. Schłódź 15 minut.",
+            "Smaż partiami w oleju około 8 minut, obracając do zrumienienia. Sprawdź najgrubszy kotlet termometrem: kurczak musi osiągnąć 74°C. Podaj gorące."
+          ],
+          "timeMinutes": {
+            "min": 25,
+            "max": 25
+          },
+          "id": "pan",
+          "verification": "Wersja do próby w domu. Czas zależy od wielkości porcji i urządzenia.",
+          "stepTimersMinutes": {
+            "2": 15,
+            "3": 8
+          }
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 550,
+        "basis": "Szacunek na porcję; zależy od użytych produktów i ilości tłuszczu."
+      },
+      "id": "pl50-12"
+    },
+    {
+      "category": "Dania główne",
+      "servings": 6,
+      "ingredients": [
+        {
+          "quantity": 1200,
+          "name": "Karkówka wieprzowa",
+          "unit": "g"
+        },
+        {
+          "quantity": 12,
+          "name": "Czosnek",
+          "unit": "g"
+        },
+        {
+          "quantity": 20,
+          "name": "Olej",
+          "unit": "ml"
+        },
+        {
+          "quantity": 5,
+          "name": "Majeranek",
+          "unit": "g"
+        },
+        {
+          "quantity": 10,
+          "name": "Sól",
+          "unit": "g"
+        },
+        {
+          "quantity": 3,
+          "name": "Pieprz",
+          "unit": "g"
+        },
+        {
+          "quantity": 4,
+          "name": "Papryka słodka",
+          "unit": "g"
+        },
+        {
+          "quantity": 2,
+          "name": "Kminek mielony",
+          "unit": "g"
+        }
+      ],
+      "sourceTimesMinutes": {
+        "cooking": 100,
+        "preparation": 135
+      },
+      "title": "Pieczona karkówka",
+      "sources": [
+        {
+          "title": "Pieczona karkówka",
+          "usedFor": [
+            "Składniki i technika przygotowania dania."
+          ],
+          "publisher": "AniaGotuje.pl",
+          "accessDate": "2026-12-22",
+          "url": "https://aniagotuje.pl/przepis/karkowka-pieczona"
+        },
+        {
+          "usedFor": [
+            "Minimalna temperatura wewnętrzna mięsa, drobiu lub ryby."
+          ],
+          "publisher": "FoodSafety.gov",
+          "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+          "title": "Safe Minimum Internal Temperatures",
+          "accessDate": "2026-12-22"
+        }
+      ],
+      "variants": [
+        {
+          "device": "Piekarnik",
+          "steps": [
+            "Osusz karkówkę. Wymieszaj olej z czosnkiem, majerankiem, solą, pieprzem, papryką i kminkiem. Natrzyj mięso i marynuj w lodówce minimum 120 minut.",
+            "Włóż mięso do rękawa do pieczenia i zamknij klipsami. Piecz w 180°C około 100 minut.",
+            "Zmierz temperaturę w środku najgrubszego miejsca. Karkówka ma osiągnąć co najmniej 63°C. Odstaw mięso na 10 minut, pokrój w plastry i podaj."
+          ],
+          "timeMinutes": {
+            "min": 100,
+            "max": 100
+          },
+          "id": "oven",
+          "verification": "Wersja do próby w domu. Czas zależy od wielkości porcji i urządzenia.",
+          "stepTimersMinutes": {
+            "1": 120,
+            "2": 100,
+            "3": 10
+          },
+          "temperatureCelsius": 180
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 600,
+        "basis": "Szacunek na porcję; zależy od użytych produktów i ilości tłuszczu."
+      },
+      "id": "pl50-13"
+    },
+    {
+      "category": "Dania główne",
+      "servings": 4,
+      "ingredients": [
+        {
+          "quantity": 500,
+          "name": "Łopatka wieprzowa mielona",
+          "unit": "g"
+        },
+        {
+          "quantity": 60,
+          "name": "Kajzerka",
+          "unit": "g"
+        },
+        {
+          "quantity": 1,
+          "name": "Jajko",
+          "unit": "szt."
+        },
+        {
+          "quantity": 800,
+          "name": "Bulion",
+          "unit": "ml"
+        },
+        {
+          "quantity": 160,
+          "name": "Marchew",
+          "unit": "g"
+        },
+        {
+          "quantity": 125,
+          "name": "Śmietanka 30%",
+          "unit": "ml"
+        },
+        {
+          "quantity": 20,
+          "name": "Mąka pszenna",
+          "unit": "g"
+        },
+        {
+          "quantity": 30,
+          "name": "Koperek",
+          "unit": "g"
+        },
+        {
+          "quantity": 5,
+          "name": "Sól",
+          "unit": "g"
+        },
+        {
+          "quantity": 2,
+          "name": "Pieprz",
+          "unit": "g"
+        }
+      ],
+      "sourceTimesMinutes": {
+        "cooking": 35,
+        "preparation": 20
+      },
+      "title": "Pulpety w sosie koperkowym",
+      "sources": [
+        {
+          "title": "Pulpety w sosie koperkowym",
+          "usedFor": [
+            "Składniki i technika przygotowania dania."
+          ],
+          "publisher": "AniaGotuje.pl",
+          "accessDate": "2026-12-22",
+          "url": "https://aniagotuje.pl/przepis/pulpety-w-sosie-koperkowym"
+        },
+        {
+          "usedFor": [
+            "Minimalna temperatura wewnętrzna mięsa, drobiu lub ryby."
+          ],
+          "publisher": "FoodSafety.gov",
+          "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+          "title": "Safe Minimum Internal Temperatures",
+          "accessDate": "2026-12-22"
+        }
+      ],
+      "variants": [
+        {
+          "device": "Garnek",
+          "steps": [
+            "Namocz kajzerkę w wodzie i odciśnij. Wymieszaj z mięsem, jajkiem, solą i pieprzem. Uformuj 12 małych pulpetów. Pokrój marchew w plasterki.",
+            "Zagotuj bulion z marchewką. Włóż pulpety i gotuj łagodnie pod przykryciem 20 minut, nie mieszając energicznie.",
+            "Rozmieszaj mąkę ze śmietanką i gorącym bulionem. Wlej do garnka, dodaj koperek i gotuj 2 minuty. Sprawdź termometrem środek pulpeta: wieprzowina mielona ma osiągnąć 71°C. Dopraw i podaj."
+          ],
+          "timeMinutes": {
+            "min": 35,
+            "max": 35
+          },
+          "id": "pot",
+          "verification": "Wersja do próby w domu. Czas zależy od wielkości porcji i urządzenia.",
+          "stepTimersMinutes": {
+            "2": 20,
+            "3": 2
+          }
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 510,
+        "basis": "Szacunek na porcję; zależy od użytych produktów i ilości tłuszczu."
+      },
+      "id": "pl50-14"
+    },
+    {
+      "category": "Dania główne",
+      "servings": 4,
+      "ingredients": [
+        {
+          "quantity": 900,
+          "name": "Udka kurczaka",
+          "unit": "g"
+        },
+        {
+          "quantity": 800,
+          "name": "Ziemniaki",
+          "unit": "g"
+        },
+        {
+          "quantity": 25,
+          "name": "Olej",
+          "unit": "ml"
+        },
+        {
+          "quantity": 10,
+          "name": "Czosnek",
+          "unit": "g"
+        },
+        {
+          "quantity": 5,
+          "name": "Papryka słodka",
+          "unit": "g"
+        },
+        {
+          "quantity": 2,
+          "name": "Tymianek",
+          "unit": "g"
+        },
+        {
+          "quantity": 8,
+          "name": "Sól",
+          "unit": "g"
+        },
+        {
+          "quantity": 2,
+          "name": "Pieprz",
+          "unit": "g"
+        },
+        {
+          "quantity": 250,
+          "unit": "g",
+          "name": "Papryka czerwona, zielona i żółta",
+          "preparation": "pokrojona w dużą kostkę"
+        }
+      ],
+      "sourceTimesMinutes": {
+        "cooking": 55,
+        "preparation": 20
+      },
+      "title": "Pieczone udka z kurczaka i ziemniaki",
+      "sources": [
+        {
+          "title": "Pieczone udka z kurczaka i ziemniaki",
+          "usedFor": [
+            "Składniki i technika przygotowania dania."
+          ],
+          "publisher": "AniaGotuje.pl",
+          "accessDate": "2026-12-22",
+          "url": "https://aniagotuje.pl/przepis/udka-pieczone"
+        },
+        {
+          "usedFor": [
+            "Minimalna temperatura wewnętrzna mięsa, drobiu lub ryby."
+          ],
+          "publisher": "FoodSafety.gov",
+          "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+          "title": "Safe Minimum Internal Temperatures",
+          "accessDate": "2026-12-22"
+        },
+        {
+          "publisher": "WINIARY",
+          "title": "Udka pieczone z ziemniakami",
+          "url": "https://www.winiary.pl/przepisy/udka-pieczone-z-ziemniakami/",
+          "usedFor": [
+            "Zdjęcie podania udek razem z pieczonymi ziemniakami."
+          ],
+          "accessDate": "2026-12-22"
+        }
+      ],
+      "variants": [
+        {
+          "device": "Piekarnik",
+          "steps": [
+            "Wyszoruj ziemniaki i pokrój w ćwiartki. Umyj papryki i pokrój w dużą kostkę. Osusz udka ręcznikiem papierowym. Wymieszaj olej z czosnkiem, papryką mieloną, tymiankiem, solą i pieprzem.",
+            "Natrzyj udka przyprawionym olejem. Ułóż je w naczyniu żaroodpornym, dodaj ziemniaki i paprykę. Piecz w 200°C przez 55 minut, obracając ziemniaki w połowie.",
+            "Zmierz temperaturę przy kości w najgrubszym miejscu uda. Kurczak musi osiągnąć 74°C. Jeśli nie, dopiekaj i zmierz ponownie. Podaj udka z warzywami i ziemniakami."
+          ],
+          "timeMinutes": {
+            "min": 55,
+            "max": 55
+          },
+          "id": "oven",
+          "verification": "Wersja do próby w domu. Czas zależy od wielkości porcji i urządzenia.",
+          "stepTimersMinutes": {
+            "2": 55
+          },
+          "temperatureCelsius": 200
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 650,
+        "basis": "Szacunek na porcję; zależy od użytych produktów i ilości tłuszczu."
+      },
+      "id": "pl50-15"
+    },
+    {
+      "category": "Dania główne",
+      "servings": 4,
+      "ingredients": [
+        {
+          "quantity": 600,
+          "name": "Filet z dorsza",
+          "unit": "g"
+        },
+        {
+          "quantity": 50,
+          "name": "Mąka pszenna",
+          "unit": "g"
+        },
+        {
+          "quantity": 30,
+          "name": "Masło klarowane",
+          "unit": "g"
+        },
+        {
+          "quantity": 1,
+          "name": "Cytryna",
+          "unit": "szt."
+        },
+        {
+          "quantity": 10,
+          "name": "Koperek",
+          "unit": "g"
+        },
+        {
+          "quantity": 4,
+          "name": "Sól",
+          "unit": "g"
+        },
+        {
+          "quantity": 2,
+          "name": "Pieprz",
+          "unit": "g"
+        }
+      ],
+      "sourceTimesMinutes": {
+        "cooking": 12,
+        "preparation": 15
+      },
+      "title": "Dorsz smażony na patelni",
+      "sources": [
+        {
+          "title": "Dorsz smażony na patelni",
+          "usedFor": [
+            "Składniki i technika przygotowania dania."
+          ],
+          "publisher": "AniaGotuje.pl",
+          "accessDate": "2026-12-22",
+          "url": "https://aniagotuje.pl/przepis/dorsz-w-ciescie-nalesnikowym"
+        },
+        {
+          "usedFor": [
+            "Minimalna temperatura wewnętrzna mięsa, drobiu lub ryby."
+          ],
+          "publisher": "FoodSafety.gov",
+          "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+          "title": "Safe Minimum Internal Temperatures",
+          "accessDate": "2026-12-22"
+        }
+      ],
+      "variants": [
+        {
+          "device": "Patelnia",
+          "steps": [
+            "Osusz filety i sprawdź, czy nie mają ości. Pokrój na 4 porcje, skrop cytryną, posól i popieprz. Obtocz cienko w mące.",
+            "Rozgrzej masło klarowane na patelni. Smaż rybę na średnim ogniu po około 4 minuty z każdej strony, aż mięso będzie nieprzezroczyste.",
+            "Sprawdź środek najgrubszego filetu: ryba powinna osiągnąć 63°C. W razie potrzeby dosmaż. Posyp koperkiem i podaj z cytryną."
+          ],
+          "timeMinutes": {
+            "min": 12,
+            "max": 12
+          },
+          "id": "pan",
+          "verification": "Wersja do próby w domu. Czas zależy od wielkości porcji i urządzenia.",
+          "stepTimersMinutes": {
+            "2": 4
+          }
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 240,
+        "basis": "Szacunek na porcję; zależy od użytych produktów i ilości tłuszczu."
+      },
+      "id": "pl50-16"
+    },
+    {
+      "category": "Dania główne",
+      "servings": 4,
+      "ingredients": [
+        {
+          "quantity": 500,
+          "name": "Mąka pszenna",
+          "unit": "g"
+        },
+        {
+          "quantity": 250,
+          "name": "Woda ciepła",
+          "unit": "ml"
+        },
+        {
+          "quantity": 20,
+          "name": "Olej",
+          "unit": "ml"
+        },
+        {
+          "quantity": 350,
+          "name": "Jagody",
+          "unit": "g"
+        },
+        {
+          "quantity": 40,
+          "name": "Cukier",
+          "unit": "g"
+        },
+        {
+          "quantity": 3,
+          "name": "Sól",
+          "unit": "g"
+        },
+        {
+          "quantity": 150,
+          "name": "Śmietana 18%",
+          "unit": "g"
+        }
+      ],
+      "sourceTimesMinutes": {
+        "cooking": 20,
+        "preparation": 45
+      },
+      "title": "Pierogi z jagodami",
+      "sources": [
+        {
+          "title": "Pierogi z jagodami",
+          "usedFor": [
+            "Składniki i technika przygotowania dania."
+          ],
+          "publisher": "AniaGotuje.pl",
+          "accessDate": "2026-12-22",
+          "url": "https://aniagotuje.pl/przepis/pierogi-z-jagodami"
+        }
+      ],
+      "variants": [
+        {
+          "device": "Garnek",
+          "steps": [
+            "Zagnieć mąkę z ciepłą wodą, olejem i solą przez 8 minut. Przykryj i odstaw na 20 minut. Jagody delikatnie wymieszaj z cukrem.",
+            "Rozwałkuj ciasto na 2 mm i wytnij krążki. Na każdy nałóż łyżeczkę jagód, złóż i mocno sklej brzegi.",
+            "Gotuj partiami w osolonym wrzątku. Po wypłynięciu gotuj 2–3 minuty. Wyjmij łyżką cedzakową i podaj ze śmietaną."
+          ],
+          "timeMinutes": {
+            "min": 20,
+            "max": 20
+          },
+          "id": "pot",
+          "verification": "Wersja do próby w domu. Czas zależy od wielkości porcji i urządzenia.",
+          "stepTimersMinutes": {
+            "1": 20,
+            "3": 3
+          }
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 650,
+        "basis": "Szacunek na porcję; zależy od użytych produktów i ilości tłuszczu."
+      },
+      "id": "pl50-17"
+    },
+    {
+      "category": "Dania główne",
+      "servings": 4,
+      "ingredients": [
+        {
+          "quantity": 500,
+          "name": "Mąka pszenna",
+          "unit": "g"
+        },
+        {
+          "quantity": 250,
+          "name": "Mleko",
+          "unit": "ml"
+        },
+        {
+          "quantity": 35,
+          "name": "Drożdże świeże",
+          "unit": "g"
+        },
+        {
+          "quantity": 20,
+          "name": "Cukier",
+          "unit": "g"
+        },
+        {
+          "quantity": 2,
+          "name": "Jajka",
+          "unit": "szt."
+        },
+        {
+          "quantity": 30,
+          "name": "Masło",
+          "unit": "g"
+        },
+        {
+          "quantity": 3,
+          "name": "Sól",
+          "unit": "g"
+        }
+      ],
+      "sourceTimesMinutes": {
+        "cooking": 15,
+        "preparation": 130
+      },
+      "title": "Pampuchy na parze",
+      "sources": [
+        {
+          "title": "Pampuchy na parze",
+          "usedFor": [
+            "Składniki i technika przygotowania dania."
+          ],
+          "publisher": "AniaGotuje.pl",
+          "accessDate": "2026-12-22",
+          "url": "https://aniagotuje.pl/przepis/pampuchy"
+        }
+      ],
+      "variants": [
+        {
+          "device": "Parowar",
+          "steps": [
+            "Rozetrzyj drożdże z 40 g mąki, cukrem i 125 ml letniego mleka. Przykryj i odstaw na 20 minut, aż rozczyn się spieni.",
+            "Dodaj resztę mleka, mąki, jajka, masło i sól. Wyrób gładkie ciasto. Przykryj i odstaw w ciepłe miejsce na 60 minut do podwojenia objętości.",
+            "Podziel ciasto na 12 bułeczek i odstaw pod przykryciem na 15 minut. Ułóż je luźno na sicie parowaru.",
+            "Gotuj na parze partiami przez 15 minut, nie podnosząc pokrywki. Sprawdź, czy pampuchy są puszyste i całkowicie ścięte. Podaj ciepłe."
+          ],
+          "timeMinutes": {
+            "min": 15,
+            "max": 15
+          },
+          "id": "steamer",
+          "verification": "Wersja do próby w domu. Czas zależy od wielkości porcji i urządzenia.",
+          "stepTimersMinutes": {
+            "1": 20,
+            "2": 60,
+            "3": 15,
+            "4": 15
+          }
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 610,
+        "basis": "Szacunek na porcję; zależy od użytych produktów i ilości tłuszczu."
+      },
+      "id": "pl50-18"
+    },
+    {
+      "category": "Dania główne",
+      "servings": 4,
+      "ingredients": [
+        {
+          "quantity": 700,
+          "name": "Ziemniaki mączyste",
+          "unit": "g"
+        },
+        {
+          "quantity": 180,
+          "name": "Mąka pszenna",
+          "unit": "g"
+        },
+        {
+          "quantity": 40,
+          "name": "Mąka ziemniaczana",
+          "unit": "g"
+        },
+        {
+          "quantity": 1,
+          "name": "Jajko",
+          "unit": "szt."
+        },
+        {
+          "quantity": 400,
+          "name": "Śliwki węgierki",
+          "unit": "g"
+        },
+        {
+          "quantity": 40,
+          "name": "Bułka tarta",
+          "unit": "g"
+        },
+        {
+          "quantity": 30,
+          "name": "Masło",
+          "unit": "g"
+        },
+        {
+          "quantity": 5,
+          "name": "Sól",
+          "unit": "g"
+        }
+      ],
+      "sourceTimesMinutes": {
+        "cooking": 20,
+        "preparation": 40
+      },
+      "title": "Knedle ze śliwkami",
+      "sources": [
+        {
+          "title": "Knedle ze śliwkami",
+          "usedFor": [
+            "Składniki i technika przygotowania dania."
+          ],
+          "publisher": "AniaGotuje.pl",
+          "accessDate": "2026-12-22",
+          "url": "https://aniagotuje.pl/przepis/knedle-ze-sliwkami"
+        }
+      ],
+      "variants": [
+        {
+          "device": "Garnek",
+          "steps": [
+            "Ugotuj ziemniaki w mundurkach około 20 minut, do miękkości, odcedź, ostudź i obierz. Przeciśnij przez praskę. Umyj śliwki i usuń pestki.",
+            "Dodaj do ziemniaków jajko, mąki i sól. Szybko zagnieć. Owiń połówkę śliwki ciastem i uformuj 12 knedli.",
+            "Wkładaj knedle do osolonego wrzątku. Po wypłynięciu gotuj 5 minut. Wyjmij łyżką cedzakową i podaj z bułką tartą zrumienioną na maśle."
+          ],
+          "timeMinutes": {
+            "min": 20,
+            "max": 20
+          },
+          "id": "pot",
+          "verification": "Wersja do próby w domu. Czas zależy od wielkości porcji i urządzenia.",
+          "stepTimersMinutes": {
+            "1": 20,
+            "3": 5
+          }
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 490,
+        "basis": "Szacunek na porcję; zależy od użytych produktów i ilości tłuszczu."
+      },
+      "id": "pl50-19"
+    },
+    {
+      "category": "Dania główne",
+      "servings": 4,
+      "ingredients": [
+        {
+          "quantity": 900,
+          "name": "Żeberka wieprzowe",
+          "unit": "g"
+        },
+        {
+          "quantity": 700,
+          "name": "Kapusta kiszona",
+          "unit": "g"
+        },
+        {
+          "quantity": 120,
+          "name": "Boczek wędzony",
+          "unit": "g"
+        },
+        {
+          "quantity": 150,
+          "name": "Cebula",
+          "unit": "g"
+        },
+        {
+          "quantity": 20,
+          "name": "Olej",
+          "unit": "ml"
+        },
+        {
+          "quantity": 4,
+          "name": "Majeranek",
+          "unit": "g"
+        },
+        {
+          "quantity": 2,
+          "name": "Liść laurowy",
+          "unit": "szt."
+        },
+        {
+          "quantity": 3,
+          "name": "Ziele angielskie",
+          "unit": "szt.",
+          "preparation": "całe ziarna"
+        },
+        {
+          "quantity": 5,
+          "name": "Sól",
+          "unit": "g"
+        },
+        {
+          "quantity": 2,
+          "name": "Pieprz",
+          "unit": "g"
+        }
+      ],
+      "sourceTimesMinutes": {
+        "cooking": 120,
+        "preparation": 30
+      },
+      "title": "Żeberka w kapuście",
+      "sources": [
+        {
+          "title": "Żeberka w kapuście",
+          "usedFor": [
+            "Składniki i technika przygotowania dania."
+          ],
+          "publisher": "AniaGotuje.pl",
+          "accessDate": "2026-12-22",
+          "url": "https://aniagotuje.pl/przepis/zeberka-w-kapuscie"
+        }
+      ],
+      "variants": [
+        {
+          "device": "Piekarnik",
+          "steps": [
+            "Pokrój żeberka na porcje z jedną lub dwiema kostkami. Osusz i posól. Posiekaj boczek, cebulę pokrój w kostkę. Kapustę odciśnij i poszatkuj.",
+            "Obsmaż żeberka partiami na oleju po 3 minuty z każdej strony (6 minut łącznie). Na tej samej patelni podsmaż boczek i cebulę przez 8 minut.",
+            "Wymieszaj kapustę z majerankiem i przyprawami, ułóż w naczyniu z żeberkami. Przykryj i piecz w 180°C przez 120 minut, aż mięso będzie miękkie. Podaj gorące."
+          ],
+          "timeMinutes": {
+            "min": 120,
+            "max": 120
+          },
+          "id": "oven",
+          "verification": "Wersja do próby w domu. Czas zależy od wielkości porcji i urządzenia.",
+          "stepTimersMinutes": {
+            "2": 3,
+            "3": 120
+          },
+          "temperatureCelsius": 180
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 680,
+        "basis": "Szacunek na porcję; zależy od użytych produktów i ilości tłuszczu."
+      },
+      "id": "pl50-20"
+    },
+    {
+      "category": "Kolacje",
+      "servings": 4,
+      "ingredients": [
+        {
+          "quantity": 1,
+          "name": "Bagietka",
+          "unit": "szt."
+        },
+        {
+          "quantity": 300,
+          "name": "Pieczarki",
+          "unit": "g"
+        },
+        {
+          "quantity": 250,
+          "name": "Mozzarella",
+          "unit": "g"
+        },
+        {
+          "quantity": 15,
+          "name": "Masło",
+          "unit": "g"
+        },
+        {
+          "quantity": 2,
+          "name": "Zioła włoskie",
+          "unit": "g"
+        },
+        {
+          "quantity": 3,
+          "name": "Sól",
+          "unit": "g"
+        },
+        {
+          "quantity": 1,
+          "name": "Pieprz",
+          "unit": "g"
+        }
+      ],
+      "sourceTimesMinutes": {
+        "cooking": 10,
+        "preparation": 15
+      },
+      "title": "Zapiekanki z pieczarkami na bagietce",
+      "sources": [
+        {
+          "title": "Zapiekanki z pieczarkami na bagietce",
+          "usedFor": [
+            "Składniki i technika przygotowania dania."
+          ],
+          "publisher": "AniaGotuje.pl",
+          "accessDate": "2026-12-22",
+          "url": "https://aniagotuje.pl/przepis/zapiekanki"
+        }
+      ],
+      "variants": [
+        {
+          "device": "Piekarnik",
+          "steps": [
+            "Oczyść pieczarki i zetrzyj na grubych oczkach. Zetrzyj ser. Pokrój bagietkę na 4 porcje i przekrój wzdłuż.",
+            "Posmaruj pieczywo cienko masłem. Rozłóż pieczarki i ser, dopraw ziołami, solą i pieprzem.",
+            "Piecz na blasze w 200°C przez 10 minut, aż ser się roztopi, a brzegi będą złote. Podaj gorące."
+          ],
+          "timeMinutes": {
+            "min": 10,
+            "max": 10
+          },
+          "id": "oven",
+          "verification": "Wersja do próby w domu. Czas zależy od wielkości porcji i urządzenia.",
+          "stepTimersMinutes": {
+            "3": 10
+          },
+          "temperatureCelsius": 200
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 390,
+        "basis": "Szacunek na porcję; zależy od użytych produktów i ilości tłuszczu."
+      },
+      "id": "pl50-21"
+    },
+    {
+      "category": "Kolacje",
+      "servings": 4,
+      "ingredients": [
+        {
+          "quantity": 900,
+          "name": "Ziemniaki",
+          "unit": "g"
+        },
+        {
+          "quantity": 300,
+          "name": "Twaróg półtłusty",
+          "unit": "g"
+        },
+        {
+          "quantity": 100,
+          "name": "Śmietana 18%",
+          "unit": "g"
+        },
+        {
+          "quantity": 20,
+          "name": "Szczypiorek",
+          "unit": "g"
+        },
+        {
+          "quantity": 60,
+          "name": "Cebula",
+          "unit": "g"
+        },
+        {
+          "quantity": 8,
+          "name": "Sól",
+          "unit": "g"
+        },
+        {
+          "quantity": 2,
+          "name": "Pieprz",
+          "unit": "g"
+        }
+      ],
+      "sourceTimesMinutes": {
+        "cooking": 30,
+        "preparation": 15
+      },
+      "title": "Pyry z gzikiem",
+      "sources": [
+        {
+          "title": "Pyry z gzikiem",
+          "usedFor": [
+            "Składniki i technika przygotowania dania."
+          ],
+          "publisher": "AniaGotuje.pl",
+          "accessDate": "2026-12-22",
+          "url": "https://aniagotuje.pl/przepis/gzik"
+        }
+      ],
+      "variants": [
+        {
+          "device": "Garnek",
+          "steps": [
+            "Wyszoruj ziemniaki i włóż do garnka. Zalej wodą, dodaj sól i gotuj pod przykryciem 25–30 minut do miękkości.",
+            "Rozgnieć twaróg ze śmietaną. Drobno posiekaj cebulę i szczypiorek, wymieszaj z twarogiem. Dopraw solą i pieprzem.",
+            "Odcedź ziemniaki i przekrój większe na pół. Nałóż gzik, posyp szczypiorkiem i podaj."
+          ],
+          "timeMinutes": {
+            "min": 30,
+            "max": 30
+          },
+          "id": "pot",
+          "verification": "Wersja do próby w domu. Czas zależy od wielkości porcji i urządzenia.",
+          "stepTimersMinutes": {
+            "1": 30
+          }
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 320,
+        "basis": "Szacunek na porcję; zależy od użytych produktów i ilości tłuszczu."
+      },
+      "id": "pl50-22"
+    },
+    {
+      "category": "Kolacje",
+      "servings": 4,
+      "ingredients": [
+        {
+          "quantity": 300,
+          "name": "Filety śledziowe",
+          "unit": "g"
+        },
+        {
+          "quantity": 400,
+          "name": "Ziemniaki",
+          "unit": "g"
+        },
+        {
+          "quantity": 2,
+          "name": "Jajka",
+          "unit": "szt."
+        },
+        {
+          "quantity": 80,
+          "name": "Cebula",
+          "unit": "g"
+        },
+        {
+          "quantity": 120,
+          "name": "Ogórki kiszone",
+          "unit": "g"
+        },
+        {
+          "quantity": 80,
+          "name": "Majonez",
+          "unit": "g"
+        },
+        {
+          "quantity": 60,
+          "name": "Jogurt naturalny",
+          "unit": "g"
+        },
+        {
+          "quantity": 10,
+          "name": "Koperek",
+          "unit": "g"
+        },
+        {
+          "quantity": 2,
+          "name": "Pieprz",
+          "unit": "g"
+        }
+      ],
+      "sourceTimesMinutes": {
+        "cooking": 20,
+        "preparation": 50
+      },
+      "title": "Sałatka śledziowa z ziemniakami",
+      "sources": [
+        {
+          "title": "Sałatka śledziowa z ziemniakami",
+          "usedFor": [
+            "Składniki i technika przygotowania dania."
+          ],
+          "publisher": "AniaGotuje.pl",
+          "accessDate": "2026-12-22",
+          "url": "https://aniagotuje.pl/przepis/salatka-sledziowa-z-ziemniakami"
+        }
+      ],
+      "variants": [
+        {
+          "device": "Garnek",
+          "steps": [
+            "Ugotuj ziemniaki w mundurkach około 20 minut do miękkości oraz jajka na twardo przez 10 minut. Ostudź. Jeśli śledzie są słone, namocz je w zimnej wodzie i osusz.",
+            "Obierz ziemniaki i jajka. Pokrój je, śledzie i ogórki w kostkę około 1,5 cm. Posiekaj cebulę i koperek.",
+            "Wymieszaj składniki z majonezem i jogurtem. Dopraw pieprzem i schładzaj w lodówce minimum 30 minut. Podaj zimne."
+          ],
+          "timeMinutes": {
+            "min": 20,
+            "max": 20
+          },
+          "id": "pot",
+          "verification": "Wersja do próby w domu. Czas zależy od wielkości porcji i urządzenia.",
+          "stepTimersMinutes": {
+            "1": 20,
+            "3": 30
+          }
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 400,
+        "basis": "Szacunek na porcję; zależy od użytych produktów i ilości tłuszczu."
+      },
+      "id": "pl50-23"
+    },
+    {
+      "category": "Kolacje",
+      "servings": 8,
+      "ingredients": [
+        {
+          "quantity": 700,
+          "name": "Łopatka wieprzowa",
+          "unit": "g"
+        },
+        {
+          "quantity": 300,
+          "name": "Wołowina",
+          "unit": "g"
+        },
+        {
+          "quantity": 150,
+          "name": "Boczek",
+          "unit": "g"
+        },
+        {
+          "quantity": 150,
+          "name": "Cebula",
+          "unit": "g"
+        },
+        {
+          "quantity": 2,
+          "name": "Kajzerki",
+          "unit": "szt."
+        },
+        {
+          "quantity": 2,
+          "name": "Jajka",
+          "unit": "szt."
+        },
+        {
+          "quantity": 2,
+          "name": "Liść laurowy",
+          "unit": "szt."
+        },
+        {
+          "quantity": 3,
+          "name": "Ziele angielskie",
+          "unit": "szt.",
+          "preparation": "całe ziarna"
+        },
+        {
+          "quantity": 8,
+          "name": "Sól",
+          "unit": "g"
+        },
+        {
+          "quantity": 3,
+          "name": "Pieprz",
+          "unit": "g"
+        },
+        {
+          "quantity": 1,
+          "name": "Gałka muszkatołowa",
+          "unit": "g"
+        }
+      ],
+      "sourceTimesMinutes": {
+        "cooking": 180,
+        "preparation": 40
+      },
+      "title": "Pasztet domowy wieprzowo-wołowy",
+      "sources": [
+        {
+          "title": "Pasztet domowy wieprzowo-wołowy",
+          "usedFor": [
+            "Składniki i technika przygotowania dania."
+          ],
+          "publisher": "AniaGotuje.pl",
+          "accessDate": "2026-12-22",
+          "url": "https://aniagotuje.pl/przepis/pasztet"
+        },
+        {
+          "usedFor": [
+            "Minimalna temperatura wewnętrzna mięsa, drobiu lub ryby."
+          ],
+          "publisher": "FoodSafety.gov",
+          "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+          "title": "Safe Minimum Internal Temperatures",
+          "accessDate": "2026-12-22"
+        }
+      ],
+      "variants": [
+        {
+          "device": "Piekarnik",
+          "steps": [
+            "Pokrój mięsa i cebulę na kawałki. Włóż do garnka z liściem laurowym i zielem angielskim, zalej wodą i gotuj około 90 minut do miękkości. Namocz kajzerki w wywarze.",
+            "Ostudź mięso, usuń przyprawy i zmiel mięso z cebulą oraz kajzerkami. Wymieszaj z jajkami, solą, pieprzem i gałką. Przełóż do natłuszczonej formy.",
+            "Piecz w 180°C przez około 90 minut, aż wierzch się zrumieni, a środek osiągnie 74°C. Ostudź przed krojeniem i podaj w plastrach."
+          ],
+          "timeMinutes": {
+            "min": 180,
+            "max": 180
+          },
+          "id": "oven",
+          "verification": "Wersja do próby w domu. Czas zależy od wielkości porcji i urządzenia.",
+          "stepTimersMinutes": {
+            "1": 90,
+            "3": 90
+          },
+          "temperatureCelsius": 180
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 455,
+        "basis": "Szacunek na porcję; zależy od użytych produktów i ilości tłuszczu."
+      },
+      "id": "pl50-24"
+    },
+    {
+      "category": "Kolacje",
+      "servings": 4,
+      "ingredients": [
+        {
+          "quantity": 800,
+          "name": "Ziemniaki",
+          "unit": "g"
+        },
+        {
+          "quantity": 4,
+          "name": "Jajka",
+          "unit": "szt."
+        },
+        {
+          "quantity": 500,
+          "name": "Kefir",
+          "unit": "ml"
+        },
+        {
+          "quantity": 25,
+          "name": "Masło klarowane",
+          "unit": "g"
+        },
+        {
+          "quantity": 15,
+          "name": "Szczypiorek",
+          "unit": "g"
+        },
+        {
+          "quantity": 7,
+          "name": "Sól",
+          "unit": "g"
+        },
+        {
+          "quantity": 2,
+          "name": "Pieprz",
+          "unit": "g"
+        }
+      ],
+      "sourceTimesMinutes": {
+        "cooking": 25,
+        "preparation": 10
+      },
+      "title": "Ziemniaki z kefirem i jajkiem sadzonym",
+      "sources": [
+        {
+          "title": "Ziemniaki z kefirem i jajkiem sadzonym",
+          "usedFor": [
+            "Składniki i technika przygotowania dania."
+          ],
+          "publisher": "AniaGotuje.pl",
+          "accessDate": "2026-12-22",
+          "url": "https://aniagotuje.pl/przepis/jak-zrobic-jajko-sadzone"
+        },
+        {
+          "usedFor": [
+            "Minimalna temperatura wewnętrzna mięsa, drobiu lub ryby."
+          ],
+          "publisher": "FoodSafety.gov",
+          "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+          "title": "Safe Minimum Internal Temperatures",
+          "accessDate": "2026-12-22"
+        },
+        {
+          "usedFor": [
+            "Zalecenie gotowania jaj do ścięcia białka i żółtka."
+          ],
+          "publisher": "FoodSafety.gov",
+          "url": "https://www.foodsafety.gov/food-safety-charts/food-safety-by-type-of-food",
+          "title": "Food Safety by Type of Food",
+          "accessDate": "2026-12-22"
+        },
+        {
+          "publisher": "AniaGotuje.pl",
+          "title": "Gzik",
+          "url": "https://aniagotuje.pl/przepis/gzik",
+          "usedFor": [
+            "Technika gotowania ziemniaków w mundurkach i podania z twarogiem."
+          ],
+          "accessDate": "2026-12-22"
+        }
+      ],
+      "variants": [
+        {
+          "device": "Patelnia",
+          "steps": [
+            "Umyj i obierz ziemniaki. Pokrój na równe kawałki i włóż do osolonego wrzątku. Gotuj 20–25 minut do miękkości, odcedź.",
+            "Na patelni rozgrzej masło klarowane. Wbij jajka i smaż na małym ogniu 4–5 minut, aż białka i żółtka będą ścięte. Dopraw solą i pieprzem.",
+            "Podaj ziemniaki z kefirem i jajkiem sadzonym. Posyp posiekanym szczypiorkiem."
+          ],
+          "timeMinutes": {
+            "min": 25,
+            "max": 25
+          },
+          "id": "pan",
+          "verification": "Wersja do próby w domu. Czas zależy od wielkości porcji i urządzenia.",
+          "stepTimersMinutes": {
+            "1": 25,
+            "2": 5
+          }
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 330,
+        "basis": "Szacunek na porcję; zależy od użytych produktów i ilości tłuszczu."
+      },
+      "id": "pl50-25"
+    },
+    {
+      "id": "pl50-26",
+      "title": "Sałatka z tuńczykiem i ryżem",
+      "category": "Kolacje",
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 25,
+        "cookingMin": 20,
+        "cookingMax": 25,
+        "cooking": 22,
+        "totalMin": 45,
+        "totalMax": 50
+      },
+      "ingredients": [
+        {
+          "name": "Ryż biały",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "Tuńczyk odsączony",
+          "quantity": 160,
+          "unit": "g"
+        },
+        {
+          "name": "Kukurydza odsączona",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "Jajka",
+          "quantity": 3,
+          "unit": "szt."
+        },
+        {
+          "name": "Ogórki konserwowe",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "Majonez",
+          "quantity": 60,
+          "unit": "g"
+        },
+        {
+          "name": "Jogurt naturalny",
+          "quantity": 60,
+          "unit": "g"
+        },
+        {
+          "name": "Szczypiorek",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "unit": "g",
+          "quantity": 3,
+          "name": "Sól"
+        },
+        {
+          "unit": "g",
+          "quantity": 1,
+          "name": "Pieprz czarny"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 390,
+        "basis": "Szacunek na porcję na podstawie składników.",
+        "status": "Orientacyjna wartość na porcję."
+      },
+      "sources": [
+        {
+          "title": "Sałatka z tuńczykiem i ryżem",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/salatka-z-tunczykiem-i-ryzem",
+          "accessDate": "2026-12-22",
+          "usedFor": [
+            "Inspiracja do proporcji składników i techniki."
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "device": "Garnek",
+          "stepTimersMinutes": {
+            "1": 12,
+            "3": 10
+          },
+          "steps": [
+            "Ugotuj ryż w osolonej wodzie około 12 minut, odcedź i ostudź. Ugotuj jajka na twardo przez 9–10 minut, ostudź, obierz i pokrój.",
+            "Odsącz tuńczyka i kukurydzę. Pokrój ogórki. Wymieszaj majonez z jogurtem i pieprzem.",
+            "Połącz składniki z sosem, dopraw, posyp szczypiorkiem i schłódź w lodówce około 10 minut."
+          ],
+          "id": "pot",
+          "verification": "Czasy orientacyjne; sprawdź gotowość przed podaniem.",
+          "timeMinutes": {
+            "min": 20,
+            "max": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "pl50-27",
+      "title": "Makaron z twarogiem na słono",
+      "category": "Kolacje",
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 10,
+        "cookingMin": 20,
+        "cookingMax": 25,
+        "cooking": 22,
+        "totalMin": 30,
+        "totalMax": 35
+      },
+      "ingredients": [
+        {
+          "name": "Makaron świderki",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "name": "Twaróg półtłusty",
+          "quantity": 250,
+          "unit": "g"
+        },
+        {
+          "name": "Cebula",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "name": "Olej rzepakowy",
+          "quantity": 30,
+          "unit": "ml"
+        },
+        {
+          "name": "Szczypiorek",
+          "quantity": 15,
+          "unit": "g"
+        },
+        {
+          "unit": "g",
+          "quantity": 3,
+          "name": "Sól"
+        },
+        {
+          "unit": "g",
+          "quantity": 1,
+          "name": "Pieprz czarny"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 520,
+        "basis": "Szacunek na porcję na podstawie składników.",
+        "status": "Orientacyjna wartość na porcję."
+      },
+      "sources": [
+        {
+          "title": "Makaron z twarogiem na słono",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/makaron-z-twarogiem",
+          "accessDate": "2026-12-22",
+          "usedFor": [
+            "Inspiracja do proporcji składników i techniki."
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "device": "Patelnia",
+          "stepTimersMinutes": {
+            "1": 10,
+            "2": 10
+          },
+          "steps": [
+            "Ugotuj makaron al dente zgodnie z czasem podanym na opakowaniu, zwykle 8–10 minut, i odcedź.",
+            "Na oleju smaż cebulę przez około 10 minut, mieszając, aż zmięknie i się zezłoci.",
+            "Połącz makaron z pokruszonym twarogiem i cebulą, dopraw, posyp szczypiorkiem."
+          ],
+          "id": "pan",
+          "verification": "Czasy orientacyjne; sprawdź gotowość przed podaniem.",
+          "timeMinutes": {
+            "min": 20,
+            "max": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "pl50-28",
+      "title": "Placki z cukinii",
+      "category": "Kolacje",
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 20,
+        "cookingMin": 20,
+        "cookingMax": 25,
+        "cooking": 22,
+        "totalMin": 40,
+        "totalMax": 45
+      },
+      "ingredients": [
+        {
+          "name": "Cukinia",
+          "quantity": 700,
+          "unit": "g"
+        },
+        {
+          "name": "Jajka",
+          "quantity": 2,
+          "unit": "szt."
+        },
+        {
+          "name": "Mąka pszenna",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Czosnek",
+          "quantity": 1,
+          "unit": "ząbek"
+        },
+        {
+          "name": "Olej rzepakowy",
+          "quantity": 40,
+          "unit": "ml"
+        },
+        {
+          "name": "Szczypiorek",
+          "quantity": 15,
+          "unit": "g"
+        },
+        {
+          "unit": "g",
+          "quantity": 4,
+          "name": "Sól"
+        },
+        {
+          "unit": "g",
+          "quantity": 1,
+          "name": "Pieprz czarny"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 260,
+        "basis": "Szacunek na porcję na podstawie składników.",
+        "status": "Orientacyjna wartość na porcję."
+      },
+      "sources": [
+        {
+          "title": "Placki z cukinii",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/placki-z-cukinii",
+          "accessDate": "2026-12-22",
+          "usedFor": [
+            "Inspiracja do proporcji składników i techniki."
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "device": "Patelnia",
+          "stepTimersMinutes": {
+            "1": 10,
+            "3": 3
+          },
+          "steps": [
+            "Zetrzyj cukinię, posól, odstaw na 10 minut i dokładnie odciśnij płyn.",
+            "Wymieszaj z jajkami, mąką, czosnkiem i szczypiorkiem.",
+            "Smaż małe placki po 2–3 minuty z obu stron, łącznie około 6 minut na partię. Odsącz na papierze."
+          ],
+          "id": "pan",
+          "verification": "Czasy orientacyjne; sprawdź gotowość przed podaniem.",
+          "timeMinutes": {
+            "min": 20,
+            "max": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "pl50-29",
+      "title": "Smalec domowy z jabłkiem i cebulą",
+      "category": "Kolacje",
+      "servings": 10,
+      "sourceTimesMinutes": {
+        "preparation": 60,
+        "cookingMin": 45,
+        "cookingMax": 50,
+        "cooking": 47,
+        "totalMin": 105,
+        "totalMax": 110
+      },
+      "ingredients": [
+        {
+          "name": "Słonina wieprzowa",
+          "quantity": 700,
+          "unit": "g"
+        },
+        {
+          "name": "Jabłko",
+          "quantity": 1,
+          "unit": "szt."
+        },
+        {
+          "name": "Cebula",
+          "quantity": 1,
+          "unit": "szt."
+        },
+        {
+          "name": "Majeranek",
+          "quantity": 2,
+          "unit": "g"
+        },
+        {
+          "name": "Sól",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "name": "Pieprz",
+          "quantity": 1,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 390,
+        "basis": "Szacunek na porcję na podstawie składników.",
+        "status": "Orientacyjna wartość na porcję."
+      },
+      "sources": [
+        {
+          "title": "Smalec domowy z jabłkiem i cebulą",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/domowy-smalec",
+          "accessDate": "2026-12-22",
+          "usedFor": [
+            "Inspiracja do proporcji składników i techniki."
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "device": "Garnek",
+          "stepTimersMinutes": {
+            "2": 35,
+            "3": 7
+          },
+          "steps": [
+            "Pokrój słoninę, obierz i pokrój jabłko, posiekaj cebulę.",
+            "Wytapiaj słoninę na małym ogniu przez około 35 minut, mieszając co kilka minut, aż skwarki będą złote.",
+            "Dodaj cebulę i jabłko, smaż 5–7 minut. Zdejmij z ognia, dopraw majerankiem, solą i pieprzem, przelej do słoika i ostudź."
+          ],
+          "id": "pot",
+          "verification": "Czasy orientacyjne; sprawdź gotowość przed podaniem.",
+          "timeMinutes": {
+            "min": 45,
+            "max": 50
+          }
+        }
+      ]
+    },
+    {
+      "id": "pl50-30",
+      "title": "Sałatka ziemniaczana z ogórkiem kiszonym",
+      "category": "Kolacje",
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 25,
+        "cookingMin": 25,
+        "cookingMax": 30,
+        "cooking": 27,
+        "totalMin": 50,
+        "totalMax": 55
+      },
+      "ingredients": [
+        {
+          "name": "Ziemniaki",
+          "quantity": 800,
+          "unit": "g"
+        },
+        {
+          "name": "Ogórki kiszone",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "name": "Cebula czerwona",
+          "quantity": 80,
+          "unit": "g"
+        },
+        {
+          "name": "Śmietana 18%",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Majonez",
+          "quantity": 50,
+          "unit": "g"
+        },
+        {
+          "name": "Musztarda",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "name": "Szczypiorek",
+          "quantity": 15,
+          "unit": "g"
+        },
+        {
+          "unit": "g",
+          "quantity": 3,
+          "name": "Sól"
+        },
+        {
+          "unit": "g",
+          "quantity": 1,
+          "name": "Pieprz czarny"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 290,
+        "basis": "Szacunek na porcję na podstawie składników.",
+        "status": "Orientacyjna wartość na porcję."
+      },
+      "sources": [
+        {
+          "title": "Sałatka ziemniaczana z ogórkiem kiszonym",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/salatka-ziemniaczana-do-grilla",
+          "accessDate": "2026-12-22",
+          "usedFor": [
+            "Inspiracja do proporcji składników i techniki."
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "device": "Garnek",
+          "stepTimersMinutes": {
+            "1": 25
+          },
+          "steps": [
+            "Umyj ziemniaki i gotuj w mundurkach w osolonej wodzie przez 20–25 minut, aż będą miękkie. Ostudź.",
+            "Pokrój ziemniaki, ogórki i cebulę.",
+            "Połącz śmietanę, majonez i musztardę, wymieszaj z warzywami, dopraw i schłódź."
+          ],
+          "id": "pot",
+          "verification": "Czasy orientacyjne; sprawdź gotowość przed podaniem.",
+          "timeMinutes": {
+            "min": 25,
+            "max": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "pl50-31",
+      "title": "Koreczki z kabanosem i salami",
+      "category": "Przekąski",
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 25,
+        "cooking": 0
+      },
+      "ingredients": [
+        {
+          "name": "Kabanosy",
+          "quantity": 80,
+          "unit": "g"
+        },
+        {
+          "name": "Ser gouda",
+          "quantity": 80,
+          "unit": "g",
+          "preparation": "8 cienkich pasków"
+        },
+        {
+          "name": "Korniszony",
+          "quantity": 40,
+          "unit": "g"
+        },
+        {
+          "name": "Oliwki czarne bez pestek",
+          "quantity": 8,
+          "unit": "szt."
+        },
+        {
+          "name": "Natka pietruszki",
+          "quantity": 4,
+          "unit": "g"
+        },
+        {
+          "name": "Ogórek świeży",
+          "quantity": 120,
+          "unit": "g"
+        },
+        {
+          "name": "Sałata",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "name": "Salami",
+          "quantity": 60,
+          "unit": "g",
+          "preparation": "8 plastrów"
+        },
+        {
+          "name": "Ser typu feta",
+          "quantity": 60,
+          "unit": "g"
+        },
+        {
+          "name": "Pomidorki koktajlowe",
+          "quantity": 8,
+          "unit": "szt."
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 295,
+        "basis": "Porcja to cztery koreczki, po dwa z każdego rodzaju. Szacunek dla 80 g kabanosów i 60 g salami.",
+        "status": "Wartość orientacyjna na porcję."
+      },
+      "variants": [
+        {
+          "id": "no-cook",
+          "device": "Bez gotowania",
+          "timeMinutes": {
+            "min": 0,
+            "max": 0
+          },
+          "verification": "Wersja do próby w domu. Czasy i porcje są orientacyjne.",
+          "stepTimersMinutes": {
+            "3": 10
+          },
+          "steps": [
+            "Podziel kabanosy na osiem kawałków. Każdy owiń paskiem goudy. Na wykałaczki nadziej oliwkę, plasterek korniszona i listek natki. Wbij w serowe roladki.",
+            "Umyj warzywa. Pokrój ogórek na osiem grubych plastrów i połóż na każdym kawałek sałaty. Owiń kostki fety plastrami salami i ułóż na sałacie. Zepnij wykałaczkami z pomidorkami.",
+            "Ustaw oba rodzaje koreczków na półmisku, zostawiając miejsce na uchwycenie patyczków. Wstaw na 10 minut do lodówki przed podaniem."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Koreczki",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/koreczki",
+          "usedFor": [
+            "Dwie kompozycje koreczków z wędliną i serem."
+          ],
+          "accessDate": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "pl50-32",
+      "title": "Roladki z szynki z pastą jajeczną",
+      "category": "Przekąski",
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 25,
+        "cooking": 0
+      },
+      "ingredients": [
+        {
+          "name": "Szynka konserwowa",
+          "quantity": 200,
+          "unit": "g",
+          "preparation": "8 dużych plastrów"
+        },
+        {
+          "name": "Jajka",
+          "quantity": 3,
+          "unit": "szt.",
+          "preparation": "ugotowane na twardo"
+        },
+        {
+          "name": "Ogórek kiszony",
+          "quantity": 60,
+          "unit": "g"
+        },
+        {
+          "name": "Szczypiorek",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "name": "Majonez",
+          "quantity": 30,
+          "unit": "g"
+        },
+        {
+          "name": "Musztarda",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "name": "Pieprz",
+          "quantity": 1,
+          "unit": "szczypta"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 160,
+        "basis": "Dwie roladki na porcję. Uwzględniono 200 g szynki, trzy jajka i 30 g majonezu.",
+        "status": "Wartość orientacyjna na porcję."
+      },
+      "variants": [
+        {
+          "id": "no-cook",
+          "device": "Bez gotowania",
+          "timeMinutes": {
+            "min": 0,
+            "max": 0
+          },
+          "verification": "Wersja do próby w domu. Czasy i porcje są orientacyjne.",
+          "stepTimersMinutes": {
+            "3": 10
+          },
+          "steps": [
+            "Obierz ugotowane na twardo jajka i drobno posiekaj. Pokrój ogórek w małą kostkę i odciśnij. Posiekaj szczypiorek. Wymieszaj z jajkami, ogórkiem, majonezem, musztardą i pieprzem.",
+            "Osusz plastry szynki papierowym ręcznikiem. Podziel pastę na osiem porcji i nałóż po jednej wzdłuż krótszego brzegu każdego plastra. Zwiń dość ciasno, żeby nadzienie pozostało w środku.",
+            "Ułóż roladki łączeniem do dołu i schłódź przez 10 minut. Przed podaniem przekrój ukośnie, żeby odsłonić nadzienie."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Roladki z szynki",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/roladki-z-szynki",
+          "usedFor": [
+            "Gęste nadzienie z jajek i zwijanie plastrów szynki."
+          ],
+          "accessDate": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "pl50-33",
+      "title": "Jajka faszerowane pieczarkami i papryką",
+      "category": "Przekąski",
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 15,
+        "cooking": 18
+      },
+      "ingredients": [
+        {
+          "name": "Jajka",
+          "quantity": 4,
+          "unit": "szt."
+        },
+        {
+          "name": "Pieczarki",
+          "quantity": 160,
+          "unit": "g"
+        },
+        {
+          "name": "Papryka czerwona",
+          "quantity": 50,
+          "unit": "g"
+        },
+        {
+          "name": "Cebula",
+          "quantity": 40,
+          "unit": "g"
+        },
+        {
+          "name": "Olej rzepakowy",
+          "quantity": 10,
+          "unit": "ml"
+        },
+        {
+          "name": "Majonez",
+          "quantity": 30,
+          "unit": "g"
+        },
+        {
+          "name": "Koperek",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "name": "Sól",
+          "quantity": 1,
+          "unit": "szczypta"
+        },
+        {
+          "name": "Pieprz",
+          "quantity": 1,
+          "unit": "szczypta"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 175,
+        "basis": "Dwie połówki jajka na porcję. Wliczono 30 g majonezu i 10 ml oleju.",
+        "status": "Wartość orientacyjna na porcję."
+      },
+      "variants": [
+        {
+          "id": "pot",
+          "device": "Garnek",
+          "timeMinutes": {
+            "min": 18,
+            "max": 18
+          },
+          "verification": "Wersja do próby w domu. Czasy i porcje są orientacyjne.",
+          "stepTimersMinutes": {
+            "1": 10,
+            "2": 8
+          },
+          "steps": [
+            "Jajka zalej wodą i gotuj 10 minut od zagotowania. Schłódź w zimnej wodzie i obierz. Przekrój wzdłuż i wyjmij żółtka do miseczki.",
+            "Oczyść pieczarki. Pokrój je razem z papryką i cebulą w drobną kostkę. Smaż na oleju na patelni około 8 minut, mieszając, aż płyn odparuje. Ostudź.",
+            "Żółtka rozgnieć z większością majonezu. Połącz z warzywami i pieczarkami, dopraw solą oraz pieprzem. Napełnij białka farszem i udekoruj resztą majonezu oraz koperkiem."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Jajka faszerowane pieczarkami",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/jajka-faszerowane-pieczarkami",
+          "usedFor": [
+            "Przygotowanie farszu z pieczarek, papryki i żółtek."
+          ],
+          "accessDate": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "pl50-34",
+      "title": "Cebularze z makiem",
+      "category": "Przekąski",
+      "servings": 6,
+      "sourceTimesMinutes": {
+        "preparation": 100,
+        "cooking": 18
+      },
+      "ingredients": [
+        {
+          "name": "Mąka pszenna",
+          "quantity": 350,
+          "unit": "g"
+        },
+        {
+          "name": "Mleko 2%",
+          "quantity": 200,
+          "unit": "ml"
+        },
+        {
+          "name": "Drożdże suszone instant",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "name": "Olej rzepakowy",
+          "quantity": 25,
+          "unit": "ml"
+        },
+        {
+          "name": "Cukier",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "name": "Sól",
+          "quantity": 7,
+          "unit": "g"
+        },
+        {
+          "name": "Cebula",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "name": "Mak niebieski",
+          "quantity": 20,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 290,
+        "basis": "Jeden cebularz z sześciu. Przyjęto 350 g mąki, 300 g cebuli i 20 g maku na całość.",
+        "status": "Wartość orientacyjna na porcję."
+      },
+      "variants": [
+        {
+          "id": "oven",
+          "device": "Piekarnik",
+          "program": "Góra i dół",
+          "temperatureCelsius": 200,
+          "timeMinutes": {
+            "min": 18,
+            "max": 18
+          },
+          "verification": "Wersja do próby w domu. Czasy i porcje są orientacyjne.",
+          "stepTimersMinutes": {
+            "2": 60,
+            "3": 20,
+            "4": 18
+          },
+          "steps": [
+            "Pokrój obraną cebulę w grubą kostkę. Przelej wrzątkiem na sitku, odsącz i ostudź. Wymieszaj z makiem, 10 ml oleju oraz 2 g soli.",
+            "Odłóż łyżkę mleka do posmarowania brzegów. Połącz mąkę z drożdżami, cukrem i pozostałą solą. Dodaj letnie mleko i resztę oleju. Wyrób elastyczne ciasto, przykryj i zostaw na 60 minut, aż podwoi objętość.",
+            "Podziel ciasto na sześć kulek. Spłaszcz je na blasze z papierem do pieczenia i zrób w środku zagłębienia. Wypełnij cebulą z makiem. Odstaw pod przykryciem na 20 minut. Rozgrzej piekarnik do 200°C.",
+            "Posmaruj brzegi odłożonym mlekiem. Piecz w 200°C, grzanie góra i dół, około 18 minut, aż brzegi się zezłocą. Lekko przestudź i podaj."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Cebularz",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/cebularz",
+          "usedFor": [
+            "Rozłożenie cebuli z makiem na drożdżowych plackach."
+          ],
+          "accessDate": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "pl50-35",
+      "title": "Paluchy chlebowe z makiem",
+      "category": "Przekąski",
+      "servings": 6,
+      "sourceTimesMinutes": {
+        "preparation": 80,
+        "cooking": 15
+      },
+      "ingredients": [
+        {
+          "name": "Mąka pszenna",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "name": "Woda",
+          "quantity": 180,
+          "unit": "ml"
+        },
+        {
+          "name": "Drożdże suszone instant",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "name": "Olej rzepakowy",
+          "quantity": 15,
+          "unit": "ml"
+        },
+        {
+          "name": "Sól",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "name": "Żółtko",
+          "quantity": 1,
+          "unit": "szt."
+        },
+        {
+          "name": "Mak niebieski",
+          "quantity": 20,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 225,
+        "basis": "Dwa paluchy z dwunastu na porcję. Wliczono mak i żółtko do posmarowania.",
+        "status": "Wartość orientacyjna na porcję."
+      },
+      "variants": [
+        {
+          "id": "oven",
+          "device": "Piekarnik",
+          "program": "Góra i dół",
+          "temperatureCelsius": 200,
+          "timeMinutes": {
+            "min": 15,
+            "max": 15
+          },
+          "verification": "Wersja do próby w domu. Czasy i porcje są orientacyjne.",
+          "stepTimersMinutes": {
+            "1": 45,
+            "2": 15,
+            "3": 15
+          },
+          "steps": [
+            "Wymieszaj mąkę, drożdże i sól. Dodaj 175 ml letniej wody i olej. Wyrabiaj, aż ciasto będzie gładkie. Przykryj i odstaw w ciepłe miejsce na 45 minut, aż wyraźnie urośnie.",
+            "Rozwałkuj ciasto na prostokąt około 24 × 30 cm. Potnij na dwanaście pasków długości 30 cm. Skręć każdy pasek wokół własnej osi i ułóż na blasze z papierem. Przykryj na 15 minut. Rozgrzej piekarnik do 200°C.",
+            "Roztrzep żółtko z pozostałymi 5 ml wody. Posmaruj paluchy i oprósz makiem. Piecz około 15 minut w 200°C, grzanie góra i dół.",
+            "Kiedy paluchy się zrumienią, przenieś je na kratkę. Poczekaj, aż odparują od spodu, i podaj."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Paluchy chlebowe",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/paluchy-chlebowe-z-makiem",
+          "usedFor": [
+            "Skręcanie pasków ciasta oraz posypywanie ich makiem przed pieczeniem."
+          ],
+          "accessDate": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "pl50-36",
+      "title": "Ogórki małosolne z koprem i chrzanem",
+      "category": "Przekąski",
+      "servings": 8,
+      "sourceTimesMinutes": {
+        "preparation": 2925,
+        "cooking": 0
+      },
+      "ingredients": [
+        {
+          "name": "Ogórki gruntowe",
+          "quantity": 1000,
+          "unit": "g",
+          "preparation": "małe, jędrne"
+        },
+        {
+          "name": "Woda",
+          "quantity": 1500,
+          "unit": "ml",
+          "preparation": "przegotowana i ostudzona"
+        },
+        {
+          "name": "Sól kamienna",
+          "quantity": 30,
+          "unit": "g"
+        },
+        {
+          "name": "Koper z baldachami",
+          "quantity": 3,
+          "unit": "szt."
+        },
+        {
+          "name": "Czosnek",
+          "quantity": 5,
+          "unit": "ząbków"
+        },
+        {
+          "name": "Korzeń chrzanu",
+          "quantity": 25,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 20,
+        "basis": "Około 125 g ogórków na porcję. Zalewy i przypraw do kiszenia nie wliczono. Czas obejmuje dwie doby oczekiwania.",
+        "status": "Wartość orientacyjna na porcję."
+      },
+      "variants": [
+        {
+          "id": "no-cook",
+          "device": "Bez gotowania",
+          "timeMinutes": {
+            "min": 0,
+            "max": 0
+          },
+          "verification": "Wersja do próby w domu. Czasy i porcje są orientacyjne.",
+          "stepTimersMinutes": {
+            "1": 30
+          },
+          "steps": [
+            "Przebierz ogórki i wybierz nieuszkodzone. Umyj je dokładnie wraz z koprem. Zanurz ogórki w zimnej wodzie na 30 minut i odcedź. Obierz czosnek i chrzan. Przekrój ząbki na pół, a korzeń pokrój w słupki.",
+            "Rozpuść sól w przygotowanej wodzie. W czystym naczyniu kamionkowym o pojemności 3 l ułóż ogórki na przemian z koprem, czosnkiem i chrzanem. Wlej zalewę.",
+            "Dociśnij ogórki czystym talerzykiem, tak aby pozostały całkowicie zanurzone. Przykryj naczynie luźno i odstaw na 2 doby w temperaturze pokojowej. Gdy ogórki będą lekko kwaśne, podaj, a resztę przełóż z zalewą do lodówki."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Ogórki małosolne",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/domowe-ogorki-malosolne",
+          "usedFor": [
+            "Układanie ogórków z przyprawami, obciążenie i dwudniowe kiszenie."
+          ],
+          "accessDate": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "pl50-37",
+      "title": "Śledzie w oleju z cebulą",
+      "category": "Przekąski",
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 195,
+        "cooking": 0
+      },
+      "ingredients": [
+        {
+          "name": "Filety śledziowe solone",
+          "quantity": 400,
+          "unit": "g",
+          "preparation": "gotowe do spożycia po odsoleniu"
+        },
+        {
+          "name": "Mleko 2%",
+          "quantity": 400,
+          "unit": "ml"
+        },
+        {
+          "name": "Cebula",
+          "quantity": 120,
+          "unit": "g"
+        },
+        {
+          "name": "Olej rzepakowy",
+          "quantity": 180,
+          "unit": "ml"
+        },
+        {
+          "name": "Pieprz",
+          "quantity": 2,
+          "unit": "szczypty"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 285,
+        "basis": "Na osobę przyjęto 100 g filetów i około 10 ml oleju, który zostaje na kawałkach po odsączeniu. Mleko do moczenia pominięto.",
+        "status": "Wartość orientacyjna na porcję."
+      },
+      "variants": [
+        {
+          "id": "no-cook",
+          "device": "Bez gotowania",
+          "timeMinutes": {
+            "min": 0,
+            "max": 0
+          },
+          "verification": "Wersja do próby w domu. Czasy i porcje są orientacyjne.",
+          "stepTimersMinutes": {
+            "1": 60,
+            "3": 120
+          },
+          "steps": [
+            "Opłucz filety z solanki, włóż do miski i zalej zimnym mlekiem. Mocz w lodówce przez 60 minut. Odlej mleko, osusz rybę i pokrój w poprzek na kawałki po 3 cm.",
+            "Cebulę drobno pokrój, przelej wrzątkiem na sitku, odsącz i ostudź. Układaj śledzie i cebulę warstwami w dwóch czystych słoikach po około 400 ml, oprósz pieprzem.",
+            "Wlej olej tak, by zakrył rybę. Zamknij słoiki i wstaw do lodówki na co najmniej 120 minut. Podaj śledzie z cebulą, odsączając nadmiar oleju."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Śledź w oleju",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/sledz-w-oleju",
+          "usedFor": [
+            "Moczenie filetów i przekładanie śledzi cebulą w słoikach."
+          ],
+          "accessDate": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "pl50-38",
+      "title": "Sałatka z pora, jajek i kukurydzy",
+      "category": "Przekąski",
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 25,
+        "cooking": 10
+      },
+      "ingredients": [
+        {
+          "name": "Jajka",
+          "quantity": 4,
+          "unit": "szt."
+        },
+        {
+          "name": "Por",
+          "quantity": 120,
+          "unit": "g",
+          "preparation": "biała i jasnozielona część"
+        },
+        {
+          "name": "Ogórki konserwowe",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Kukurydza konserwowa",
+          "quantity": 120,
+          "unit": "g",
+          "preparation": "po odsączeniu"
+        },
+        {
+          "name": "Groszek konserwowy",
+          "quantity": 100,
+          "unit": "g",
+          "preparation": "po odsączeniu"
+        },
+        {
+          "name": "Majonez",
+          "quantity": 50,
+          "unit": "g"
+        },
+        {
+          "name": "Jogurt naturalny",
+          "quantity": 50,
+          "unit": "g"
+        },
+        {
+          "name": "Szczypiorek",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "name": "Sól",
+          "quantity": 1,
+          "unit": "szczypta"
+        },
+        {
+          "name": "Pieprz",
+          "quantity": 1,
+          "unit": "szczypta"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 235,
+        "basis": "Na porcję przypada jedno jajko, 12,5 g majonezu oraz jedna czwarta warzyw i jogurtu.",
+        "status": "Wartość orientacyjna na porcję."
+      },
+      "variants": [
+        {
+          "id": "pot",
+          "device": "Garnek",
+          "timeMinutes": {
+            "min": 10,
+            "max": 10
+          },
+          "verification": "Wersja do próby w domu. Czasy i porcje są orientacyjne.",
+          "stepTimersMinutes": {
+            "1": 10,
+            "3": 10
+          },
+          "steps": [
+            "Zalej jajka wodą i gotuj 10 minut od zagotowania. Ostudź w zimnej wodzie i obierz. Odłóż kilka plasterków do dekoracji, pozostałe jajka pokrój w kostkę.",
+            "Przetnij por wzdłuż i wypłucz między warstwami. Osusz i posiekaj w cienkie półkrążki. Pokrój ogórki w kostkę. Na sitku odsącz ogórki, kukurydzę oraz groszek.",
+            "Połącz warzywa i jajka z majonezem oraz jogurtem. Dopraw solą i pieprzem, schłódź przez 10 minut. Udekoruj plasterkami jajka i posiekanym szczypiorkiem."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Sałatka z pora i jajek",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/salatka-z-pora-i-jajek",
+          "usedFor": [
+            "Zestaw warzyw, krojenie pora i połączenie z jajkami oraz kremowym sosem."
+          ],
+          "accessDate": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "pl50-39",
+      "title": "Paszteciki z kapustą i grzybami",
+      "category": "Przekąski",
+      "servings": 8,
+      "sourceTimesMinutes": {
+        "preparation": 105,
+        "cooking": 20
+      },
+      "ingredients": [
+        {
+          "name": "Kapusta kiszona",
+          "quantity": 400,
+          "unit": "g"
+        },
+        {
+          "name": "Grzyby suszone",
+          "quantity": 25,
+          "unit": "g",
+          "preparation": "podgrzybki, wcześniej namoczone"
+        },
+        {
+          "name": "Cebula",
+          "quantity": 80,
+          "unit": "g"
+        },
+        {
+          "name": "Olej rzepakowy",
+          "quantity": 15,
+          "unit": "ml"
+        },
+        {
+          "name": "Woda",
+          "quantity": 150,
+          "unit": "ml"
+        },
+        {
+          "name": "Liść laurowy",
+          "quantity": 1,
+          "unit": "szt."
+        },
+        {
+          "name": "Pieprz",
+          "quantity": 2,
+          "unit": "szczypty"
+        },
+        {
+          "name": "Mąka pszenna",
+          "quantity": 350,
+          "unit": "g"
+        },
+        {
+          "name": "Drożdże suszone instant",
+          "quantity": 6,
+          "unit": "g"
+        },
+        {
+          "name": "Mleko 2%",
+          "quantity": 170,
+          "unit": "ml"
+        },
+        {
+          "name": "Masło",
+          "quantity": 45,
+          "unit": "g"
+        },
+        {
+          "name": "Jajko",
+          "quantity": 1,
+          "unit": "szt."
+        },
+        {
+          "name": "Cukier",
+          "quantity": 8,
+          "unit": "g"
+        },
+        {
+          "name": "Sól",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "name": "Sezam",
+          "quantity": 12,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 265,
+        "basis": "Porcja to dwa paszteciki z szesnastu. Wliczono farsz i sezam oraz masło w cieście.",
+        "status": "Wartość orientacyjna na porcję."
+      },
+      "variants": [
+        {
+          "id": "oven",
+          "device": "Piekarnik",
+          "program": "Góra i dół",
+          "temperatureCelsius": 190,
+          "timeMinutes": {
+            "min": 20,
+            "max": 20
+          },
+          "verification": "Wersja do próby w domu. Czasy i porcje są orientacyjne.",
+          "stepTimersMinutes": {
+            "1": 60,
+            "2": 35,
+            "3": 15,
+            "4": 20
+          },
+          "steps": [
+            "Wymieszaj mąkę z drożdżami, cukrem i solą. Roztrzep jajko i odłóż łyżkę do posmarowania. Resztę połącz z letnim mlekiem, dodaj do mąki. Wyrób z miękkim masłem na gładkie ciasto. Przykryj na 60 minut, aż podwoi objętość.",
+            "Podczas wyrastania ciasta posiekaj odciśniętą kapustę, cebulę i odsączone, wcześniej namoczone grzyby. W garnku zeszklij cebulę na oleju. Dodaj grzyby, kapustę, wodę i liść laurowy. Duś około 35 minut, aż składniki zmiękną. Wyjmij liść, odparuj płyn, dopraw pieprzem i wystudź farsz.",
+            "Rozwałkuj ciasto na dwa prostokąty po 12 × 40 cm. Na każdym wzdłuż dłuższego brzegu ułóż połowę farszu. Zwiń, zlep brzegi i podziel każdy wałek na osiem części. Ułóż złączeniem w dół na papierze do pieczenia i odstaw na 15 minut. Rozgrzej piekarnik do 190°C.",
+            "Posmaruj paszteciki odłożonym jajkiem i posyp sezamem. Piecz w 190°C, grzanie góra i dół, około 20 minut, aż będą złociste. Przestudź i podaj."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Paszteciki wigilijne",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/paszteciki-wigilijne",
+          "usedFor": [
+            "Drożdżowe paszteciki formowane z długich pasków ciasta i nadzienia z kapusty z grzybami. Czas zakłada użycie namoczonych grzybów i przygotowanie farszu podczas wyrastania ciasta."
+          ],
+          "accessDate": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "pl50-40",
+      "title": "Pieczarki w cieście serowym i chrupiącej panierce",
+      "category": "Przekąski",
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 15,
+        "cooking": 12
+      },
+      "ingredients": [
+        {
+          "name": "Pieczarki",
+          "quantity": 400,
+          "unit": "g",
+          "preparation": "małe, podobnej wielkości"
+        },
+        {
+          "name": "Jajka",
+          "quantity": 2,
+          "unit": "szt."
+        },
+        {
+          "name": "Mleko 2%",
+          "quantity": 60,
+          "unit": "ml"
+        },
+        {
+          "name": "Mąka pszenna",
+          "quantity": 70,
+          "unit": "g"
+        },
+        {
+          "name": "Ser gouda",
+          "quantity": 40,
+          "unit": "g"
+        },
+        {
+          "name": "Bułka tarta",
+          "quantity": 90,
+          "unit": "g"
+        },
+        {
+          "name": "Sól",
+          "quantity": 2,
+          "unit": "g"
+        },
+        {
+          "name": "Pieprz",
+          "quantity": 1,
+          "unit": "szczypta"
+        },
+        {
+          "name": "Olej rzepakowy",
+          "quantity": 500,
+          "unit": "ml",
+          "preparation": "do głębokiego smażenia"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 330,
+        "basis": "Przyjęto, że na porcję przypada 100 g pieczarek, jedna czwarta panierki i około 10 ml wchłoniętego oleju.",
+        "status": "Wartość orientacyjna na porcję."
+      },
+      "variants": [
+        {
+          "id": "pot",
+          "device": "Garnek",
+          "timeMinutes": {
+            "min": 12,
+            "max": 12
+          },
+          "verification": "Wersja do próby w domu. Czasy i porcje są orientacyjne.",
+          "stepTimersMinutes": {
+            "3": 4
+          },
+          "steps": [
+            "Oczyść pieczarki, skróć trzonki i dokładnie osusz grzyby. Zetrzyj ser na drobnych oczkach.",
+            "Roztrzep jajka z mlekiem. Wymieszaj z mąką, serem, solą i pieprzem. Do osobnej miski wsyp bułkę tartą. Każdą pieczarkę zanurz w gęstym cieście i obtocz w bułce.",
+            "W niewielkim wysokim garnku rozgrzej olej do 170°C. Smaż pieczarki w trzech partiach po około 4 minuty. Ostrożnie obracaj łyżką cedzakową, żeby panierka zrumieniła się równomiernie.",
+            "Wyjmuj grzyby łyżką cedzakową i odsączaj na ręczniku papierowym. Przekrój największą pieczarkę i sprawdź, czy grzyb zmiękł, a ciasto się ścięło. Podaj na ciepło."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Pieczarki w cieście",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/pieczarki-w-ciescie",
+          "usedFor": [
+            "Dwustopniowe panierowanie całych pieczarek i smażenie partiami."
+          ],
+          "accessDate": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "pl50-41",
+      "title": "Budyń waniliowy",
+      "category": "Desery",
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 5,
+        "cookingMin": 10,
+        "cookingMax": 15,
+        "cooking": 12,
+        "totalMin": 15,
+        "totalMax": 20
+      },
+      "ingredients": [
+        {
+          "name": "Mleko",
+          "quantity": 700,
+          "unit": "ml"
+        },
+        {
+          "name": "Żółtka",
+          "quantity": 2,
+          "unit": "szt."
+        },
+        {
+          "name": "Skrobia ziemniaczana",
+          "quantity": 30,
+          "unit": "g"
+        },
+        {
+          "name": "Cukier",
+          "quantity": 60,
+          "unit": "g"
+        },
+        {
+          "name": "Masło",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "name": "Ekstrakt waniliowy",
+          "quantity": 5,
+          "unit": "ml"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 220,
+        "basis": "Szacunek na porcję na podstawie składników.",
+        "status": "Orientacyjna wartość na porcję."
+      },
+      "sources": [
+        {
+          "title": "Budyń waniliowy",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/budyn",
+          "accessDate": "2026-12-22",
+          "usedFor": [
+            "Inspiracja do proporcji składników i techniki."
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "device": "Garnek",
+          "stepTimersMinutes": {
+            "2": 8
+          },
+          "steps": [
+            "Odlej część zimnego mleka i rozmieszaj w nim skrobię oraz żółtka.",
+            "Pozostałe mleko podgrzej z cukrem i wanilią. Wlej mieszaninę skrobiową, cały czas mieszając. Gotuj 8 minut na małym ogniu do zgęstnienia.",
+            "Wmieszaj masło i rozlej do miseczek."
+          ],
+          "id": "pot",
+          "verification": "Czasy orientacyjne; sprawdź gotowość przed podaniem.",
+          "timeMinutes": {
+            "min": 10,
+            "max": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "pl50-42",
+      "title": "Karpatka",
+      "category": "Desery",
+      "servings": 12,
+      "sourceTimesMinutes": {
+        "preparation": 143,
+        "cookingMin": 45,
+        "cookingMax": 50,
+        "cooking": 47,
+        "totalMin": 185,
+        "totalMax": 195
+      },
+      "ingredients": [
+        {
+          "name": "Woda",
+          "quantity": 250,
+          "unit": "ml"
+        },
+        {
+          "name": "Masło do ciasta i kremu",
+          "quantity": 350,
+          "unit": "g"
+        },
+        {
+          "name": "Mąka pszenna",
+          "quantity": 180,
+          "unit": "g"
+        },
+        {
+          "name": "Jajka",
+          "quantity": 5,
+          "unit": "szt."
+        },
+        {
+          "name": "Mleko",
+          "quantity": 700,
+          "unit": "ml"
+        },
+        {
+          "name": "Cukier",
+          "quantity": 120,
+          "unit": "g"
+        },
+        {
+          "name": "Budyń waniliowy",
+          "quantity": 80,
+          "unit": "g"
+        },
+        {
+          "name": "Cukier puder",
+          "quantity": 10,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 390,
+        "basis": "Szacunek na porcję na podstawie składników.",
+        "status": "Orientacyjna wartość na porcję."
+      },
+      "sources": [
+        {
+          "title": "Karpatka",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/karpatka-z-kremem-budyniowym",
+          "accessDate": "2026-12-22",
+          "usedFor": [
+            "Inspiracja do proporcji składników i techniki."
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "device": "Piekarnik",
+          "stepTimersMinutes": {
+            "1": 10,
+            "2": 25,
+            "3": 60
+          },
+          "steps": [
+            "Zagotuj wodę z 150 g masła, wsyp mąkę i energicznie mieszaj około 10 minut, aż ciasto utworzy kulę. Przestudź i wmieszaj jajka po jednym.",
+            "Podziel ciasto na pół, rozsmaruj każdą część na osobnej blasze. Piecz po kolei około 25 minut każdy blat w 200°C, nie otwierając piekarnika. Całkowicie ostudź.",
+            "Ugotuj gęsty budyń z mleka, cukru i proszku. Przykryj przy powierzchni i studź około 60 minut. Utrzyj 200 g miękkiego masła, stopniowo dodaj budyń. Przełóż blaty kremem i schłódź w lodówce przez 30 minut. Oprósz cukrem pudrem."
+          ],
+          "id": "oven",
+          "verification": "Czasy orientacyjne; sprawdź gotowość przed podaniem.",
+          "timeMinutes": {
+            "min": 45,
+            "max": 50
+          },
+          "temperatureCelsius": 200
+        }
+      ]
+    },
+    {
+      "id": "pl50-43",
+      "title": "Wuzetka",
+      "category": "Desery",
+      "servings": 12,
+      "sourceTimesMinutes": {
+        "preparation": 150,
+        "cookingMin": 30,
+        "cookingMax": 35,
+        "cooking": 32,
+        "totalMin": 180,
+        "totalMax": 185
+      },
+      "ingredients": [
+        {
+          "name": "Jajka",
+          "quantity": 5,
+          "unit": "szt."
+        },
+        {
+          "name": "Cukier",
+          "quantity": 180,
+          "unit": "g"
+        },
+        {
+          "name": "Mąka pszenna",
+          "quantity": 120,
+          "unit": "g"
+        },
+        {
+          "name": "Kakao",
+          "quantity": 25,
+          "unit": "g"
+        },
+        {
+          "name": "Śmietanka 36%",
+          "quantity": 700,
+          "unit": "ml"
+        },
+        {
+          "name": "Dżem wiśniowy",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "Czekolada gorzka",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Masło",
+          "quantity": 30,
+          "unit": "g"
+        },
+        {
+          "unit": "g",
+          "quantity": 60,
+          "preparation": "do śmietanki",
+          "name": "Cukier puder"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 430,
+        "basis": "Szacunek na porcję na podstawie składników.",
+        "status": "Orientacyjna wartość na porcję."
+      },
+      "sources": [
+        {
+          "title": "Wuzetka",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/wuzetka",
+          "accessDate": "2026-12-22",
+          "usedFor": [
+            "Inspiracja do proporcji składników i techniki."
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "device": "Piekarnik",
+          "stepTimersMinutes": {
+            "1": 25,
+            "3": 120
+          },
+          "steps": [
+            "Ubij jajka z cukrem na jasną pianę. Przesiej mąkę z kakao i delikatnie wmieszaj. Przelej do wyłożonej papierem blachy, piecz około 25 minut w 180°C. Wystudź i przekrój na dwa blaty.",
+            "Ubij schłodzoną śmietankę z cukrem pudrem. Posmaruj dolny blat dżemem wiśniowym, rozprowadź krem i przykryj drugim blatem.",
+            "Rozpuść czekoladę z masłem i polej wierzch ciasta. Schłódź co najmniej 120 minut. Pokrój na porcje i udekoruj kleksem bitej śmietany."
+          ],
+          "id": "oven",
+          "verification": "Czasy orientacyjne; sprawdź gotowość przed podaniem.",
+          "timeMinutes": {
+            "min": 30,
+            "max": 35
+          },
+          "temperatureCelsius": 180
+        }
+      ]
+    },
+    {
+      "id": "pl50-44",
+      "title": "Andruty przekładane masą kokosową",
+      "category": "Desery",
+      "servings": 10,
+      "sourceTimesMinutes": {
+        "preparation": 140,
+        "cookingMin": 0,
+        "cookingMax": 5,
+        "cooking": 2,
+        "totalMin": 140,
+        "totalMax": 145
+      },
+      "ingredients": [
+        {
+          "name": "Wafle tortowe",
+          "quantity": 1,
+          "unit": "opakowanie"
+        },
+        {
+          "name": "Masło",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Cukier",
+          "quantity": 60,
+          "unit": "g"
+        },
+        {
+          "name": "Mleko",
+          "quantity": 100,
+          "unit": "ml"
+        },
+        {
+          "name": "Wiórki kokosowe",
+          "quantity": 50,
+          "unit": "g"
+        },
+        {
+          "name": "Mleko w proszku",
+          "quantity": 120,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 360,
+        "basis": "Szacunek na porcję na podstawie składników.",
+        "status": "Orientacyjna wartość na porcję."
+      },
+      "sources": [
+        {
+          "title": "Andruty przekładane masą kokosową",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/wafle-kokosowe",
+          "accessDate": "2026-12-22",
+          "usedFor": [
+            "Inspiracja do proporcji składników i techniki."
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "device": "Garnek",
+          "stepTimersMinutes": {
+            "3": 120
+          },
+          "steps": [
+            "Podgrzej masło z cukrem, mlekiem i wiórkami do rozpuszczenia cukru.",
+            "Zdejmij z ognia, dodaj mleko w proszku i wymieszaj. Lekko przestudź.",
+            "Przełóż wafle masą, dociśnij deską i schłódź pod przykryciem przez 120 minut. Pokrój na prostokąty."
+          ],
+          "id": "pot",
+          "verification": "Czasy orientacyjne; sprawdź gotowość przed podaniem.",
+          "timeMinutes": {
+            "min": 0,
+            "max": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "pl50-45",
+      "title": "Szyszki z ryżu preparowanego i kajmaku",
+      "category": "Desery",
+      "servings": 8,
+      "sourceTimesMinutes": {
+        "preparation": 45,
+        "cookingMin": 5,
+        "cookingMax": 10,
+        "cooking": 7,
+        "totalMin": 50,
+        "totalMax": 55
+      },
+      "ingredients": [
+        {
+          "name": "Ryż preparowany",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Masa kajmakowa",
+          "quantity": 250,
+          "unit": "g"
+        },
+        {
+          "name": "Masło",
+          "quantity": 40,
+          "unit": "g"
+        },
+        {
+          "name": "Kakao",
+          "quantity": 5,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 310,
+        "basis": "Szacunek na porcję na podstawie składników.",
+        "status": "Orientacyjna wartość na porcję."
+      },
+      "sources": [
+        {
+          "title": "Szyszki z ryżu preparowanego i kajmaku",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/szyszki-z-kajmakiem",
+          "accessDate": "2026-12-22",
+          "usedFor": [
+            "Inspiracja do proporcji składników i techniki."
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "device": "Garnek",
+          "stepTimersMinutes": {
+            "1": 5,
+            "3": 30
+          },
+          "steps": [
+            "Podgrzewaj kajmak z masłem na małym ogniu przez około 5 minut, mieszając, aż będzie płynny.",
+            "Wsyp ryż i kakao, szybko wymieszaj.",
+            "Zwilżonymi dłońmi uformuj szyszki, odkładaj na papier i zostaw na 30 minut do zastygnięcia."
+          ],
+          "id": "pot",
+          "verification": "Czasy orientacyjne; sprawdź gotowość przed podaniem.",
+          "timeMinutes": {
+            "min": 5,
+            "max": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "pl50-46",
+      "title": "Blok czekoladowy z herbatnikami",
+      "category": "Desery",
+      "servings": 12,
+      "sourceTimesMinutes": {
+        "preparation": 260,
+        "cookingMin": 10,
+        "cookingMax": 15,
+        "cooking": 12,
+        "totalMin": 270,
+        "totalMax": 275
+      },
+      "ingredients": [
+        {
+          "name": "Masło",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "name": "Cukier",
+          "quantity": 130,
+          "unit": "g"
+        },
+        {
+          "name": "Mleko",
+          "quantity": 125,
+          "unit": "ml"
+        },
+        {
+          "name": "Kakao",
+          "quantity": 35,
+          "unit": "g"
+        },
+        {
+          "name": "Mleko w proszku",
+          "quantity": 400,
+          "unit": "g"
+        },
+        {
+          "name": "Herbatniki",
+          "quantity": 180,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 460,
+        "basis": "Szacunek na porcję na podstawie składników.",
+        "status": "Orientacyjna wartość na porcję."
+      },
+      "sources": [
+        {
+          "title": "Blok czekoladowy z herbatnikami",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/blok-czekoladowy-z-herbatnikami",
+          "accessDate": "2026-12-22",
+          "usedFor": [
+            "Inspiracja do proporcji składników i techniki."
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "device": "Garnek",
+          "stepTimersMinutes": {
+            "1": 8,
+            "3": 240
+          },
+          "steps": [
+            "Rozpuść masło z cukrem, mlekiem i kakao przez około 8 minut, mieszając do gładkości. Lekko przestudź.",
+            "Wsyp mleko w proszku, wymieszaj i dodaj połamane herbatniki.",
+            "Przełóż masę do keksówki, dociśnij i schładzaj w lodówce przez minimum 240 minut."
+          ],
+          "id": "pot",
+          "verification": "Czasy orientacyjne; sprawdź gotowość przed podaniem.",
+          "timeMinutes": {
+            "min": 10,
+            "max": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "pl50-47",
+      "title": "Faworki",
+      "category": "Desery",
+      "servings": 8,
+      "sourceTimesMinutes": {
+        "preparation": 40,
+        "cookingMin": 20,
+        "cookingMax": 25,
+        "cooking": 22,
+        "totalMin": 60,
+        "totalMax": 65
+      },
+      "ingredients": [
+        {
+          "name": "Mąka pszenna",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "name": "Żółtka",
+          "quantity": 4,
+          "unit": "szt."
+        },
+        {
+          "name": "Śmietana 18%",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Masło",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "name": "Olej",
+          "quantity": 1000,
+          "unit": "ml",
+          "preparation": "do głębokiego smażenia"
+        },
+        {
+          "name": "Cukier puder",
+          "quantity": 30,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 410,
+        "basis": "Szacunek na porcję na podstawie składników.",
+        "status": "Orientacyjna wartość na porcję."
+      },
+      "sources": [
+        {
+          "title": "Faworki",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/faworki",
+          "accessDate": "2026-12-22",
+          "usedFor": [
+            "Inspiracja do proporcji składników i techniki."
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "device": "Garnek",
+          "stepTimersMinutes": {
+            "3": 3
+          },
+          "steps": [
+            "Zagnieć mąkę, żółtka, śmietanę i masło. Kilkakrotnie wałkuj i składaj.",
+            "Rozwałkuj cienko, potnij na paski, natnij i przewlecz końce.",
+            "Smaż partiami w oleju rozgrzanym do około 175°C przez 2–3 minuty łącznie na partię, aż faworki będą złote. Odsącz i oprósz cukrem pudrem."
+          ],
+          "id": "pot",
+          "verification": "Czasy orientacyjne; sprawdź gotowość przed podaniem.",
+          "timeMinutes": {
+            "min": 20,
+            "max": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "pl50-48",
+      "title": "Pączki",
+      "category": "Desery",
+      "servings": 12,
+      "sourceTimesMinutes": {
+        "preparation": 98,
+        "cookingMin": 25,
+        "cookingMax": 30,
+        "cooking": 27,
+        "totalMin": 120,
+        "totalMax": 130
+      },
+      "ingredients": [
+        {
+          "name": "Mąka pszenna",
+          "quantity": 500,
+          "unit": "g"
+        },
+        {
+          "name": "Mleko",
+          "quantity": 250,
+          "unit": "ml"
+        },
+        {
+          "name": "Drożdże świeże",
+          "quantity": 25,
+          "unit": "g"
+        },
+        {
+          "name": "Żółtka",
+          "quantity": 4,
+          "unit": "szt."
+        },
+        {
+          "name": "Cukier",
+          "quantity": 70,
+          "unit": "g"
+        },
+        {
+          "name": "Masło",
+          "quantity": 60,
+          "unit": "g"
+        },
+        {
+          "name": "Konfitura",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "Olej",
+          "quantity": 1000,
+          "unit": "ml",
+          "preparation": "do głębokiego smażenia"
+        },
+        {
+          "unit": "g",
+          "quantity": 60,
+          "preparation": "do oprószenia",
+          "name": "Cukier puder"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 390,
+        "basis": "Szacunek na porcję na podstawie składników.",
+        "status": "Orientacyjna wartość na porcję."
+      },
+      "sources": [
+        {
+          "title": "Pączki",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/paczki",
+          "accessDate": "2026-12-22",
+          "usedFor": [
+            "Inspiracja do proporcji składników i techniki."
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "device": "Garnek",
+          "stepTimersMinutes": {
+            "1": 10,
+            "2": 10,
+            "3": 20
+          },
+          "steps": [
+            "Rozetrzyj drożdże z cukrem, mąką i częścią letniego mleka. Odstaw 10 minut.",
+            "Dodaj resztę mąki, mleka i cukru, żółtka oraz miękkie masło, wyrabiaj około 10 minut i odstaw pod przykryciem na około 60 minut, aż ciasto podwoi objętość.",
+            "Rozwałkuj ciasto, wytnij krążki, nałóż po łyżeczce konfitury jako nadzienie, szczelnie zlep brzegi i uformuj kulki. Odstaw na 20 minut do napuszenia, a następnie smaż partiami w oleju 170°C po 2–3 minuty z każdej strony. Odsącz i oprósz cukrem pudrem po ostudzeniu."
+          ],
+          "id": "pot",
+          "verification": "Czasy orientacyjne; sprawdź gotowość przed podaniem.",
+          "timeMinutes": {
+            "min": 25,
+            "max": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "pl50-49",
+      "title": "Drożdżówki z serem",
+      "category": "Desery",
+      "servings": 10,
+      "sourceTimesMinutes": {
+        "preparation": 100,
+        "cookingMin": 20,
+        "cookingMax": 25,
+        "cooking": 22,
+        "totalMin": 120,
+        "totalMax": 125
+      },
+      "ingredients": [
+        {
+          "name": "Mąka pszenna",
+          "quantity": 500,
+          "unit": "g"
+        },
+        {
+          "name": "Mleko",
+          "quantity": 250,
+          "unit": "ml"
+        },
+        {
+          "name": "Drożdże świeże",
+          "quantity": 25,
+          "unit": "g"
+        },
+        {
+          "name": "Cukier",
+          "quantity": 70,
+          "unit": "g"
+        },
+        {
+          "name": "Jajka",
+          "quantity": 2,
+          "unit": "szt."
+        },
+        {
+          "name": "Masło",
+          "quantity": 80,
+          "unit": "g"
+        },
+        {
+          "name": "Twaróg półtłusty",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "name": "Żółtko",
+          "quantity": 1,
+          "unit": "szt."
+        },
+        {
+          "unit": "g",
+          "quantity": 10,
+          "preparation": "do twarogu",
+          "name": "Cukier waniliowy"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 330,
+        "basis": "Szacunek na porcję na podstawie składników.",
+        "status": "Orientacyjna wartość na porcję."
+      },
+      "sources": [
+        {
+          "title": "Drożdżówki z serem",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/drozdzowki-z-serem",
+          "accessDate": "2026-12-22",
+          "usedFor": [
+            "Inspiracja do proporcji składników i techniki."
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "device": "Piekarnik",
+          "stepTimersMinutes": {
+            "1": 10,
+            "3": 20
+          },
+          "steps": [
+            "Zrób zaczyn z letniego mleka, drożdży, łyżki cukru i mąki. Odstaw 10 minut. Dodaj resztę mąki i cukru, jajka i miękkie masło, wyrabiaj około 10 minut i odstaw przykryte ciasto na około 60 minut do wyrośnięcia.",
+            "Rozgnieć twaróg z żółtkiem i cukrem waniliowym. Uformuj bułeczki z wgłębieniami.",
+            "Nałóż ser i piecz w 180°C przez 15–20 minut, aż drożdżówki będą złote. Ostudź."
+          ],
+          "id": "oven",
+          "verification": "Czasy orientacyjne; sprawdź gotowość przed podaniem.",
+          "timeMinutes": {
+            "min": 20,
+            "max": 25
+          },
+          "temperatureCelsius": 180
+        }
+      ]
+    },
+    {
+      "id": "pl50-50",
+      "title": "Galaretka warstwowa truskawkowo-cytrynowo-agrestowa",
+      "category": "Desery",
+      "servings": 6,
+      "sourceTimesMinutes": {
+        "preparation": 165,
+        "cookingMin": 0,
+        "cookingMax": 5,
+        "cooking": 2,
+        "totalMin": 165,
+        "totalMax": 170
+      },
+      "ingredients": [
+        {
+          "name": "Galaretka truskawkowa",
+          "quantity": 1,
+          "unit": "opakowanie"
+        },
+        {
+          "name": "Galaretka cytrynowa",
+          "quantity": 1,
+          "unit": "opakowanie"
+        },
+        {
+          "name": "Galaretka agrestowa",
+          "quantity": 1,
+          "unit": "opakowanie"
+        },
+        {
+          "name": "Woda",
+          "quantity": 1500,
+          "unit": "ml"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 110,
+        "basis": "Szacunek na porcję na podstawie składników.",
+        "status": "Orientacyjna wartość na porcję."
+      },
+      "sources": [
+        {
+          "title": "Galaretka warstwowa",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/teczowe-galaretki",
+          "accessDate": "2026-12-22",
+          "usedFor": [
+            "Inspiracja do proporcji składników i techniki."
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "device": "Garnek",
+          "stepTimersMinutes": {
+            "2": 30,
+            "3": 60
+          },
+          "steps": [
+            "Każde opakowanie galaretki rozpuść osobno w 500 ml wrzątku, mieszając do zaniku kryształków. Ostudź płyny.",
+            "Wlej truskawkową warstwę do formy i schłódź 30 minut do ścięcia. Wylej ostudzoną cytrynową i chłodź 30 minut, potem agrestową przez kolejne 30 minut.",
+            "Po ostatniej warstwie schłódź całość jeszcze 60 minut. Wyjmij z formy i wytnij krążki szklanką lub pokrój galaretkę w kostkę."
+          ],
+          "id": "pot",
+          "verification": "Czasy orientacyjne; sprawdź gotowość przed podaniem.",
+          "timeMinutes": {
+            "min": 0,
+            "max": 5
+          }
+        }
+      ]
+    }
+  ]
+}

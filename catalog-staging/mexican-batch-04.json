@@ -1,0 +1,306 @@
+{
+  "batchId": "mexican-04",
+  "purpose": "Czwarta pula meksykańska: wytrawne pie z kukurydzianą skorupką, biszkopt tres leches i zapiekanka z mięsem oraz ziemniakami.",
+  "cuisine": "Meksykańska",
+  "recipes": [
+    {
+      "id": "mexican-cornbread-tamale-pie-01",
+      "title": "Tamale pie z wołowiną, fasolą i pikantnym chlebem kukurydzianym",
+      "category": "Dania główne",
+      "yield": {
+        "quantity": 6,
+        "unit": "porcji"
+      },
+      "servings": 6,
+      "sourceTimesMinutes": {
+        "preparation": 40,
+        "cooking": 90
+      },
+      "ingredients": [
+        {
+          "name": "Olej słonecznikowy",
+          "quantity": 30,
+          "unit": "ml, 2 łyżki"
+        },
+        {
+          "name": "Wołowina mielona",
+          "quantity": 900,
+          "unit": "g"
+        },
+        {
+          "name": "Chorizo do gotowania",
+          "quantity": 200,
+          "unit": "g, posiekane"
+        },
+        {
+          "name": "Cebula",
+          "quantity": 2,
+          "unit": "szt., grubo posiekane"
+        },
+        {
+          "name": "Papryka czerwona",
+          "quantity": 2,
+          "unit": "szt., paski"
+        },
+        {
+          "name": "Chili czerwone",
+          "quantity": 2,
+          "unit": "szt., bez pestek, drobno posiekane"
+        },
+        {
+          "name": "Czosnek",
+          "quantity": 3,
+          "unit": "ząbki, starte"
+        },
+        {
+          "name": "Kumin mielony",
+          "quantity": 7,
+          "unit": "g, 1 łyżka"
+        },
+        {
+          "name": "Cynamon mielony",
+          "quantity": 1,
+          "unit": "g, ½ łyżeczki"
+        },
+        {
+          "name": "Pomidory krojone",
+          "quantity": 400,
+          "unit": "g z puszki"
+        },
+        {
+          "name": "Fasola czarna",
+          "quantity": 400,
+          "unit": "g z puszki, odsączona"
+        },
+        {
+          "name": "Bulion wołowy lub drobiowy",
+          "quantity": 500,
+          "unit": "ml"
+        },
+        {
+          "name": "Koncentrat pomidorowy",
+          "quantity": 30,
+          "unit": "ml, 2 łyżki"
+        },
+        {
+          "name": "Cukier brązowy",
+          "quantity": 8,
+          "unit": "g, 2 łyżeczki"
+        },
+        {
+          "name": "Sok z limonki",
+          "quantity": 15,
+          "unit": "ml, z połowy limonki"
+        },
+        {
+          "name": "Kolendra świeża",
+          "quantity": 25,
+          "unit": "g, podzielona"
+        },
+        {
+          "name": "Ostry sos chili",
+          "quantity": 5,
+          "unit": "ml, 1–2 łyżeczki do smaku"
+        },
+        {
+          "name": "Mąka kukurydziana/polenta",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "Mąka pszenna",
+          "quantity": 130,
+          "unit": "g"
+        },
+        {
+          "name": "Cukier brązowy jasny",
+          "quantity": 25,
+          "unit": "g, 2 łyżki"
+        },
+        {
+          "name": "Chili zielone",
+          "quantity": 3,
+          "unit": "szt., bez pestek, drobno posiekane"
+        },
+        {
+          "name": "Dymka",
+          "quantity": 3,
+          "unit": "szt., posiekana"
+        },
+        {
+          "name": "Mleko",
+          "quantity": 155,
+          "unit": "ml"
+        },
+        {
+          "name": "Masło",
+          "quantity": 45,
+          "unit": "g, roztopione"
+        },
+        {
+          "name": "Jajka",
+          "quantity": 2,
+          "unit": "duże, lekko roztrzepane"
+        },
+        {
+          "name": "Kukurydza",
+          "quantity": 100,
+          "unit": "g, słodka"
+        },
+        {
+          "name": "Cheddar dojrzały",
+          "quantity": 115,
+          "unit": "g, starty"
+        },
+        {
+          "name": "Awokado, limonka i kwaśna śmietana",
+          "quantity": 0,
+          "unit": "opcjonalne dodatki do podania, doliczyć osobno"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingSource": 928,
+        "basis": "BBC Good Food: 928 kcal na porcję przy podziale na 6; źródłowa porcja obejmuje chili pie z dodatkami awokado, limonki i kwaśnej śmietany."
+      },
+      "deviceVariants": [
+        {
+          "device": "Płyta i piekarnik",
+          "status": "Źródłowy wariant",
+          "stepTimersMinutes": {"8":10},
+          "steps": [
+            "Rozgrzej piekarnik do 180°C (160°C termoobieg). Przygotuj duży garnek, a składniki na cornbread topping odmierz osobno.",
+            "Rozgrzej olej w żaroodpornym garnku lub głębokiej patelni. Dodaj mieloną wołowinę i chorizo, rozdrabniaj drewnianą łyżką i smaż, aż mięso straci różowy kolor. Jeśli nie mieści się w jednej warstwie, rumień partiami.",
+            "Dodaj cebulę, paprykę, chili i czosnek. Smaż, aż warzywa zmiękną. Wsyp kumin i cynamon, zamieszaj, aby przyprawy pokryły mięso.",
+            "Dodaj pomidory, odsączoną czarną fasolę, bulion, koncentrat, brązowy cukier, sok z limonki, część kolendry i ostry sos. Doprowadź do wrzenia, potem zmniejsz ogień i duś około 45–60 minut, aż sos będzie gęsty, a wołowina miękka.",
+            "W misce wymieszaj polentę, mąkę, cukier, zielone chili, dymkę i pozostałą kolendrę. W osobnym naczyniu połącz mleko, roztopione masło i jajka. Wlej mokre składniki do suchych, dodaj kukurydzę oraz cheddar i mieszaj tylko do połączenia.",
+            "Rozprowadź masę mięsną równą warstwą w naczyniu żaroodpornym. Nałóż łyżką ciasto kukurydziane i delikatnie wygładź, pozostawiając niewielki margines, by para mogła ujść.",
+            "Piecz około 30–40 minut, aż wierzch będzie złoty, a patyczek wbity w środek kukurydzianej warstwy wyjdzie bez surowej masy. W razie szybkiego rumienienia przykryj luźno folią.",
+            "Odstaw na 10 minut. Podawaj z awokado, dodatkową limonką, kolendrą i kwaśną śmietaną; dodatki dolicz osobno, jeśli odbiegają od porcji źródłowej."
+          ]
+        }
+      ],
+      "coverageGaps": [
+        "Źródłowe kcal 928 na porcję są wysokie i obejmują dodatki; zmniejszenie mięsa, sera lub porcji wymaga ponownego przeliczenia.",
+        "Pie i cornbread topping to danie zainspirowane tamale, a nie zawijane tamales; należy zachować odrębną nazwę i opis.",
+        "Źródłowa czasówka 40 min przygotowania i 90 min gotowania obejmuje długie duszenie farszu; dokładny czas zależy od mocy i rozmiaru naczynia.",
+        "Brak wariantu air fryer i multicooker."
+      ],
+      "sources": [
+        {
+          "title": "Cornbread tamale pie",
+          "publisher": "BBC Good Food",
+          "url": "https://www.bbcgoodfood.com/recipes/cornbread-tamale-pie",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "składniki",
+            "kcal/porcję",
+            "czas i technikę pieczenia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mexican-beef-potato-pie-01",
+      "title": "Meksykański placek wołowo-fasolowy z puree, serem i chipsami",
+      "category": "Dania główne",
+      "yield": {
+        "quantity": 6,
+        "unit": "porcji"
+      },
+      "servings": 6,
+      "sourceTimesMinutes": {
+        "preparation": 25,
+        "cooking": 55
+      },
+      "ingredients": [
+        {
+          "name": "Nasiona kuminu",
+          "quantity": 7,
+          "unit": "g, 1 łyżka"
+        },
+        {
+          "name": "Salsa ostra",
+          "quantity": 300,
+          "unit": "g, słoik"
+        },
+        {
+          "name": "Wołowina mielona chuda",
+          "quantity": 500,
+          "unit": "g"
+        },
+        {
+          "name": "Kostka bulionu wołowego",
+          "quantity": 1,
+          "unit": "szt."
+        },
+        {
+          "name": "Fasola kidney",
+          "quantity": 400,
+          "unit": "g z puszki, wraz z płynem"
+        },
+        {
+          "name": "Woda",
+          "quantity": 350,
+          "unit": "ml, nieco mniej niż puszka"
+        },
+        {
+          "name": "Ziemniaki",
+          "quantity": 1000,
+          "unit": "g, kawałki"
+        },
+        {
+          "name": "Masło",
+          "quantity": 50,
+          "unit": "g"
+        },
+        {
+          "name": "Cheddar dojrzały",
+          "quantity": 100,
+          "unit": "g, starty"
+        },
+        {
+          "name": "Chipsy tortilla serowe",
+          "quantity": 50,
+          "unit": "g, pokruszone"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingSource": 494,
+        "basis": "BBC Good Food: 494 kcal na jedną z 6 porcji, obejmuje wierzch z sera i chipsów tortilla."
+      },
+      "deviceVariants": [
+        {
+          "device": "Garnek i piekarnik",
+          "status": "Źródłowy wariant",
+          "steps": [
+            "Rozgrzej piekarnik do 180°C (160°C termoobieg). Podpraż nasiona kuminu przez kilka sekund na dużej patelni lub w garnku, aż zaczną pachnieć.",
+            "Wlej salsę, dodaj mieloną wołowinę i rozdrabniaj ją drewnianą łyżką. Wkrusz kostkę bulionową. Dodaj fasolę z płynem i nieco mniej niż puszkę wody. Dopraw ostrożnie.",
+            "Doprowadź do simmeru, przykryj częściowo i gotuj 40 minut, mieszając co jakiś czas. Po 30 minutach oceń ilość płynu; jeśli farsz jest zbyt rzadki, zdejmij pokrywkę i gotuj odkryty, aż zgęstnieje.",
+            "W międzyczasie ugotuj ziemniaki w wodzie do pełnej miękkości. Odcedź, odparuj minutę w garnku i rozgnieć z masłem, doprawiając pieprzem.",
+            "Przełóż wołowinę i fasolę do naczynia żaroodpornego. Rozprowadź puree aż do brzegów, aby całkowicie przykryć farsz.",
+            "Wymieszaj cheddar z pokruszonymi chipsami i rozsyp po wierzchu. Piecz około 10 minut, aż ser się roztopi. Obserwuj chipsy, aby się nie przypaliły. Odstaw na 5–10 minut przed porcjowaniem."
+          ]
+        }
+      ],
+      "coverageGaps": [
+        "494 kcal na porcję obejmuje ser i chipsy; dodatki poza przepisem doliczać oddzielnie.",
+        "Źródło zaleca pozostawić płyn z fasoli, ale masy odsączonej fasoli nie podaje.",
+        "Czas zgęszczania farszu zależy od ilości płynu w puszce; zagęścić przed nałożeniem puree, by placek dało się porcjować.",
+        "Brak zweryfikowanego air fryer lub multicookera; piekarnik może wymagać dostosowania do formy."
+      ],
+      "sources": [
+        {
+          "title": "Mexican beef & potato pie",
+          "publisher": "BBC Good Food",
+          "url": "https://www.bbcgoodfood.com/recipes/mexican-beef-potato-pie",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "gramatury",
+            "kcal/porcję",
+            "czas i metodę"
+          ]
+        }
+      ]
+    }
+  ]
+}

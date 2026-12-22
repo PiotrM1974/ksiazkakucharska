@@ -1,0 +1,89 @@
+{
+  "batchId": "indian-06",
+  "purpose": "Szósta pula indyjska: samosa chaat z jogurtem i ciecierzycą, wołowe keema naan oraz tandoori trout z ziemniakami i groszkiem.",
+  "cuisine": "Indyjska",
+  "recipes": [
+    {
+      "id": "indian-samosa-chaat-01",
+      "title": "Samosa chaat z ciecierzycą, jogurtem i marynowaną cebulą",
+      "category": "Przekąski i lekki posiłek",
+      "yield": {"quantity": 4, "unit": "porcje"}, "servings": 4,
+      "sourceTimesMinutes": {"preparation": 10, "cooking": 20},
+      "ingredients": [
+        {"name": "Cebula czerwona", "quantity": 1, "unit": "mała sztuka, cienkie piórka"}, {"name": "Cytryna", "quantity": 1, "unit": "duża, sok"},
+        {"name": "Olej roślinny", "quantity": 30, "unit": "ml, 2 łyżki"}, {"name": "Kumin w ziarnach", "quantity": 2, "unit": "g, 1 łyżeczka plus szczypta"},
+        {"name": "Ciecierzyca", "quantity": 400, "unit": "g po odsączeniu z puszki"}, {"name": "Kurkuma", "quantity": 1.5, "unit": "g, ¾ łyżeczki"},
+        {"name": "Chili mielone", "quantity": 1, "unit": "g, ½ łyżeczki"}, {"name": "Kumin mielony", "quantity": 3, "unit": "g, 1½ łyżeczki"},
+        {"name": "Woda", "quantity": 60, "unit": "ml, 4 łyżki do ciecierzycy"}, {"name": "Herbata czarna", "quantity": 1, "unit": "torebka"},
+        {"name": "Samosy wegetariańskie", "quantity": 4, "unit": "szt., gotowe lub domowe"}, {"name": "Jogurt grecki", "quantity": 250, "unit": "g, 200–300 g, ubity"},
+        {"name": "Dymka", "quantity": 4, "unit": "szt., drobno posiekana"}, {"name": "Sev lub Bombay mix", "quantity": 30, "unit": "g, opcjonalnie"}
+      ],
+      "nutrition": {"kcalPerServingSource": 366, "basis": "BBC Good Food: 366 kcal na porcję przy podziale na 4; 2 g soli na porcję."},
+      "deviceVariants": [{"device": "Rondelek i miska", "status": "Źródłowy wariant", "stepTimersMinutes": {"1":10}, "steps": [
+        "Zalej cienko pokrojoną cebulę bardzo gorącą wodą w żaroodpornej misce i pozostaw na 10 minut. Odcedź, wymieszaj z sokiem z cytryny i szczyptą soli. Odstaw, aż nabierze różowego koloru i lekko się zamarynuje.",
+        "Rozgrzej olej w rondelku na średnim ogniu. Wrzuć szczyptę kuminu: jeśli zacznie skwierczeć, wsyp pozostałe ziarna i od razu dodaj odsączoną ciecierzycę.",
+        "Dodaj około 1 łyżeczkę soli, kurkumę, chili, mielony kumin oraz 60 ml wody. Rozetnij torebkę herbaty i wsyp zawartość do garnka. Wymieszaj, przykryj i duś na małym ogniu około 15 minut, aby przyprawy przeniknęły ciecierzycę.",
+        "Rozgnieć część ciecierzycy łyżką o ściankę garnka, by zagęścić sos. Jeśli masa jest zbyt sucha, dolej łyżkę gorącej wody.",
+        "Rozłóż ciepłą ciecierzycę na półmisku. Pokrój samosy na kawałki i ułóż na wierzchu. Polej ubitym jogurtem, dodaj marynowaną cebulę i dymkę. Posyp sev lub Bombay mix, jeśli używasz, i podaj od razu."
+      ]}],
+      "coverageGaps": ["366 kcal na porcję bazuje na 4 samosach i określonej ilości jogurtu; różna wielkość samosy i ilość sev wpływają na wynik.", "2 g soli na porcję pochodzi w dużej mierze z gotowych samos i przypraw; marka produktu wpływa na sód.", "Źródło zalicza to jako przystawkę lub większą przekąskę; przy podaniu jako pełny posiłek wielkość porcji może wymagać zmiany.", "Brak wariantu urządzenia innego niż rondelek; samosy mogą być gotowe z osobnego przepisu."],
+      "sources": [{"title": "Samosa chaat", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/samosa-chaat", "accessDate": "2026-12-09", "usedFor": ["składniki", "kcal/porcję", "czas i technikę"]}]
+    },
+    {
+      "id": "indian-beef-keema-naan-01",
+      "title": "Keema naan z wołowiną, cebulą i przyprawami",
+      "category": "Dania główne i pieczywo nadziewane",
+      "yield": {"quantity": 4, "unit": "porcje"}, "servings": 4,
+      "sourceTimesMinutes": {"preparation": 45, "cooking": 30},
+      "ingredients": [
+        {"name": "Kardamon czarny", "quantity": 1, "unit": "strąk"}, {"name": "Kardamon zielony", "quantity": 1, "unit": "strąk"},
+        {"name": "Cynamon", "quantity": 0.5, "unit": "pałeczki"}, {"name": "Liść laurowy", "quantity": 1, "unit": "szt."},
+        {"name": "Olej roślinny", "quantity": 50, "unit": "ml"}, {"name": "Cebula", "quantity": 5, "unit": "szt., drobno posiekane"},
+        {"name": "Pasta imbirowo-czosnkowa", "quantity": 30, "unit": "ml, 2 łyżki"}, {"name": "Zielone chili", "quantity": 3, "unit": "małe sztuki, posiekane"},
+        {"name": "Wołowina mielona", "quantity": 500, "unit": "g"}, {"name": "Kurkuma", "quantity": 2, "unit": "g, 1 łyżeczka"},
+        {"name": "Kumin mielony", "quantity": 2, "unit": "g, 1 łyżeczka"}, {"name": "Kolendra mielona", "quantity": 2, "unit": "g, 1 łyżeczka"},
+        {"name": "Chaat masala", "quantity": 2, "unit": "g, 1 łyżeczka"}, {"name": "Sok z limonki", "quantity": 30, "unit": "ml, 2 łyżki"},
+        {"name": "Naan", "quantity": 4, "unit": "szt."}, {"name": "Masło", "quantity": 30, "unit": "g, 2 łyżki, roztopione"},
+        {"name": "Jogurt grecki", "quantity": 150, "unit": "g, mały kubek"}, {"name": "Pomidorki koktajlowe", "quantity": 200, "unit": "g, przekrojone"},
+        {"name": "Chili zielone", "quantity": 3, "unit": "szt., do podania"}, {"name": "Kolendra", "quantity": 15, "unit": "g, posiekana"}
+      ],
+      "nutrition": {"kcalPerServingSource": 978, "basis": "BBC Good Food: 978 kcal na porcję bez chutney; podanie z jogurtem i pomidorami jest zgodne z opisem źródła."},
+      "deviceVariants": [{"device": "Garnek i piekarnik", "status": "Źródłowy wariant", "steps": [
+        "Rozgrzej garnek na średnim ogniu. Dodaj kardamon, cynamon i liść laurowy, a następnie olej. Smaż około minuty, aż całe przyprawy zaczną intensywnie pachnieć.",
+        "Dodaj cebulę, pastę imbirowo-czosnkową i zielone chili. Smaż około 5 minut, mieszając, aż cebula zmięknie i zacznie się rumienić.",
+        "Dodaj mieloną wołowinę i rozdrobnij na małe kawałki. Wsyp kurkumę, kumin, kolendrę i chaat masalę. Smaż 10–15 minut, mieszając, aż mięso będzie całkowicie ugotowane, a nadmiar płynu odparuje.",
+        "Zdejmij garnek z ognia i dodaj sok z limonki. Spróbuj farszu i dopraw pieprzem oraz solą według potrzeb.",
+        "Rozgrzej piekarnik do 200°C (180°C termoobieg). Posmaruj naan roztopionym masłem, zawiń w folię aluminiową i podgrzewaj około 5 minut, aż będą miękkie i ciepłe.",
+        "Rozłóż gorący farsz wołowy na naan. Dodaj jogurt, pomidorki, zielone chili i kolendrę. Podawaj od razu z zielonym chutney, którego kalorie należy dodać osobno."
+      ]}],
+      "coverageGaps": ["978 kcal na porcję jest wysokie i nie obejmuje zielonego chutney; dodatki mogą podnieść wartość.", "Źródłowe danie wykorzystuje gotowe naan; jeśli pieczywo jest domowe, oblicz kcal i gramaturę dla jego receptury.", "Masa cebul i naan może się różnić; do precyzyjnego liczenia należy ważyć produkty przed obróbką.", "Brak zweryfikowanego air fryer lub multicooker."],
+      "sources": [{"title": "Beef dripping keema naan", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/beef-dripping-keema-naan", "accessDate": "2026-12-09", "usedFor": ["gramatury", "kcal/porcję", "czas i metodę"]}]
+    },
+    {
+      "id": "indian-tandoori-trout-potato-peas-01",
+      "title": "Pstrąg tandoori z chrupiącymi ziemniakami i groszkiem",
+      "category": "Dania główne",
+      "yield": {"quantity": 4, "unit": "porcje"}, "servings": 4,
+      "sourceTimesMinutes": {"preparation": 5, "cooking": 35},
+      "ingredients": [
+        {"name": "Filety pstrąga", "quantity": 4, "unit": "grube, ze skórą; zważyć faktyczną masę"}, {"name": "Pasta curry tandoori", "quantity": 15, "unit": "ml, 1 łyżka"},
+        {"name": "Ziemniaki młode", "quantity": 500, "unit": "g, większe przekrojone na pół"}, {"name": "Olej roślinny", "quantity": 30, "unit": "ml, 2 łyżki"},
+        {"name": "Czosnek", "quantity": 1, "unit": "główka, posiekana"}, {"name": "Kumin mielony", "quantity": 2, "unit": "g, 1 łyżeczka"},
+        {"name": "Garam masala", "quantity": 2, "unit": "g, 1 łyżeczka"}, {"name": "Kurkuma", "quantity": 1, "unit": "g, ½ łyżeczki"},
+        {"name": "Groszek mrożony", "quantity": 320, "unit": "g"}, {"name": "Jogurt", "quantity": 100, "unit": "g, do podania"},
+        {"name": "Kolendra", "quantity": 10, "unit": "g, do podania"}, {"name": "Chutney mango", "quantity": 30, "unit": "g, do podania"}
+      ],
+      "nutrition": {"kcalPerServingSource": 359, "basis": "BBC Good Food: 359 kcal na porcję z rybą, ziemniakami i groszkiem; jogurt i chutney do podania mogą zmienić kalorie."},
+      "deviceVariants": [{"device": "Grill piekarnika i patelnia", "status": "Źródłowy wariant", "steps": [
+        "Posmaruj filety pstrąga pastą tandoori z obu stron. Odstaw na czas przygotowania ziemniaków; jeśli pasta jest bardzo gęsta, rozprowadź ją cienką, równą warstwą.",
+        "Włóż ziemniaki do dużego garnka z zimną, lekko osoloną wodą. Doprowadź do wrzenia i gotuj 15–20 minut, aż będą miękkie po nakłuciu, ale nie rozpadną się. Odcedź i pozostaw na kilka minut, by odparowały.",
+        "Rozgrzej grill piekarnika. Ułóż pstrąga na blasze wyłożonej folią i grilluj około 6–8 minut, zależnie od grubości. Sprawdź najgrubszy punkt: ryba powinna być nieprzezroczysta i łatwo rozdzielać się na płatki.",
+        "W międzyczasie rozgrzej olej na dużej patelni. Dodaj czosnek i przyprawy, smaż kilka minut, aż zaczną pachnieć, lecz nie ściemnieją.",
+        "Dodaj ugotowane ziemniaki i smaż około 3 minut, obracając, aż brzegi staną się złote. Wsyp mrożony groszek i smaż jeszcze 2–3 minuty, aż będzie gorący i miękki.",
+        "Podziel ziemniaki i groszek na talerze. Dodaj pstrąga, jogurt i chutney, posyp kolendrą."
+      ]}],
+      "coverageGaps": ["Źródło podaje cztery filety bez masy; należy wpisać faktyczną wagę, bo rozmiary pstrąga są zmienne.", "359 kcal to podana wartość na porcję, a dodatkowy jogurt i chutney mogą ją zwiększyć.", "Źródło stosuje grill; czas zależy od grubości filetu, sprawdzić, że środek jest ugotowany.", "Brak potwierdzonego air fryer lub multicooker."],
+      "sources": [{"title": "Tandoori trout", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/tandoori-trout", "accessDate": "2026-12-09", "usedFor": ["składniki", "kcal/porcję", "czas i metodę"]}]
+    }
+  ]
+}

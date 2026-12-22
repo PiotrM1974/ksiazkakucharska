@@ -1,0 +1,105 @@
+{
+  "batchId": "mediterranean-batch-09",
+  "purpose": "Uzupełnienie unikalnej puli dań kuchni; zastępuje rekord zdublowany z katalogiem aplikacji.",
+  "cuisine": "Śródziemnomorska",
+  "recipes": [
+    {
+      "id": "mediterranean-deli-couscous-feta-01",
+      "title": "Kuskus śródziemnomorski z fetą i warzywami antipasti",
+      "category": "Sałatki i dania wegetariańskie",
+      "yield": {
+        "quantity": 6,
+        "unit": "porcji"
+      },
+      "servings": 6,
+      "sourceTimesMinutes": {
+        "preparation": 5,
+        "cooking": 10,
+        "standing": 5
+      },
+      "ingredients": [
+        {
+          "name": "Kuskus suchy",
+          "quantity": 400,
+          "unit": "g"
+        },
+        {
+          "name": "Bulion warzywny w proszku",
+          "quantity": 12,
+          "unit": "g; około 1 łyżka, sprawdź sól"
+        },
+        {
+          "name": "Oliwa z oliwek",
+          "quantity": 75,
+          "unit": "ml; 5 łyżek"
+        },
+        {
+          "name": "Czosnek",
+          "quantity": 3,
+          "unit": "g; 1 drobno posiekany ząbek"
+        },
+        {
+          "name": "Skórka z cytryny",
+          "quantity": 6,
+          "unit": "g; z 2 cytryn"
+        },
+        {
+          "name": "Sok z cytryny",
+          "quantity": 60,
+          "unit": "ml; z 2 cytryn"
+        },
+        {
+          "name": "Feta",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "name": "Warzywa antipasti po odsączeniu",
+          "quantity": 400,
+          "unit": "g; np. pieczona papryka, karczochy, suszone pomidory lub bakłażan"
+        },
+        {
+          "name": "Bazylia świeża",
+          "quantity": 20,
+          "unit": "g; opcjonalnie"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingSource": 522,
+        "basis": "BBC Good Food: 522 kcal na źródłową porcję; strona podaje 4–6 porcji, a rekord przyjmuje górną granicę 6 porcji. Aby podać wynik dla faktycznej porcji, zważ gotową całość i podziel na 6 równych porcji; rodzaj i odsączenie warzyw antipasti zmieniają kaloryczność."
+      },
+      "deviceVariants": [
+        {
+          "device": "Miska żaroodporna i czajnik",
+          "status": "Wariant źródłowy",
+          "steps": [
+            "Wsyp suchy kuskus do dużej, odpornej na ciepło miski. Dodaj bulion w proszku i przemieszaj, aby przyprawa rozłożyła się równomiernie.",
+            "Zagotuj wodę. Wlej tyle, by lustro wody znalazło się około 1 cm ponad poziomem kuskusu. Natychmiast przykryj miskę talerzem i odstaw na 5 minut.",
+            "Spulchnij kuskus widelcem, rozdzielając grudki od dna. Dodaj oliwę, drobno posiekany czosnek, startą skórkę i sok z cytryn. Ponownie spulchnij, aż ziarna będą luźne i błyszczące.",
+            "Odsącz warzywa antipasti i pokrój większe kawałki na kęsy. Fetę pokrój w kostkę około 1,5 cm; nie rozgniataj jej przy mieszaniu.",
+            "Dodaj fetę, warzywa i porwane liście bazylii. Wymieszaj delikatnie łopatką, spróbuj i dopraw pieprzem. Soli dodawaj ostrożnie, bo feta i bulion są słone.",
+            "Podawaj od razu w temperaturze pokojowej albo schłodź szybko i przechowuj przykryte w lodówce. Przed podaniem następnego dnia sprawdź konsystencję; w razie potrzeby dodaj łyżkę wody i świeżo wyciśniętej cytryny."
+          ]
+        }
+      ],
+      "coverageGaps": [
+        "Źródło używa dowolnych warzyw z lady delikatesowej; masa po odsączeniu i rodzaj antipasti powinny być rejestrowane.",
+        "Brak dodatkowych wariantów urządzeń: źródłowe uwodnienie wrzątkiem jest jedyną sprawdzoną metodą; brak potrzeby air fryera.",
+        "Źródło dopuszcza 4–6 porcji; przyjęto 6. Zważ gotowe danie i podziel na sześć równych porcji, bo objętość kuskusu po nawodnieniu oraz warzywa z zalewą różnią się."
+      ],
+      "sources": [
+        {
+          "title": "Deli couscous",
+          "publisher": "BBC Good Food",
+          "url": "https://www.bbcgoodfood.com/recipes/deli-couscous",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "składniki, proporcje i metoda parzenia",
+            "522 kcal i sód na źródłową porcję",
+            "uwaga o zmiennej liczbie porcji"
+          ]
+        }
+      ]
+    }
+  ]
+}

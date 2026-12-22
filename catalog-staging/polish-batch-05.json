@@ -1,0 +1,1867 @@
+{
+  "batchId": "polish-05",
+  "cuisine": "Polska",
+  "recipes": [
+    {
+      "id": "pl20-01",
+      "title": "Krupnik z kaszą jęczmienną",
+      "category": "Zupy",
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 15,
+        "cookingMin": 35,
+        "cookingMax": 45,
+        "cooking": 40
+      },
+      "ingredients": [
+        {
+          "name": "Bulion warzywny lub drobiowy",
+          "quantity": 1500,
+          "unit": "ml"
+        },
+        {
+          "name": "Kasza jęczmienna",
+          "quantity": 100,
+          "unit": "g",
+          "preparation": "przepłukana"
+        },
+        {
+          "name": "Ziemniaki",
+          "quantity": 400,
+          "unit": "g",
+          "preparation": "obrane, w kostkę"
+        },
+        {
+          "name": "Marchew",
+          "quantity": 150,
+          "unit": "g",
+          "preparation": "w kostkę"
+        },
+        {
+          "name": "Pietruszka korzeń",
+          "quantity": 80,
+          "unit": "g",
+          "preparation": "w kostkę"
+        },
+        {
+          "name": "Seler",
+          "quantity": 80,
+          "unit": "g",
+          "preparation": "w kostkę"
+        },
+        {
+          "name": "Masło",
+          "quantity": 15,
+          "unit": "g"
+        },
+        {
+          "name": "Natka pietruszki",
+          "quantity": 10,
+          "unit": "g",
+          "preparation": "posiekana"
+        },
+        {
+          "name": "Sól",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "name": "Pieprz czarny",
+          "quantity": 1,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 260,
+        "basis": "Szacunek dla 1/4 potrawy z chudym bulionem i masłem. Zależy od wybranego bulionu.",
+        "status": "Orientacyjna wartość na porcję."
+      },
+      "sources": [
+        {
+          "title": "Krupnik",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/krupnik",
+          "accessDate": "2026-12-22",
+          "usedFor": [
+            "Składniki i technika gotowania kaszy oraz warzyw."
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "device": "Garnek",
+          "stepTimersMinutes": {
+            "2": 10
+          },
+          "steps": [
+            "Przepłucz kaszę. Obierz warzywa i pokrój je w kostkę o boku około 1 cm.",
+            "Zagotuj bulion z kaszą i gotuj 10 minut. Dodaj ziemniaki i warzywa, gotuj pod przykryciem kolejne 25 minut na małym ogniu.",
+            "Sprawdź, czy kasza i warzywa są miękkie. Dodaj masło, dopraw solą i pieprzem do smaku i podaj z posiekaną natką."
+          ],
+          "id": "pot",
+          "verification": "Wersja do próby w domu. Czas zależy od wielkości porcji i użytego naczynia.",
+          "timeMinutes": {
+            "min": 35,
+            "max": 45
+          }
+        }
+      ]
+    },
+    {
+      "id": "pl20-02",
+      "title": "Zupa koperkowa z ziemniakami",
+      "category": "Zupy",
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 15,
+        "cookingMin": 25,
+        "cookingMax": 30,
+        "cooking": 27
+      },
+      "ingredients": [
+        {
+          "name": "Bulion warzywny",
+          "quantity": 1300,
+          "unit": "ml"
+        },
+        {
+          "name": "Ziemniaki",
+          "quantity": 600,
+          "unit": "g",
+          "preparation": "obrane, w kostkę o boku 1–1,5 cm"
+        },
+        {
+          "name": "Marchew",
+          "quantity": 150,
+          "unit": "g",
+          "preparation": "w plasterkach"
+        },
+        {
+          "name": "Śmietanka 18%",
+          "quantity": 150,
+          "unit": "ml"
+        },
+        {
+          "name": "Koperek",
+          "quantity": 40,
+          "unit": "g",
+          "preparation": "posiekany"
+        },
+        {
+          "name": "Masło",
+          "quantity": 15,
+          "unit": "g"
+        },
+        {
+          "name": "Sól",
+          "quantity": 2,
+          "unit": "g"
+        },
+        {
+          "name": "Pieprz",
+          "quantity": 1,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 250,
+        "basis": "Szacunek dla 1/4 potrawy ze śmietanką 18%.",
+        "status": "Orientacyjna wartość na porcję."
+      },
+      "sources": [
+        {
+          "title": "Zupa koperkowa",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/zupa-koperkowa",
+          "accessDate": "2026-12-22",
+          "usedFor": [
+            "Składniki, technika zabielania i dodawania koperku."
+          ]
+        }
+      ],
+      "coverageGaps": [
+        "Zawiera mleko. Bulion może zawierać seler."
+      ],
+      "variants": [
+        {
+          "device": "Garnek",
+          "stepTimersMinutes": {
+            "2": 20
+          },
+          "steps": [
+            "Obierz ziemniaki i marchew. Pokrój ziemniaki w kostkę, marchew w plasterki, a koperek drobno posiekaj.",
+            "Zagotuj warzywa w bulionie z masłem. Gotuj na małym ogniu 20 minut, aż ziemniaki zmiękną.",
+            "Zahartuj śmietankę odrobiną gorącej zupy i wlej do garnka. Podgrzej bez mocnego wrzenia, dopraw i podaj z koperkiem."
+          ],
+          "id": "pot",
+          "verification": "Wersja do próby w domu. Czas zależy od wielkości porcji i użytego naczynia.",
+          "timeMinutes": {
+            "min": 25,
+            "max": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "pl20-03",
+      "title": "Zupa pieczarkowa z makaronem",
+      "category": "Zupy",
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 15,
+        "cookingMin": 30,
+        "cookingMax": 40,
+        "cooking": 35
+      },
+      "ingredients": [
+        {
+          "name": "Pieczarki",
+          "quantity": 500,
+          "unit": "g",
+          "preparation": "oczyszczone, w plasterkach"
+        },
+        {
+          "name": "Cebula",
+          "quantity": 120,
+          "unit": "g",
+          "preparation": "w kostkę"
+        },
+        {
+          "name": "Masło",
+          "quantity": 25,
+          "unit": "g"
+        },
+        {
+          "name": "Bulion warzywny",
+          "quantity": 1300,
+          "unit": "ml"
+        },
+        {
+          "name": "Śmietanka 18%",
+          "quantity": 150,
+          "unit": "ml"
+        },
+        {
+          "name": "Makaron",
+          "quantity": 200,
+          "unit": "g",
+          "preparation": "suchy"
+        },
+        {
+          "name": "Natka pietruszki",
+          "quantity": 10,
+          "unit": "g",
+          "preparation": "posiekana"
+        },
+        {
+          "name": "Sól",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "name": "Pieprz czarny",
+          "quantity": 1,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 430,
+        "basis": "Szacunek dla 1/4 potrawy z makaronem i śmietanką 18%.",
+        "status": "Orientacyjna wartość na porcję."
+      },
+      "sources": [
+        {
+          "title": "Zupa pieczarkowa",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/zupa-pieczarkowa",
+          "accessDate": "2026-12-22",
+          "usedFor": [
+            "Technika gotowania pieczarek w bulionie i podawania z makaronem."
+          ]
+        }
+      ],
+      "coverageGaps": [
+        "Makaron wymaga osobnego garnka. Jego czas zależy od produktu."
+      ],
+      "variants": [
+        {
+          "device": "Garnek",
+          "stepTimersMinutes": {
+            "2": 10
+          },
+          "steps": [
+            "Oczyść pieczarki i pokrój je w plasterki. Pokrój cebulę w kostkę. Ugotuj makaron osobno według czasu z opakowania.",
+            "Podsmaż cebulę i pieczarki na maśle przez 10 minut. Wlej bulion i gotuj na małym ogniu 15 minut.",
+            "Zahartuj śmietankę gorącą zupą i wlej do garnka. Podgrzej łagodnie, dopraw solą i pieprzem do smaku i podaj z makaronem oraz natką."
+          ],
+          "id": "pot",
+          "verification": "Wersja do próby w domu. Czas zależy od wielkości porcji i użytego naczynia.",
+          "timeMinutes": {
+            "min": 30,
+            "max": 40
+          }
+        }
+      ]
+    },
+    {
+      "id": "pl20-04",
+      "title": "Zupa kalafiorowa",
+      "category": "Zupy",
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 15,
+        "cookingMin": 25,
+        "cookingMax": 35,
+        "cooking": 30
+      },
+      "ingredients": [
+        {
+          "name": "Kalafior",
+          "quantity": 700,
+          "unit": "g",
+          "preparation": "w różyczkach"
+        },
+        {
+          "name": "Ziemniaki",
+          "quantity": 400,
+          "unit": "g",
+          "preparation": "obrane, w kostkę"
+        },
+        {
+          "name": "Marchew",
+          "quantity": 150,
+          "unit": "g",
+          "preparation": "w kostkę"
+        },
+        {
+          "name": "Bulion warzywny",
+          "quantity": 1300,
+          "unit": "ml"
+        },
+        {
+          "name": "Śmietanka 18%",
+          "quantity": 100,
+          "unit": "ml"
+        },
+        {
+          "name": "Koperek",
+          "quantity": 15,
+          "unit": "g",
+          "preparation": "posiekany"
+        },
+        {
+          "name": "Sól",
+          "quantity": 2,
+          "unit": "g"
+        },
+        {
+          "name": "Pieprz",
+          "quantity": 1,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 210,
+        "basis": "Szacunek dla 1/4 potrawy ze śmietanką 18%.",
+        "status": "Orientacyjna wartość na porcję."
+      },
+      "sources": [
+        {
+          "title": "Zupa kalafiorowa",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/zupa-kalafiorowa",
+          "accessDate": "2026-12-22",
+          "usedFor": [
+            "Składniki i metoda gotowania zupy kalafiorowej."
+          ]
+        }
+      ],
+      "coverageGaps": [
+        "Zawiera mleko. Bulion może zawierać seler."
+      ],
+      "variants": [
+        {
+          "device": "Garnek",
+          "stepTimersMinutes": {
+            "2": 8
+          },
+          "steps": [
+            "Podziel kalafior na różyczki. Obierz ziemniaki i marchew, a następnie pokrój je w kostkę.",
+            "Zagotuj ziemniaki i marchew w bulionie, gotuj 8 minut. Dodaj kalafior i gotuj kolejne 12 minut.",
+            "Sprawdź miękkość warzyw. Zahartuj śmietankę gorącą zupą, wlej do garnka, podgrzej bez wrzenia, dopraw i podaj z koperkiem."
+          ],
+          "id": "pot",
+          "verification": "Wersja do próby w domu. Czas zależy od wielkości porcji i użytego naczynia.",
+          "timeMinutes": {
+            "min": 25,
+            "max": 35
+          }
+        }
+      ]
+    },
+    {
+      "id": "pl20-05",
+      "title": "Chłodnik z botwinki",
+      "category": "Zupy",
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 145,
+        "cookingMin": 20,
+        "cookingMax": 25,
+        "cooling": 120,
+        "cooking": 22
+      },
+      "ingredients": [
+        {
+          "name": "Botwinka z buraczkami",
+          "quantity": 400,
+          "unit": "g",
+          "preparation": "umyta i drobno pokrojona"
+        },
+        {
+          "name": "Woda",
+          "quantity": 300,
+          "unit": "ml"
+        },
+        {
+          "name": "Sok z cytryny",
+          "quantity": 20,
+          "unit": "ml"
+        },
+        {
+          "name": "Kefir",
+          "quantity": 800,
+          "unit": "ml",
+          "preparation": "schłodzony"
+        },
+        {
+          "name": "Ogórek",
+          "quantity": 250,
+          "unit": "g",
+          "preparation": "w kostkę"
+        },
+        {
+          "name": "Rzodkiewki",
+          "quantity": 150,
+          "unit": "g",
+          "preparation": "w plasterkach"
+        },
+        {
+          "name": "Jajka",
+          "quantity": 4,
+          "unit": "szt."
+        },
+        {
+          "name": "Koperek i szczypiorek",
+          "quantity": 30,
+          "unit": "g",
+          "preparation": "posiekane"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 240,
+        "basis": "Szacunek dla 1/4 potrawy z kefirem 2% i jednym jajkiem na porcję.",
+        "status": "Orientacyjna wartość na porcję."
+      },
+      "sources": [
+        {
+          "title": "Chłodnik litewski",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/chlodnik-litewski",
+          "accessDate": "2026-12-22",
+          "usedFor": [
+            "Technika gotowania botwinki, łączenia z nabiałem i podania na zimno."
+          ]
+        }
+      ],
+      "coverageGaps": [
+        "W przygotowaniu uwzględniono 120 minut chłodzenia.",
+        "Do ugotowania jajek użyj drugiego garnka."
+      ],
+      "variants": [
+        {
+          "device": "Garnek",
+          "stepTimersMinutes": {
+            "2": 10,
+            "3": 120
+          },
+          "steps": [
+            "Umyj botwinkę i warzywa. Pokrój łodygi i buraczki drobno, ogórek w kostkę, rzodkiewki w plasterki. Posiekaj zioła.",
+            "Gotuj botwinkę w wodzie z sokiem z cytryny 10 minut. W drugim garnku ugotuj jajka na twardo, następnie ostudź je.",
+            "Ostudź botwinkę, połącz z kefirem i warzywami. Schładzaj w lodówce 120 minut. Podaj z obranymi jajkami i ziołami."
+          ],
+          "id": "pot",
+          "verification": "Wersja do próby w domu. Czas zależy od wielkości porcji i użytego naczynia.",
+          "timeMinutes": {
+            "min": 20,
+            "max": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "pl20-06",
+      "title": "Łazanki z kapustą i kiełbasą",
+      "category": "Dania główne",
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 20,
+        "cookingMin": 40,
+        "cookingMax": 50,
+        "cooking": 45
+      },
+      "ingredients": [
+        {
+          "name": "Makaron łazanki",
+          "quantity": 250,
+          "unit": "g",
+          "preparation": "suchy"
+        },
+        {
+          "name": "Kapusta kiszona",
+          "quantity": 500,
+          "unit": "g",
+          "preparation": "odciśnięta, w razie potrzeby przepłukana"
+        },
+        {
+          "name": "Kiełbasa wędzona",
+          "quantity": 250,
+          "unit": "g",
+          "preparation": "w półplasterkach"
+        },
+        {
+          "name": "Cebula",
+          "quantity": 150,
+          "unit": "g",
+          "preparation": "w kostkę"
+        },
+        {
+          "name": "Olej",
+          "quantity": 15,
+          "unit": "ml"
+        },
+        {
+          "name": "Liść laurowy",
+          "quantity": 1,
+          "unit": "szt."
+        },
+        {
+          "name": "Ziele angielskie",
+          "quantity": 2,
+          "unit": "szt."
+        },
+        {
+          "name": "Pieprz",
+          "quantity": 1,
+          "unit": "g"
+        },
+        {
+          "name": "Woda",
+          "quantity": 150,
+          "unit": "ml",
+          "preparation": "do duszenia kapusty"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 590,
+        "basis": "Szacunek dla 1/4 potrawy. Wartość zależy głównie od kiełbasy i makaronu.",
+        "status": "Orientacyjna wartość na porcję."
+      },
+      "sources": [
+        {
+          "title": "Łazanki",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/lazanki",
+          "accessDate": "2026-12-22",
+          "usedFor": [
+            "Proporcje i technika przygotowania łazanek z kapustą, kiełbasą i makaronem."
+          ]
+        }
+      ],
+      "coverageGaps": [
+        "Potrzebne osobny garnek na makaron i patelnia."
+      ],
+      "variants": [
+        {
+          "device": "Garnek i patelnia",
+          "stepTimersMinutes": {
+            "2": 25
+          },
+          "steps": [
+            "Odciśnij i poszatkuj kapustę. Pokrój cebulę w kostkę, a kiełbasę w półplasterki. Ugotuj łazanki według czasu na opakowaniu.",
+            "W garnku duś kapustę z liściem laurowym, zielem angielskim i 150 ml wody pod przykryciem przez 25 minut, mieszając od czasu do czasu. W razie potrzeby dolej trochę wody. Na patelni rozgrzej olej i smaż kiełbasę z cebulą przez około 10 minut.",
+            "Usuń przyprawy ziarniste i liść. Połącz kapustę, kiełbasę z cebulą oraz makaron. Podgrzej, dopraw pieprzem i podaj."
+          ],
+          "id": "pan",
+          "verification": "Wersja do próby w domu. Czas zależy od wielkości porcji i użytego naczynia.",
+          "timeMinutes": {
+            "min": 40,
+            "max": 50
+          }
+        }
+      ]
+    },
+    {
+      "id": "pl20-07",
+      "title": "Gulasz wieprzowy w sosie własnym",
+      "category": "Dania główne",
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 20,
+        "cookingMin": 85,
+        "cookingMax": 105,
+        "cooking": 95
+      },
+      "ingredients": [
+        {
+          "name": "Łopatka wieprzowa",
+          "quantity": 700,
+          "unit": "g",
+          "preparation": "w kostkę o boku 2–3 cm"
+        },
+        {
+          "name": "Cebula",
+          "quantity": 250,
+          "unit": "g",
+          "preparation": "w piórka"
+        },
+        {
+          "name": "Olej",
+          "quantity": 20,
+          "unit": "ml"
+        },
+        {
+          "name": "Bulion lub woda",
+          "quantity": 450,
+          "unit": "ml"
+        },
+        {
+          "name": "Liść laurowy",
+          "quantity": 2,
+          "unit": "szt."
+        },
+        {
+          "name": "Majeranek",
+          "quantity": 2,
+          "unit": "g"
+        },
+        {
+          "name": "Sól",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "name": "Pieprz",
+          "quantity": 1,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 430,
+        "basis": "Szacunek dla 1/4 potrawy, bez dodatku ziemniaków ani kaszy. Zależy od tłustości mięsa.",
+        "status": "Orientacyjna wartość na porcję."
+      },
+      "sources": [
+        {
+          "title": "Gulasz wieprzowy",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/gulasz-wieprzowy",
+          "accessDate": "2026-12-22",
+          "usedFor": [
+            "Technika obsmażania mięsa i długiego duszenia."
+          ]
+        }
+      ],
+      "coverageGaps": [
+        "Czas zależy od wielkości kostek i rodzaju łopatki."
+      ],
+      "variants": [
+        {
+          "device": "Garnek",
+          "stepTimersMinutes": {
+            "2": 15
+          },
+          "steps": [
+            "Pokrój mięso w kostkę o boku 2–3 cm. Pokrój cebulę w piórka i przygotuj przyprawy.",
+            "Obsmaż mięso partiami na oleju przez 15 minut. Dodaj cebulę, płyn i przyprawy. Przykryj i duś 75 minut na małym ogniu.",
+            "Sprawdź, czy mięso łatwo rozdziela się widelcem. W razie potrzeby duś dłużej, uzupełniając płyn. Usuń liście, dopraw i podaj."
+          ],
+          "id": "pot",
+          "verification": "Wersja do próby w domu. Czas zależy od wielkości porcji i użytego naczynia.",
+          "timeMinutes": {
+            "min": 85,
+            "max": 105
+          }
+        }
+      ]
+    },
+    {
+      "id": "pl20-08",
+      "title": "Jajka w sosie chrzanowym",
+      "category": "Dania główne",
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 10,
+        "cookingMin": 20,
+        "cookingMax": 25,
+        "cooking": 22
+      },
+      "ingredients": [
+        {
+          "name": "Jajka",
+          "quantity": 8,
+          "unit": "szt."
+        },
+        {
+          "name": "Masło",
+          "quantity": 40,
+          "unit": "g"
+        },
+        {
+          "name": "Mąka pszenna",
+          "quantity": 35,
+          "unit": "g"
+        },
+        {
+          "name": "Mleko",
+          "quantity": 450,
+          "unit": "ml"
+        },
+        {
+          "name": "Chrzan tarty",
+          "quantity": 60,
+          "unit": "g"
+        },
+        {
+          "name": "Szczypiorek",
+          "quantity": 10,
+          "unit": "g",
+          "preparation": "posiekany"
+        },
+        {
+          "name": "Sól",
+          "quantity": 2,
+          "unit": "g"
+        },
+        {
+          "name": "Pieprz biały",
+          "quantity": 1,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 350,
+        "basis": "Szacunek dla dwóch jajek i 1/4 sosu na porcję.",
+        "status": "Orientacyjna wartość na porcję."
+      },
+      "sources": [
+        {
+          "title": "Jajka w sosie chrzanowym",
+          "publisher": "Kohersen",
+          "url": "https://www.kohersen.pl/przepis?nazwa=Jajka_w_sosie_chrzanowym&p=1238",
+          "accessDate": "2026-12-22",
+          "usedFor": [
+            "Technika sosu chrzanowego i podania z jajkami."
+          ]
+        },
+        {
+          "title": "Food Safety by Type of Food",
+          "publisher": "FoodSafety.gov",
+          "url": "https://www.foodsafety.gov/food-safety-charts/food-safety-by-type-of-food",
+          "accessDate": "2026-12-22",
+          "usedFor": [
+            "Zalecenie, by jajka gotować do ścięcia żółtka."
+          ]
+        }
+      ],
+      "coverageGaps": [
+        "Potrzebne osobny garnek na jajka i rondel na sos."
+      ],
+      "variants": [
+        {
+          "device": "Garnek i rondel",
+          "stepTimersMinutes": {
+            "1": 10,
+            "2": 8
+          },
+          "steps": [
+            "Włóż jajka do garnka, zalej zimną wodą, zagotuj i gotuj 10 minut od zagotowania. Schłodź w zimnej wodzie i obierz. Posiekaj szczypiorek. Odmierz masło, mąkę, mleko i chrzan.",
+            "W rondlu rozpuść masło, wmieszaj mąkę, wlewaj mleko i gotuj sos 8 minut, mieszając. Dodaj chrzan, sól i biały pieprz.",
+            "Przekrój jajka. Sprawdź, czy żółtka są całkowicie ścięte. Ułóż na talerzach, polej sosem i posyp szczypiorkiem."
+          ],
+          "id": "pot",
+          "verification": "Wersja do próby w domu. Czas zależy od wielkości porcji i użytego naczynia.",
+          "timeMinutes": {
+            "min": 20,
+            "max": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "pl20-09",
+      "title": "Wątróbka drobiowa z cebulą i jabłkiem",
+      "category": "Dania główne",
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 15,
+        "cookingMin": 20,
+        "cookingMax": 28,
+        "cooking": 24
+      },
+      "ingredients": [
+        {
+          "name": "Wątróbka drobiowa",
+          "quantity": 600,
+          "unit": "g",
+          "preparation": "oczyszczona i osuszona"
+        },
+        {
+          "name": "Cebula",
+          "quantity": 250,
+          "unit": "g",
+          "preparation": "w piórka"
+        },
+        {
+          "name": "Jabłko",
+          "quantity": 300,
+          "unit": "g",
+          "preparation": "bez gniazd nasiennych, w cząstkach"
+        },
+        {
+          "name": "Olej",
+          "quantity": 25,
+          "unit": "ml"
+        },
+        {
+          "name": "Majeranek",
+          "quantity": 2,
+          "unit": "g"
+        },
+        {
+          "name": "Sól",
+          "quantity": 2,
+          "unit": "g"
+        },
+        {
+          "name": "Pieprz",
+          "quantity": 1,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 310,
+        "basis": "Szacunek dla 1/4 potrawy, bez pieczywa i ziemniaków.",
+        "status": "Orientacyjna wartość na porcję."
+      },
+      "sources": [
+        {
+          "title": "Wątróbka z cebulą i jabłkiem",
+          "publisher": "Kuchnia Doroty",
+          "url": "https://www.kuchniadoroty.pl/przepis/watrobka-z-cebula-i-jablkiem",
+          "accessDate": "2026-12-22",
+          "usedFor": [
+            "Technika smażenia wątróbki z cebulą i jabłkiem."
+          ]
+        },
+        {
+          "title": "Safe Minimum Internal Temperatures",
+          "publisher": "FoodSafety.gov",
+          "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+          "accessDate": "2026-12-22",
+          "usedFor": [
+            "Wymagane 74°C dla drobiu i podrobów drobiowych."
+          ]
+        }
+      ],
+      "coverageGaps": [
+        "Czas smażenia zależy od wielkości kawałków. Bezpieczeństwo weryfikuje termometr."
+      ],
+      "variants": [
+        {
+          "device": "Patelnia",
+          "stepTimersMinutes": {
+            "2": 8
+          },
+          "steps": [
+            "Oczyść i osusz wątróbkę bez płukania. Odłóż ją na czysty talerz. Umyj ręce, nóż i deskę po kontakcie z surowym drobiem, a następnie pokrój cebulę w piórka i jabłko w cząstki.",
+            "Smaż cebulę z jabłkiem na części oleju 8 minut i odłóż. Na pozostałym oleju smaż wątróbkę w jednej warstwie około 8 minut, obracając.",
+            "Zmierz temperaturę w środku najgrubszego kawałka. Musi osiągnąć co najmniej 74°C. Jeśli jest chłodniej, dosmaż i zmierz ponownie. Połącz z cebulą i jabłkiem, dopraw solą, pieprzem i majerankiem, a następnie podaj."
+          ],
+          "id": "pan",
+          "verification": "Wersja do próby w domu. Czas zależy od wielkości porcji i użytego naczynia.",
+          "timeMinutes": {
+            "min": 20,
+            "max": 28
+          }
+        }
+      ]
+    },
+    {
+      "id": "pl20-10",
+      "title": "Kotlety jajeczne ze szczypiorkiem",
+      "category": "Dania główne",
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 25,
+        "cookingMin": 20,
+        "cookingMax": 25,
+        "cooking": 22
+      },
+      "ingredients": [
+        {
+          "name": "Jajka",
+          "quantity": 8,
+          "unit": "szt.",
+          "preparation": "6 ugotowanych na twardo, 2 surowe do masy"
+        },
+        {
+          "name": "Bułka tarta",
+          "quantity": 100,
+          "unit": "g",
+          "preparation": "60 g do masy, 40 g do panierowania"
+        },
+        {
+          "name": "Szczypiorek",
+          "quantity": 30,
+          "unit": "g",
+          "preparation": "posiekany"
+        },
+        {
+          "name": "Musztarda",
+          "quantity": 15,
+          "unit": "g"
+        },
+        {
+          "name": "Olej",
+          "quantity": 45,
+          "unit": "ml"
+        },
+        {
+          "name": "Sól",
+          "quantity": 2,
+          "unit": "g"
+        },
+        {
+          "name": "Pieprz",
+          "quantity": 1,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 390,
+        "basis": "Szacunek dla dwóch kotletów na osobę, z częściowym wchłonięciem oleju.",
+        "status": "Orientacyjna wartość na porcję."
+      },
+      "sources": [
+        {
+          "title": "Kotlety jajeczne",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/kotlety-jajeczne",
+          "accessDate": "2026-12-22",
+          "usedFor": [
+            "Technika masy z jajek na twardo i surowego jajka oraz smażenia kotletów."
+          ]
+        },
+        {
+          "title": "Food Safety by Type of Food",
+          "publisher": "FoodSafety.gov",
+          "url": "https://www.foodsafety.gov/food-safety-charts/food-safety-by-type-of-food",
+          "accessDate": "2026-12-22",
+          "usedFor": [
+            "Zalecenie pełnego ścięcia jaj i potraw jajecznych."
+          ]
+        }
+      ],
+      "coverageGaps": [
+        "Potrzebny garnek do jajek."
+      ],
+      "variants": [
+        {
+          "device": "Garnek i patelnia",
+          "stepTimersMinutes": {
+            "1": 10,
+            "2": 10
+          },
+          "steps": [
+            "Ugotuj 6 jajek na twardo przez 10 minut od zagotowania wody. Ostudź je, obierz i posiekaj. Drobno posiekaj szczypiorek. Wymieszaj jajka z 2 surowymi jajkami, 60 g bułki tartej, musztardą i szczypiorkiem, dopraw solą i pieprzem. Uformuj 8 kotletów.",
+            "Obtocz kotlety w pozostałej bułce. Smaż na oleju na średnim ogniu 10 minut łącznie, obracając w połowie.",
+            "Przekrój największy kotlet i sprawdź, czy środek jest gorący oraz całkowicie ścięty. W razie potrzeby dosmaż pod przykryciem. Podaj."
+          ],
+          "id": "pan",
+          "verification": "Wersja do próby w domu. Czas zależy od wielkości porcji i użytego naczynia.",
+          "timeMinutes": {
+            "min": 20,
+            "max": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "pl20-11",
+      "title": "Twarożek z rzodkiewką i szczypiorkiem",
+      "category": "Śniadania",
+      "servings": 2,
+      "sourceTimesMinutes": {
+        "preparation": 15,
+        "cooking": 0
+      },
+      "ingredients": [
+        {
+          "name": "Twaróg półtłusty",
+          "quantity": 250,
+          "unit": "g"
+        },
+        {
+          "name": "Śmietana 18%",
+          "quantity": 40,
+          "unit": "g"
+        },
+        {
+          "name": "Rzodkiewka",
+          "quantity": 80,
+          "unit": "g"
+        },
+        {
+          "name": "Szczypiorek",
+          "quantity": 12,
+          "unit": "g"
+        },
+        {
+          "name": "Sól",
+          "quantity": 1,
+          "unit": "szczypta"
+        },
+        {
+          "name": "Pieprz",
+          "quantity": 1,
+          "unit": "szczypta"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 215,
+        "basis": "Twaróg półtłusty 250 g i śmietana 18% 40 g na dwie porcje. Bez pieczywa.",
+        "status": "Wartość orientacyjna na porcję."
+      },
+      "variants": [
+        {
+          "id": "no-cook",
+          "device": "Bez gotowania",
+          "timeMinutes": {
+            "min": 0,
+            "max": 0
+          },
+          "verification": "Wersja do próby w domu. Czasy i porcje są orientacyjne.",
+          "stepTimersMinutes": {
+            "3": 5
+          },
+          "steps": [
+            "Odlej serwatkę z opakowania. Przełóż twaróg do miski i rozdrobnij widelcem, zostawiając małe grudki.",
+            "Umyj i osusz rzodkiewki oraz szczypiorek. Rzodkiewki pokrój w drobną kostkę, szczypiorek posiekaj. Odłóż trochę warzyw do posypania. Resztę dodaj do twarogu razem ze śmietaną, solą i pieprzem.",
+            "Wymieszaj widelcem. Wstaw na 5 minut do lodówki, a następnie rozdziel do miseczek i posyp odłożonymi warzywami."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Twarożek",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/twarozek",
+          "usedFor": [
+            "Rozdrabnianie sera i łączenie go ze śmietaną oraz świeżymi warzywami."
+          ],
+          "accessDate": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "pl20-12",
+      "title": "Pasta jajeczna z majonezem i szczypiorkiem",
+      "category": "Śniadania",
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 15,
+        "cooking": 15
+      },
+      "ingredients": [
+        {
+          "name": "Jajka",
+          "quantity": 4,
+          "unit": "szt."
+        },
+        {
+          "name": "Ser gouda",
+          "quantity": 30,
+          "unit": "g"
+        },
+        {
+          "name": "Majonez",
+          "quantity": 40,
+          "unit": "g"
+        },
+        {
+          "name": "Musztarda",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "name": "Szczypiorek",
+          "quantity": 12,
+          "unit": "g"
+        },
+        {
+          "name": "Pieprz",
+          "quantity": 1,
+          "unit": "szczypta"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 170,
+        "basis": "Na porcję przypada jedno średnie jajko, 10 g majonezu i 7,5 g sera. Bez pieczywa.",
+        "status": "Wartość orientacyjna na porcję."
+      },
+      "variants": [
+        {
+          "id": "pot",
+          "device": "Garnek",
+          "timeMinutes": {
+            "min": 15,
+            "max": 15
+          },
+          "verification": "Wersja do próby w domu. Czasy i porcje są orientacyjne.",
+          "stepTimersMinutes": {
+            "1": 10
+          },
+          "steps": [
+            "Włóż jajka do garnka i zalej wodą tak, by je przykryła. Gotuj na małym ogniu przez 10 minut od zagotowania. Schłodź w zimnej wodzie, obierz i drobno posiekaj.",
+            "Zetrzyj ser na drobnych oczkach. W małej misce wymieszaj go z majonezem, musztardą i pieprzem.",
+            "Posiekaj szczypiorek. Połącz jajka z sosem i połową szczypiorku. Lekko rozgnieć pastę widelcem, przełóż do miseczki i posyp resztą szczypiorku."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Pasta jajeczna",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/pasta-jajeczna",
+          "usedFor": [
+            "Siekane jajka i sos majonezowy z dodatkiem tartego sera."
+          ],
+          "accessDate": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "pl20-13",
+      "title": "Mizeria ze śmietaną i koperkiem",
+      "category": "Dodatki",
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 20,
+        "cooking": 0
+      },
+      "ingredients": [
+        {
+          "name": "Ogórki świeże",
+          "quantity": 500,
+          "unit": "g"
+        },
+        {
+          "name": "Śmietana 18%",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Koperek",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "name": "Sok z cytryny",
+          "quantity": 5,
+          "unit": "ml"
+        },
+        {
+          "name": "Sól",
+          "quantity": 2,
+          "unit": "g"
+        },
+        {
+          "name": "Pieprz",
+          "quantity": 1,
+          "unit": "szczypta"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 70,
+        "basis": "Cztery porcje z 500 g ogórków i 100 g śmietany 18%.",
+        "status": "Wartość orientacyjna na porcję."
+      },
+      "variants": [
+        {
+          "id": "no-cook",
+          "device": "Bez gotowania",
+          "timeMinutes": {
+            "min": 0,
+            "max": 0
+          },
+          "verification": "Wersja do próby w domu. Czasy i porcje są orientacyjne.",
+          "stepTimersMinutes": {
+            "1": 10
+          },
+          "steps": [
+            "Umyj i obierz ogórki. Pokrój je w cienkie plasterki, wymieszaj z solą i odstaw na 10 minut, żeby puściły sok.",
+            "Posiekaj umyty koperek. Wymieszaj śmietanę z koperkiem, sokiem z cytryny i pieprzem.",
+            "Zlej sok z ogórków. Połącz plasterki z sosem tuż przed podaniem, żeby mizeria pozostała gęsta."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Mizeria",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/mizeria",
+          "usedFor": [
+            "Solenie cienkich plasterków i doprawienie śmietany koperkiem oraz cytryną."
+          ],
+          "accessDate": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "pl20-14",
+      "title": "Surówka z marchewki i jabłka",
+      "category": "Dodatki",
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 20,
+        "cooking": 0
+      },
+      "ingredients": [
+        {
+          "name": "Marchew",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "name": "Jabłko",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "name": "Sok z cytryny",
+          "quantity": 10,
+          "unit": "ml"
+        },
+        {
+          "name": "Śmietana 18%",
+          "quantity": 40,
+          "unit": "g"
+        },
+        {
+          "name": "Natka pietruszki",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "name": "Sól",
+          "quantity": 1,
+          "unit": "szczypta"
+        },
+        {
+          "name": "Pieprz",
+          "quantity": 1,
+          "unit": "szczypta"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 75,
+        "basis": "Cztery porcje z 300 g marchwi, 200 g jabłka i 40 g śmietany 18%.",
+        "status": "Wartość orientacyjna na porcję."
+      },
+      "variants": [
+        {
+          "id": "no-cook",
+          "device": "Bez gotowania",
+          "timeMinutes": {
+            "min": 0,
+            "max": 0
+          },
+          "verification": "Wersja do próby w domu. Czasy i porcje są orientacyjne.",
+          "stepTimersMinutes": {
+            "3": 5
+          },
+          "steps": [
+            "Umyj i obierz marchewki. Zetrzyj je na drobnych oczkach tarki do dużej miski.",
+            "Obierz jabłko i usuń gniazdo nasienne. Zetrzyj miąższ na grubych oczkach wprost na marchew. Skrop sokiem z cytryny, dodaj śmietanę, sól i pieprz.",
+            "Wymieszaj surówkę i odstaw na 5 minut, żeby marchew lekko zmiękła. Posyp posiekaną natką i podaj."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Surówka z marchewki i jabłka",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/surowka-z-marchewki-i-jablka",
+          "usedFor": [
+            "Dobór warzyw i owoców oraz doprawienie surówki śmietaną i cytryną."
+          ],
+          "accessDate": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "pl20-15",
+      "title": "Marchewka z groszkiem na ciepło",
+      "category": "Dodatki",
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 15,
+        "cooking": 18
+      },
+      "ingredients": [
+        {
+          "name": "Marchew",
+          "quantity": 400,
+          "unit": "g"
+        },
+        {
+          "name": "Groszek konserwowy",
+          "quantity": 160,
+          "unit": "g",
+          "preparation": "po odsączeniu"
+        },
+        {
+          "name": "Masło",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "name": "Mąka pszenna",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "name": "Woda",
+          "quantity": 180,
+          "unit": "ml"
+        },
+        {
+          "name": "Sól",
+          "quantity": 2,
+          "unit": "g"
+        },
+        {
+          "name": "Pieprz",
+          "quantity": 1,
+          "unit": "szczypta"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 115,
+        "basis": "Porcja zawiera około 100 g marchwi i 40 g odsączonego groszku. Wliczono masło i mąkę.",
+        "status": "Wartość orientacyjna na porcję."
+      },
+      "variants": [
+        {
+          "id": "pot",
+          "device": "Garnek",
+          "timeMinutes": {
+            "min": 18,
+            "max": 18
+          },
+          "verification": "Wersja do próby w domu. Czasy i porcje są orientacyjne.",
+          "stepTimersMinutes": {
+            "1": 15,
+            "2": 3
+          },
+          "steps": [
+            "Obierz marchewki i pokrój w kostkę o boku około 7 mm. Włóż do garnka, dodaj sól, masło i 150 ml wody. Duś pod przykryciem przez 15 minut od zagotowania, aż marchew zmięknie.",
+            "Dodaj odsączony groszek do marchewki z wywarem. Rozprowadź mąkę w pozostałych 30 ml zimnej wody. Wlej do warzyw, mieszając. Gotuj bez pokrywki przez 3 minuty na małym ogniu.",
+            "Gdy sos oblepi warzywa, zdejmij garnek z ognia. Dopraw pieprzem i podawaj na ciepło."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Marchewka z groszkiem",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/marchewka-z-groszkiem",
+          "usedFor": [
+            "Duszenie marchewki w kostce i dodanie odsączonego groszku pod koniec gotowania."
+          ],
+          "accessDate": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "pl20-16",
+      "title": "Buraczki zasmażane",
+      "category": "Dodatki",
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 10,
+        "cooking": 12
+      },
+      "ingredients": [
+        {
+          "name": "Buraki gotowane",
+          "quantity": 500,
+          "unit": "g",
+          "preparation": "obrane, bez zalewy"
+        },
+        {
+          "name": "Cebula",
+          "quantity": 60,
+          "unit": "g"
+        },
+        {
+          "name": "Masło",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "name": "Mąka pszenna",
+          "quantity": 8,
+          "unit": "g"
+        },
+        {
+          "name": "Woda",
+          "quantity": 30,
+          "unit": "ml"
+        },
+        {
+          "name": "Sok z cytryny",
+          "quantity": 10,
+          "unit": "ml"
+        },
+        {
+          "name": "Cukier",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "name": "Sól",
+          "quantity": 2,
+          "unit": "g"
+        },
+        {
+          "name": "Pieprz",
+          "quantity": 1,
+          "unit": "szczypta"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 110,
+        "basis": "Przyjęto 500 g ugotowanych buraków bez skórki i 20 g masła na cztery porcje.",
+        "status": "Wartość orientacyjna na porcję."
+      },
+      "variants": [
+        {
+          "id": "pan",
+          "device": "Patelnia",
+          "timeMinutes": {
+            "min": 12,
+            "max": 12
+          },
+          "verification": "Wersja do próby w domu. Czasy i porcje są orientacyjne.",
+          "stepTimersMinutes": {
+            "2": 5
+          },
+          "steps": [
+            "Ugotowane, obrane buraki zetrzyj na drobnych oczkach. Zachowaj sok, który zbierze się na dnie naczynia. Cebulę drobno posiekaj.",
+            "Na patelni rozpuść masło i zeszklij cebulę. Wsyp mąkę i mieszaj, aż połączy się z tłuszczem. Dodaj buraki z sokiem oraz wodę. Zasmażaj przez 5 minut na małym ogniu, często mieszając.",
+            "Dodaj sok z cytryny, cukier, sól i pieprz. Wymieszaj i przełóż gorące buraczki do miseczki."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Buraczki zasmażane",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/buraczki-zasmazane",
+          "usedFor": [
+            "Łączenie tartych buraków z cebulą i zasmażką. W tej wersji używa się już ugotowanych buraków."
+          ],
+          "accessDate": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "pl20-17",
+      "title": "Sałatka jarzynowa",
+      "category": "Sałatki",
+      "servings": 6,
+      "sourceTimesMinutes": {
+        "preparation": 75,
+        "cooking": 25
+      },
+      "ingredients": [
+        {
+          "name": "Ziemniaki",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "name": "Marchew",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "name": "Pietruszka korzeń",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Jajka",
+          "quantity": 3,
+          "unit": "szt.",
+          "preparation": "ugotowane na twardo"
+        },
+        {
+          "name": "Ogórki kiszone",
+          "quantity": 140,
+          "unit": "g"
+        },
+        {
+          "name": "Jabłko",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Groszek konserwowy",
+          "quantity": 120,
+          "unit": "g",
+          "preparation": "po odsączeniu"
+        },
+        {
+          "name": "Majonez",
+          "quantity": 90,
+          "unit": "g"
+        },
+        {
+          "name": "Jogurt naturalny",
+          "quantity": 40,
+          "unit": "g"
+        },
+        {
+          "name": "Musztarda",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "name": "Szczypiorek",
+          "quantity": 8,
+          "unit": "g"
+        },
+        {
+          "name": "Sól",
+          "quantity": 2,
+          "unit": "g"
+        },
+        {
+          "name": "Pieprz",
+          "quantity": 1,
+          "unit": "szczypta"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 230,
+        "basis": "Szacunek dla sześciu porcji z trzema jajkami i sosem z 90 g majonezu oraz 40 g jogurtu.",
+        "status": "Wartość orientacyjna na porcję."
+      },
+      "variants": [
+        {
+          "id": "pot",
+          "device": "Garnek",
+          "timeMinutes": {
+            "min": 25,
+            "max": 25
+          },
+          "verification": "Wersja do próby w domu. Czasy i porcje są orientacyjne.",
+          "stepTimersMinutes": {
+            "1": 18,
+            "3": 20
+          },
+          "steps": [
+            "Obierz ziemniaki, marchew i pietruszkę. Podziel na kawałki wielkości około 3 cm, zalej wodą i gotuj około 18 minut od zagotowania. Wyjmuj warzywa, gdy widelec łatwo w nie wchodzi. Odcedź, ostudź i pokrój w drobną kostkę. Obierz i posiekaj jajka ugotowane wcześniej na twardo.",
+            "Obierz jabłko i usuń gniazdo nasienne. Jabłko i ogórki pokrój w kostkę, odsącz ogórki i groszek. Włóż do miski z warzywami i jajkami. Dodaj majonez, jogurt i musztardę.",
+            "Dopraw solą i pieprzem. Delikatnie wymieszaj, przykryj i wstaw na 20 minut do lodówki. Tuż przed podaniem posyp posiekanym szczypiorkiem."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Sałatka jarzynowa",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/salatka-jarzynowa",
+          "usedFor": [
+            "Krojenie warzyw oraz połączenie ich z jajkami i sosem. W tej wersji jajka są wcześniej ugotowane."
+          ],
+          "accessDate": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "pl20-18",
+      "title": "Ryż zapiekany z jabłkami i cynamonem",
+      "category": "Dania główne",
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 50,
+        "cooking": 25
+      },
+      "ingredients": [
+        {
+          "name": "Ryż biały krótkoziarnisty",
+          "quantity": 180,
+          "unit": "g"
+        },
+        {
+          "name": "Mleko 2%",
+          "quantity": 500,
+          "unit": "ml"
+        },
+        {
+          "name": "Woda",
+          "quantity": 100,
+          "unit": "ml"
+        },
+        {
+          "name": "Jabłka",
+          "quantity": 600,
+          "unit": "g",
+          "preparation": "po obraniu i usunięciu gniazd nasiennych"
+        },
+        {
+          "name": "Cukier",
+          "quantity": 25,
+          "unit": "g"
+        },
+        {
+          "name": "Masło",
+          "quantity": 15,
+          "unit": "g"
+        },
+        {
+          "name": "Cynamon mielony",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "name": "Cynamon w lasce",
+          "quantity": 1,
+          "unit": "szt."
+        },
+        {
+          "name": "Sól",
+          "quantity": 1,
+          "unit": "szczypta"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 350,
+        "basis": "Na porcję przypada 45 g suchego ryżu i około 150 g jabłek. Wliczono mleko 2%, masło i cukier.",
+        "status": "Wartość orientacyjna na porcję."
+      },
+      "variants": [
+        {
+          "id": "oven",
+          "device": "Piekarnik",
+          "program": "Góra i dół",
+          "temperatureCelsius": 180,
+          "timeMinutes": {
+            "min": 25,
+            "max": 25
+          },
+          "verification": "Wersja do próby w domu. Czasy i porcje są orientacyjne.",
+          "stepTimersMinutes": {
+            "1": 20,
+            "2": 8,
+            "3": 25,
+            "4": 5
+          },
+          "steps": [
+            "Ryż wsyp do garnka. Dodaj mleko, wodę, laskę cynamonu i sól. Od zagotowania gotuj na małym ogniu około 20 minut, często mieszając, aż ryż będzie miękki i kremowy. Wyjmij laskę cynamonu.",
+            "Zetrzyj miąższ jabłek na grubych oczkach. W drugim garnku rozpuść 10 g masła, dodaj jabłka, cukier i połowę mielonego cynamonu. Praż przez 8 minut, mieszając, aż nadmiar soku odparuje.",
+            "Rozgrzej piekarnik do 180°C, grzanie góra i dół. Naczynie żaroodporne o pojemności 1,5 l posmaruj resztą masła. Wyłóż połowę ryżu, rozprowadź jabłka i przykryj resztą ryżu. Posyp pozostałym cynamonem. Zapiekaj pod przykryciem w 180°C przez 25 minut.",
+            "Po wyjęciu z piekarnika odstaw zapiekankę na 5 minut. Nabieraj porcje aż do dna, żeby na każdym talerzu znalazły się obie warstwy ryżu i jabłka."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Ryż zapiekany z jabłkami",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/ryz-zapiekany-z-jablkami",
+          "usedFor": [
+            "Gotowanie ryżu na mleku, prażenie jabłek i zapiekanie warstw. Czas przygotowania obejmuje gotowanie i prażenie."
+          ],
+          "accessDate": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "pl20-19",
+      "title": "Szarlotka na kruchym cieście z tartą kruszonką",
+      "category": "Wypieki",
+      "servings": 12,
+      "sourceTimesMinutes": {
+        "preparation": 80,
+        "cooking": 55
+      },
+      "ingredients": [
+        {
+          "name": "Mąka pszenna tortowa",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "name": "Masło",
+          "quantity": 180,
+          "unit": "g",
+          "preparation": "zimne"
+        },
+        {
+          "name": "Cukier puder",
+          "quantity": 90,
+          "unit": "g"
+        },
+        {
+          "name": "Jajko",
+          "quantity": 1,
+          "unit": "szt."
+        },
+        {
+          "name": "Proszek do pieczenia",
+          "quantity": 4,
+          "unit": "g"
+        },
+        {
+          "name": "Sól",
+          "quantity": 1,
+          "unit": "szczypta"
+        },
+        {
+          "name": "Jabłka kwaśne",
+          "quantity": 1000,
+          "unit": "g",
+          "preparation": "po obraniu i usunięciu gniazd nasiennych"
+        },
+        {
+          "name": "Cynamon mielony",
+          "quantity": 4,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 275,
+        "basis": "Szacunek dla 12 równych kawałków ciasta z 300 g mąki, 180 g masła i 1 kg jabłek.",
+        "status": "Wartość orientacyjna na porcję."
+      },
+      "variants": [
+        {
+          "id": "oven",
+          "device": "Piekarnik",
+          "program": "Góra i dół",
+          "temperatureCelsius": 180,
+          "timeMinutes": {
+            "min": 55,
+            "max": 55
+          },
+          "verification": "Wersja do próby w domu. Czasy i porcje są orientacyjne.",
+          "stepTimersMinutes": {
+            "1": 30,
+            "3": 55,
+            "4": 20
+          },
+          "steps": [
+            "Wymieszaj mąkę z proszkiem do pieczenia, solą i 80 g cukru pudru. Rozetrzyj z pokrojonym masłem na okruchy. Dodaj jajko i szybko zagnieć ciasto. Podziel ciasto w proporcji 2 do 1. Spłaszcz i owiń każdą część osobno. Na 30 minut włóż większą do lodówki, a mniejszą do zamrażarki.",
+            "Nagrzej piekarnik do 180°C, grzanie góra i dół. Zetrzyj miąższ jabłek na grubych oczkach, odciśnij nadmiar soku i wymieszaj z cynamonem.",
+            "Wyłóż formę 20 × 30 cm papierem do pieczenia. Wylep dno większą częścią ciasta i nakłuj widelcem. Rozłóż jabłka. Na wierzch zetrzyj na grubych oczkach zmrożone ciasto. Piecz około 55 minut w 180°C, aż kruszonka się zezłoci.",
+            "Odstaw szarlotkę w formie na co najmniej 20 minut, żeby nadzienie lekko przestygło. Oprósz pozostałym cukrem pudrem i pokrój na porcje."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Szarlotka",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/szarlotka",
+          "usedFor": [
+            "Kruche ciasto, nadzienie ze startych jabłek i wierzch z tartego, schłodzonego ciasta."
+          ],
+          "accessDate": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "pl20-20",
+      "title": "Kisiel truskawkowy",
+      "category": "Desery",
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 10,
+        "cooking": 6
+      },
+      "ingredients": [
+        {
+          "name": "Truskawki",
+          "quantity": 400,
+          "unit": "g"
+        },
+        {
+          "name": "Woda",
+          "quantity": 400,
+          "unit": "ml"
+        },
+        {
+          "name": "Cukier",
+          "quantity": 30,
+          "unit": "g"
+        },
+        {
+          "name": "Skrobia ziemniaczana",
+          "quantity": 30,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 90,
+        "basis": "Na cztery porcje przyjęto 400 g truskawek, 30 g cukru i 30 g skrobi ziemniaczanej.",
+        "status": "Wartość orientacyjna na porcję."
+      },
+      "variants": [
+        {
+          "id": "pot",
+          "device": "Garnek",
+          "timeMinutes": {
+            "min": 6,
+            "max": 6
+          },
+          "verification": "Wersja do próby w domu. Czasy i porcje są orientacyjne.",
+          "stepTimersMinutes": {
+            "1": 5,
+            "2": 1
+          },
+          "steps": [
+            "Opłucz truskawki i usuń szypułki. Odłóż kilka do dekoracji, a duże owoce przekrój na pół. Włóż owoce do garnka, dodaj cukier i 300 ml wody. Gotuj na małym ogniu przez 5 minut od zagotowania.",
+            "Rozmieszaj skrobię w pozostałych 100 ml zimnej wody. Wlewaj cienką strużką do owoców, delikatnie mieszając. Gdy kisiel ponownie zawrze, gotuj jeszcze 1 minutę, aż zgęstnieje.",
+            "Zdejmij garnek z ognia. Rozlej kisiel do żaroodpornych pucharków i udekoruj plasterkami odłożonych truskawek. Podaj lekko przestudzony."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Kisiel truskawkowy",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/domowy-kisiel-truskawkowy",
+          "usedFor": [
+            "Gotowanie owoców i zagęszczanie wywaru skrobią rozmieszaną w zimnej wodzie."
+          ],
+          "accessDate": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

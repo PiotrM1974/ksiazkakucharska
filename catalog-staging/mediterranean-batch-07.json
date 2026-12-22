@@ -1,0 +1,317 @@
+{
+  "batchId": "mediterranean-07",
+  "purpose": "Ostatnie trzy kandydatury do domknięcia kuchni śródziemnomorskiej: calamari z aïoli, jednogarnkowa ryba z warzywami i łosoś antipasti.",
+  "cuisine": "Śródziemnomorska",
+  "recipes": [
+    {
+      "id": "mediterranean-fried-calamari-aioli-01",
+      "title": "Chrupiące calamari z szafranowym aïoli",
+      "category": "Owoce morza i przekąski",
+      "yield": {
+        "quantity": 6,
+        "unit": "porcji przekąskowych"
+      },
+      "servings": 6,
+      "sourceTimesMinutes": {
+        "preparation": 10,
+        "cooking": 10
+      },
+      "ingredients": [
+        {
+          "name": "Kalmary oczyszczone — tuby i macki",
+          "quantity": 500,
+          "unit": "g po oczyszczeniu i osuszeniu"
+        },
+        {
+          "name": "Olej roślinny",
+          "quantity": 0,
+          "unit": "do głębokiego smażenia; naczynie napełnić maksymalnie do ⅔"
+        },
+        {
+          "name": "Mąka pszenna",
+          "quantity": 50,
+          "unit": "g"
+        },
+        {
+          "name": "Skrobia kukurydziana",
+          "quantity": 50,
+          "unit": "g"
+        },
+        {
+          "name": "Proszek do pieczenia",
+          "quantity": 1,
+          "unit": "g; ¼ łyżeczki"
+        },
+        {
+          "name": "Pieprz cayenne",
+          "quantity": 0.3,
+          "unit": "g; szczypta"
+        },
+        {
+          "name": "Majonez",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "Czosnek",
+          "quantity": 3,
+          "unit": "g; 1 duży ząbek, drobno starty"
+        },
+        {
+          "name": "Szafran",
+          "quantity": 0.1,
+          "unit": "g; szczypta"
+        },
+        {
+          "name": "Sok z cytryny",
+          "quantity": 15,
+          "unit": "ml; sok z połowy cytryny"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingSource": 388,
+        "basis": "BBC Good Food: 388 kcal na jedną z 6 porcji, 14 g białka i 0,7 g soli. Wartość obejmuje aïoli oraz źródłową metodę głębokiego smażenia; absorpcja oleju zmienia się w domu."
+      },
+      "deviceVariants": [
+        {
+          "device": "Garnek z grubym dnem lub frytownica",
+          "status": "Wariant źródłowy",
+          "steps": [
+            "Osusz kalmary bardzo dokładnie, szczególnie wewnątrz tub. Odetnij macki poniżej oczu, wyrzuć twardy dziób i pokrój tuby w krążki grubości około 1 cm.",
+            "W małej misce wymieszaj majonez, starty czosnek, szafran i sok z cytryny. Przykryj i schłodź w lodówce, aby smaki się połączyły.",
+            "Wlej olej do ciężkiego garnka, nie wyżej niż do dwóch trzecich. Ogrzewaj go na małym ogniu i kontroluj temperaturę termometrem; docelowo 170°C. Nie pozostawiaj oleju bez nadzoru.",
+            "W szerokiej misce wymieszaj mąkę, skrobię, proszek do pieczenia, cayenne i około pół łyżeczki soli. Osusz kalmary ponownie, po czym obtocz w mieszance cienką warstwą.",
+            "Smaż kalmary w małych partiach po około 2 minuty, aż panierka stanie się jasnozłota i chrupiąca. Nie przepełniaj garnka, bo temperatura oleju spadnie, a panierka nasiąknie.",
+            "Wyjmij łyżką cedzakową na kratkę lub ręcznik papierowy. Poczekaj, aż olej ponownie osiągnie 170°C przed smażeniem następnej partii.",
+            "Podawaj gorące z zimnym aïoli. Nie smaż dłużej, bo kalmary szybko stają się twarde i gumowe."
+          ]
+        }
+      ],
+      "coverageGaps": [
+        "388 kcal to porcja z aïoli; nie należy przypisywać tej wartości samym kalmarom. Ilość oleju wchłoniętego w głębokim smażeniu jest zmienna.",
+        "Kalmary należy zważyć po oczyszczeniu i dokładnie osuszyć; nadmiar wody w kontakcie z gorącym olejem zwiększa pryskanie.",
+        "Źródło korzysta z garnka/frytownicy. Piekarnik i air fryer wymagają osobnych prób dla cienkiej panierki."
+      ],
+      "sources": [
+        {
+          "title": "Crispy fried calamari & aïoli",
+          "publisher": "BBC Good Food",
+          "url": "https://www.bbcgoodfood.com/recipes/crispy-fried-calamari-aioli",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "gramatury i 388 kcal na porcję",
+            "krojenie i panierowanie kalmarów",
+            "170°C i smażenie krótkimi partiami"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mediterranean-all-in-one-fish-supper-01",
+      "title": "Biała ryba duszona na papryce, cebuli i karczochach z prosciutto",
+      "category": "Ryby i dania jednogarnkowe",
+      "yield": {
+        "quantity": 2,
+        "unit": "porcje"
+      },
+      "servings": 2,
+      "sourceTimesMinutes": {
+        "preparation": 15,
+        "cooking": 25
+      },
+      "ingredients": [
+        {
+          "name": "Prosciutto",
+          "quantity": 30,
+          "unit": "g; 2 plastry"
+        },
+        {
+          "name": "Oliwa extra virgin",
+          "quantity": 45,
+          "unit": "ml; 3 łyżki"
+        },
+        {
+          "name": "Papryka czerwona",
+          "quantity": 300,
+          "unit": "g; 2 sztuki"
+        },
+        {
+          "name": "Czerwona cebula",
+          "quantity": 300,
+          "unit": "g; 2 sztuki"
+        },
+        {
+          "name": "Czosnek",
+          "quantity": 6,
+          "unit": "g; 2 ząbki"
+        },
+        {
+          "name": "Karczochy z zalewy",
+          "quantity": 280,
+          "unit": "g przed odsączeniem; zważyć po odlaniu płynu"
+        },
+        {
+          "name": "Oliwki czarne bez pestek",
+          "quantity": 40,
+          "unit": "g; garść, masa źródłowa orientacyjna"
+        },
+        {
+          "name": "Pasta chili",
+          "quantity": 3,
+          "unit": "g; ½ łyżeczki"
+        },
+        {
+          "name": "Białe wino",
+          "quantity": 30,
+          "unit": "ml; mały chlust"
+        },
+        {
+          "name": "Filety z okonia morskiego lub dorady",
+          "quantity": 500,
+          "unit": "g orientacyjnie dla 4 filetów; zważ i sprawdź ości"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingSource": 521,
+        "basis": "BBC Good Food: 521 kcal na porcję z 2, 40 g białka i 3,3 g soli. Wartość soli jest wysoka; prosciutto, oliwki i karczochy z zalewy wpływają na sód."
+      },
+      "deviceVariants": [
+        {
+          "device": "Duża patelnia z pokrywką",
+          "status": "Wariant źródłowy",
+          "steps": [
+            "Pokrój plastry prosciutto na mniejsze kawałki. Paprykę oczyść i pokrój w cienkie paski, cebulę w piórka, czosnek w cienkie plasterki. Odsącz karczochy i oliwki.",
+            "Rozgrzej niewielką część oliwy na dużej patelni. Usmaż prosciutto krótko do chrupkości i przełóż na talerz wyłożony papierem.",
+            "Dodaj pozostałą oliwę, paprykę, cebulę i czosnek. Duś łagodnie około 10 minut, od czasu do czasu mieszając, aż warzywa zmiękną, ale zachowają kształt.",
+            "Dodaj karczochy, oliwki, pastę chili i białe wino. Gotuj około 2 minuty, aby wino straciło surowy aromat. Spróbuj przed dosalaniem — dodatki bywają słone.",
+            "Sprawdź filety palcami wzdłuż i usuń ości. Dopraw pieprzem, ułóż na warzywach i przykryj szczelnie pokrywką lub folią.",
+            "Duś 5–6 minut, zależnie od grubości filetów, aż ryba będzie nieprzezroczysta i łatwo rozdzieli się płatkami. Nie odwracaj filetów, by ich nie połamać.",
+            "Posyp wierzch chrupiącym prosciutto i podawaj z pieczywem. Zważ faktyczne filety, bo cztery małe sztuki i cztery duże zmieniają kaloryczność porcji."
+          ]
+        }
+      ],
+      "coverageGaps": [
+        "Źródło określa rybę jako 4 filety bez masy; 500 g jest orientacyjne, dokładnie zważ surowe filety.",
+        "521 kcal i 3,3 g soli są na porcję. Masa i sól karczochów/oliwek zależą od zalewy i odsączenia.",
+        "Metoda opiera się na szczelnie przykrytej patelni; piekarnik, air fryer i multicooker nie są zweryfikowane."
+      ],
+      "sources": [
+        {
+          "title": "All-in-one fish supper",
+          "publisher": "BBC Good Food",
+          "url": "https://www.bbcgoodfood.com/recipes/all-one-fish-supper",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "składniki oraz 521 kcal i sól",
+            "duszenie warzyw z prosciutto",
+            "gotowanie filetów pod przykryciem"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mediterranean-antipasti-salmon-parcel-01",
+      "title": "Łosoś antipasti w maśle z suszonymi pomidorami, kaparami i karczochami",
+      "category": "Ryby i dania na środek stołu",
+      "yield": {
+        "quantity": 6,
+        "unit": "porcji"
+      },
+      "servings": 6,
+      "sourceTimesMinutes": {
+        "preparation": 10,
+        "cooking": 30,
+        "resting": 5
+      },
+      "ingredients": [
+        {
+          "name": "Suszone pomidory w oleju po odsączeniu",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Bazylia",
+          "quantity": 15,
+          "unit": "g; posiekana, część do dekoracji"
+        },
+        {
+          "name": "Koperek",
+          "quantity": 15,
+          "unit": "g; posiekany, część do dekoracji"
+        },
+        {
+          "name": "Kapary odsączone i opłukane",
+          "quantity": 30,
+          "unit": "g; 2 łyżki"
+        },
+        {
+          "name": "Czosnek",
+          "quantity": 6,
+          "unit": "g; 2 ząbki"
+        },
+        {
+          "name": "Cytryna",
+          "quantity": 100,
+          "unit": "g; skórka i plastry"
+        },
+        {
+          "name": "Masło",
+          "quantity": 150,
+          "unit": "g; miękkie"
+        },
+        {
+          "name": "Łosoś ze skórą",
+          "quantity": 600,
+          "unit": "g; bez łusek i ości, zważyć jako cały filet"
+        },
+        {
+          "name": "Oliwki czarne bez pestek",
+          "quantity": 45,
+          "unit": "g; 3 łyżki"
+        },
+        {
+          "name": "Karczochy grillowane odsączone",
+          "quantity": 100,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingSource": 470,
+        "basis": "BBC Good Food: 470 kcal na porcję przy podziale na 6, 24 g białka i 1,5 g soli. Duży udział masła daje wysoką zawartość tłuszczu; dodatki zmieniają kaloryczność porcji."
+      },
+      "deviceVariants": [
+        {
+          "device": "Piekarnik, pergamin i folia",
+          "status": "Wariant źródłowy",
+          "steps": [
+            "Pozostaw masło w temperaturze pokojowej, aż zmięknie. Drobno posiekaj suszone pomidory, połowę bazylii i koperku. Odmierz połowę kaparów, rozgnieć czosnek i zetrzyj skórkę z cytryny.",
+            "Wymieszaj pomidory, zioła, kapary, czosnek, skórkę i miękkie masło łyżką na aromatyczną pastę. Można ją przygotować wcześniej i przechowywać w lodówce do dwóch dni; przed smarowaniem należy ją lekko zmiękczyć.",
+            "Odetnij arkusz pergaminu i taki sam arkusz folii, wystarczająco duże, by swobodnie zawinąć rybę. Połóż pergamin na folii, a następnie ułóż łososia skórą w dół.",
+            "Natnij filet poprzecznie na 6 porcji, nie przecinając skóry do końca, aby kawałki pozostały połączone. Rozprowadź aromatyczne masło na wierzchu oraz w nacięciach.",
+            "Dodaj pozostałe kapary, cienkie plastry cytryny, oliwki i kawałki karczochów. Zawiń pergamin i folię w luźny pakiet, szczelnie skręć końce, by zatrzymać parę, ale zostaw w środku miejsce.",
+            "Rozgrzej piekarnik do 200°C (180°C termoobieg). Przenieś pakiet na blachę i piecz około 30 minut. Czas zależy od grubości filetu; sprawdź najgrubszą część termometrem i upewnij się, że ryba jest nieprzezroczysta oraz łatwo rozdziela się widelcem.",
+            "Odstaw pakiet na kilka minut, po czym ostrożnie go otwórz, by nie poparzyć się parą. Posyp pozostałymi ziołami i polej rybę maślanymi sokami z pergaminu. Podziel na sześć porcji."
+          ]
+        }
+      ],
+      "coverageGaps": [
+        "Źródło liczy 470 kcal na porcję przy podziale na 6; można podać 4–6 osób z dodatkami, więc wielkość ryby na talerzu należy ważyć.",
+        "Masa 600 g dotyczy całego filetu z łososia bez łusek i ości. Tłustość ryby i ilość masła zmieniają energię; nie zmniejszać masła bez przeliczenia.",
+        "Wariant piekarnika i barbecue pochodzi ze źródła; air fryer wymaga osobnego testu pakietu i grubości ryby."
+      ],
+      "sources": [
+        {
+          "title": "Antipasti salmon",
+          "publisher": "BBC Good Food",
+          "url": "https://www.bbcgoodfood.com/recipes/antipasti-salmon",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "gramatury na cały filet",
+            "470 kcal na porcję z 6",
+            "aromatyczne masło, pakowanie i pieczenie"
+          ]
+        }
+      ]
+    }
+  ]
+}

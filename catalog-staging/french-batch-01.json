@@ -1,0 +1,396 @@
+{
+  "batchId": "french-01",
+  "purpose": "Pierwsza źródłowa partia kuchni francuskiej; 5 kandydatów staged przed weryfikacją i integracją.",
+  "cuisine": "Francuska",
+  "recipes": [
+    {
+      "id": "french-beef-bourguignon-01",
+      "title": "Boeuf bourguignon z wołowiną, boczkiem i pieczarkami",
+      "category": "Dania główne",
+      "yield": {
+        "quantity": 6,
+        "unit": "porcji"
+      },
+      "servings": 6,
+      "sourceTimesMinutes": {
+        "preparation": 45,
+        "cooking": 210,
+        "marinatingHours": 12
+      },
+      "ingredients": [
+        {
+          "name": "Wołowina do duszenia",
+          "quantity": 1600,
+          "unit": "g, duże kawałki"
+        },
+        {
+          "name": "Liście laurowe",
+          "quantity": 3,
+          "unit": "szt."
+        },
+        {
+          "name": "Tymianek",
+          "quantity": 15,
+          "unit": "g, mały pęczek"
+        },
+        {
+          "name": "Czerwone wytrawne wino",
+          "quantity": 1500,
+          "unit": "ml, około 2 butelki 750 ml"
+        },
+        {
+          "name": "Olej roślinny",
+          "quantity": 30,
+          "unit": "ml, 2 łyżki"
+        },
+        {
+          "name": "Marchew",
+          "quantity": 3,
+          "unit": "duże lub 6 średnich, duże kawałki; zważ"
+        },
+        {
+          "name": "Cebula",
+          "quantity": 2,
+          "unit": "szt., grubo posiekane"
+        },
+        {
+          "name": "Mąka pszenna",
+          "quantity": 24,
+          "unit": "g, 3 łyżki"
+        },
+        {
+          "name": "Koncentrat pomidorowy",
+          "quantity": 15,
+          "unit": "ml, 1 łyżka"
+        },
+        {
+          "name": "Masło",
+          "quantity": 15,
+          "unit": "g, mały kawałek"
+        },
+        {
+          "name": "Boczek wędzony",
+          "quantity": 300,
+          "unit": "g, lardons"
+        },
+        {
+          "name": "Cebulki perłowe lub szalotki",
+          "quantity": 500,
+          "unit": "g, obrane"
+        },
+        {
+          "name": "Pieczarki",
+          "quantity": 400,
+          "unit": "g, przekrojone na pół"
+        },
+        {
+          "name": "Natka pietruszki",
+          "quantity": 10,
+          "unit": "g, do podania"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingSource": 861,
+        "basis": "BBC Good Food: 861 kcal na jedną z 6 porcji. Opcjonalne puree, pieczywo lub polenta do podania nie są uwzględnione."
+      },
+      "deviceVariants": [
+        {
+          "device": "Patelnia i piekarnik",
+          "status": "Źródłowy wariant",
+          "steps": [
+            "Włóż wołowinę do dużej miski z liśćmi laurowymi, tymiankiem, winem i pieprzem. Przykryj i marynuj w lodówce przez noc. Następnego dnia wyjmij mięso i zachowaj całe wino z marynaty.",
+            "Rozgrzej piekarnik do 200°C (180°C termoobieg). Odcedź mięso nad miską, by zachować wino, a następnie osusz kawałki papierem kuchennym, żeby dobrze się rumieniły.",
+            "Rozgrzej 1 łyżkę oleju na dużej patelni. Rumień wołowinę partiami z każdej strony, nie przepełniając patelni. Przekładaj na talerz. Wlej odrobinę zachowanego wina na pustą patelnię i zeskrob przyrumienione resztki; zachowaj płyn.",
+            "Rozgrzej pozostały olej w żaroodpornym garnku. Dodaj marchew i cebulę, smaż, aż zaczną się rumienić. Wsyp mąkę i mieszaj minutę, po czym dodaj koncentrat pomidorowy.",
+            "Włóż z powrotem wołowinę wraz z sokami z talerza. Wlej płyn z patelni, pozostałe wino i zioła. Dopraw umiarkowanie, zamieszaj i doprowadź do spokojnego simmeru.",
+            "Przykryj garnek i wstaw do piekarnika na 2 godziny. Sprawdź kawałek mięsa: powinien być bardzo miękki. Jeśli nadal stawia opór, piecz kolejne 20–30 minut i sprawdzaj ponownie. Ostudź przed przechowaniem lub podziel na porcje.",
+            "Do podania rozmroź całkowicie w lodówce przez noc, jeśli danie było zamrożone. Rozgrzewaj na małym ogniu. Na osobnej patelni roztop masło, dodaj boczek i cebulki, smaż około 10 minut, aż boczek będzie chrupiący, a cebulki miękkie i złote.",
+            "Dodaj pieczarki i smaż jeszcze około 5 minut. Wmieszaj boczek, cebulki i pieczarki do gulaszu, podgrzewaj kolejne 10 minut i podawaj z natką pietruszki."
+          ]
+        }
+      ],
+      "coverageGaps": [
+        "Źródło podaje dwie butelki wina, tu przyjęto po 750 ml; różne butelki lub resztkowa redukcja wina wpływają na kcal.",
+        "861 kcal na porcję nie obejmuje puree ziemniaczanego, pieczywa ani polenty.",
+        "Czas duszenia zależy od części tuszy i rozmiaru kawałków; sprawdzać miękkość po 2 godzinach, nie opierać się wyłącznie na timerze.",
+        "Źródło podaje piekarnik; bezpośrednio przetestowany slow cooker nie jest przypisany temu wariantowi, mimo że osobny przepis źródłowy istnieje."
+      ],
+      "sources": [
+        {
+          "title": "Beef bourguignon",
+          "publisher": "BBC Good Food",
+          "url": "https://www.bbcgoodfood.com/recipes/beef-bourguignon",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "gramatury",
+            "kcal/porcję",
+            "czasy i metodę piekarnika"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "french-coq-au-vin-01",
+      "title": "Coq au vin",
+      "category": "Dania główne",
+      "yield": {
+        "quantity": 6,
+        "unit": "porcji"
+      },
+      "servings": 6,
+      "sourceTimesMinutes": {
+        "preparation": 25,
+        "cookingMin": 80,
+        "cookingMax": 90
+      },
+      "ingredients": [
+        {
+          "name": "Oliwa",
+          "quantity": 45,
+          "unit": "ml łącznie"
+        },
+        {
+          "name": "Boczek wędzony",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Szalotki",
+          "quantity": 12,
+          "unit": "małych sztuk"
+        },
+        {
+          "name": "Udka kurczaka",
+          "quantity": 460,
+          "unit": "g, 2 nogi ze skórą usuniętą"
+        },
+        {
+          "name": "Podudzia lub uda kurczaka",
+          "quantity": 650,
+          "unit": "g, 4 kawałki z kością"
+        },
+        {
+          "name": "Pierś kurczaka",
+          "quantity": 280,
+          "unit": "g, bez skóry i kości"
+        },
+        {
+          "name": "Czosnek",
+          "quantity": 3,
+          "unit": "ząbki"
+        },
+        {
+          "name": "Koniak lub brandy",
+          "quantity": 45,
+          "unit": "ml"
+        },
+        {
+          "name": "Czerwone wino",
+          "quantity": 600,
+          "unit": "ml"
+        },
+        {
+          "name": "Bulion drobiowy",
+          "quantity": 150,
+          "unit": "ml"
+        },
+        {
+          "name": "Koncentrat pomidorowy",
+          "quantity": 2,
+          "unit": "łyżeczki"
+        },
+        {
+          "name": "Tymianek, rozmaryn i liść laurowy",
+          "quantity": 1,
+          "unit": "mały bukiet"
+        },
+        {
+          "name": "Pieczarki kasztanowe",
+          "quantity": 250,
+          "unit": "g"
+        },
+        {
+          "name": "Mąka",
+          "quantity": 2,
+          "unit": "łyżki"
+        },
+        {
+          "name": "Masło",
+          "quantity": 1,
+          "unit": "łyżeczka do zagęszczenia"
+        },
+        {
+          "name": "Natka pietruszki",
+          "quantity": null,
+          "unit": "do podania"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingSource": 483,
+        "basis": "Wartość źródłowa BBC Good Food na porcję."
+      },
+      "deviceVariants": [
+        {
+          "device": "Garnek i patelnia",
+          "status": "Źródłowy wariant",
+          "steps": [
+            "Rozgrzej część oliwy w dużym garnku. Usmaż boczek do zrumienienia, przełóż na talerz. Na tym samym tłuszczu zrumień szalotki ze wszystkich stron i również odłóż.",
+            "Obsmaż kurczaka partiami po 5–8 minut, obracając do równomiernego koloru. Zacznij od kawałków z kością; nie przepełniaj naczynia.",
+            "Dodaj czosnek, brandy i wino, następnie bulion, koncentrat, boczek, zioła i szalotki. Doprowadź do łagodnego wrzenia, przykryj i duś na małym ogniu.",
+            "Po około 50 minutach dodaj piersi kurczaka i gotuj kolejne 30–40 minut, aż mięso będzie w pełni ugotowane, a kawałki z kością miękkie.",
+            "Na osobnej patelni usmaż pieczarki na oliwie do złotego koloru. Wymieszaj mąkę z odrobiną oliwy i masła, po czym dodawaj małymi porcjami do sosu, mieszając do lekkiego zgęstnienia.",
+            "Dodaj pieczarki, spróbuj i dopraw. Podawaj z natką pietruszki; przy piersi i kawałkach z kością kontroluj różną grubość i końcowy stopień ugotowania."
+          ]
+        }
+      ],
+      "coverageGaps": [
+        "Kalorie i porcje źródłowe.",
+        "Różne części kurczaka mają różną masę i czas; przy wyborze sztuk aplikacja powinna pytać o ich wagę.",
+        "Brak wariantów urządzeń poza garnkiem i patelnią."
+      ],
+      "sources": [
+        {
+          "title": "Coq au vin",
+          "publisher": "BBC Good Food",
+          "url": "https://www.bbcgoodfood.com/recipes/coq-au-vin",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "gramatury kawałków kurczaka",
+            "kcal/porcję",
+            "porcje i czasy",
+            "metoda"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "french-cassoulet-01",
+      "title": "Cassoulet z kaczką confit i białą fasolą",
+      "category": "Dania główne",
+      "yield": {
+        "quantity": 6,
+        "unit": "porcji orientacyjnie"
+      },
+      "servings": 6,
+      "sourceTimesMinutes": {
+        "preparation": 40,
+        "soakingHours": 12,
+        "cookingMin": 330,
+        "cookingMax": 360
+      },
+      "ingredients": [
+        {
+          "name": "Skórka wieprzowa",
+          "quantity": 140,
+          "unit": "g"
+        },
+        {
+          "name": "Boczek wędzony",
+          "quantity": 140,
+          "unit": "g"
+        },
+        {
+          "name": "Kiełbasa czosnkowa",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "name": "Sucha fasola haricot",
+          "quantity": 600,
+          "unit": "g, moczona przez noc"
+        },
+        {
+          "name": "Seler naciowy",
+          "quantity": 1,
+          "unit": "łodyga"
+        },
+        {
+          "name": "Cebula",
+          "quantity": 1,
+          "unit": "mała"
+        },
+        {
+          "name": "Marchew",
+          "quantity": 1,
+          "unit": "duża"
+        },
+        {
+          "name": "Czosnek",
+          "quantity": 7,
+          "unit": "ząbków łącznie"
+        },
+        {
+          "name": "Pomidory śliwkowe",
+          "quantity": 2,
+          "unit": "szt."
+        },
+        {
+          "name": "Tłuszcz gęsi lub oliwa",
+          "quantity": 85,
+          "unit": "g łącznie"
+        },
+        {
+          "name": "Bukiet garni, goździk, sok cytrynowy, sól i pieprz",
+          "quantity": null,
+          "unit": "do smaku"
+        },
+        {
+          "name": "Udka kaczki confit",
+          "quantity": 4,
+          "unit": "szt."
+        },
+        {
+          "name": "Bułka tarta",
+          "quantity": 40,
+          "unit": "g"
+        },
+        {
+          "name": "Natka pietruszki",
+          "quantity": null,
+          "unit": "garść posiekana"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 900,
+        "rangeKcalPerServing": {
+          "min": 700,
+          "max": 1150
+        },
+        "basis": "Szacunek własny na jedną z 6 porcji; strona BBC zwraca błędne 0 kcal. Rzeczywista energia zależy od ilości tłuszczu gęsiego, skóry wieprzowej i wielkości kaczki."
+      },
+      "deviceVariants": [
+        {
+          "device": "Garnek i piekarnik",
+          "status": "Źródłowy wariant; wartości kcal ze źródła są błędne",
+          "steps": [
+            "Namocz suchą fasolę przez noc w dużej ilości zimnej wody. Odcedź i przepłucz przed gotowaniem.",
+            "Ugotuj skórkę wieprzową, boczek, kiełbasę, warzywa, czosnek, bukiet garni i przyprawy z fasolą do miękkości. Fasola ma być ugotowana, ale nie rozpadająca się; zachowaj wywar.",
+            "Przełóż fasolę i część wywaru do ciężkiego naczynia żaroodpornego. Ułóż kawałki mięsa i kiełbasy warstwami, dodając tłuszcz gęsi według receptury.",
+            "Piecz bez przykrycia w piekarniku do zgęstnienia i zmięknięcia fasoli. Źródło podaje około 2 godziny w pierwszym etapie; mieszaj ostrożnie raz na godzinę.",
+            "Wyjmij naczynie, zanurz udka kaczki confit w fasoli, posyp bułką tartą i drobno posiekanym czosnkiem. Wróć do piekarnika na kolejne około 2 godziny, aż wierzch się zrumieni.",
+            "Odstaw na kilka minut, posyp pietruszką i podawaj. W razie zbyt suchej powierzchni dolej trochę zachowanego wywaru; wnętrze potrawy powinno pozostać wilgotne."
+          ]
+        }
+      ],
+      "coverageGaps": [
+        "Źródłowa wartość kcal 0 jest niewiarygodna; podano jawny szacunek własny.",
+        "Wydajność źródła podaje 4–6 porcji, więc masa gotowej porcji i kcal wymagają ważenia.",
+        "Długi czas pieczenia i ilość tłuszczu wymagają walidacji domowej.",
+        "Brak wariantów urządzeń poza garnkiem i piekarnikiem."
+      ],
+      "sources": [
+        {
+          "title": "French cassoulet (Raymond Blanc)",
+          "publisher": "BBC Good Food",
+          "url": "https://www.bbcgoodfood.com/recipes/raymond-blancs-cassoulet",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "składniki",
+            "metoda",
+            "wydajność i czas"
+          ]
+        }
+      ]
+    }
+  ]
+}

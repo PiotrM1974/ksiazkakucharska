@@ -1,0 +1,98 @@
+{
+  "batchId": "french-08",
+  "purpose": "Uzupełnienie francuskiego zestawu o tartę pissaladière, baskijskie ciasto z kremem i kaczkę à l’orange.",
+  "cuisine": "Francuska",
+  "recipes": [
+    {
+      "id": "french-pissaladiere-01",
+      "title": "Pissaladière — prowansalska tarta z cebulą, anchois i oliwkami",
+      "category": "Wypieki wytrawne i lekkie dania",
+      "yield": {"quantity": 6, "unit": "porcji"}, "servings": 6,
+      "sourceTimesMinutes": {"preparation": 30, "rising": 75, "cooking": 85},
+      "ingredients": [
+        {"name": "Mąka pszenna chlebowa", "quantity": 200, "unit": "g"}, {"name": "Sól", "quantity": 5, "unit": "g, do ciasta; dodatkowo do cebuli według smaku"},
+        {"name": "Drożdże instant", "quantity": 7, "unit": "g, 2 łyżeczki"}, {"name": "Ciepła woda", "quantity": 150, "unit": "ml"},
+        {"name": "Oliwa", "quantity": 75, "unit": "ml, 1 łyżka do ciasta, 4 łyżki do cebuli i odrobina do formy"},
+        {"name": "Cebula", "quantity": 1000, "unit": "g, cienko pokrojona"}, {"name": "Tymianek", "quantity": 5, "unit": "g, kilka gałązek, listki"},
+        {"name": "Pomidory", "quantity": 240, "unit": "g, 2 sztuki obrane i posiekane; masa po obraniu orientacyjna"},
+        {"name": "Anchois", "quantity": 160, "unit": "g, dwie puszki po 80 g po odsączeniu"},
+        {"name": "Czarne oliwki", "quantity": 60, "unit": "g, garść bez pestek, masa orientacyjna"}
+      ],
+      "nutrition": {"kcalPerServingSource": 400, "basis": "BBC Good Food: 400 kcal na porcję przy podziale tarty na 6, choć cały przepis opisano jako 6–8 porcji. Zawiera 3,4 g soli na porcję według tabeli źródłowej."},
+      "deviceVariants": [{"device": "Miska, patelnia i piekarnik", "status": "Wariant źródłowy", "steps": [
+        "Wsyp mąkę, sól i drożdże do dużej miski. Wlej ciepłą, nie gorącą wodę i 15 ml oliwy. Mieszaj, aż powstanie miękkie ciasto.",
+        "Wyłóż ciasto na lekko oprószony blat i wyrabiaj około 5 minut, aż stanie się gładkie i przestanie kleić się do rąk. Przełóż z powrotem do miski, przykryj wilgotną ściereczką i odstaw w ciepłe miejsce na 45–75 minut, aż wyraźnie wyrośnie.",
+        "W czasie wyrastania rozgrzej 60 ml oliwy na dużej głębokiej patelni. Dodaj cebulę i smaż łagodnie około 10 minut, mieszając, aż zmięknie, ale nie zbrązowieje.",
+        "Dodaj listki tymianku, pieprz oraz ostrożnie sól — anchois są słone. Dodaj pomidory, przykryj i duś 45 minut na małym ogniu, mieszając co jakiś czas. Na ostatnie 10 minut zdejmij pokrywkę, aby odparować nadmiar płynu. Ostudź farsz.",
+        "Rozgrzej piekarnik do 200°C z termoobiegiem (lub 220°C bez termoobiegu). Lekko natłuść płytką blachę około 23 × 33 cm. Krótko odgazuj ciasto, rozwałkuj i wciśnij równomiernie do formy; nie pozostawiaj go ponownie do wyrastania.",
+        "Rozprowadź wystudzony farsz cebulowy. Ułóż anchois w kratkę, tworząc małe okienka; w każdym ułóż oliwkę.",
+        "Piecz 25–30 minut, aż brzegi ciasta będą złote, a spód wypieczony. Jeśli wierzch rumieni się zbyt szybko, przesuń blachę niżej. Odstaw na kilka minut i krój na sześć porcji. Podawaj ciepłą lub w temperaturze pokojowej."
+      ]}],
+      "coverageGaps": ["Kalorie i sól pochodzą z podziału na 6; źródło dopuszcza 6–8 porcji, więc przy 8 kawałkach energia na porcję będzie niższa.", "Anchois i oliwki mają zmienną zawartość soli; nie dosalaj farszu przed spróbowaniem.", "Źródłowy czas obejmuje wyrastanie i pieczenie; miękkość cebuli zależy od mocy palnika i grubości plastrów.", "Brak zweryfikowanego air fryer, multicookera i ustawień dla konkretnych modeli."],
+      "sources": [{"title": "Pissaladière", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/pissaladiere", "accessDate": "2026-12-09", "usedFor": ["składniki", "kcal i sól na porcję", "czas wyrastania i duszenia cebuli", "temperatura i pieczenie"]}]
+    },
+    {
+      "id": "french-gateau-basque-01",
+      "title": "Gâteau basque — baskijskie ciasto z kremem waniliowym",
+      "category": "Desery i ciasta",
+      "yield": {"quantity": 10, "unit": "porcji"}, "servings": 10,
+      "sourceTimesMinutes": {"preparation": 30, "chilling": 60, "cooking": 50, "cooling": 60},
+      "ingredients": [
+        {"name": "Mąka pszenna", "quantity": 250, "unit": "g, plus do podsypania"}, {"name": "Proszek do pieczenia", "quantity": 2, "unit": "g, ½ łyżeczki"},
+        {"name": "Masło zimne", "quantity": 140, "unit": "g do ciasta, plus 5 g miękkiego do formy"}, {"name": "Cukier drobny", "quantity": 200, "unit": "g, 100 g do ciasta i 100 g do kremu"},
+        {"name": "Jajko", "quantity": 2, "unit": "szt., jedno do ciasta i jedno do posmarowania; zważ obrane, orientacyjnie 100 g"},
+        {"name": "Ekstrakt waniliowy", "quantity": 10, "unit": "ml, 1 łyżeczka do ciasta i 1 łyżeczka do kremu"},
+        {"name": "Mleko pełne", "quantity": 400, "unit": "ml"}, {"name": "Żółtka", "quantity": 4, "unit": "szt., około 72 g; oddzielić od białek"},
+        {"name": "Skrobia kukurydziana", "quantity": 40, "unit": "g"}, {"name": "Masło", "quantity": 25, "unit": "g do kremu"},
+        {"name": "Konfitura wiśniowa", "quantity": 100, "unit": "g, opcjonalnie"}, {"name": "Sól", "quantity": 1, "unit": "g, szczypta"}
+      ],
+      "nutrition": {"kcalPerServingSource": 362, "basis": "BBC Good Food: 362 kcal na porcję przy podziale na 10; źródło podaje zakres wydajności 8–10 kawałków. Konfitura jest opcjonalna, a wartość źródłowa może uwzględniać jej użycie."},
+      "deviceVariants": [{"device": "Rondelek, mikser/trzepaczka i piekarnik", "status": "Wariant źródłowy", "steps": [
+        "Wymieszaj mąkę, proszek do pieczenia i szczyptę soli. Wetrzyj palcami zimne, pokrojone w kostkę masło, aż masa przypomina drobną kruszonkę. Dodaj cukier, jedno jajko i ekstrakt waniliowy; krótko zagnieć do połączenia.",
+        "Podziel ciasto na dwie równe części. Uformuj płaskie krążki, zawiń i schładzaj w lodówce minimum 60 minut, aby stwardniało i łatwiej dało się wałkować.",
+        "Podgrzej mleko z wanilią w rondelku do momentu, gdy przy brzegach pojawią się pierwsze bąbelki; nie gotuj gwałtownie. W misce ubij żółtka z cukrem i skrobią na gładko.",
+        "Cienkim strumieniem wlewaj gorące mleko do żółtek, cały czas energicznie ubijając. Przelej mieszaninę z powrotem do rondla i gotuj na średnim ogniu 4–5 minut, ciągle mieszając po dnie i narożnikach, aż krem zgęstnieje.",
+        "Zdejmij krem z ognia, wmieszaj 25 g masła. Przykryj powierzchnię krążkiem papieru do pieczenia stykającym się z kremem i całkowicie ostudź.",
+        "Rozgrzej piekarnik do 160°C z termoobiegiem (180°C bez termoobiegu). Posmaruj masłem okrągłą formę 22 cm. Rozwałkuj pierwszy krążek i wyłóż nim dno oraz boki, zostawiając niewielki naddatek.",
+        "Jeśli używasz konfitury, rozsmaruj ją cienko na spodzie. Ubij wystudzony krem do gładkości i rozprowadź na cieście, zostawiając wolny brzeg. Rozwałkuj drugi krążek, połóż na wierzchu, dociśnij i sklej brzegi. Odetnij nadmiar, zaciśnij krawędź widelcem i posmaruj roztrzepanym jajkiem.",
+        "Piecz 40–45 minut, aż wierzch będzie równomiernie złoty. Jeśli rumieni się zbyt szybko, osłoń luźno papierem. Całkowicie ostudź w formie przed wyjęciem i krojeniem."
+      ]}],
+      "coverageGaps": ["362 kcal to źródłowa porcja z 10 kawałków; przy 8 większych kawałkach będzie około 453 kcal według prostego przeliczenia całego ciasta, przed korektą opcji konfitury.", "Nie jest jednoznaczne, czy wartość źródłowa liczy opcjonalną konfiturę; składniki zmieniają jej kaloryczność.", "Masa jajek została przybliżona na podstawie typowego rozmiaru; przy precyzyjnym liczeniu zważ jajka po wybiciu.", "Krem musi ostygnąć przed składaniem, inaczej rozmiękczy kruche ciasto. Brak wariantu urządzenia innego niż piekarnik i płyta."],
+      "sources": [{"title": "Gateau basque", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/gateau-basque", "accessDate": "2026-12-09", "usedFor": ["gramatury", "kcal i sól na porcję", "krem pâtissière", "temperatura, pieczenie i chłodzenie"]}]
+    },
+    {
+      "id": "french-duck-a-lorange-01",
+      "title": "Kaczka à l’orange — pieczona kaczka z sosem pomarańczowo-karmelowym",
+      "category": "Dania główne",
+      "yield": {"quantity": 4, "unit": "porcje"}, "servings": 4,
+      "sourceTimesMinutes": {"preparation": 45, "cooking": 120, "dryingHours": 12, "restingMinutes": 20},
+      "ingredients": [
+        {"name": "Kaczka cała", "quantity": 2000, "unit": "g, około 2 kg, z szyją i końcówkami skrzydeł jeśli dostępne"},
+        {"name": "Pomarańcza zwykła", "quantity": 1, "unit": "szt., skórka i sok; zważ owoc po obraniu jeśli liczysz dokładnie"},
+        {"name": "Pomarańcza sewilska", "quantity": 2, "unit": "szt., jedna do wnętrza kaczki i jedna do sosu; zastępstwo: zwykła pomarańcza, a do sosu sok z ½ cytryny"},
+        {"name": "Tymianek", "quantity": 5, "unit": "g, kilka gałązek"}, {"name": "Tłuszcz kaczy lub olej", "quantity": 15, "unit": "ml, 1 łyżka do wywaru plus do posmarowania"},
+        {"name": "Cebula", "quantity": 150, "unit": "g, 1 sztuka posiekana, masa orientacyjna"}, {"name": "Marchew", "quantity": 80, "unit": "g, 1 sztuka posiekana, masa orientacyjna"},
+        {"name": "Koncentrat pomidorowy", "quantity": 15, "unit": "g, 1 łyżka"}, {"name": "Bulion drobiowy", "quantity": 500, "unit": "ml"},
+        {"name": "Liść laurowy", "quantity": 2, "unit": "szt."}, {"name": "Cukier drobny", "quantity": 50, "unit": "g"},
+        {"name": "Ocet z czerwonego wina", "quantity": 50, "unit": "ml"}, {"name": "Skrobia kukurydziana", "quantity": 3, "unit": "g, 1–2 łyżeczki, według gęstości sosu"},
+        {"name": "Masło niesolone", "quantity": 25, "unit": "g, zimne, w kostkach"}, {"name": "Sól", "quantity": 5, "unit": "g, do natarcia skóry i doprawienia"}
+      ],
+      "nutrition": {"kcalPerServingSource": 957, "basis": "BBC Good Food: 957 kcal na porcję, 4 porcje; źródłowa wartość obejmuje kaczkę ze skórą i sos. Wytopiony tłuszcz jest odlewany i rezerwowany osobno, więc nie powinien być doliczony jako zjedzony w całości."},
+      "deviceVariants": [{"device": "Piekarnik, garnek do wywaru i rondel do sosu", "status": "Wariant źródłowy", "stepTimersMinutes": {"7":30,"11":20}, "steps": [
+        "Dzień wcześniej wyjmij podroby z kaczki, jeśli są w środku. Odkrój końcówki skrzydeł i zachowaj je z szyją na wywar. Nakłuj samą skórę cienkim ostrym nożem, szczególnie przy udach i tłustych miejscach; nie przebijaj mięsa.",
+        "Ostrożnie polej kaczkę wrzątkiem z czajnika, obracając ją, aby skóra napięła się ze wszystkich stron. Po minucie powtórz. Osusz bardzo dokładnie ręcznikiem papierowym.",
+        "Natrzyj skórę oraz wnętrze kaczki solą. Ułóż piersią do góry na kratce nad brytfanną i schładzaj bez przykrycia przez noc, aby skóra obeschła.",
+        "Na wywar rozgrzej tłuszcz lub olej w rondlu. Zrumień szyję i końcówki skrzydeł z każdej strony. Dodaj cebulę i marchew; smaż 8–10 minut, aż warzywa mocno się zabarwią. Dodaj koncentrat i smaż 2 minuty.",
+        "Wlej bulion, dodaj liście laurowe i gotuj łagodnie 40–45 minut, zbierając nadmiar tłuszczu z powierzchni. Zredukuj do około 300 ml. Przecedź przez drobne sito, ostudź i schłodź.",
+        "Zetrzyj cienką warstwę skórki zwykłej pomarańczy, unikając białego albedo, i pokrój ją w cienkie paski. Zblanszuj 2 minuty we wrzątku, odcedź i schłodź. Wyjmij kaczkę z lodówki na 30 minut przed pieczeniem.",
+        "Rozgrzej piekarnik do 220°C z termoobiegiem (240°C bez termoobiegu). Włóż połówkę pomarańczy sewilskiej i tymianek do jamy kaczki, posmaruj skórę odrobiną oleju i piecz na kratce 30 minut.",
+        "Zmniejsz temperaturę do 130°C z termoobiegiem (150°C bez termoobiegu) i piecz około 60 minut, aż skóra będzie ciemnozłota, a sonda w najgrubszej części uda pokaże około 80°C. Ostrożnie odlewaj wytopiony tłuszcz raz lub dwa. Zwiększ ponownie do 220°C z termoobiegiem (240°C bez) na 10–15 minut, by dopiec skórkę.",
+        "Do sosu podgrzewaj cukier z octem w rondlu, aż cukier się rozpuści i przejdzie w bursztynowy karmel. Zdejmij z ognia i stopniowo, bardzo ostrożnie, dodawaj sok z cytrusów — masa gwałtownie paruje. Wróć na mały ogień, aż karmel się rozpuści.",
+        "Dodaj około 300 ml wywaru i gotuj 8–10 minut. Rozprowadź skrobię w 15 ml zimnej wody i wlewaj po trochu, aż sos będzie lekko gęsty i błyszczący. Nie trzeba użyć całej skrobi.",
+        "Odstaw kaczkę na deskę na 20 minut. Wyciśnij sok z upieczonej połówki pomarańczy do sosu, dodaj soki z odpoczynku i paski skórki. Na bardzo małym ogniu wmieszaj zimne masło; nie gotuj sosu po dodaniu masła. Pokrój kaczkę i podaj z częścią sosu, resztę podając osobno."
+      ]}],
+      "coverageGaps": ["957 kcal na porcję jest wysokie i zależy od tego, ile skóry oraz tłuszczu z kaczki zje porcja. Źródło poleca odlewać tłuszcz; jeśli zostanie wykorzystany do innych dań, nie wliczać go tutaj.", "Źródłowy czas aktywnej pracy nie obejmuje suszenia przez noc ani odpoczynku; cały proces planować na co najmniej dwa dni.", "Temperatury i 80°C w udzie są metodą źródłową; wielkość kaczki i piekarnik wpływają na czas. Używać sondy w najgrubszym mięsie i sprawdzać gotowość.", "Wywar jest robiony z szyi i skrzydeł, których nie każda kaczka zawiera; źródło dopuszcza pominięcie ich, ale smak i wydajność sosu będą inne.", "Brak zweryfikowanego wariantu air fryer lub multicookera dla całej kaczki tej wielkości."] ,
+      "sources": [{"title": "Ultimate duck à l’orange", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/ultimate-duck-a-lorange", "accessDate": "2026-12-09", "usedFor": ["gramatury", "957 kcal i sól", "przygotowanie wywaru i sosu", "wielostopniowe pieczenie oraz temperatura sondy"]}]
+    }
+  ]
+}

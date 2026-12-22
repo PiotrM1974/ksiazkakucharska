@@ -1,0 +1,208 @@
+{
+  "batchId": "american-05",
+  "purpose": "Uzupełnienie kuchni amerykańskiej: sloppy joes, corndogi i klasyczne puszyste pancakes.",
+  "cuisine": "Amerykańska",
+  "recipes": [
+    {
+      "id": "american-sloppy-joes-diner-01",
+      "title": "Sloppy joes — kanapki z duszoną wołowiną i pomidorami",
+      "category": "Kanapki i dania główne",
+      "yield": {
+        "quantity": 6,
+        "unit": "porcji"
+      },
+      "servings": 6,
+      "sourceTimesMinutes": {
+        "preparation": 5,
+        "cooking": 30
+      },
+      "ingredients": [
+        {
+          "name": "Olej roślinny",
+          "quantity": 15,
+          "unit": "ml; 1 łyżka"
+        },
+        {
+          "name": "Cebula",
+          "quantity": 150,
+          "unit": "g; 1 sztuka, drobno posiekana"
+        },
+        {
+          "name": "Papryka czerwona",
+          "quantity": 240,
+          "unit": "g; 2 małe sztuki, bez gniazd nasiennych"
+        },
+        {
+          "name": "Mielona wołowina",
+          "quantity": 400,
+          "unit": "g; źródłowa porcja, zanotować tłustość"
+        },
+        {
+          "name": "Pomidory krojone z puszki",
+          "quantity": 800,
+          "unit": "g; 2 puszki po 400 g"
+        },
+        {
+          "name": "Sos barbecue",
+          "quantity": 60,
+          "unit": "g; 4 łyżki, marka zmienia sól i cukier"
+        },
+        {
+          "name": "Ser topiony w plastrach",
+          "quantity": 80,
+          "unit": "g; 4 plastry, opcjonalne"
+        },
+        {
+          "name": "Bułki burgerowe",
+          "quantity": 6,
+          "unit": "sztuk; masa zależy od produktu"
+        },
+        {
+          "name": "Chrupiąca cebulka i sałata lodowa",
+          "quantity": 0,
+          "unit": "opcjonalnie do podania, nieujęte w źródłowym kcal"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingSource": 463,
+        "basis": "BBC Good Food: 463 kcal na porcję z 6, z 25 g białka i 1,65 g soli. Ser i bułka wchodzą do wartości źródłowej; dodatkowe chrupiące dodatki nie."
+      },
+      "deviceVariants": [
+        {
+          "device": "Głęboka patelnia z pokrywką",
+          "status": "Wariant źródłowy",
+          "steps": [
+            "Posiekaj cebulę i paprykę w drobną kostkę. Otwórz pomidory i odmierz sos barbecue, aby nie zostawiać mięsa na patelni podczas szukania składników.",
+            "Rozgrzej olej w głębokiej patelni na średnio mocnym ogniu. Dodaj mieloną wołowinę i rozdrabniaj drewnianą łyżką na małe kawałki. Smaż do utraty surowego koloru i zrumienienia; nie przepełniaj patelni.",
+            "Dodaj cebulę oraz paprykę i smaż 8–10 minut, mieszając co chwilę, aż zmiękną. Jeśli wołowina puści dużo tłuszczu, zbierz nadmiar łyżką przed dodaniem pomidorów.",
+            "Wlej pomidory i sos barbecue, wymieszaj i doprowadź do łagodnego wrzenia. Zmniejsz ogień i duś bez przykrycia 20–25 minut, mieszając od dna, aż sos zgęstnieje i nie będzie wodnisty.",
+            "Połóż plastry sera na gorącym farszu i przykryj patelnię na około 2 minuty, aby ser się roztopił. Podgrzej bułki osobno, jeśli chcesz chrupiącego wnętrza.",
+            "Nałóż farsz do bułek. Dodaj opcjonalną sałatę lub chrupiącą cebulkę i podaj od razu; masę bułek i dodatków należy zważyć, jeśli przeliczane są kalorie konkretnej kanapki."
+          ]
+        }
+      ],
+      "coverageGaps": [
+        "To amerykański wariant diner z gotowym sosem BBQ; marki mocno zmieniają cukier i sól.",
+        "Kcal obejmuje standardową bułkę i ser źródłowy. Duże bułki, tłustsza wołowina i dodatki wymagają ponownego przeliczenia.",
+        "Źródło testuje patelnię. Multicooker/slow cooker, piekarnik i air fryer nie mają tu zweryfikowanego czasu ani konsystencji."
+      ],
+      "sources": [
+        {
+          "title": "Sloppy joes",
+          "publisher": "BBC Good Food",
+          "url": "https://www.bbcgoodfood.com/recipes/diner-sloppy-joes",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "gramatury i sześć porcji",
+            "463 kcal oraz sól na porcję",
+            "kolejność smażenia i duszenia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "american-corndogs-01",
+      "title": "Corn dogi — parówki w cieście kukurydzianym",
+      "category": "Przekąski i street food",
+      "yield": {
+        "quantity": 8,
+        "unit": "sztuk"
+      },
+      "servings": 8,
+      "sourceTimesMinutes": {
+        "preparation": 20,
+        "cooking": 15
+      },
+      "ingredients": [
+        {
+          "name": "Mąka kukurydziana drobna",
+          "quantity": 100,
+          "unit": "ml objętości źródłowej; odważyć po przesypaniu i zapisać faktyczną masę"
+        },
+        {
+          "name": "Mąka pszenna",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Jajo",
+          "quantity": 50,
+          "unit": "g bez skorupki; 1 sztuka"
+        },
+        {
+          "name": "Cukier drobny",
+          "quantity": 4,
+          "unit": "g; 1 łyżeczka"
+        },
+        {
+          "name": "Sól drobna",
+          "quantity": 3,
+          "unit": "g; ½ łyżeczki"
+        },
+        {
+          "name": "Proszek do pieczenia",
+          "quantity": 12,
+          "unit": "g; 1 łyżka źródłowa"
+        },
+        {
+          "name": "Mleko pełne",
+          "quantity": 150,
+          "unit": "ml"
+        },
+        {
+          "name": "Parówki frankfurterki",
+          "quantity": 8,
+          "unit": "sztuk; zważyć po odsączeniu, bo wielkość ma wpływ na porcję"
+        },
+        {
+          "name": "Olej do głębokiego smażenia",
+          "quantity": 0,
+          "unit": "ilość zależna od garnka; poziom maksymalnie do ⅓ wysokości"
+        },
+        {
+          "name": "Ketchup i żółta musztarda",
+          "quantity": 0,
+          "unit": "do podania; poza kcal bazowego przepisu"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingSource": 349,
+        "basis": "BBC Good Food: 349 kcal na 1 corndoga; sosy do maczania nieujęte. Wchłonięty olej oraz masa parówek mogą zmienić wynik."
+      },
+      "deviceVariants": [
+        {
+          "device": "Garnek do głębokiego smażenia",
+          "status": "Wariant źródłowy",
+          "stepTimersMinutes": {"3":3},
+          "steps": [
+            "Osusz każdą parówkę ręcznikiem papierowym. Sucha powierzchnia pomaga ciastu przylgnąć. Wbij patyczek wzdłuż parówki, zatrzymując go przed samym końcem.",
+            "Wsyp mąkę kukurydzianą, pszenną, cukier, sól i proszek do pieczenia do miski. Dodaj jajko oraz mleko i ubij do gładkiego, gęstego ciasta bez suchych grudek.",
+            "Przelej ciasto do wysokiej szklanki lub wąskiego naczynia, w którym da się całkowicie zanurzyć parówkę. Jeśli ciasto spływa zbyt cienką warstwą, odstaw je na 3 minuty, by mąka wchłonęła płyn.",
+            "Napełnij ciężki garnek olejem najwyżej do jednej trzeciej wysokości. Ogrzewaj do 180°C i użyj termometru kuchennego; nie zostawiaj rozgrzewanego oleju bez nadzoru.",
+            "Zanurz jedną parówkę w cieście, obracając ją tak, by cała była równomiernie pokryta. Unieś nad naczyniem, pozwól nadmiarowi spłynąć i ostrożnie włóż do oleju, trzymając za patyczek.",
+            "Smaż 2–3 minuty, obracając, aż panierka będzie równomiernie złota i chrupiąca. Nie smaż wielu naraz, bo olej gwałtownie ostygnie.",
+            "Wyjmij szczypcami na kratkę wyłożoną papierem i powtórz z resztą. Podawaj gorące z ketchupem i musztardą; zużycie oleju do smażenia warto oszacować przez zważenie garnka/oleju przed i po ostudzeniu."
+          ]
+        }
+      ],
+      "coverageGaps": [
+        "Źródło podaje 100 ml mąki kukurydzianej, nie masę; odważenie zależy od granulacji i ubicia w miarce.",
+        "Kcal są na sztukę i nie obejmują sosów. Wchłonięty olej oraz rozmiar parówki są zmienne.",
+        "Nie testowano air fryera ani piekarnika; ciasto w płynie może spłynąć i nie dać klasycznej otoczki."
+      ],
+      "sources": [
+        {
+          "title": "Corn dogs",
+          "publisher": "BBC Good Food",
+          "url": "https://www.bbcgoodfood.com/us/recipes/corndogs",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "składniki i osiem sztuk",
+            "349 kcal na sztukę",
+            "smażenie w 180°C i wskazówki test kitchen"
+          ]
+        }
+      ]
+    }
+  ]
+}

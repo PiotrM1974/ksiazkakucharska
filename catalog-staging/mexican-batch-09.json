@@ -1,0 +1,92 @@
+{
+  "batchId": "mexican-09",
+  "purpose": "Domknięcie kuchni meksykańskiej: chiles en nogada z nadzieniem mięsno-owocowym i aguachile z Sinaloa.",
+  "cuisine": "Meksykańska",
+  "recipes": [
+    {
+      "id": "mexican-chiles-en-nogada-01",
+      "title": "Chiles en nogada z mięsnym picadillo, sosem orzechowym i granatem",
+      "category": "Dania główne",
+      "yield": {"quantity": 6, "unit": "porcji; 1 nadziewane poblano na osobę"},
+      "servings": 6,
+      "sourceTimesMinutes": {"preparation": 45, "cooking": 60, "optionalRestMinutes": 120},
+      "ingredients": [
+        {"name": "Papryki poblano duże", "quantity": 6, "unit": "sztuk, około 15 cm; zważyć po usunięciu szypułek i nasion"},
+        {"name": "Wołowina", "quantity": 283, "unit": "g, 10 oz, kawałek do ugotowania i drobnego posiekania"},
+        {"name": "Wieprzowina", "quantity": 283, "unit": "g, 10 oz, kawałek do ugotowania i drobnego posiekania"},
+        {"name": "Marchew", "quantity": 60, "unit": "g, 1 średnia, kostka 6 mm"},
+        {"name": "Cebula biała", "quantity": 150, "unit": "g, 1 średnia, drobno posiekana"},
+        {"name": "Ziemniak", "quantity": 170, "unit": "g, 1 średni, obrany i pokrojony w kostkę"},
+        {"name": "Cukinia", "quantity": 200, "unit": "g, 1 średnia, pokrojona w kostkę"},
+        {"name": "Pomidory Roma", "quantity": 300, "unit": "g, około 3 sztuki"},
+        {"name": "Groszek", "quantity": 80, "unit": "g, świeży lub rozmrożony"},
+        {"name": "Biznaga kandyzowana", "quantity": 227, "unit": "g, 8 oz; jeśli niedostępna, kandyzowane owoce jako zamiana zmienia smak i kcal"},
+        {"name": "Rodzynki", "quantity": 70, "unit": "g, około ½ szklanki"},
+        {"name": "Migdały", "quantity": 70, "unit": "g, około ½ szklanki, drobno posiekane"},
+        {"name": "Cynamon mielony do farszu", "quantity": 1.3, "unit": "g, ½ łyżeczki"},
+        {"name": "Cukier brązowy", "quantity": 25, "unit": "g, 2 łyżki łącznie do farszu i sosu"},
+        {"name": "Sól", "quantity": 8, "unit": "g orientacyjnie, łącznie do mięsa i farszu"},
+        {"name": "Olej roślinny", "quantity": 45, "unit": "ml, 3 łyżki do podsmażenia nadzienia"},
+        {"name": "Śmietanka meksykańska", "quantity": 300, "unit": "ml, 1¼ szklanki; źródło wyraźnie odradza zastępowanie kwaśną śmietaną"},
+        {"name": "Orzechy włoskie łuskane", "quantity": 60, "unit": "g, około ½ szklanki"},
+        {"name": "Cynamon mielony do nogady", "quantity": 1.3, "unit": "g, ½ łyżeczki"},
+        {"name": "Granaty", "quantity": 2, "unit": "małe lub 1 duży; wyjąć ziarna, masa jadalna zależna od owocu"},
+        {"name": "Natka pietruszki", "quantity": 20, "unit": "g, drobno posiekana do dekoracji"},
+        {"name": "Woda do gotowania mięsa", "quantity": 1000, "unit": "ml, tyle by prawie przykryć mięso; część zachować do sosu"}
+      ],
+      "nutrition": {"kcalPerServingSource": 654, "basis": "Mexican Food Journal: 654 kcal na jedną z 6 porcji, obejmuje jedno nadziewane poblano z nogadą. Wartość zależy od ilości użytej biznagi lub zamiennika owocowego oraz tłustości obu mięs."},
+      "deviceVariants": [{"device": "Płyta i palnik gazowy", "status": "Źródłowy wariant rodzinny", "steps": [
+        "Włóż wołowinę i wieprzowinę do garnka. Zalej wodą tak, by mięso było ledwie przykryte, doprowadź do lekkiego wrzenia i zmniejsz ogień. Gotuj około 20 minut, raz obracając kawałki, aż mięso będzie w pełni ugotowane. Wyjmij, zachowaj płyn i pozostaw do przestygnięcia.",
+        "Pokrój przestudzone mięso najpierw w kostkę, a potem drobno posiekaj. Pokrój cebulę, marchew, cukinię, ziemniak i kandyzowaną biznagę w równą kostkę około 6 mm. Posiekaj migdały.",
+        "Przekrój pomidory na pół i zmiksuj z około 120 ml zachowanego wywaru na gładkie purée z niewielką teksturą. Nie rozcieńczaj nadmiarem płynu.",
+        "Rozgrzej olej na dużej patelni. Smaż cebulę 2 minuty, aż zacznie mięknąć. Dodaj ziemniaki i smaż 5 minut, mieszając, by równomiernie pokryły się olejem.",
+        "Dodaj posiekane mięsa i wymieszaj. Wlej purée pomidorowe, dodaj marchew, cukinię i rodzynki. Gotuj około 5 minut, aż sos zacznie się redukować. Dodaj groszek, biznagę, migdały, cynamon, cukier i sól.",
+        "Gotuj nadzienie jeszcze około 15 minut, mieszając co 2–3 minuty, aż wszystkie warzywa będą miękkie, a większość płynu odparuje. Jeżeli farsz wysycha przed zmięknięciem ziemniaków, dolej po łyżce zachowanego wywaru. Odstaw; dla pełniejszego smaku można schłodzić i pozostawić na 2 godziny.",
+        "Opiecz poblano pojedynczo nad otwartym płomieniem palnika, obracając szczypcami, aż skórka będzie pęcherzykowata i sczerniała ze wszystkich stron. Nie zostawiaj ich bez nadzoru. Włóż do miski, przykryj na około 10 minut, aby zaparowały.",
+        "Zdejmij zwęgloną skórkę nożem lub palcami. Natnij każdą paprykę wzdłuż z jednej strony, nie przecinając czubka. Usuń nasiona bez rozrywania miąższu. Jeśli trzeba, użyj małego noża; nie spłukuj papryki długo pod wodą, żeby nie wypłukać smaku.",
+        "Zblenduj śmietankę meksykańską, orzechy, cynamon i cukier na całkowicie gładki, kremowy sos. Wydobądź ziarna granatu i drobno posiekaj natkę.",
+        "Napełnij każdą paprykę porcją farszu, która pozwoli jej się domknąć; nie przepełniaj. W razie potrzeby przytrzymaj nacięcie wykałaczką. Podgrzej delikatnie same papryki do ciepła podania, ale nie gotuj nogady.",
+        "Ułóż po jednej papryce na talerzu. Polej sosem w temperaturze pokojowej tak, aby zakrył poblano, posyp granatem i pietruszką. Podawaj na ciepło z chłodniejszą nogadą."
+      ]}],
+      "coverageGaps": ["Jest to czasochłonny, regionalny wariant rodzinny z Guanajuato; biznaga jest kandyzowanym kaktusem i może być trudno dostępna. Zamiana na kandyzowane owoce wpływa na cukier i kaloryczność.", "654 kcal/porcję jest wartością źródłową, ale receptura zawiera składniki podane w miarach objętościowych i kandyzowany owoc o zmiennej recepturze. Do dokładnej kalkulacji należy zważyć wszystkie produkty oraz wybrany zamiennik.", "Źródło używa otwartego płomienia i płyty; nie ma zweryfikowanego wariantu air fryer ani multicookera. Zewnętrzny etap opiekania i delikatne podgrzanie papryki wymagają osobnych prób."],
+      "sources": [{"title": "Authentic Chiles en Nogada: A Family Recipe", "publisher": "Mexican Food Journal", "url": "https://mexicanfoodjournal.com/chiles-en-nogada/", "accessDate": "2026-12-09", "usedFor": ["gramatury i składniki", "kcal na porcję", "rodzinny wariant nadzienia, nogady i podania"]}]
+    },
+    {
+      "id": "mexican-aguachile-sinaloa-01",
+      "title": "Aguachile verde z krewetek, limonki, serrano i ogórka",
+      "category": "Przystawki",
+      "yield": {"quantity": 4, "unit": "porcje"},
+      "servings": 4,
+      "sourceTimesMinutes": {"preparation": 15, "cooking": 0, "marinationMinutes": "15–20; czas nie stanowi bezpiecznego gotowania"},
+      "ingredients": [
+        {"name": "Surowe duże krewetki, obrane i oczyszczone", "quantity": 500, "unit": "g; odważ po obraniu, świeże lub prawidłowo rozmrożone"},
+        {"name": "Sok z limonki", "quantity": 240, "unit": "ml, około 8–10 limonek"},
+        {"name": "Papryczki serrano", "quantity": 18, "unit": "g, 3 sztuki bez szypułek; usuń pestki dla łagodniejszego smaku"},
+        {"name": "Kolendra świeża", "quantity": 16, "unit": "g, liście i miękkie łodyżki"},
+        {"name": "Zimna woda", "quantity": 60, "unit": "ml, ¼ szklanki"},
+        {"name": "Sól", "quantity": 1.5, "unit": "g, ¼ łyżeczki; doprawić ostrożnie"},
+        {"name": "Ogórek", "quantity": 300, "unit": "g, 1 duży; usunąć pestki i pokroić w półplasterki"},
+        {"name": "Czerwona cebula", "quantity": 60, "unit": "g, ½ średniej, cienko pokrojonej"},
+        {"name": "Awokado", "quantity": 150, "unit": "g miąższu, 1 średnie; opcjonalne"},
+        {"name": "Tostadas kukurydziane", "quantity": 0, "unit": "ilość dowolna do podania, nieujęte w kcal"}
+      ],
+      "nutrition": {"kcalPerServingSource": 124, "basis": "BerryFit: 124 kcal na porcję 299 g, wyliczone z USDA FoodData Central dla listy składników zawierającej 500 g krewetek, 240 g soku z limonki, serrano, kolendrę, 300 g ogórka, 60 g czerwonej cebuli oraz 150 g awokado opcjonalnego. Wariant bez awokado, tostadas lub zmiana masy krewetek wymaga ponownego przeliczenia."},
+      "deviceVariants": [{"device": "Lodówka i blender; danie bez obróbki cieplnej", "status": "Źródłowy wariant na zimno; można zmienić na krewetki obgotowane", "steps": [
+        "Krewetki rozmrażaj wyłącznie w lodówce. Pozostaw je tam do chwili przygotowania. Usuń skorupki, głowy i ciemne jelito. Każdą krewetkę przetnij wzdłuż prawie na pół, rozłóż jak książkę i opłucz krótko pod bieżącą wodą pitną. Osusz i zważ oczyszczone mięso.",
+        "Ułóż krewetki pojedynczą warstwą w płytkim naczyniu szklanym lub ceramicznym. Posyp połową soli i wstaw z powrotem do lodówki.",
+        "Zblenduj sok z limonki, serrano, połowę kolendry, zimną wodę i pozostałą sól na gładką, zieloną zalewę. Spróbuj ostrożnie i dostosuj ilość chili; nie dodawaj dużej ilości soli, bo krewetki i dodatki także ją wnoszą.",
+        "Zalej krewetki tak, aby były całkowicie przykryte. Przykryj naczynie i marynuj 15–20 minut w lodówce, nie na blacie. Miąższ zmieni kolor i stanie się bardziej nieprzezroczysty; sam wygląd po kontakcie z kwasem nie potwierdza bezpieczeństwa mikrobiologicznego.",
+        "W międzyczasie obierz ogórek w pasy, przekrój wzdłuż, łyżeczką usuń wodniste nasiona i pokrój w cienkie półplasterki. Czerwoną cebulę pokrój w bardzo cienkie półkrążki. Awokado przekrój, usuń pestkę i pokrój w plastry.",
+        "Wyjmij naczynie bezpośrednio przed podaniem. Dodaj ogórek, cebulę i awokado, delikatnie wymieszaj lub ułóż na krewetkach. Posyp pozostałą kolendrą. Podawaj natychmiast, bardzo zimne, z tostadas.",
+        "Wersja bez surowych krewetek: włóż je do łagodnie wrzącej wody na około 1–2 minuty, aż będą nieprzezroczyste w środku, po czym natychmiast schłodź w kąpieli lodowej i osusz. Następnie zalej przygotowaną zimną salsą limonkowo-serrano i podaj; ta metoda zmienia tradycyjną surową teksturę, ale usuwa część ryzyka związanego z surowymi owocami morza.",
+        "Wyrzuć pozostałości. Nie przechowuj gotowego aguachile, ponieważ kwas dalej zmienia strukturę krewetek, ale nie konserwuje ich bezpiecznie."
+      ]}],
+      "coverageGaps": ["Aguachile jest tradycyjnie daniem z surowych krewetek. Sok z limonki nie zabija wszystkich drobnoustrojów; CDC zalicza surowe i niedogotowane owoce morza do wyborów ryzykownych. Rekord zawiera odrębny wariant obgotowany.", "Źródłowa wartość 124 kcal obejmuje opcjonalne awokado według zestawienia BerryFit; tostada nie jest wliczona. Surowe porcje wymagają właściwego łańcucha chłodniczego i higieny, a osoby w grupach szczególnego ryzyka powinny wybierać owoce morza w pełni ugotowane.", "Sinaloa-style aguachile w źródle Profeco podaje również tostadas, ale nie ich gramaturę; kalorie dodatku trzeba liczyć osobno. Brak wersji dla air fryer, wolnowaru i multicookera."],
+      "sources": [
+        {"title": "Aguachile estilo Sinaloa", "publisher": "Profeco, Revista del Consumidor", "url": "https://revistadelconsumidor.profeco.gob.mx/PDF/2019/RC505-Marzo-2019.pdf#page=65", "accessDate": "2026-12-09", "usedFor": ["regionalna nazwa i wariant sinaloński", "składniki i metoda przygotowania"]},
+        {"title": "Aguachile Recipe", "publisher": "BerryFit Kitchen", "url": "https://berryfit.ai/recipes/aguachile", "accessDate": "2026-12-09", "usedFor": ["ważone ilości składników", "124 kcal/porcję z USDA FoodData Central", "chłodzenie i alternatywa z krewetkami obgotowanymi"]},
+        {"title": "Safer Food Choices", "publisher": "Centers for Disease Control and Prevention", "url": "https://www.cdc.gov/food-safety/foods/safer-food-choices.html", "accessDate": "2026-12-09", "usedFor": ["uwaga o ryzyku surowych owoców morza"]}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,454 @@
+{
+  "batchId": "thai-01",
+  "purpose": "Pierwsza źródłowa partia kuchni tajskiej; istniejące curry kokosowe z kurczakiem sprawdzono przed dodaniem różnych dań.",
+  "cuisine": "Tajska",
+  "recipes": [
+    {
+      "id": "thai-chicken-pad-thai-01",
+      "title": "Pad thai z kurczakiem",
+      "category": "Dania główne",
+      "yield": {
+        "quantity": 2,
+        "unit": "porcje"
+      },
+      "servings": 2,
+      "sourceTimesMinutes": {
+        "preparation": 15,
+        "soakingMinutes": 20,
+        "cookingMin": 15,
+        "cookingMax": 15
+      },
+      "ingredients": [
+        {
+          "name": "Płaski makaron ryżowy suchy",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "Olej słonecznikowy",
+          "quantity": 60,
+          "unit": "ml"
+        },
+        {
+          "name": "Czosnek",
+          "quantity": 2,
+          "unit": "ząbki"
+        },
+        {
+          "name": "Czerwone chili",
+          "quantity": 1,
+          "unit": "szt."
+        },
+        {
+          "name": "Piersi z kurczaka",
+          "quantity": 2,
+          "unit": "szt., masa źródłowa niepodana; zważ i podaj w aplikacji"
+        },
+        {
+          "name": "Kolendra",
+          "quantity": 15,
+          "unit": "g, pół małego pęczka"
+        },
+        {
+          "name": "Dymka",
+          "quantity": 60,
+          "unit": "g"
+        },
+        {
+          "name": "Rzepa marynowana",
+          "quantity": 30,
+          "unit": "g, opcjonalnie"
+        },
+        {
+          "name": "Bulion drobiowy",
+          "quantity": 50,
+          "unit": "ml"
+        },
+        {
+          "name": "Kiełki fasoli mung",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Jajka",
+          "quantity": 2,
+          "unit": "szt."
+        },
+        {
+          "name": "Orzeszki ziemne prażone",
+          "quantity": 60,
+          "unit": "g"
+        },
+        {
+          "name": "Pasta tamaryndowa",
+          "quantity": 30,
+          "unit": "g"
+        },
+        {
+          "name": "Sos rybny",
+          "quantity": 30,
+          "unit": "ml"
+        },
+        {
+          "name": "Cukier brązowy",
+          "quantity": 15,
+          "unit": "g"
+        },
+        {
+          "name": "Limonka",
+          "quantity": 1,
+          "unit": "szt."
+        },
+        {
+          "name": "Sriracha",
+          "quantity": 7.5,
+          "unit": "ml"
+        },
+        {
+          "name": "Chili w proszku",
+          "quantity": null,
+          "unit": "szczypta, opcjonalnie"
+        },
+        {
+          "name": "Sos sojowy",
+          "quantity": null,
+          "unit": "do podania"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingSource": 1004,
+        "basis": "Wartość źródłowa BBC Good Food na porcję z dwóch porcji; bardzo wysoka wartość obejmuje olej, makaron i orzeszki. Ryzyko zmiany przy masie kurczaka i ilości oleju."
+      },
+      "deviceVariants": [
+        {
+          "device": "Wok lub duża patelnia",
+          "status": "Źródłowy wariant",
+          "steps": [
+            "Zalej makaron ciepłą wodą na około 20 minut, aż będzie elastyczny, ale nadal sprężysty. Odcedź dokładnie. Wymieszaj tamarynd, sos rybny, cukier, sok z połowy limonki i srirachę.",
+            "Zważ piersi, pokrój je w cienkie paski i posiekaj czosnek, chili oraz kolendrę. Dymkę pokrój wzdłuż, część odłóż do podania.",
+            "Rozgrzej połowę oleju w woku na średnim ogniu. Smaż czosnek i chili około 30 sekund, dodaj kurczaka i smaż około 5 minut, aż będzie rumiany i ugotowany. Przy grubych paskach sprawdź środek i wydłuż czas.",
+            "Dodaj łodyżki kolendry, dymkę i opcjonalną marynowaną rzepę; smaż minutę. Dorzuć makaron, bulion i sos. Przerzucaj na większym ogniu, aż makaron będzie miękki i gorący; jeśli wysycha przed ugotowaniem, dolej odrobinę wody.",
+            "Dodaj kiełki i wymieszaj. Przesuń składniki na bok woka, na pustą część wlej resztę oleju i wbij jajka. Pozwól białku lekko się ściąć, następnie rozdrobnij żółtko i połącz z makaronem.",
+            "Wsyp połowę orzeszków, krótko wymieszaj i rozłóż na dwóch talerzach. Podaj z resztą orzeszków, dymką, limonką i opcjonalnym sosem sojowym."
+          ]
+        }
+      ],
+      "coverageGaps": [
+        "Źródło podaje dwie piersi bez masy; trzeba wprowadzić faktyczną wagę i przeliczać kcal/czas.",
+        "Źródłowe 1004 kcal na porcję jest wysokie; nie zmieniać bez przeliczenia ilości oleju, orzeszków i makaronu.",
+        "Używać bardzo gorącego woka, lecz nie zakładać identycznych parametrów dla innych patelni lub urządzeń."
+      ],
+      "sources": [
+        {
+          "title": "Chicken pad Thai",
+          "publisher": "BBC Good Food",
+          "url": "https://www.bbcgoodfood.com/recipes/chicken-pad-thai",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "składniki",
+            "kcal/porcję",
+            "porcje",
+            "czasy i metoda"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thai-easy-prawn-curry-01",
+      "title": "Szybkie czerwone curry tajskie z krewetkami",
+      "category": "Dania główne",
+      "yield": {
+        "quantity": 4,
+        "unit": "porcje"
+      },
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 5,
+        "cookingMin": 15,
+        "cookingMax": 15
+      },
+      "ingredients": [
+        {
+          "name": "Olej roślinny",
+          "quantity": 15,
+          "unit": "ml"
+        },
+        {
+          "name": "Cebula",
+          "quantity": 1,
+          "unit": "szt., ok. 150 g"
+        },
+        {
+          "name": "Świeży imbir",
+          "quantity": 5,
+          "unit": "g, 1 łyżeczka"
+        },
+        {
+          "name": "Czerwona pasta curry tajska",
+          "quantity": 5,
+          "unit": "g, 1–2 łyżeczki"
+        },
+        {
+          "name": "Pomidory krojone",
+          "quantity": 400,
+          "unit": "g"
+        },
+        {
+          "name": "Śmietanka kokosowa",
+          "quantity": 50,
+          "unit": "g"
+        },
+        {
+          "name": "Surowe mrożone krewetki",
+          "quantity": 400,
+          "unit": "g, rozmrozić i odsączyć przed użyciem"
+        },
+        {
+          "name": "Kolendra",
+          "quantity": null,
+          "unit": "opcjonalnie, do podania"
+        },
+        {
+          "name": "Ryż",
+          "quantity": null,
+          "unit": "do podania, kalorie poza curry"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingSource": 156,
+        "basis": "Wartość źródłowa BBC Good Food na porcję curry; ryż nie jest ujęty."
+      },
+      "deviceVariants": [
+        {
+          "device": "Garnek",
+          "status": "Źródłowy wariant",
+          "steps": [
+            "Posiekaj cebulę, zetrzyj imbir. Krewetki rozmroź w lodówce, odsącz i osusz; nie pozostawiaj ich długo w temperaturze pokojowej.",
+            "Rozgrzej olej w średnim garnku. Dodaj cebulę i imbir, smaż kilka minut, aż cebula zmięknie.",
+            "Dodaj czerwoną pastę curry i mieszaj przez minutę, żeby przyprawy się ogrzały.",
+            "Wlej pomidory i dodaj śmietankę kokosową. Doprowadź do wrzenia, następnie gotuj łagodnie około 5 minut. Jeśli sos zrobi się zbyt gęsty, dolej niewielką ilość wrzątku.",
+            "Dodaj krewetki i gotuj 5–10 minut w zależności od wielkości, aż będą nieprzezroczyste i gorące w środku. Nie gotuj dłużej niż trzeba, aby nie stwardniały.",
+            "Podawaj z ryżem i posiekaną kolendrą. Ryż dolicz osobno do kalorii posiłku."
+          ]
+        }
+      ],
+      "coverageGaps": [
+        "W źródle nie określono, czy mrożone krewetki są rozmrażane; ten rekord zaleca rozmrożenie w lodówce i odsączenie przed gotowaniem.",
+        "Czas zależy od wielkości krewetek; sprawdź zalecenia bezpieczeństwa na opakowaniu i pełne ścięcie.",
+        "Brak zweryfikowanych wariantów urządzeń innych niż garnek."
+      ],
+      "sources": [
+        {
+          "title": "Easy Thai prawn curry",
+          "publisher": "BBC Good Food",
+          "url": "https://www.bbcgoodfood.com/recipes/easy-thai-prawn-curry",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "składniki",
+            "kcal/porcję",
+            "porcje",
+            "czasy i metoda"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thai-curry-fish-cakes-01",
+      "title": "Tajskie kotleciki rybne z sosem słodkie chili",
+      "category": "Dania główne",
+      "yield": {
+        "quantity": 4,
+        "unit": "porcje; 8 kotlecików"
+      },
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 15,
+        "cookingMin": 10,
+        "cookingMax": 10
+      },
+      "ingredients": [
+        {
+          "name": "Filety z mintaja mrożone",
+          "quantity": 400,
+          "unit": "g po rozmrożeniu i osuszeniu"
+        },
+        {
+          "name": "Jajko",
+          "quantity": 1,
+          "unit": "szt."
+        },
+        {
+          "name": "Czerwona pasta curry tajska",
+          "quantity": 15,
+          "unit": "g, 1 łyżka"
+        },
+        {
+          "name": "Sos rybny",
+          "quantity": 10,
+          "unit": "ml"
+        },
+        {
+          "name": "Skrobia kukurydziana",
+          "quantity": 8,
+          "unit": "g, 1 łyżka"
+        },
+        {
+          "name": "Limonka",
+          "quantity": 1,
+          "unit": "szt., skórka i sok"
+        },
+        {
+          "name": "Fasolka szparagowa",
+          "quantity": 50,
+          "unit": "g, drobno pokrojona"
+        },
+        {
+          "name": "Olej słonecznikowy",
+          "quantity": 30,
+          "unit": "ml do smażenia"
+        },
+        {
+          "name": "Sos do maczania słodkie chili",
+          "quantity": 45,
+          "unit": "ml"
+        },
+        {
+          "name": "Sałata",
+          "quantity": null,
+          "unit": "do podania"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingSource": 188,
+        "basis": "Wartość źródłowa BBC Good Food na porcję (4 kotleciki z 8); sałata nie zmienia istotnie wartości."
+      },
+      "deviceVariants": [
+        {
+          "device": "Robot kuchenny i patelnia nieprzywierająca",
+          "status": "Źródłowy wariant",
+          "steps": [
+            "Rozmroź mintaja w lodówce, dokładnie osusz i pokrój na kawałki. Zetrzyj skórkę z limonki, fasolkę pokrój bardzo drobno.",
+            "Włóż rybę, jajko, pastę curry, sos rybny i skrobię do malaksera. Miksuj krótko, aż masa będzie gładka, ale nie przegrzana. Przełóż do miski i wmieszaj skórkę z limonki oraz fasolkę.",
+            "Podziel masę na osiem podobnych porcji i uformuj płaskie kotleciki mokrymi dłońmi. Jeśli masa jest zbyt miękka do formowania, schłodź ją krótko; nie dosypuj dodatkowych składników bez przeliczenia kcal.",
+            "Rozgrzej część oleju na dużej patelni nieprzywierającej. Smaż kotleciki partiami po kilka minut z każdej strony, aż będą sprężyste, rumiane i całkowicie ugotowane w środku.",
+            "Wymieszaj sok z limonki z sosem słodkie chili. Podaj kotleciki na sałacie z sosem obok."
+          ]
+        }
+      ],
+      "coverageGaps": [
+        "Komentarze źródłowe wskazują, że wilgotność masy może utrudniać formowanie; rybę trzeba dokładnie osuszyć, a próbę domową wykonać przed wdrożeniem.",
+        "Metoda źródłowa wykorzystuje patelnię; air fryer wymaga osobnego testu i nie jest tu podany.",
+        "Kcal na porcję obejmuje sos z przepisu, ale nie dodatkowe dodatki."
+      ],
+      "sources": [
+        {
+          "title": "Thai curry fish cakes with sweet chilli dressing",
+          "publisher": "BBC Good Food",
+          "url": "https://www.bbcgoodfood.com/recipes/thai-curry-fish-cakes-sweet-chilli-dressing",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "składniki",
+            "kcal/porcję",
+            "porcje",
+            "czasy i metoda"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thai-sticky-mango-rice-01",
+      "title": "Kleisty ryż kokosowy z mango",
+      "category": "Desery",
+      "yield": {
+        "quantity": 6,
+        "unit": "porcji"
+      },
+      "servings": 6,
+      "sourceTimesMinutes": {
+        "preparation": 10,
+        "soakingHoursMin": 3,
+        "soakingHoursMax": 12,
+        "cookingMin": 40,
+        "cookingMax": 50
+      },
+      "ingredients": [
+        {
+          "name": "Ryż kleisty",
+          "quantity": 300,
+          "unit": "g, nie zastępować automatycznie ryżem sushi"
+        },
+        {
+          "name": "Mleko kokosowe",
+          "quantity": 250,
+          "unit": "ml"
+        },
+        {
+          "name": "Cukier",
+          "quantity": 36,
+          "unit": "g, 3 łyżki"
+        },
+        {
+          "name": "Sól",
+          "quantity": 0.25,
+          "unit": "łyżeczki"
+        },
+        {
+          "name": "Dojrzałe mango",
+          "quantity": 3,
+          "unit": "szt., 2–3 według wielkości"
+        },
+        {
+          "name": "Śmietanka kokosowa",
+          "quantity": 30,
+          "unit": "ml, 2–4 łyżki"
+        },
+        {
+          "name": "Sezam prażony",
+          "quantity": 15,
+          "unit": "g, 1 łyżka"
+        },
+        {
+          "name": "Liście bananowca",
+          "quantity": null,
+          "unit": "opcjonalnie do podania"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingSource": 351,
+        "basis": "Wartość źródłowa BBC Good Food na porcję, sześć porcji."
+      },
+      "deviceVariants": [
+        {
+          "device": "Parowar, garnek i deska",
+          "status": "Źródłowy wariant",
+          "steps": [
+            "Wsyp ryż kleisty do miski i zalej zimną wodą. Moczyć co najmniej 3 godziny lub przez noc. Odcedź i przepłucz dokładnie, aż woda będzie prawie klarowna.",
+            "Wyłóż wkład parowaru podwójną warstwą gazy lub jedną warstwą czystej tkaniny do gotowania. Rozłóż ryż równą warstwą. Zagotuj wodę pod wkładem i paruj na umiarkowanej mocy około 30 minut, obracając ryż w połowie.",
+            "Przełóż ugotowany ryż do miski. W małym garnku delikatnie podgrzej mleko kokosowe z cukrem, ciągle mieszając, aż kryształki się rozpuszczą. Nie doprowadzaj do wrzenia. Dodaj sól.",
+            "Wlej ciepłą mieszankę kokosową na ryż i delikatnie wymieszaj. Odstaw, aby ryż wchłonął płyn i przestygł.",
+            "Obierz mango. Odetnij miąższ po obu stronach pestki, a następnie pokrój w cienkie podłużne plastry.",
+            "Nałóż porcję kleistego ryżu na talerz, ułóż obok mango, polej śmietanką kokosową i posyp prażonym sezamem. Liść bananowca może służyć jako podkładka."
+          ]
+        }
+      ],
+      "coverageGaps": [
+        "Źródło sugeruje ryż kleisty, czasem błędnie handlowo sprzedawany jako sushi rice; nie traktować odmian jako zamiennych bez próby.",
+        "Komentarze użytkowników wskazują duże różnice w czasie gotowania na parze zależnie od odmiany i parowaru; stan ryżu trzeba ocenić i wydłużyć parowanie, jeśli środek pozostaje twardy.",
+        "Źródło opisuje parowanie; brak zweryfikowanych nastaw multicookera lub gotowania w ryżowarze."
+      ],
+      "sources": [
+        {
+          "title": "Sticky mango rice",
+          "publisher": "BBC Good Food",
+          "url": "https://www.bbcgoodfood.com/recipes/sticky-rice-mango",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "składniki",
+            "kcal/porcję",
+            "porcje i metoda"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "batchId": "italian-01",
+  "purpose": "Pierwsza źródłowa partia uzupełniająca kuchnię włoską; rekordy staged, wymagają walidacji gramatur i urządzeń.",
+  "cuisine": "Włoska",
+  "recipes": [
+    {
+      "id": "italian-spaghetti-carbonara-01",
+      "title": "Spaghetti alla carbonara",
+      "category": "Dania główne",
+      "yield": {"quantity": 4, "unit": "porcje"}, "servings": 4,
+      "sourceTimesMinutes": {"preparation": 15, "cookingMin": 10, "cookingMax": 10},
+      "ingredients": [
+        {"name": "Spaghetti", "quantity": 320, "unit": "g"}, {"name": "Guanciale", "quantity": 150, "unit": "g", "preparation": "w razie braku pancetta; warianty zmieniają sól i tłustość"},
+        {"name": "Żółtka", "quantity": 6, "unit": "z jaj średniej wielkości"}, {"name": "Pecorino Romano", "quantity": 50, "unit": "g, drobno starte"},
+        {"name": "Pieprz czarny", "quantity": null, "unit": "świeżo mielony do smaku"}, {"name": "Sól do wody", "quantity": null, "unit": "umiarkowanie; ser i guanciale są słone"}
+      ],
+      "nutrition": {"kcalPerServingSource": 680, "basis": "Wartość źródłowa na porcję dla receptury GialloZafferano; inne kawałki guanciale, ilość sera i wielkość porcji zmieniają wynik."},
+      "deviceVariants": [{"device": "Garnek i patelnia", "status": "Źródłowy wariant", "steps": [
+        "Nastaw duży garnek osolonej wody. Pokrój guanciale w paski lub kostkę o podobnej grubości. Zetrzyj pecorino bardzo drobno.",
+        "Włóż guanciale na zimną patelnię i wytapiaj na średnio małej mocy, aż tłuszcz się uwolni, a mięso będzie złote i chrupkie. Zdejmij patelnię z ognia, zachowując tłuszcz.",
+        "Ugotuj spaghetti al dente zgodnie z czasem na opakowaniu. Zanim odcedzisz, zachowaj kubek skrobiowej wody z gotowania.",
+        "W misce roztrzep żółtka z pecorino i dużą ilością pieprzu. Zdejmij makaron z ognia i odczekaj kilkanaście sekund, by patelnia nie była nadmiernie gorąca.",
+        "Przełóż spaghetti do patelni z guanciale i wymieszaj. Dodaj masę jajeczno-serową poza bezpośrednim ogniem, energicznie mieszając. Dolewaj po łyżce wody z makaronu, aż powstanie błyszczący sos; jajka mają zgęstnieć bez ścięcia w grudki.",
+        "Podawaj natychmiast z dodatkowym pecorino i pieprzem. Nie dodawaj śmietany; kontroluj temperaturę przez mieszanie i wodę skrobiową."
+      ]}],
+      "coverageGaps": ["Kalorie źródłowe z receptury GialloZafferano; receptura wymaga weryfikacji dokładnych gramatur dla wariantu z guanciale.", "Brak wariantów urządzeń innych niż garnek i patelnia."],
+      "sources": [{"title": "Spaghetti Carbonara", "publisher": "GialloZafferano", "url": "https://www.giallozafferano.com/recipes/Spaghetti-Carbonara-Bacon-and-egg-spaghetti.html", "accessDate": "2026-12-09", "usedFor": ["kcal/porcję", "porcje", "czasy", "technika emulgowania sosu"]}, {"title": "Authentic Spaghetti Carbonara", "publisher": "GialloZafferano Tasty Corner", "url": "https://blog.giallozafferano.com/tastycorner/recipe-authentic-spaghetti-carbonara/", "accessDate": "2026-12-09", "usedFor": ["proporcje guanciale, jajek i pecorino", "kaloryczność porcji jako porównanie"]}]
+    },
+    {
+      "id": "italian-lasagne-classic-01",
+      "title": "Lasagne alla bolognese",
+      "category": "Dania główne",
+      "yield": {"quantity": 8, "unit": "porcji"}, "servings": 8,
+      "sourceTimesMinutes": {"preparation": 90, "cookingMin": 120, "cookingMax": 180},
+      "ingredients": [
+        {"name": "Oliwa z oliwek", "quantity": 45, "unit": "ml"}, {"name": "Seler naciowy", "quantity": 2, "unit": "łodygi"},
+        {"name": "Cebula", "quantity": 2, "unit": "szt."}, {"name": "Marchew", "quantity": 100, "unit": "g"},
+        {"name": "Czosnek", "quantity": 3, "unit": "ząbki"}, {"name": "Pancetta", "quantity": 140, "unit": "g"},
+        {"name": "Wołowina mielona", "quantity": 500, "unit": "g, około 10% tłuszczu"}, {"name": "Wieprzowina mielona", "quantity": 500, "unit": "g"},
+        {"name": "Mleko do ragù", "quantity": 200, "unit": "ml"}, {"name": "Pomidory krojone", "quantity": 800, "unit": "g"},
+        {"name": "Czerwone wino", "quantity": 500, "unit": "ml"}, {"name": "Suszone płaty lasagne", "quantity": 400, "unit": "g orientacyjnie"},
+        {"name": "Mleko do beszamelu", "quantity": 1500, "unit": "ml"}, {"name": "Masło", "quantity": 100, "unit": "g"},
+        {"name": "Mąka pszenna", "quantity": 100, "unit": "g"}, {"name": "Parmezan", "quantity": 50, "unit": "g"},
+        {"name": "Zioła, liść laurowy, goździki, gałka muszkatołowa, bulion", "quantity": null, "unit": "ilości i przyprawy według źródła"}
+      ],
+      "nutrition": {"kcalPerServingSource": 794, "basis": "Wartość źródłowa BBC Good Food na porcję. Masa porcji, rodzaj mięsa i tłuszczu oraz składniki wybranych płatów mają wpływ."},
+      "deviceVariants": [{"device": "Piekarnik, dwa rondle", "status": "Źródłowy wariant", "stepTimersMinutes": {"4":2}, "steps": [
+        "Zalej mleko do beszamelu cebulą, liśćmi laurowymi i goździkami. Podgrzej łagodnie do parowania, zdejmij z ognia i odstaw do naciągnięcia około godziny.",
+        "W drugim rondlu podduś na oliwie posiekany seler, cebulę, marchew, czosnek i pancettę, aż warzywa zmiękną bez mocnego rumienienia.",
+        "Dodaj mięso mielone, rozdrobnij je łyżką i podsmaż do utraty surowego koloru. Wlej mleko i pomidory, dodaj zioła, bulion oraz wino. Doprowadź do lekkiego simmeru i duś pod przykryciem około godziny; potem odkryj na kolejne 30–60 minut do uzyskania gęstego ragù.",
+        "Przecedź mleko. W rondlu rozpuść masło, wmieszaj mąkę i gotuj 2 minuty. Stopniowo dolewaj mleko, cały czas mieszając trzepaczką, aż sos będzie gładki i zgęstnieje. Dopraw gałką muszkatołową.",
+        "W naczyniu żaroodpornym układaj naprzemiennie cienką warstwę ragù, płaty makaronu i beszamel. Powtarzaj warstwy, zakończ beszamelem i parmezanem.",
+        "Piecz w piekarniku nagrzanym do 180°C (160°C z termoobiegiem) około 60 minut, aż całość będzie bulgotać, a wierzch się zarumieni i stanie się chrupiący. Odstaw na 10–15 minut przed porcjowaniem."
+      ]}],
+      "coverageGaps": ["Źródło odmierza część składników w sztukach i gałązkach; przeliczyć oraz doprecyzować ich gramatury.", "Wydajność źródła wymaga ponownego potwierdzenia przy pełnej kontroli rekordu.", "Brak wariantów urządzeń innych niż rondle i piekarnik."],
+      "sources": [{"title": "Lasagne recipe", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/lasagne", "accessDate": "2026-12-09", "usedFor": ["składniki", "kcal/porcję", "metoda ragù i beszamelu"]}]
+    },
+    {
+      "id": "italian-tiramisu-classic-01",
+      "title": "Tiramisù klasyczne",
+      "category": "Ciasta i desery",
+      "yield": {"quantity": 1, "unit": "naczynie 35 × 25 cm"}, "servings": 10,
+      "sourceTimesMinutes": {"preparation": 40, "cookingMin": 6, "cookingMax": 6, "chillingHours": 2},
+      "ingredients": [
+        {"name": "Mascarpone", "quantity": 1000, "unit": "g"}, {"name": "Jajka", "quantity": 8, "unit": "szt., świeże i schłodzone"},
+        {"name": "Biszkopty savoiardi", "quantity": 350, "unit": "g, około 42 szt."}, {"name": "Cukier", "quantity": 200, "unit": "g"},
+        {"name": "Kawa espresso", "quantity": 200, "unit": "ml, wystudzona"}, {"name": "Kakao niesłodzone", "quantity": null, "unit": "do oprószenia"}
+      ],
+      "nutrition": {"kcalPerServingEstimate": 520, "rangeKcalPerServing": {"min": 450, "max": 620}, "basis": "Szacunek własny z podanych składników podzielonych na 10 porcji; źródło nie podaje kcal. Surowe jajka wymagają świeżych, prawidłowo przechowywanych jaj; alternatywa pasteryzowana wymaga osobnego przeliczenia."},
+      "deviceVariants": [{"device": "Mikser i lodówka", "status": "Źródłowy wariant", "steps": [
+        "Zaparz mocną kawę i całkowicie ją wystudź w szerokiej misce. Oddziel białka od żółtek, pilnując, by do białek nie dostała się kropla żółtka.",
+        "Ubij żółtka z połową cukru na jasną, puszystą masę. Dodawaj mascarpone partiami, miksując na małych obrotach tylko do uzyskania gęstego kremu.",
+        "Umyj i dokładnie osusz końcówki miksera. Ubij białka z pozostałym cukrem na sztywne, błyszczące piki. Najpierw wmieszaj łyżkę piany do kremu, potem delikatnie złóż resztę szpatułką ruchem od dołu do góry.",
+        "Rozprowadź cienką warstwę kremu na dnie naczynia. Zanurzaj każdy biszkopt bardzo krótko w zimnej kawie z obu stron; nie mocz długo, bo rozpadnie się.",
+        "Ułóż pierwszą warstwę biszkoptów, przykryj połową kremu i powtórz warstwy. Wyrównaj powierzchnię, przykryj i schładzaj w lodówce co najmniej 2 godziny.",
+        "Bezpośrednio przed podaniem oprósz niesłodzonym kakao przez drobne sitko. Trzymaj deser w lodówce i zużyj szybko ze względu na surowe jaja."
+      ]}],
+      "coverageGaps": ["Kalorie są szacunkiem własnym; źródło nie zawiera kcal.", "Przy użyciu jaj niepasteryzowanych uwzględnić zasady bezpieczeństwa żywności; pasteryzowany wariant wymaga osobnej receptury.", "Brak wariantów poza mikserem i chłodzeniem."],
+      "sources": [{"title": "Tiramisù", "publisher": "GialloZafferano", "url": "https://www.giallozafferano.com/recipes/Tiramisu.html", "accessDate": "2026-12-09", "usedFor": ["składniki", "wydajność", "czasy", "metoda"]}]
+    },
+    {
+      "id": "italian-ossobuco-milanese-01",
+      "title": "Ossobuco alla milanese",
+      "category": "Dania główne",
+      "yield": {"quantity": 4, "unit": "porcje"}, "servings": 4,
+      "sourceTimesMinutes": {"preparation": 15, "cookingMin": 100, "cookingMax": 120},
+      "ingredients": [
+        {"name": "Goleń cielęca z kością szpikową", "quantity": 1200, "unit": "g, 4 plastry po około 300 g", "preparation": "poproś o nacięcie błon obrzeża, aby mięso nie zwijało się"},
+        {"name": "Cebula", "quantity": 250, "unit": "g"}, {"name": "Białe wino", "quantity": 50, "unit": "ml"},
+        {"name": "Mąka typ 00", "quantity": 50, "unit": "g"}, {"name": "Oliwa", "quantity": 50, "unit": "g"},
+        {"name": "Masło", "quantity": 40, "unit": "g"}, {"name": "Natka pietruszki", "quantity": 1, "unit": "pęczek"},
+        {"name": "Czosnek", "quantity": 2, "unit": "ząbki"}, {"name": "Skórka cytrynowa", "quantity": 1, "unit": "szt. cytryny, tylko żółta część"},
+        {"name": "Bulion wołowy", "quantity": 600, "unit": "g mięsa z kością + warzywa i 2 l wody na wywar według wariantu źródłowego", "preparation": "czas przygotowania bulionu dodatkowe około 2 h"}
+      ],
+      "nutrition": {"kcalPerServingEstimate": 600, "rangeKcalPerServing": {"min": 450, "max": 800}, "basis": "Szacunek własny dla jednej porcji mięsa z kością i sosem, bez risotto; kość oraz ilość zjedzonego szpiku utrudniają precyzyjne wyliczenie. Źródło nie podaje kcal w dostępnych danych."},
+      "deviceVariants": [{"device": "Patelnia z pokrywką lub ciężki garnek", "status": "Źródłowy wariant", "steps": [
+        "Osusz plastry goleni. Natnij błony dookoła, by kawałki nie wywijały się podczas smażenia. Oprósz solą i pieprzem, obtocz cienko w mące i strząśnij nadmiar.",
+        "Rozgrzej oliwę i część masła w szerokim ciężkim naczyniu. Obsmaż mięso partiami z obu stron do złotego koloru; nie ściskaj plastrów. Odłóż na talerz.",
+        "Na tym samym tłuszczu zeszklij drobno posiekaną cebulę. Włóż mięso z powrotem, wlej białe wino i pozwól mu odparować przez chwilę.",
+        "Dolej ciepły bulion do około połowy wysokości mięsa. Przykryj i duś bardzo łagodnie około 1 godziny 40 minut, obracając ostrożnie co jakiś czas; uzupełniaj płyn, jeśli za mocno odparowuje.",
+        "Sprawdź widelcem, czy mięso jest miękkie i nadal trzyma się kości. Posiekaj natkę, czosnek i drobno startą skórkę cytrynową. Wymieszaj gremolatę i posyp nią mięso tuż przed podaniem.",
+        "Podawaj z risotto alla Milanese lub polentą jako osobnym dodatkiem; podana kaloryczność dotyczy samego ossobuco."
+      ]}],
+      "coverageGaps": ["Przepis źródłowy zawiera także osobną recepturę risotto; w tej karcie dodatku nie wliczono.", "Kcal są szacunkiem, a porcja mięsa jest ważona z kością.", "Wymaga precyzyjnego potwierdzenia płynu do duszenia i rozróżnienia go od bulionu do podania.", "Brak wariantów urządzeń innych niż patelnia lub garnek."],
+      "sources": [{"title": "Ossobuco Milanese (Braised veal shanks)", "publisher": "GialloZafferano", "url": "https://www.giallozafferano.com/recipes/ossobuco-milanese-braised-veal-shanks.html", "accessDate": "2026-12-09", "usedFor": ["składniki ossobuco i gremolaty", "porcje i czasy", "metoda duszenia"]}]
+    },
+    {
+      "id": "italian-panna-cotta-vanilla-01",
+      "title": "Panna cotta waniliowa",
+      "category": "Ciasta i desery",
+      "yield": {"quantity": 4, "unit": "foremki"}, "servings": 4,
+      "sourceTimesMinutes": {"preparation": 15, "cookingMin": 5, "cookingMax": 10, "chillingHours": 2},
+      "ingredients": [
+        {"name": "Żelatyna w płatkach", "quantity": 2.5, "unit": "płatka"}, {"name": "Mleko", "quantity": 150, "unit": "ml"},
+        {"name": "Śmietanka kremówka", "quantity": 400, "unit": "ml"}, {"name": "Cukier drobny", "quantity": 60, "unit": "g"},
+        {"name": "Laska wanilii", "quantity": 1, "unit": "szt."}, {"name": "Truskawki i kompot truskawkowy", "quantity": null, "unit": "do podania, opcjonalnie"}
+      ],
+      "nutrition": {"kcalPerServingSource": 584, "basis": "Wartość źródłowa BBC Good Food na porcję dla podstawowej panna cotty; owoce i kompot są dodatkiem, mogą zmieniać kcal."},
+      "deviceVariants": [{"device": "Rondelek i lodówka", "status": "Źródłowy wariant", "stepTimersMinutes": {"1":5}, "steps": [
+        "Włóż płatki żelatyny do miski z zimną wodą na 5 minut, aż zmiękną. Przygotuj cztery foremki.",
+        "Wlej mleko i śmietankę do rondla. Dodaj cukier oraz ziarenka wyskrobane z laski wanilii; podgrzewaj, mieszając, aż płyn zacznie lekko parować i zbliży się do simmeru. Nie gotuj mocno.",
+        "Zdejmij rondel z ognia. Odciśnij żelatynę z wody i dodaj do ciepłej mieszanki. Mieszaj, aż całkowicie się rozpuści; nie zostawiaj grudek.",
+        "Rozlej masę równo do foremek. Ostudź, przykryj i schładzaj w lodówce co najmniej 2 godziny, aż środek będzie sprężysty i ścięty.",
+        "Aby wyjąć deser, zanurz zewnętrzną część foremki na chwilę w ciepłej wodzie, osusz i odwróć na talerz. Podawaj z truskawkami lub kompotem."
+      ]}],
+      "coverageGaps": ["Wartość kcal źródłowa, dodatki owocowe nie są ujęte.", "Żelatyna w płatkach różni się masą między markami; przed wdrożeniem przełożyć jednostkę na gramy i sprawdzić moc żelowania.", "Brak wariantów urządzeń innych niż rondelek i lodówka."],
+      "sources": [{"title": "Vanilla panna cotta", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/vanilla-panna-cotta", "accessDate": "2026-12-09", "usedFor": ["składniki", "wydajność", "kcal/porcję", "metoda"]}]
+    }
+  ]
+}

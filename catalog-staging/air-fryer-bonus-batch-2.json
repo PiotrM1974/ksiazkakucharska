@@ -1,0 +1,1581 @@
+{
+  "cuisine": "Inna",
+  "recipes": [
+    {
+      "id": "air20-01",
+      "title": "Pałki kurczaka z papryką i czosnkiem",
+      "category": "Dania główne",
+      "servings": 2,
+      "sourceTimesMinutes": {
+        "preparation": 10,
+        "cooking": 24
+      },
+      "ingredients": [
+        {
+          "name": "Pałki z kurczaka ze skórą",
+          "quantity": 500,
+          "unit": "g"
+        },
+        {
+          "name": "Olej",
+          "quantity": 10,
+          "unit": "ml"
+        },
+        {
+          "name": "Papryka słodka",
+          "quantity": 4,
+          "unit": "g"
+        },
+        {
+          "name": "Czosnek",
+          "quantity": 1,
+          "unit": "ząbek",
+          "preparation": "starty"
+        },
+        {
+          "name": "Sól",
+          "quantity": 2,
+          "unit": "g"
+        },
+        {
+          "name": "Pieprz",
+          "quantity": 1,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 420,
+        "basis": "Szacunek własny: około 350 g jadalnej części pałek ze skórą oraz 10 ml oleju na całą porcję dla dwóch osób. Udział kości i tłuszczu zmienia wynik.",
+        "status": "Wartość orientacyjna na porcję."
+      },
+      "variants": [
+        {
+          "id": "air-fryer",
+          "device": "Air fryer",
+          "program": "Air Fry",
+          "temperatureCelsius": 190,
+          "timeMinutes": {
+            "min": 24,
+            "max": 24
+          },
+          "verification": "Ustawienia do próby w domu. Czas dla średnich pałek. Zmierz temperaturę z dala od kości. Podany czas dotyczy jednej partii.",
+          "stepTimersMinutes": {
+            "2": 24,
+            "3": 2
+          },
+          "steps": [
+            "Osusz pałki. Zetrzyj czosnek. W miseczce wymieszaj olej, paprykę, czosnek, sól i pieprz. Natrzyj mieszanką pałki.",
+            "Ułóż pałki skórą do góry w jednej warstwie. Piecz w 190°C przez 24 minuty. Obróć w połowie.",
+            "Wbij termometr w najgrubszą część mięsa, z dala od kości. Minimum to 74°C. Jeśli jest chłodniej, dopiekaj po 2 minuty i sprawdzaj ponownie. Podaj."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Air Fryer Chicken Drumsticks",
+          "publisher": "Food From Portugal",
+          "url": "https://www.foodfromportugal.com/recipes/air-fryer-chicken-drumsticks/",
+          "usedFor": [
+            "technika pieczenia pałek i obracania w połowie"
+          ],
+          "accessDate": "2026-12-22"
+        },
+        {
+          "title": "Safe Minimum Internal Temperatures",
+          "publisher": "FoodSafety.gov",
+          "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+          "usedFor": [
+            "bezpieczne 74°C dla drobiu"
+          ],
+          "accessDate": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "air20-02",
+      "title": "Polędwiczki kurczaka w chrupiącym panko",
+      "category": "Dania główne",
+      "servings": 2,
+      "sourceTimesMinutes": {
+        "preparation": 15,
+        "cooking": 12
+      },
+      "ingredients": [
+        {
+          "name": "Polędwiczki z kurczaka",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "name": "Jajko",
+          "quantity": 1,
+          "unit": "szt."
+        },
+        {
+          "name": "Panko",
+          "quantity": 50,
+          "unit": "g"
+        },
+        {
+          "name": "Mąka pszenna",
+          "quantity": 25,
+          "unit": "g"
+        },
+        {
+          "name": "Olej",
+          "quantity": 10,
+          "unit": "ml"
+        },
+        {
+          "name": "Papryka słodka",
+          "quantity": 2,
+          "unit": "g"
+        },
+        {
+          "name": "Sól",
+          "quantity": 2,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 350,
+        "basis": "Szacunek własny na porcję: kurczak, jajko, mąka, panko i około 5 ml oleju na porcję. Część panierki może pozostać niewykorzystana.",
+        "status": "Wartość orientacyjna na porcję."
+      },
+      "variants": [
+        {
+          "id": "air-fryer",
+          "device": "Air fryer",
+          "program": "Air Fry",
+          "temperatureCelsius": 200,
+          "timeMinutes": {
+            "min": 12,
+            "max": 12
+          },
+          "verification": "Ustawienia do próby w domu. Czas dla polędwiczek grubości około 2 cm. Podany czas dotyczy jednej partii.",
+          "stepTimersMinutes": {
+            "2": 12,
+            "3": 2
+          },
+          "steps": [
+            "Osusz mięso i podziel na paski szerokości 2 cm. Przygotuj osobno mąkę z solą i papryką, roztrzepane jajko i panko. Obtocz mięso najpierw w mące, potem w jajku i na końcu w panko.",
+            "Ułóż polędwiczki w jednej warstwie i skrop olejem. Piecz w 200°C przez 12 minut. Obróć w połowie.",
+            "Zmierz temperaturę w najgrubszym kawałku. Minimum to 74°C. Jeśli jest chłodniej, dopiekaj po 2 minuty i sprawdzaj ponownie. Podaj."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Air Fryer Chicken Tenders",
+          "publisher": "The Cookie Rookie",
+          "url": "https://www.thecookierookie.com/air-fryer-chicken-tenders/",
+          "usedFor": [
+            "panierowanie panko i pieczenie w jednej warstwie"
+          ],
+          "accessDate": "2026-12-22"
+        },
+        {
+          "title": "Safe Minimum Internal Temperatures",
+          "publisher": "FoodSafety.gov",
+          "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+          "usedFor": [
+            "bezpieczne 74°C dla drobiu"
+          ],
+          "accessDate": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "air20-03",
+      "title": "Małe pulpety z indyka i pietruszki",
+      "category": "Dania główne",
+      "servings": 2,
+      "sourceTimesMinutes": {
+        "preparation": 12,
+        "cooking": 12
+      },
+      "ingredients": [
+        {
+          "name": "Mielone mięso z indyka",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "name": "Bułka tarta",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "name": "Jajko",
+          "quantity": 1,
+          "unit": "szt."
+        },
+        {
+          "name": "Natka pietruszki",
+          "quantity": 12,
+          "unit": "g",
+          "preparation": "posiekana"
+        },
+        {
+          "name": "Cebula",
+          "quantity": 30,
+          "unit": "g",
+          "preparation": "drobno starta"
+        },
+        {
+          "name": "Sól",
+          "quantity": 2,
+          "unit": "g"
+        },
+        {
+          "name": "Pieprz",
+          "quantity": 1,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 300,
+        "basis": "Szacunek własny na porcję z chudego mielonego indyka, jajka i bułki tartej. Wartość zależy od tłustości mięsa.",
+        "status": "Wartość orientacyjna na porcję."
+      },
+      "variants": [
+        {
+          "id": "air-fryer",
+          "device": "Air fryer",
+          "program": "Air Fry",
+          "temperatureCelsius": 190,
+          "timeMinutes": {
+            "min": 12,
+            "max": 12
+          },
+          "verification": "Ustawienia do próby w domu. Czas dla pulpetów o średnicy około 3 cm. Podany czas dotyczy jednej partii.",
+          "stepTimersMinutes": {
+            "2": 12,
+            "3": 2
+          },
+          "steps": [
+            "Drobno posiekaj natkę. Zetrzyj cebulę na drobnych oczkach. W misce połącz indyka, bułkę tartą, jajko, natkę, cebulę, sól i pieprz. Uformuj małe pulpety o średnicy około 3 cm.",
+            "Ułóż pulpety w jednej warstwie z odstępami. Piecz w 190°C przez 12 minut. Obróć w połowie.",
+            "Zmierz temperaturę w środku największego pulpeta. Minimum to 74°C. Jeśli jest chłodniej, dopiekaj po 2 minuty i sprawdzaj ponownie. Podaj na ciepło."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Air Fryer Turkey Meatballs",
+          "publisher": "Simply Air Fryer",
+          "url": "https://www.simplyairfryer.com/air-fryer-turkey-meatballs/",
+          "usedFor": [
+            "formowanie małych pulpetów i pieczenie z obróceniem"
+          ],
+          "accessDate": "2026-12-22"
+        },
+        {
+          "title": "Safe Minimum Internal Temperatures",
+          "publisher": "FoodSafety.gov",
+          "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+          "usedFor": [
+            "bezpieczne 74°C dla drobiu mielonego"
+          ],
+          "accessDate": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "air20-04",
+      "title": "Kostki łososia w glazurze sojowo-miodowej",
+      "category": "Dania główne",
+      "servings": 2,
+      "sourceTimesMinutes": {
+        "preparation": 10,
+        "cooking": 8
+      },
+      "ingredients": [
+        {
+          "name": "Filet z łososia bez skóry",
+          "quantity": 300,
+          "unit": "g",
+          "preparation": "kostka 3 cm"
+        },
+        {
+          "name": "Sos sojowy",
+          "quantity": 15,
+          "unit": "ml"
+        },
+        {
+          "name": "Miód",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "name": "Olej",
+          "quantity": 5,
+          "unit": "ml"
+        },
+        {
+          "name": "Czosnek",
+          "quantity": 1,
+          "unit": "ząbek",
+          "preparation": "drobno starty"
+        },
+        {
+          "name": "Sok z cytryny",
+          "quantity": 5,
+          "unit": "ml"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 330,
+        "basis": "Szacunek własny na porcję z 150 g łososia, miodu, sosu sojowego i oleju.",
+        "status": "Wartość orientacyjna na porcję."
+      },
+      "variants": [
+        {
+          "id": "air-fryer",
+          "device": "Air fryer",
+          "program": "Air Fry",
+          "temperatureCelsius": 200,
+          "timeMinutes": {
+            "min": 8,
+            "max": 8
+          },
+          "verification": "Ustawienia do próby w domu. Czas dla kostek łososia o boku 3 cm. Podany czas dotyczy jednej partii.",
+          "stepTimersMinutes": {
+            "2": 8,
+            "3": 1
+          },
+          "steps": [
+            "Pokrój łososia w kostkę o boku 3 cm. Zetrzyj czosnek. W misce wymieszaj sos sojowy, miód, olej, czosnek i sok cytrynowy. Dodaj kostki łososia i delikatnie obtocz.",
+            "Rozłóż kostki w jednej warstwie z odstępami. Piecz w 200°C przez 8 minut.",
+            "Zmierz temperaturę w środku największej kostki. Minimum to 63°C. Jeśli jest chłodniej, dopiekaj przez 1 minutę i ponownie zmierz temperaturę. Podaj."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Air Fryer Salmon Bites",
+          "publisher": "Air Fryer Yum",
+          "url": "https://www.airfryeryum.com/air-fryer-salmon-bites/",
+          "usedFor": [
+            "krojenie i pieczenie kostek łososia"
+          ],
+          "accessDate": "2026-12-22"
+        },
+        {
+          "title": "Safe Minimum Internal Temperatures",
+          "publisher": "FoodSafety.gov",
+          "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+          "usedFor": [
+            "bezpieczne 63°C dla ryb"
+          ],
+          "accessDate": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "air20-05",
+      "title": "Polędwiczki dorsza w ziołowej kruszonce",
+      "category": "Dania główne",
+      "servings": 2,
+      "sourceTimesMinutes": {
+        "preparation": 12,
+        "cooking": 10
+      },
+      "ingredients": [
+        {
+          "name": "Polędwiczki z dorsza",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "name": "Bułka tarta",
+          "quantity": 35,
+          "unit": "g"
+        },
+        {
+          "name": "Natka pietruszki",
+          "quantity": 8,
+          "unit": "g",
+          "preparation": "posiekana"
+        },
+        {
+          "name": "Skórka z cytryny",
+          "quantity": 2,
+          "unit": "g"
+        },
+        {
+          "name": "Olej",
+          "quantity": 10,
+          "unit": "ml"
+        },
+        {
+          "name": "Sól",
+          "quantity": 2,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 235,
+        "basis": "Szacunek własny na porcję: 150 g dorsza, około 17 g bułki tartej i 5 ml oleju. Kruszonka jest nakładana tylko na wierzch, bez jajka.",
+        "status": "Wartość orientacyjna na porcję."
+      },
+      "variants": [
+        {
+          "id": "air-fryer",
+          "device": "Air fryer",
+          "program": "Air Fry",
+          "temperatureCelsius": 200,
+          "timeMinutes": {
+            "min": 10,
+            "max": 10
+          },
+          "verification": "Ustawienia do próby w domu. Czas dla porcji dorsza o grubości 2 cm. Podany czas dotyczy jednej partii.",
+          "stepTimersMinutes": {
+            "2": 10,
+            "3": 1
+          },
+          "steps": [
+            "Podziel dorsza na porcje o grubości około 2 cm. Wymieszaj bułkę tartą z posiekaną natką, startą skórką cytryny, solą i olejem. Dociśnij kruszonkę do wierzchu ryby.",
+            "Ułóż porcje w jednej warstwie kruszonką do góry. Piecz w 200°C przez 10 minut. Nie obracaj.",
+            "Zmierz temperaturę w najgrubszej części. Minimum to 63°C. Jeśli jest chłodniej, dopiekaj przez 1 minutę i ponownie zmierz temperaturę. Podaj od razu."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Air fryer fish",
+          "publisher": "ProCook",
+          "url": "https://www.procook.co.uk/the-pantry/recipe/air-fryer-fish",
+          "usedFor": [
+            "Technika pieczenia białej ryby. Ziołowa kruszonka jest modyfikacją przepisu."
+          ],
+          "accessDate": "2026-12-22"
+        },
+        {
+          "title": "Safe Minimum Internal Temperatures",
+          "publisher": "FoodSafety.gov",
+          "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+          "usedFor": [
+            "bezpieczne 63°C dla ryb"
+          ],
+          "accessDate": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "air20-06",
+      "title": "Krewetki z czosnkiem i cytryną",
+      "category": "Dania główne",
+      "servings": 2,
+      "sourceTimesMinutes": {
+        "preparation": 8,
+        "cooking": 6
+      },
+      "ingredients": [
+        {
+          "name": "Krewetki surowe, obrane",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "name": "Olej",
+          "quantity": 10,
+          "unit": "ml"
+        },
+        {
+          "name": "Czosnek",
+          "quantity": 2,
+          "unit": "ząbki",
+          "preparation": "drobno posiekane"
+        },
+        {
+          "name": "Sok z cytryny",
+          "quantity": 10,
+          "unit": "ml"
+        },
+        {
+          "name": "Natka pietruszki",
+          "quantity": 8,
+          "unit": "g"
+        },
+        {
+          "name": "Sól",
+          "quantity": 1,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 190,
+        "basis": "Szacunek własny na porcję z 150 g surowych krewetek i połowy oleju. Wartość zależy od rozmiaru krewetek.",
+        "status": "Wartość orientacyjna na porcję."
+      },
+      "variants": [
+        {
+          "id": "air-fryer",
+          "device": "Air fryer",
+          "program": "Air Fry",
+          "temperatureCelsius": 190,
+          "timeMinutes": {
+            "min": 6,
+            "max": 6
+          },
+          "verification": "Ustawienia do próby w domu. Czas dla rozmrożonych krewetek średniej wielkości. Podany czas dotyczy jednej partii.",
+          "stepTimersMinutes": {
+            "2": 6,
+            "3": 1
+          },
+          "steps": [
+            "Rozmroź krewetki w lodówce, jeśli są mrożone. Osusz. Drobno posiekaj czosnek i natkę. W misce połącz krewetki z olejem, czosnkiem i solą. Natkę zachowaj do podania.",
+            "Rozłóż krewetki w jednej warstwie. Piecz w 190°C przez 6 minut. Potrząśnij koszem w połowie.",
+            "Sprawdź, czy mięso jest perłowe i nieprzezroczyste. Jeśli jest szare lub przejrzyste, dopiekaj przez 1 minutę i sprawdź ponownie. Skrop cytryną i posyp natką."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Air fryer shrimp",
+          "publisher": "The Recipe Critic",
+          "url": "https://therecipecritic.com/air-fryer-shrimp/",
+          "usedFor": [
+            "technika krótkiego pieczenia obranych krewetek"
+          ],
+          "accessDate": "2026-12-22"
+        },
+        {
+          "title": "Safe Minimum Internal Temperatures",
+          "publisher": "FoodSafety.gov",
+          "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+          "usedFor": [
+            "wskazówka gotowości krewetek: perłowe lub białe i nieprzezroczyste"
+          ],
+          "accessDate": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "air20-07",
+      "title": "Kotlety schabowe w chrupiącej bułce tartej",
+      "category": "Dania główne",
+      "servings": 2,
+      "sourceTimesMinutes": {
+        "preparation": 12,
+        "cooking": 12
+      },
+      "ingredients": [
+        {
+          "name": "Schab bez kości",
+          "quantity": 300,
+          "unit": "g",
+          "preparation": "2 plastry"
+        },
+        {
+          "name": "Jajko",
+          "quantity": 1,
+          "unit": "szt."
+        },
+        {
+          "name": "Mąka pszenna",
+          "quantity": 25,
+          "unit": "g"
+        },
+        {
+          "name": "Bułka tarta",
+          "quantity": 45,
+          "unit": "g"
+        },
+        {
+          "name": "Olej",
+          "quantity": 10,
+          "unit": "ml"
+        },
+        {
+          "name": "Sól",
+          "quantity": 2,
+          "unit": "g"
+        },
+        {
+          "name": "Pieprz",
+          "quantity": 1,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 390,
+        "basis": "Szacunek własny na porcję z 150 g schabu, jajka, mąki, bułki tartej i około 5 ml oleju.",
+        "status": "Wartość orientacyjna na porcję."
+      },
+      "variants": [
+        {
+          "id": "air-fryer",
+          "device": "Air fryer",
+          "program": "Air Fry",
+          "temperatureCelsius": 200,
+          "timeMinutes": {
+            "min": 12,
+            "max": 12
+          },
+          "verification": "Ustawienia do próby w domu. Czas dla kotletów o grubości 1,5 cm. Podany czas dotyczy jednej partii.",
+          "stepTimersMinutes": {
+            "2": 12,
+            "3": 3
+          },
+          "steps": [
+            "Pokrój schab w plastry i rozbij je do grubości 1,5 cm. Dopraw solą i pieprzem. Obtocz kolejno w mące, roztrzepanym jajku i bułce tartej.",
+            "Ułóż kotlety w jednej warstwie i skrop olejem. Piecz w 200°C przez 12 minut. Obróć w połowie.",
+            "Zmierz temperaturę w środku najgrubszego kotleta. Jeśli jest poniżej 63°C, dopiecz i ponownie zmierz. Po osiągnięciu 63°C odstaw na 3 minuty przed podaniem."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Air Fryer Breaded Pork Chops",
+          "publisher": "Air Fried",
+          "url": "https://airfried.com/air-fryer-breaded-pork-chops/",
+          "usedFor": [
+            "panierowanie kotletów i pieczenie z obróceniem"
+          ],
+          "accessDate": "2026-12-22"
+        },
+        {
+          "title": "Safe Minimum Internal Temperatures",
+          "publisher": "FoodSafety.gov",
+          "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+          "usedFor": [
+            "bezpieczne 63°C dla kotletów wieprzowych i odpoczynek 3 minuty"
+          ],
+          "accessDate": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "air20-08",
+      "title": "Szaszłyki z kurczakiem, papryką i cukinią",
+      "category": "Dania główne",
+      "servings": 2,
+      "sourceTimesMinutes": {
+        "preparation": 15,
+        "cooking": 12
+      },
+      "ingredients": [
+        {
+          "name": "Pierś z kurczaka",
+          "quantity": 300,
+          "unit": "g",
+          "preparation": "kostka 2,5 cm"
+        },
+        {
+          "name": "Papryka czerwona",
+          "quantity": 120,
+          "unit": "g",
+          "preparation": "kawałki"
+        },
+        {
+          "name": "Cukinia",
+          "quantity": 120,
+          "unit": "g",
+          "preparation": "półplastry"
+        },
+        {
+          "name": "Olej",
+          "quantity": 10,
+          "unit": "ml"
+        },
+        {
+          "name": "Papryka słodka",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "name": "Sól",
+          "quantity": 2,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 253,
+        "basis": "Szacunek własny na porcję z 150 g piersi kurczaka, warzyw i połowy oleju.",
+        "status": "Wartość orientacyjna na porcję."
+      },
+      "variants": [
+        {
+          "id": "air-fryer",
+          "device": "Air fryer",
+          "program": "Air Fry",
+          "temperatureCelsius": 190,
+          "timeMinutes": {
+            "min": 12,
+            "max": 12
+          },
+          "verification": "Ustawienia do próby w domu. Użyj szpadek odpowiednich do swojego urządzenia. Podany czas dotyczy jednej partii.",
+          "stepTimersMinutes": {
+            "2": 12,
+            "3": 2
+          },
+          "steps": [
+            "Pokrój kurczaka i paprykę w kawałki po 2,5 cm, a cukinię w plastry 1 cm. Wymieszaj z olejem, słodką papryką i solą. Nadziewaj na zmianę na krótkie metalowe szpadki pasujące do kosza.",
+            "Ułóż szaszłyki w jednej warstwie. Piecz w 190°C przez 12 minut. Obróć w połowie.",
+            "Zmierz temperaturę w środku największej kostki kurczaka. Minimum to 74°C. Jeśli jest chłodniej, dopiekaj po 2 minuty i sprawdzaj ponownie."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Air Fryer Chicken Kabobs",
+          "publisher": "Amanda's Cookin",
+          "url": "https://amandascookin.com/air-fryer-chicken-kabobs/",
+          "usedFor": [
+            "szaszłyki z kawałków kurczaka i warzyw w air fryerze"
+          ],
+          "accessDate": "2026-12-22"
+        },
+        {
+          "title": "Safe Minimum Internal Temperatures",
+          "publisher": "FoodSafety.gov",
+          "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+          "usedFor": [
+            "bezpieczne 74°C dla drobiu"
+          ],
+          "accessDate": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "air20-09",
+      "title": "Kostki tofu z sezamem",
+      "category": "Dania główne",
+      "servings": 2,
+      "sourceTimesMinutes": {
+        "preparation": 10,
+        "cooking": 12
+      },
+      "ingredients": [
+        {
+          "name": "Tofu naturalne, twarde",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "name": "Sos sojowy",
+          "quantity": 15,
+          "unit": "ml"
+        },
+        {
+          "name": "Skrobia kukurydziana",
+          "quantity": 12,
+          "unit": "g"
+        },
+        {
+          "name": "Olej sezamowy",
+          "quantity": 8,
+          "unit": "ml"
+        },
+        {
+          "name": "Sezam",
+          "quantity": 8,
+          "unit": "g"
+        },
+        {
+          "name": "Czosnek granulowany",
+          "quantity": 1,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 290,
+        "basis": "Szacunek własny na porcję z tofu, skrobi, sosu sojowego, oleju sezamowego i sezamu. Zależy od marki tofu.",
+        "status": "Wartość orientacyjna na porcję."
+      },
+      "variants": [
+        {
+          "id": "air-fryer",
+          "device": "Air fryer",
+          "program": "Air Fry",
+          "temperatureCelsius": 200,
+          "timeMinutes": {
+            "min": 12,
+            "max": 12
+          },
+          "verification": "Ustawienia do próby w domu. Czas dla kostek tofu o boku 2 cm. Podany czas dotyczy jednej partii.",
+          "stepTimersMinutes": {
+            "2": 12,
+            "3": 2
+          },
+          "steps": [
+            "Odsącz tofu. Osusz i pokrój w kostkę 2 cm. Wymieszaj sos sojowy, olej sezamowy i czosnek. Dodaj tofu, skrobię oraz sezam. Delikatnie wymieszaj, by kostki pokryły się mieszanką.",
+            "Ułóż tofu w jednej warstwie. Piecz w 200°C przez 12 minut. Potrząśnij koszem w połowie.",
+            "Sprawdź, czy kostki są złote i sprężyste na brzegach. Jeśli są blade, dopiekaj po 2 minuty. Podawaj gorące z ryżem lub warzywami."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Air Fryer Tofu",
+          "publisher": "Nora Cooks",
+          "url": "https://www.noracooks.com/air-fryer-tofu/",
+          "usedFor": [
+            "osuszanie, obtaczanie w skrobi i pieczenie tofu w koszu"
+          ],
+          "accessDate": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "air20-10",
+      "title": "Pieczarki nadziewane serkiem i szpinakiem",
+      "category": "Dania główne",
+      "servings": 2,
+      "sourceTimesMinutes": {
+        "preparation": 15,
+        "cooking": 12
+      },
+      "ingredients": [
+        {
+          "name": "Duże pieczarki",
+          "quantity": 4,
+          "unit": "szt.",
+          "preparation": "około 320 g"
+        },
+        {
+          "name": "Serek śmietankowy",
+          "quantity": 80,
+          "unit": "g"
+        },
+        {
+          "name": "Szpinak świeży",
+          "quantity": 50,
+          "unit": "g",
+          "preparation": "posiekany"
+        },
+        {
+          "name": "Parmezan",
+          "quantity": 15,
+          "unit": "g",
+          "preparation": "starty"
+        },
+        {
+          "name": "Czosnek",
+          "quantity": 1,
+          "unit": "ząbek",
+          "preparation": "drobno posiekany"
+        },
+        {
+          "name": "Olej",
+          "quantity": 5,
+          "unit": "ml"
+        },
+        {
+          "name": "Pieprz",
+          "quantity": 1,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 230,
+        "basis": "Szacunek własny na porcję z dwóch dużych pieczarek, serka, szpinaku, parmezanu i oleju.",
+        "status": "Wartość orientacyjna na porcję."
+      },
+      "variants": [
+        {
+          "id": "air-fryer",
+          "device": "Air fryer",
+          "program": "Air Fry",
+          "temperatureCelsius": 180,
+          "timeMinutes": {
+            "min": 12,
+            "max": 12
+          },
+          "verification": "Ustawienia do próby w domu. Ustaw pieczarki stabilnie nadzieniem do góry. Podany czas dotyczy jednej partii.",
+          "stepTimersMinutes": {
+            "2": 12,
+            "3": 2
+          },
+          "steps": [
+            "Oczyść pieczarki. Wykręć nóżki i posiekaj je razem ze szpinakiem i czosnkiem. Dodaj serek, starty parmezan i pieprz. Wymieszaj i napełnij kapelusze.",
+            "Posmaruj kapelusze olejem. Ustaw stabilnie w jednej warstwie. Piecz w 180°C przez 12 minut.",
+            "Sprawdź, czy kapelusze zmiękły, a farsz jest gorący. Jeśli środek jest chłodny, dopiekaj po 2 minuty. Podawaj ciepłe."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Creamy Spinach Stuffed Mushrooms",
+          "publisher": "Instant Pot",
+          "url": "https://instantpot.com/blogs/recipes/creamy-spinach-stuffed-mushrooms",
+          "usedFor": [
+            "nadziewanie pieczarek i pieczenie w air fryerze"
+          ],
+          "accessDate": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "air20-11",
+      "title": "Cienkie frytki z batatów z papryką",
+      "category": "Dodatki",
+      "servings": 2,
+      "sourceTimesMinutes": {
+        "preparation": 10,
+        "cooking": 16
+      },
+      "ingredients": [
+        {
+          "name": "Bataty",
+          "quantity": 350,
+          "unit": "g",
+          "preparation": "pokrojone w cienkie frytki"
+        },
+        {
+          "name": "Oliwa",
+          "quantity": 10,
+          "unit": "ml"
+        },
+        {
+          "name": "Papryka słodka",
+          "quantity": 2,
+          "unit": "g"
+        },
+        {
+          "name": "Sól",
+          "quantity": 1,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 195,
+        "basis": "Szacunek własny z typowych wartości energetycznych batatów i oliwy, na porcję.",
+        "status": "Wartość orientacyjna na porcję."
+      },
+      "variants": [
+        {
+          "id": "air-fryer",
+          "device": "Air fryer",
+          "program": "Air Fry",
+          "temperatureCelsius": 190,
+          "timeMinutes": {
+            "min": 16,
+            "max": 16
+          },
+          "verification": "Ustawienia do próby w domu. Czas dla frytek grubości około 7 mm. Podany czas dotyczy jednej partii.",
+          "stepTimersMinutes": {
+            "2": 16
+          },
+          "steps": [
+            "Pokrój bataty w równe frytki o grubości 7 mm. Osusz i wymieszaj z oliwą, papryką oraz solą.",
+            "Rozłóż frytki pojedynczą warstwą i piecz w 190°C przez 16 minut. W połowie potrząśnij koszem.",
+            "Sprawdź, czy frytki są miękkie w środku i rumiane. Podawaj od razu."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Air-fryer sweet potato fries",
+          "publisher": "Jamie Oliver",
+          "url": "https://www.jamieoliver.com/recipes/potato/air-fryer-sweet-potato-fries/",
+          "accessDate": "2026-12-22",
+          "usedFor": [
+            "Technika przygotowania w urządzeniu Airfryer. Ilości i ustawienia dostosowano do dwóch porcji."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "air20-12",
+      "title": "Różyczki brokułu z parmezanem",
+      "category": "Dodatki",
+      "servings": 2,
+      "sourceTimesMinutes": {
+        "preparation": 8,
+        "cooking": 9
+      },
+      "ingredients": [
+        {
+          "name": "Brokuł",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "name": "Oliwa",
+          "quantity": 8,
+          "unit": "ml"
+        },
+        {
+          "name": "Parmezan",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "name": "Czosnek granulowany",
+          "quantity": 1,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 130,
+        "basis": "Szacunek własny z typowych wartości energetycznych składników, na porcję.",
+        "status": "Wartość orientacyjna na porcję."
+      },
+      "variants": [
+        {
+          "id": "air-fryer",
+          "device": "Air fryer",
+          "program": "Air Fry",
+          "temperatureCelsius": 200,
+          "timeMinutes": {
+            "min": 9,
+            "max": 9
+          },
+          "verification": "Ustawienia do próby w domu. Czas dla małych różyczek. Podany czas dotyczy jednej partii.",
+          "stepTimersMinutes": {
+            "2": 9
+          },
+          "steps": [
+            "Podziel brokuł na małe różyczki. Wymieszaj z oliwą i czosnkiem.",
+            "Ułóż pojedynczą warstwą i piecz w 200°C przez 9 minut. W połowie potrząśnij koszem.",
+            "Sprawdź miękkość różyczek. Posyp parmezanem i podawaj."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Air Fryer Broccoli",
+          "publisher": "Downshiftology",
+          "url": "https://downshiftology.com/recipes/air-fryer-broccoli/",
+          "accessDate": "2026-12-22",
+          "usedFor": [
+            "Temperatura, krótki czas i przemieszanie brokułu; parmezan jako dodatek."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "air20-13",
+      "title": "Marchewki z miodem i tymiankiem",
+      "category": "Dodatki",
+      "servings": 2,
+      "sourceTimesMinutes": {
+        "preparation": 10,
+        "cooking": 14
+      },
+      "ingredients": [
+        {
+          "name": "Marchew",
+          "quantity": 300,
+          "unit": "g",
+          "preparation": "pokrojona w słupki"
+        },
+        {
+          "name": "Oliwa",
+          "quantity": 8,
+          "unit": "ml"
+        },
+        {
+          "name": "Miód",
+          "quantity": 12,
+          "unit": "g"
+        },
+        {
+          "name": "Tymianek suszony",
+          "quantity": 1,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 115,
+        "basis": "Szacunek własny z typowych wartości energetycznych składników, na porcję.",
+        "status": "Wartość orientacyjna na porcję."
+      },
+      "variants": [
+        {
+          "id": "air-fryer",
+          "device": "Air fryer",
+          "program": "Air Fry",
+          "temperatureCelsius": 190,
+          "timeMinutes": {
+            "min": 14,
+            "max": 14
+          },
+          "verification": "Ustawienia do próby w domu. Czas dla słupków grubości około 1 cm. Podany czas dotyczy jednej partii.",
+          "stepTimersMinutes": {
+            "2": 14
+          },
+          "steps": [
+            "Obierz marchew i pokrój w słupki grubości 1 cm. Wymieszaj z oliwą, miodem i tymiankiem.",
+            "Ułóż słupki pojedynczą warstwą i piecz w 190°C przez 14 minut. W połowie obróć.",
+            "Sprawdź, czy marchew jest miękka i lekko zrumieniona. Podawaj."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Air fryer honey roasted carrots",
+          "publisher": "ProCook",
+          "url": "https://www.procook.co.uk/the-pantry/recipe/air-fryer-honey-roasted-carrots",
+          "accessDate": "2026-12-22",
+          "usedFor": [
+            "Technika przygotowania w urządzeniu Airfryer. Ilości i ustawienia dostosowano do dwóch porcji."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "air20-14",
+      "title": "Połówki brukselki z octem balsamicznym",
+      "category": "Dodatki",
+      "servings": 2,
+      "sourceTimesMinutes": {
+        "preparation": 8,
+        "cooking": 12
+      },
+      "ingredients": [
+        {
+          "name": "Brukselka",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "name": "Oliwa",
+          "quantity": 8,
+          "unit": "ml"
+        },
+        {
+          "name": "Ocet balsamiczny",
+          "quantity": 10,
+          "unit": "ml"
+        },
+        {
+          "name": "Sól",
+          "quantity": 1,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 105,
+        "basis": "Szacunek własny z typowych wartości energetycznych składników, na porcję.",
+        "status": "Wartość orientacyjna na porcję."
+      },
+      "variants": [
+        {
+          "id": "air-fryer",
+          "device": "Air fryer",
+          "program": "Air Fry",
+          "temperatureCelsius": 190,
+          "timeMinutes": {
+            "min": 12,
+            "max": 12
+          },
+          "verification": "Ustawienia do próby w domu. Czas zależy od wielkości brukselek. Podany czas dotyczy jednej partii.",
+          "stepTimersMinutes": {
+            "2": 12
+          },
+          "steps": [
+            "Oczyść brukselki, przekrój na połówki i wymieszaj z oliwą oraz solą.",
+            "Ułóż przekrojoną stroną w dół, pojedynczą warstwą. Piecz w 190°C przez 12 minut. W połowie potrząśnij koszem.",
+            "Sprawdź, czy brukselka jest miękka w środku. Skrop balsamico i podawaj."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Air Fryer Brussels Sprouts with Balsamic Glaze",
+          "publisher": "Instant Pot",
+          "url": "https://instantpot.com/blogs/recipes/air-fryer-brussels-sprouts-with-balsamic-glaze",
+          "accessDate": "2026-12-22",
+          "usedFor": [
+            "Technika przygotowania w urządzeniu Airfryer. Ilości i ustawienia dostosowano do dwóch porcji."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "air20-15",
+      "title": "Panierowane paluszki z cukinii i parmezanu",
+      "category": "Przekąski",
+      "servings": 2,
+      "sourceTimesMinutes": {
+        "preparation": 15,
+        "cooking": 12
+      },
+      "ingredients": [
+        {
+          "name": "Cukinia",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "name": "Jajko",
+          "quantity": 1,
+          "unit": "szt."
+        },
+        {
+          "name": "Bułka tarta",
+          "quantity": 35,
+          "unit": "g"
+        },
+        {
+          "name": "Parmezan",
+          "quantity": 20,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 151,
+        "basis": "Szacunek własny z typowych wartości energetycznych składników, na porcję.",
+        "status": "Wartość orientacyjna na porcję."
+      },
+      "variants": [
+        {
+          "id": "air-fryer",
+          "device": "Air fryer",
+          "program": "Air Fry",
+          "temperatureCelsius": 200,
+          "timeMinutes": {
+            "min": 12,
+            "max": 12
+          },
+          "verification": "Ustawienia do próby w domu. Zostaw między paluszkami miejsce na przepływ powietrza. Podany czas dotyczy jednej partii.",
+          "stepTimersMinutes": {
+            "2": 12
+          },
+          "steps": [
+            "Pokrój cukinię w słupki. Obtocz w roztrzepanym jajku, a następnie w bułce tartej wymieszanej z parmezanem.",
+            "Ułóż pojedynczą warstwą i piecz w 200°C przez 12 minut. W połowie obróć.",
+            "Sprawdź, czy panierka jest złota, a cukinia miękka. Podawaj od razu."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Air-Fried Zucchini Fries with Herb Yogurt",
+          "publisher": "Breville",
+          "url": "https://www.breville.com/inspiration/en-ca/recipes/ovens-air-fryers-microwaves/airfried-zucchini-fries-with-herb-yogurt",
+          "accessDate": "2026-12-22",
+          "usedFor": [
+            "Technika panierowania cukinii z parmezanem i pieczenia w trybie air fry."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "air20-16",
+      "title": "Połówki kolb kukurydzy z masłem i natką",
+      "category": "Dodatki",
+      "servings": 2,
+      "sourceTimesMinutes": {
+        "preparation": 5,
+        "cooking": 12
+      },
+      "ingredients": [
+        {
+          "name": "Kolba kukurydzy",
+          "quantity": 2,
+          "unit": "szt."
+        },
+        {
+          "name": "Masło",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "name": "Natka pietruszki",
+          "quantity": 8,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 175,
+        "basis": "Szacunek własny z typowych wartości energetycznych kukurydzy i masła, na porcję.",
+        "status": "Wartość orientacyjna na porcję."
+      },
+      "variants": [
+        {
+          "id": "air-fryer",
+          "device": "Air fryer",
+          "program": "Air Fry",
+          "temperatureCelsius": 190,
+          "timeMinutes": {
+            "min": 12,
+            "max": 12
+          },
+          "verification": "Ustawienia do próby w domu. Czas zależy od wielkości i świeżości kolb. Podany czas dotyczy jednej partii.",
+          "stepTimersMinutes": {
+            "2": 12
+          },
+          "steps": [
+            "Zdejmij liście i włókna z kolb. Podziel każdą kolbę w poprzek na dwie połówki. Posmaruj je połową miękkiego masła. Resztę wymieszaj z posiekaną natką.",
+            "Ułóż połówki kolb pojedynczą warstwą i piecz w 190°C przez 12 minut. W połowie obróć.",
+            "Sprawdź widelcem, czy ziarna są miękkie i lekko przyrumienione. Posmaruj gorące kolby masłem z natką i podawaj."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Air Fryer Corn on the Cob",
+          "publisher": "McCormick",
+          "url": "https://www.mccormick.com/blogs/recipes/air-fryer-corn-on-the-cob",
+          "accessDate": "2026-12-22",
+          "usedFor": [
+            "Technika przygotowania w urządzeniu Airfryer. Ilości i ustawienia dostosowano do dwóch porcji."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "air20-17",
+      "title": "Quesadilla z serem i kukurydzą",
+      "category": "Przekąski",
+      "servings": 2,
+      "sourceTimesMinutes": {
+        "preparation": 8,
+        "cooking": 7
+      },
+      "ingredients": [
+        {
+          "name": "Tortilla pszenna",
+          "quantity": 2,
+          "unit": "szt."
+        },
+        {
+          "name": "Ser cheddar",
+          "quantity": 70,
+          "unit": "g"
+        },
+        {
+          "name": "Kukurydza konserwowa",
+          "quantity": 50,
+          "unit": "g",
+          "preparation": "po odsączeniu"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 350,
+        "basis": "Szacunek własny z typowych wartości energetycznych składników, na porcję.",
+        "status": "Wartość orientacyjna na porcję."
+      },
+      "variants": [
+        {
+          "id": "air-fryer",
+          "device": "Air fryer",
+          "program": "Air Fry",
+          "temperatureCelsius": 180,
+          "timeMinutes": {
+            "min": 7,
+            "max": 7
+          },
+          "verification": "Ustawienia do próby w domu. Użyj małych tortilli, które mieszczą się w koszu. Podany czas dotyczy jednej partii.",
+          "stepTimersMinutes": {
+            "2": 7,
+            "3": 1
+          },
+          "steps": [
+            "Odsącz kukurydzę i zetrzyj cheddar. Rozłóż je na połowie każdej tortilli. Złóż placki na pół i mocno dociśnij.",
+            "Ułóż tortille bez nakładania. W małym koszu piecz partiami. Dociśnij rusztem pasującym do urządzenia. Piecz w 180°C przez 7 minut bez obracania. W połowie sprawdź, czy brzegi się nie przypalają.",
+            "Gdy tortilla jest złocista, a ser stopiony, wyjmij ją i odstaw na 1 minutę. Pokrój na trójkąty i podawaj."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Air Fryer Quesadillas",
+          "publisher": "Arla",
+          "url": "https://www.arlafoods.co.uk/recipes/air-fryer-quesadillas/",
+          "accessDate": "2026-12-22",
+          "usedFor": [
+            "Składanie tortilli z serem i technika pieczenia quesadilli."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "air20-18",
+      "title": "Gorące kanapki z cheddarem",
+      "category": "Przekąski",
+      "servings": 2,
+      "sourceTimesMinutes": {
+        "preparation": 5,
+        "cooking": 6
+      },
+      "ingredients": [
+        {
+          "name": "Chleb tostowy",
+          "quantity": 4,
+          "unit": "kromki"
+        },
+        {
+          "name": "Ser cheddar",
+          "quantity": 60,
+          "unit": "g"
+        },
+        {
+          "name": "Masło",
+          "quantity": 10,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 305,
+        "basis": "Szacunek własny z typowych wartości energetycznych składników, na porcję.",
+        "status": "Wartość orientacyjna na porcję."
+      },
+      "variants": [
+        {
+          "id": "air-fryer",
+          "device": "Air fryer",
+          "program": "Air Fry",
+          "temperatureCelsius": 180,
+          "timeMinutes": {
+            "min": 6,
+            "max": 6
+          },
+          "verification": "Ustawienia do próby w domu. Przed wyjęciem upewnij się, że ser się roztopił. Podany czas dotyczy jednej partii.",
+          "stepTimersMinutes": {
+            "2": 6
+          },
+          "steps": [
+            "Posmaruj zewnętrzne strony chleba masłem, a między kromkami rozłóż cheddar.",
+            "W małym koszu piecz po jednej kanapce. Przytrzymaj chleb rusztem pasującym do urządzenia. Piecz w 180°C przez 6 minut bez obracania. W połowie sprawdź kolor pieczywa.",
+            "Gdy ser się roztopi, a chleb będzie złocisty, ostrożnie wyjmij kanapki. Odczekaj chwilę i pokrój każdą po przekątnej."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Air Fryer Grilled Cheese Sandwich",
+          "publisher": "Toaster Oven Love",
+          "url": "https://toasterovenlove.com/air-fryer-grilled-cheese/",
+          "accessDate": "2026-12-22",
+          "usedFor": [
+            "Technika przygotowania w urządzeniu Airfryer. Ilości i ustawienia dostosowano do dwóch porcji."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "air20-19",
+      "title": "Banany w skórce z czekoladą",
+      "category": "Desery",
+      "servings": 2,
+      "sourceTimesMinutes": {
+        "preparation": 5,
+        "cooking": 8
+      },
+      "ingredients": [
+        {
+          "name": "Banany",
+          "quantity": 2,
+          "unit": "szt."
+        },
+        {
+          "name": "Czekolada gorzka",
+          "quantity": 30,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 190,
+        "basis": "Szacunek własny z typowych wartości energetycznych składników, na porcję.",
+        "status": "Wartość orientacyjna na porcję."
+      },
+      "variants": [
+        {
+          "id": "air-fryer",
+          "device": "Air fryer",
+          "program": "Air Fry",
+          "temperatureCelsius": 180,
+          "timeMinutes": {
+            "min": 8,
+            "max": 8
+          },
+          "verification": "Ustawienia do próby w domu. Zachowaj ostrożność przy wyjmowaniu gorących owoców. Podany czas dotyczy jednej partii.",
+          "stepTimersMinutes": {
+            "2": 8
+          },
+          "steps": [
+            "Umyj i osusz banany. Natnij skórkę i część miąższu wzdłuż, zostawiając spód w całości. Wciśnij kawałki czekolady w nacięcie.",
+            "Ułóż banany nacięciem do góry. Piecz w 180°C przez 8 minut. W połowie sprawdź, czy czekolada się nie przypala.",
+            "Sprawdź, czy miąższ zmiękł, a czekolada się roztopiła. Podawaj łyżeczką, ostrożnie — środek jest gorący."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Air Fryer Chocolate-Stuffed Bananas",
+          "publisher": "Tower Housewares",
+          "url": "https://www.towerhousewares.co.uk/blog/air-fryer-chocolate-stuffed-bananas",
+          "accessDate": "2026-12-22",
+          "usedFor": [
+            "Technika przygotowania w urządzeniu Airfryer. Ilości i ustawienia dostosowano do dwóch porcji."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "air20-20",
+      "title": "Gruszki z orzechami włoskimi i cynamonem",
+      "category": "Desery",
+      "servings": 2,
+      "sourceTimesMinutes": {
+        "preparation": 8,
+        "cooking": 10
+      },
+      "ingredients": [
+        {
+          "name": "Gruszki",
+          "quantity": 2,
+          "unit": "szt."
+        },
+        {
+          "name": "Orzechy włoskie",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "name": "Cynamon",
+          "quantity": 1,
+          "unit": "g"
+        },
+        {
+          "name": "Miód",
+          "quantity": 10,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 180,
+        "basis": "Szacunek własny z typowych wartości energetycznych składników, na porcję.",
+        "status": "Wartość orientacyjna na porcję."
+      },
+      "variants": [
+        {
+          "id": "air-fryer",
+          "device": "Air fryer",
+          "program": "Air Fry",
+          "temperatureCelsius": 180,
+          "timeMinutes": {
+            "min": 10,
+            "max": 10
+          },
+          "verification": "Ustawienia do próby w domu. Czas zależy od dojrzałości gruszek. Podany czas dotyczy jednej partii.",
+          "stepTimersMinutes": {
+            "2": 10
+          },
+          "steps": [
+            "Przekrój gruszki wzdłuż i usuń gniazda nasienne. Posiekaj orzechy, wymieszaj z cynamonem i miodem, nałóż w zagłębienia.",
+            "Ułóż połówki w jednej warstwie nadzieniem do góry. Piecz w 180°C przez 10 minut. W połowie sprawdź kolor orzechów. Gdy zaczynają ciemnieć, zmniejsz temperaturę do 160°C.",
+            "Sprawdź widelcem, czy gruszki są miękkie. Podawaj na ciepło."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "nutribullet CrispLite™ Air Fryer Honey-nut Baked Pears - Recipe - nutribullet",
+          "publisher": "nutribullet",
+          "url": "https://www.nutribullet.com/recipes/3030/honey-nut-baked-pears/",
+          "accessDate": "2026-12-22",
+          "usedFor": [
+            "Technika przygotowania w urządzeniu Airfryer. Ilości i ustawienia dostosowano do dwóch porcji."
+          ]
+        }
+      ]
+    }
+  ]
+}

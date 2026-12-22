@@ -1,0 +1,112 @@
+{
+  "batchId": "american-batch-10",
+  "purpose": "Uzupełnienie unikalnej puli dań kuchni; zastępuje rekord zdublowany z katalogiem aplikacji.",
+  "cuisine": "Amerykańska",
+  "recipes": [
+    {
+      "id": "american-philly-cheesesteak-01",
+      "title": "Philly cheesesteak z cienko krojoną wołowiną i serem",
+      "category": "Kanapki i burgery",
+      "yield": {
+        "quantity": 4,
+        "unit": "kanapki"
+      },
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 15,
+        "freezing": 40,
+        "cooking": 40
+      },
+      "ingredients": [
+        {
+          "name": "Stek wołowy",
+          "quantity": 300,
+          "unit": "g po oczyszczeniu; źródło nie wskazuje konkretnego cięcia"
+        },
+        {
+          "name": "Olej słonecznikowy",
+          "quantity": 30,
+          "unit": "ml"
+        },
+        {
+          "name": "Cebula",
+          "quantity": 150,
+          "unit": "g; 1 średnia"
+        },
+        {
+          "name": "Papryka czerwona",
+          "quantity": 150,
+          "unit": "g; 1 sztuka"
+        },
+        {
+          "name": "Papryka zielona",
+          "quantity": 150,
+          "unit": "g; 1 sztuka"
+        },
+        {
+          "name": "Ocet winny biały",
+          "quantity": 30,
+          "unit": "ml"
+        },
+        {
+          "name": "Plastry sera topionego",
+          "quantity": 8,
+          "unit": "szt.; zważyć opakowanie dla dokładnego przeliczenia kcal"
+        },
+        {
+          "name": "Mozzarella tarta",
+          "quantity": 50,
+          "unit": "g"
+        },
+        {
+          "name": "Miękkie bułki sub",
+          "quantity": 4,
+          "unit": "szt.; zważyć, rozmiar wpływa na kalorie"
+        },
+        {
+          "name": "Musztarda amerykańska i ketchup",
+          "quantity": 0,
+          "unit": "do podania; ilość nieujęta w kcal źródłowych"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingSource": 475,
+        "basis": "BBC Good Food: 475 kcal na kanapkę, 31 g białka i 1,7 g soli. Dodatkowy ketchup lub musztarda nie są wliczone."
+      },
+      "deviceVariants": [
+        {
+          "device": "Patelnia ciężka / żeliwna",
+          "status": "Wariant źródłowy",
+          "stepTimersMinutes": {"1":40,"3":5},
+          "steps": [
+            "Oczyść stek z twardego pasa tłuszczu. Przekrój na mniejsze kawałki, połóż na blasze i zamrażaj 40 minut — mięso ma stwardnieć, ale nie zamarznąć na kamień.",
+            "Pokrój cebulę w cienkie półplasterki, a papryki w cienkie paski. Rozgrzej połowę oleju w ciężkiej patelni na średnim ogniu. Dodaj warzywa i szczyptę soli; smaż około 20 minut, często mieszając, aż cebula będzie złota i słodka.",
+            "Wlej ocet i gotuj 5 minut, aż odparuje. Przełóż warzywa do miski i utrzymuj ciepłe.",
+            "Wyjmij schłodzone mięso i ostrym nożem tnij je jak najcieniej w poprzek włókien. Podziel na cztery porcje o długości bułki.",
+            "Rozgrzej patelnię mocno, aż będzie bardzo gorąca, ale bez dymiącego oleju. Wlej resztę oleju i połóż jedną porcję mięsa w podłużny stos. Smaż około 3 minut, obracając i rozdzielając plastry, aż przestaną być surowe.",
+            "Nałóż ćwierć warzyw, dwa plastry sera i ćwierć mozzarelli. Zmniejsz ogień do średniego i smaż 5–10 minut, aż mięso zbrązowieje na brzegach, a ser całkowicie się roztopi. Powtórz z trzema porcjami.",
+            "Rozetnij bułki, przełóż do każdej gorącą porcję nadzienia i podawaj od razu z musztardą lub ketchupem."
+          ]
+        }
+      ],
+      "coverageGaps": [
+        "Źródło wylicza kalorie z 4 bułek i wskazanych serów; rozmiar pieczywa, marka sera i dodatki zmieniają wynik.",
+        "Stek jest podany jako sztuki, dlatego rekord wymaga ważenia surowej jadalnej masy; nie zakłada stałej wagi jednego steku.",
+        "Nie dodano wariantu air fryer, bo cienkie smażone mięso i topienie sera w bułce wymagają osobnej walidacji."
+      ],
+      "sources": [
+        {
+          "title": "Philly cheesesteak",
+          "publisher": "BBC Good Food",
+          "url": "https://www.bbcgoodfood.com/recipes/philly-cheesesteak",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "składniki na 4 kanapki",
+            "475 kcal, 31 g białka i sól",
+            "schładzanie mięsa, karmelizowanie cebuli i smażenie porcji"
+          ]
+        }
+      ]
+    }
+  ]
+}

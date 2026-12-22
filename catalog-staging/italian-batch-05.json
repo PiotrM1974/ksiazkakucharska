@@ -1,0 +1,156 @@
+{
+  "batchId": "italian-05",
+  "purpose": "Piąta źródłowa partia kuchni włoskiej, domykająca 30 kandydatów przed kontrolą pełności i urządzeń.",
+  "cuisine": "Włoska",
+  "recipes": [
+    {
+      "id": "italian-tortellini-in-brodo-01",
+      "title": "Tortellini in brodo",
+      "category": "Zupy i dania mączne",
+      "yield": {"quantity": 4, "unit": "porcje"}, "servings": 4,
+      "sourceTimesMinutes": {"preparation": 110, "cookingMin": 240, "cookingMax": 250},
+      "ingredients": [
+        {"name": "Mąka pszenna typ 0", "quantity": 300, "unit": "g"}, {"name": "Jajka do ciasta", "quantity": 3, "unit": "szt. średnie (około 195 g bez skorupek)"},
+        {"name": "Polędwiczka wieprzowa", "quantity": 100, "unit": "g"}, {"name": "Mortadela", "quantity": 100, "unit": "g"},
+        {"name": "Prosciutto crudo", "quantity": 100, "unit": "g"}, {"name": "Parmigiano Reggiano", "quantity": 150, "unit": "g"},
+        {"name": "Jajko do farszu", "quantity": 1, "unit": "szt."}, {"name": "Gałka muszkatołowa i sól", "quantity": null, "unit": "do smaku"},
+        {"name": "Kura na bulion", "quantity": 1500, "unit": "g, cała kura"}, {"name": "Woda do bulionu", "quantity": 2500, "unit": "ml orientacyjnie"},
+        {"name": "Cebula, marchew, seler", "quantity": null, "unit": "do bulionu; gramatury do potwierdzenia w pełnym źródle"},
+        {"name": "Goździki, sól", "quantity": null, "unit": "do bulionu"}
+      ],
+      "nutrition": {"kcalPerServingSource": 352, "basis": "Wartość źródłowa GialloZafferano na porcję."},
+      "deviceVariants": [{"device": "Garnek, patelnia i wałek", "status": "Źródłowy wariant; bulion i farsz wymagają pełnej kontroli gramatur", "steps": [
+        "Ugotuj bulion z kury i warzyw: zalej mięso zimną wodą, dodaj warzywa oraz przyprawy, doprowadź powoli do wrzenia, zbierz szumowiny i gotuj na minimalnym ogniu do uzyskania aromatycznego wywaru. Czas źródłowy obejmuje długie gotowanie bulionu.",
+        "Obsmaż polędwiczkę na patelni do bezpiecznego ścięcia środka, następnie ostudź. Zmiel lub bardzo drobno posiekaj z mortadelą i prosciutto; wymieszaj z parmezanem, jajkiem oraz gałką muszkatołową. Schłodź farsz.",
+        "Z mąki i jajek zagnieć zwarte, gładkie ciasto. Zawiń i odstaw do odpoczynku, aby gluten się rozluźnił; wałkuj partiami bardzo cienko, pozostałe ciasto przykrywaj.",
+        "Potnij arkusz na małe kwadraty, na środek nakładaj niewielką porcję farszu. Złóż po przekątnej, dokładnie dociśnij brzegi, a następnie owiń końce wokół palca, formując tortellino.",
+        "Doprowadź klarowny bulion do łagodnego wrzenia. Gotuj tortellini partiami do wypłynięcia i miękkości ciasta; czas zależy od grubości i świeżości makaronu.",
+        "Podawaj gorące tortellini w bulionie z odrobiną startego parmezanu. Nie gotuj zupy gwałtownie po dodaniu klusek, by ich nie rozerwać."
+      ]}],
+      "coverageGaps": ["Kalorie i wydajność są źródłowe, ale skład bulionu i część gramatur trzeba odczytać z pełnej receptury przed uznaniem rekordu za gotowy.", "Bezpieczeństwo farszu mięsnego wymaga wyraźnego punktu końcowego temperatury podczas późniejszej walidacji.", "Brak wariantów urządzeń innych niż garnek, patelnia i ręczne wałkowanie."],
+      "sources": [{"title": "Tortellini in broth", "publisher": "GialloZafferano", "url": "https://www.giallozafferano.com/recipes/tortellini-in-broth.html", "accessDate": "2026-12-09", "usedFor": ["składniki", "kcal/porcję", "porcje", "czasy i metoda"]}]
+    },
+    {
+      "id": "italian-saltimbocca-romana-01",
+      "title": "Saltimbocca alla romana",
+      "category": "Dania główne",
+      "yield": {"quantity": 8, "unit": "małych kotletów"}, "servings": 4,
+      "sourceTimesMinutes": {"preparation": 10, "cookingMin": 10, "cookingMax": 15},
+      "ingredients": [
+        {"name": "Comber cielęcy, 8 plastrów", "quantity": 560, "unit": "g", "preparation": "około 70 g na plaster; grubość wpływa na czas"},
+        {"name": "Prosciutto crudo", "quantity": 80, "unit": "g, 8 plastrów"}, {"name": "Liście szałwii", "quantity": 8, "unit": "szt."},
+        {"name": "Mąka typ 00", "quantity": 100, "unit": "g do lekkiego oprószenia"}, {"name": "Białe wino", "quantity": 60, "unit": "ml"},
+        {"name": "Masło", "quantity": 100, "unit": "g"}, {"name": "Oliwa extra virgin", "quantity": 50, "unit": "g"},
+        {"name": "Sól i pieprz", "quantity": null, "unit": "ostrożnie, prosciutto jest słone"}
+      ],
+      "nutrition": {"kcalPerServingEstimate": 528, "basis": "Wartość porównawcza około 528 kcal z powiązanej receptury GialloZafferano; dokładna ilość tłuszczu na patelni i odsączonego sosu może zmienić wynik."},
+      "deviceVariants": [{"device": "Patelnia", "status": "Źródłowy wariant", "steps": [
+        "Ułóż plastry cielęciny między arkuszami papieru i delikatnie rozpłaszcz do równej grubości. Na każdym połóż plaster prosciutto oraz liść szałwii; przypnij wykałaczką.",
+        "Oprósz spód bardzo cienko mąką i strząśnij nadmiar. Nie panieruj strony z szynką.",
+        "Na szerokiej patelni rozpuść masło z oliwą. Gdy tłuszcz jest gorący, układaj kotlety prosciutto do dołu i smaż krótko do zrumienienia.",
+        "Odwróć na stronę cielęciny i smaż do pełnego ścięcia mięsa, dostosowując czas do grubości. Wyjmij kotlety na ciepły talerz.",
+        "Wlej białe wino na patelnię i zeskrob przyrumienione smaki. Zredukuj krótko, aż sos przestanie pachnieć surowym alkoholem i lekko zgęstnieje.",
+        "Polej mięso sosem z patelni i podawaj od razu. Dopraw solą dopiero po spróbowaniu prosciutto i sosu."
+      ]}],
+      "coverageGaps": ["Kalorie są szacunkiem/porównaniem do powiązanej receptury; wymagają przeliczenia dokładnie z gramatury tej karty.", "Źródło podaje cielęcinę w plastrach, ale domowy ciężar i grubość mogą się różnić.", "Brak wariantów urządzeń poza patelnią."],
+      "sources": [{"title": "Saltimbocca alla Romana", "publisher": "GialloZafferano", "url": "https://www.giallozafferano.com/recipes/saltimbocca-alla-romana-roman-style-veal-cutlets.html", "accessDate": "2026-12-09", "usedFor": ["składniki", "wydajność", "czasy i metoda"]}, {"title": "Original Saltimbocca alla Romana", "publisher": "GialloZafferano Tasty Corner", "url": "https://blog.giallozafferano.com/tastycorner/recipe-original-saltimbocca-alla-romana/", "accessDate": "2026-12-09", "usedFor": ["porównawcza wartość kcal"]}]
+    },
+    {
+      "id": "italian-pizza-marinara-01",
+      "title": "Pizza marinara",
+      "category": "Dania główne",
+      "yield": {"quantity": 4, "unit": "pizze o średnicy 30 cm"}, "servings": 4,
+      "sourceTimesMinutes": {"preparation": 30, "risingHours": 2, "cookingMin": 15, "cookingMax": 15},
+      "ingredients": [
+        {"name": "Mąka pszenna typ 0", "quantity": 1000, "unit": "g"}, {"name": "Woda", "quantity": 600, "unit": "g"},
+        {"name": "Drożdże piekarskie", "quantity": 7, "unit": "g"}, {"name": "Sól", "quantity": 20, "unit": "g"},
+        {"name": "Oliwa extra virgin", "quantity": 60, "unit": "g"}, {"name": "Passata pomidorowa", "quantity": 700, "unit": "g"},
+        {"name": "Czosnek", "quantity": 4, "unit": "ząbki"}, {"name": "Oregano", "quantity": null, "unit": "suszone, do smaku"}
+      ],
+      "nutrition": {"kcalPerPizzaSource": 1083, "kcalPerServingSource": 1083, "basis": "Źródło podaje 1083 kcal na porcję przy wydajności 4 pizz; jedna pizza 30 cm stanowi porcję. Potwierdzić przy pełnej kontroli arkusza."},
+      "deviceVariants": [{"device": "Mikser lub ręczne wyrabianie i piekarnik", "status": "Źródłowy wariant", "steps": [
+        "Wymieszaj mąkę z drożdżami. Wlewaj wodę stopniowo i wyrabiaj, aż nie będzie suchych miejsc. Dodaj sól i oliwę, po czym kontynuuj wyrabianie do gładkiego ciasta.",
+        "Przykryj miskę i pozostaw do wyrośnięcia w temperaturze pokojowej, aż ciasto wyraźnie zwiększy objętość. Podziel na cztery równe kule i daj im odpocząć.",
+        "Rozgrzej piekarnik do wysokiej temperatury wskazanej dla wybranego trybu i nagrzej kamień lub ciężką blachę. Dokładna temperatura oraz czas wyrastania wymagają odczytu z pełnego źródła i instrukcji urządzenia.",
+        "Rozciągnij kulę palcami w placek około 30 cm, pozostawiając nieco grubszy rant. Rozprowadź passata cienką warstwą, dodaj posiekany czosnek i oregano; marinara nie zawiera mozzarelli.",
+        "Przenieś pizzę na rozgrzany kamień lub blachę i piecz do wyrośniętego, rumianego brzegu oraz wypieczonego środka. Czas zależy od mocy piekarnika.",
+        "Skrop oliwą, pokrój po krótkim odpoczynku i podawaj. Powtórz z pozostałymi kulami, pozwalając kamieniowi odzyskać temperaturę między wypiekami."
+      ]}],
+      "coverageGaps": ["Wartość kcal źródłowa na porcję, a źródło opisuje cztery pizze.", "Temperatura pieczenia, czasy wyrastania i wariant zwykłej blachy wymagają weryfikacji w pełnym źródle.", "Brak wariantu air fryer."],
+      "sources": [{"title": "Pizza marinara", "publisher": "GialloZafferano", "url": "https://www.giallozafferano.com/recipes/pizza-marinara.html", "accessDate": "2026-12-09", "usedFor": ["składniki", "wydajność", "kcal/porcję", "czasy"]}]
+    },
+    {
+      "id": "italian-torta-caprese-01",
+      "title": "Torta Caprese",
+      "category": "Ciasta i desery",
+      "yield": {"quantity": 1, "unit": "forma 22 cm"}, "servings": 10,
+      "sourceTimesMinutes": {"preparation": 30, "bakingMin": 45, "bakingMax": 50},
+      "ingredients": [
+        {"name": "Czekolada gorzka 50%", "quantity": 170, "unit": "g"}, {"name": "Migdały obrane", "quantity": 85, "unit": "g"},
+        {"name": "Orzechy laskowe obrane", "quantity": 85, "unit": "g"}, {"name": "Cukier puder", "quantity": 170, "unit": "g"},
+        {"name": "Masło miękkie", "quantity": 170, "unit": "g"}, {"name": "Skrobia ziemniaczana", "quantity": 25, "unit": "g"},
+        {"name": "Kakao niesłodzone", "quantity": 14, "unit": "g"}, {"name": "Białka", "quantity": 148, "unit": "g, około 4–5 szt."},
+        {"name": "Żółtka", "quantity": 85, "unit": "g, około 4–5 szt."}, {"name": "Proszek do pieczenia", "quantity": 4, "unit": "g"},
+        {"name": "Wanilia i sól", "quantity": null, "unit": "do smaku"}
+      ],
+      "nutrition": {"kcalPerServingSource": 461, "basis": "Wartość źródłowa GialloZafferano na jedną z 10 porcji."},
+      "deviceVariants": [{"device": "Mikser i piekarnik", "status": "Źródłowy wariant", "steps": [
+        "Wyłóż dno formy 22 cm papierem do pieczenia. Roztop czekoladę delikatnie w kąpieli wodnej i odstaw, aż będzie ciepła, nie gorąca.",
+        "Zmiel migdały i orzechy na drobny, ale nie tłusty proszek. Wymieszaj z kakao, skrobią i proszkiem do pieczenia.",
+        "Utrzyj miękkie masło z cukrem pudrem na jasny krem. Dodawaj żółtka partiami, miksując do połączenia. Wlej przestudzoną czekoladę i wymieszaj.",
+        "Ubij białka z szczyptą soli na stabilną pianę. Delikatnie wmieszaj suche składniki do masy czekoladowej, a potem złóż pianę w kilku porcjach, by zachować napowietrzenie.",
+        "Przelej masę do formy i wyrównaj. Piecz w piekarniku nagrzanym do 170°C około 45 minut; środek ma pozostać wilgotny, lecz nie surowy.",
+        "Ostudź ciasto w formie, następnie wyjmij i oprósz cukrem pudrem. Pokrój na 10 kawałków po całkowitym wystudzeniu."
+      ]}],
+      "coverageGaps": ["Kalorie i ilości są źródłowe; liczba jaj zależy od ich rozmiaru, więc wejście wagowe w aplikacji będzie dokładniejsze.", "Temperatura pieczenia do potwierdzenia w pełnym źródle.", "Brak wariantów urządzeń innych niż mikser i piekarnik."],
+      "sources": [{"title": "Torta caprese (Chocolate cake)", "publisher": "GialloZafferano", "url": "https://www.giallozafferano.com/recipes/torta-caprese-chocolate-cake.html", "accessDate": "2026-12-09", "usedFor": ["gramatury", "porcje", "kcal/porcję", "czasy"]}]
+    },
+    {
+      "id": "italian-bavette-genovese-pesto-01",
+      "title": "Bavette z pesto alla genovese",
+      "category": "Dania główne",
+      "yield": {"quantity": 4, "unit": "porcje"}, "servings": 4,
+      "sourceTimesMinutes": {"preparation": 10, "cookingMin": 10, "cookingMax": 12},
+      "ingredients": [
+        {"name": "Makaron linguine/bavette", "quantity": 320, "unit": "g"}, {"name": "Czosnek", "quantity": 0.5, "unit": "ząbka"},
+        {"name": "Oliwa extra virgin", "quantity": 100, "unit": "g"}, {"name": "Bazylia", "quantity": 50, "unit": "g"},
+        {"name": "Pecorino", "quantity": 30, "unit": "g"}, {"name": "Orzeszki piniowe", "quantity": 15, "unit": "g"},
+        {"name": "Parmigiano Reggiano", "quantity": 70, "unit": "g"}, {"name": "Sól gruboziarnista", "quantity": 1, "unit": "szczypta"}
+      ],
+      "nutrition": {"kcalPerServingEstimate": 650, "rangeKcalPerServing": {"min": 540, "max": 760}, "basis": "Szacunek własny z podanych ilości, bo karta źródłowa nie podała kcal. Ilość oliwy i sera jest głównym czynnikiem zmienności."},
+      "deviceVariants": [{"device": "Garnek i moździerz/blender", "status": "Źródłowy wariant", "steps": [
+        "Opłucz bazylię szybko w zimnej wodzie i bardzo dokładnie osusz; krople wody rozrzedzą pesto i przyspieszą ciemnienie.",
+        "W moździerzu utrzyj czosnek ze szczyptą soli. Dodaj orzeszki piniowe i rozcieraj, następnie dodawaj bazylię partiami, ucierając ruchem obrotowym.",
+        "Dodaj starty pecorino i parmezan. Wlewaj oliwę cienkim strumieniem, mieszając do uzyskania gęstego, ziarnistego sosu. Blenderem miksuj krótkimi impulsami, by nie przegrzać ziół.",
+        "Ugotuj bavette al dente w osolonej wodzie. Przed odcedzeniem odlej kubek wody z makaronu.",
+        "Przełóż makaron do miski lub patelni poza ogniem. Dodaj pesto i po łyżce wody makaronowej mieszaj do kremowej konsystencji.",
+        "Podawaj od razu z dodatkiem sera. Nie gotuj pesto na palniku; bezpośrednie, wysokie ciepło może oddzielić oliwę i przyciemnić bazylię."
+      ]}],
+      "coverageGaps": ["Kalorie szacunkowe.", "Składniki i proporcje źródłowe; sposób przechowywania świeżego pesto wymaga osobnego opisu bezpieczeństwa.", "Brak wariantów poza garnkiem i moździerzem/blenderem."],
+      "sources": [{"title": "Bavette with pesto", "publisher": "GialloZafferano", "url": "https://www.giallozafferano.com/recipes/Bavette-with-pesto.html", "accessDate": "2026-12-09", "usedFor": ["gramatury", "porcje i czasy", "metoda"]}]
+    },
+    {
+      "id": "italian-polenta-taragna-01",
+      "title": "Polenta taragna z fontiną",
+      "category": "Dania główne i dodatki",
+      "yield": {"quantity": 6, "unit": "porcji"}, "servings": 6,
+      "sourceTimesMinutes": {"preparation": 10, "cookingMin": 20, "cookingMax": 25},
+      "ingredients": [
+        {"name": "Gotowa mieszanka mąki do polenty taragna", "quantity": 500, "unit": "g"}, {"name": "Woda", "quantity": 2000, "unit": "ml"},
+        {"name": "Sól", "quantity": null, "unit": "do smaku"}, {"name": "Masło miękkie", "quantity": 60, "unit": "g"},
+        {"name": "Ser Fontina", "quantity": 200, "unit": "g"}, {"name": "Oliwa extra virgin", "quantity": 5, "unit": "g"}
+      ],
+      "nutrition": {"kcalPerServingSource": 681, "basis": "Wartość źródłowa GialloZafferano na porcję."},
+      "deviceVariants": [{"device": "Garnek o grubym dnie", "status": "Źródłowy wariant z mąką instant; wariant tradycyjny ma dłuższy czas", "steps": [
+        "Pokrój Fontinę w małą kostkę i przygotuj masło. Odmierz wodę i wsyp sól; pamiętaj, że ser jest słony.",
+        "Doprowadź wodę do wrzenia w szerokim garnku o grubym dnie. Zmniejsz moc palnika, aby powierzchnia tylko lekko bulgotała.",
+        "Wsypuj mieszankę do wody stopniowo cienkim strumieniem, cały czas energicznie mieszając trzepaczką lub drewnianą łyżką, aby nie powstały grudki.",
+        "Gotuj zgodnie z instrukcją mieszanki, mieszając regularnie od dna i narożników. Gdy polenta zgęstnieje, utrzymuj małą moc, by nie przypalić dna.",
+        "Zdejmij garnek z ognia. Dodaj masło i Fontinę, mieszaj aż ser się roztopi i masa będzie ciągnąca oraz jednolita.",
+        "Podawaj od razu jako samodzielne danie lub dodatek. Przy zastąpieniu mieszanki mąką kukurydzianą użyj osobnego, dłuższego czasu gotowania."
+      ]}],
+      "coverageGaps": ["Kalorie i podstawowe ilości są źródłowe dla wersji z mąką instant.", "Nie używać tego czasu dla zwykłej gruboziarnistej mąki kukurydzianej.", "Brak wariantów urządzeń poza garnkiem."],
+      "sources": [{"title": "Taragna polenta", "publisher": "GialloZafferano", "url": "https://www.giallozafferano.com/recipes/taragna-polenta.html", "accessDate": "2026-12-09", "usedFor": ["składniki", "kcal/porcję", "wydajność", "czas i technika"]}]
+    }
+  ]
+}

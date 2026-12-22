@@ -1,0 +1,103 @@
+{
+  "cuisine": "Ukraińska",
+  "recipes": [
+    {
+      "id": "ukrainian-deruny-mushrooms-01",
+      "title": "Deruny z pieczarkami i kwaśną śmietaną",
+      "category": "Dania główne",
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 20,
+        "cooking": 25
+      },
+      "ingredients": [
+        {
+          "name": "Ziemniaki",
+          "quantity": 1000,
+          "unit": "g"
+        },
+        {
+          "name": "Cebula",
+          "quantity": 3,
+          "unit": "szt.",
+          "preparation": "dwie do placków, jedna do pieczarek"
+        },
+        {
+          "name": "Czosnek",
+          "quantity": 2,
+          "unit": "ząbki"
+        },
+        {
+          "name": "Jajka",
+          "quantity": 2,
+          "unit": "szt."
+        },
+        {
+          "name": "Pieczarki",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "name": "Kwaśna śmietana",
+          "quantity": 330,
+          "unit": "g",
+          "preparation": "30 g do masy, reszta do podania"
+        },
+        {
+          "name": "Olej słonecznikowy",
+          "quantity": 6,
+          "unit": "łyżki"
+        },
+        {
+          "name": "Sól",
+          "unit": "do smaku"
+        },
+        {
+          "name": "Pieprz",
+          "unit": "do smaku"
+        }
+      ],
+      "variants": [
+        {
+          "id": "pan",
+          "device": "Patelnia",
+          "verification": "Adaptacja przepisu źródłowego. Pieczarki i śmietanę podajemy osobno. Czas zależy od liczby partii.",
+          "timeMinutes": {
+            "min": 20,
+            "max": 30
+          },
+          "steps": [
+            "Obierz ziemniaki, cebule i czosnek. Na drobnych oczkach zetrzyj ziemniaki na przemian z dwiema cebulami. Dzięki temu ziemniaki wolniej ściemnieją.",
+            "Odciśnij masę na sicie nad miską. Gdy skrobia opadnie na dno, zlej wodę. Wymieszaj skrobię z ziemniakami, startym czosnkiem, jajkami i 30 g śmietany. Dopraw solą i pieprzem.",
+            "Oczyść pieczarki i pokrój je w cienkie plasterki. Pozostałą cebulę pokrój w drobną kostkę.",
+            "Na łyżce oleju zeszklij cebulę. Dodaj pieczarki i smaż, aż odparuje woda, a plasterki się zrumienią. Dopraw i przełóż do miseczki.",
+            "Na rozgrzany olej nakładaj łyżką cienkie placki. Smaż partiami na średnim ogniu po około 2–3 minuty z każdej strony, aż będą złote i upieczone w środku. Podaj gorące, a obok postaw pieczarki i kwaśną śmietanę."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Деруни з грибами по-закарпатськи",
+          "publisher": "Jewhen Kłopotenko",
+          "url": "https://klopotenko.com/deruny-z-grybamy-po-zakarpatsky-za-reczeptom-yevgena-klopotenka/",
+          "usedFor": [
+            "Inspiracja i proporcje. W tej wersji pieczarki i śmietana są podawane oddzielnie, a skrobia wraca do masy."
+          ]
+        },
+        {
+          "title": "Śmietana 18%",
+          "publisher": "Piątnica",
+          "url": "https://piatnica.com.pl/produkt/smietana-18-1-kg/",
+          "accessDate": "2026-12-22",
+          "usedFor": [
+            "Wartość dla 100 g śmietany przyjęta do obliczeń wynosi 192 kcal."
+          ]
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 618,
+        "basis": "Szacunek dla 4 porcji z pełną ilością oleju i śmietany 18%. Jeśli część oleju zostanie na patelni, kaloryczność porcji będzie niższa."
+      }
+    }
+  ]
+}

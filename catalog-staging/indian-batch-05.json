@@ -1,0 +1,91 @@
+{
+  "batchId": "indian-05",
+  "purpose": "Piąta pula indyjska: rogan josh z jagnięciną, jalfrezi z kurczakiem, szpinakiem i komosą oraz bezglutenowy naan.",
+  "cuisine": "Indyjska",
+  "recipes": [
+    {
+      "id": "indian-lamb-rogan-josh-01",
+      "title": "Rogan josh z jagnięciną, jogurtem i aromatycznym kardamonem",
+      "category": "Dania główne",
+      "yield": {"quantity": 6, "unit": "porcji"}, "servings": 6,
+      "sourceTimesMinutes": {"preparation": 35, "cooking": 75},
+      "ingredients": [
+        {"name": "Cebula", "quantity": 2, "unit": "szt., ćwiartki"}, {"name": "Olej słonecznikowy", "quantity": 60, "unit": "ml, 4 łyżki"},
+        {"name": "Czosnek", "quantity": 4, "unit": "ząbki, drobno starte"}, {"name": "Imbir", "quantity": 20, "unit": "g, drobno starty"},
+        {"name": "Pasta curry madras", "quantity": 30, "unit": "ml, 2 łyżki"}, {"name": "Papryka mielona", "quantity": 4, "unit": "g, 2 łyżeczki"},
+        {"name": "Cynamon", "quantity": 1, "unit": "pałeczka"}, {"name": "Kardamon zielony", "quantity": 6, "unit": "strąków, lekko zgniecionych"},
+        {"name": "Goździki", "quantity": 4, "unit": "szt."}, {"name": "Liście laurowe", "quantity": 2, "unit": "szt."},
+        {"name": "Koncentrat pomidorowy", "quantity": 15, "unit": "ml, 1 łyżka"}, {"name": "Udziec jagnięcy chudy", "quantity": 1000, "unit": "g, duża kostka"},
+        {"name": "Woda", "quantity": 300, "unit": "ml"}, {"name": "Jogurt grecki", "quantity": 150, "unit": "g"},
+        {"name": "Kolendra świeża", "quantity": 10, "unit": "g, do podania"}, {"name": "Ryż basmati", "quantity": 0, "unit": "opcjonalnie, kcal osobno"}
+      ],
+      "nutrition": {"kcalPerServingSource": 386, "basis": "BBC Good Food: 386 kcal na porcję dla 6; ryż basmati do podania jest dodatkowy."},
+      "deviceVariants": [{"device": "Robot kuchenny i ciężki garnek", "status": "Źródłowy wariant", "steps": [
+        "Zmiksuj cebulę w robocie kuchennym na bardzo drobną masę. Rozgrzej olej w dużym, ciężkim garnku z pokrywką. Dodaj cebulę i smaż pod przykryciem, mieszając co jakiś czas, aż będzie bardzo miękka i złocista.",
+        "Dodaj czosnek i imbir. Smaż jeszcze około 5 minut, mieszając, aż odparuje surowy aromat i masa zacznie pachnieć.",
+        "Dodaj pastę Madras, paprykę, cynamon, rozgnieciony kardamon, goździki, liście laurowe oraz koncentrat. Mieszaj na ogniu około 30 sekund, żeby przyprawy pokryły się tłuszczem.",
+        "Dodaj jagnięcinę pokrojoną w równe kawałki i dokładnie wymieszaj. Wlej 300 ml wody, zmniejsz ogień, a następnie wmieszaj jogurt, by połączył się z sosem.",
+        "Przykryj garnek i gotuj bardzo łagodnie 40–60 minut, mieszając od czasu do czasu, aż mięso będzie miękkie, a sos gęsty. Jeśli kawałki są nadal twarde, dolej odrobinę wody i duś dalej, kontrolując co 10 minut.",
+        "Wyjmij cynamon, liście laurowe i całe goździki, jeśli da się je łatwo znaleźć. Posyp kolendrą i podaj z osobno ugotowanym ryżem basmati."
+      ]}],
+      "coverageGaps": ["386 kcal nie obejmuje ryżu; dodatek należy przeliczyć według suchej masy i ugotowanej porcji.", "Udziec jagnięcy w przepisie waży 1 kg przed obróbką; masa po usunięciu tłuszczu i kości powinna być mierzona przed skalowaniem.", "Źródło podaje 4 łyżki oleju; ograniczenie ilości zmniejsza kalorie, lecz wymaga ponownego obliczenia.", "Brak wariantu urządzenia innego niż ciężki garnek."],
+      "sources": [{"title": "Lamb rogan josh", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/rogan-josh", "accessDate": "2026-12-09", "usedFor": ["gramatury", "kcal/porcję", "czasy i metodę"]}]
+    },
+    {
+      "id": "indian-chicken-jalfrezi-quinoa-01",
+      "title": "Jalfrezi z kurczakiem, papryką, szpinakiem, ryżem i komosą",
+      "category": "Dania główne",
+      "yield": {"quantity": 4, "unit": "porcje"}, "servings": 4,
+      "sourceTimesMinutes": {"preparation": 5, "cooking": 30},
+      "ingredients": [
+        {"name": "Ryż brązowy suchy", "quantity": 100, "unit": "g"}, {"name": "Komosa ryżowa sucha", "quantity": 100, "unit": "g"},
+        {"name": "Olej rapsowy", "quantity": 15, "unit": "ml, 1 łyżka"}, {"name": "Czerwona cebula", "quantity": 1, "unit": "szt., pokrojona"},
+        {"name": "Pierś kurczaka", "quantity": 500, "unit": "g, paski"}, {"name": "Kumin w ziarnach", "quantity": 2, "unit": "g, 1 łyżeczka"},
+        {"name": "Czosnek", "quantity": 10, "unit": "g, 2 łyżeczki posiekanego"}, {"name": "Imbir", "quantity": 10, "unit": "g, 2 łyżeczki posiekanego"},
+        {"name": "Koncentrat pomidorowy", "quantity": 120, "unit": "g"}, {"name": "Kurkuma", "quantity": 2, "unit": "g, 1 łyżeczka"},
+        {"name": "Kolendra mielona", "quantity": 2, "unit": "g, 1 łyżeczka"}, {"name": "Chili kaszmirski", "quantity": 2, "unit": "g, 1 łyżeczka"},
+        {"name": "Garam masala", "quantity": 2, "unit": "g, 1 łyżeczka"}, {"name": "Papryka czerwona, żółta i zielona", "quantity": 3, "unit": "szt., po jednej, paski"},
+        {"name": "Szpinak baby", "quantity": 200, "unit": "g"}, {"name": "Kolendra świeża", "quantity": 10, "unit": "g, do podania"},
+        {"name": "Woda", "quantity": 300, "unit": "ml, wrząca do sosu"}
+      ],
+      "nutrition": {"kcalPerServingSource": 446, "basis": "BBC Good Food: 446 kcal na porcję, obejmuje brązowy ryż, komosę i curry; sól 0,33 g na porcję."},
+      "deviceVariants": [{"device": "Garnek i głęboka patelnia", "status": "Źródłowy wariant", "steps": [
+        "Dokładnie wypłucz ryż brązowy i komosę na sitku. Wsyp ryż do garnka z wrzącą osoloną wodą i gotuj łagodnie 20 minut; dodaj komosę i gotuj jeszcze 10 minut, aż oba ziarna będą miękkie. Odcedź.",
+        "W czasie gotowania kasz rozgrzej olej na dużej patelni na średnim ogniu. Dodaj czerwoną cebulę i smaż, aż zacznie się rumienić.",
+        "Dodaj paski kurczaka, obsmaż z obu stron, następnie wsyp kumin, czosnek i imbir. Mieszaj około minuty, aby przyprawy uwolniły aromat.",
+        "Dodaj koncentrat pomidorowy, kurkumę, mieloną kolendrę, chili kaszmirskie i szczyptę soli. Wymieszaj dokładnie, aby przyprawy pokryły mięso.",
+        "Wlej 300 ml wrzącej wody i gotuj około 10 minut, aż powstanie intensywny czerwony sos i kurczak będzie prawie całkowicie ugotowany.",
+        "Dodaj garam masalę, paski papryki i szpinak. Przykryj i gotuj kilka minut, aż szpinak zwiędnie, a papryka pozostanie lekko jędrna. Jeśli sos zbyt gęsty, dolej odrobinę wrzątku.",
+        "Podziel mieszankę ryżu i komosy na miski, dodaj curry i posyp kolendrą."
+      ]}],
+      "coverageGaps": ["Kcal obejmują 100 g suchego brązowego ryżu i 100 g suchej komosy oraz 500 g piersi kurczaka; nie zamieniać ich na ugotowaną masę bez przeliczenia.", "Dodać czas tylko do pełnego dogotowania kurczaka; grubość pasków wpływa na czas.", "Receptura źródłowa jest nowoczesnym, lżejszym jalfrezi i wykorzystuje trzy papryki oraz komosę; odrębna od tradycyjnego curry podawanego z ryżem.", "Brak zweryfikowanego air fryer lub multicooker."],
+      "sources": [{"title": "Chicken jalfrezi with spinach, brown rice & quinoa", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/chicken-jalfrezi-with-spinach-brown-rice-quinoa", "accessDate": "2026-12-09", "usedFor": ["gramatury", "kcal/porcję", "czasy i metodę"]}]
+    },
+    {
+      "id": "indian-gluten-free-naan-01",
+      "title": "Bezglutenowy naan z jogurtem i kminkiem",
+      "category": "Pieczywo i dodatki",
+      "yield": {"quantity": 6, "unit": "chlebków"}, "servings": 6,
+      "sourceTimesMinutes": {"preparation": 15, "cooking": 25, "restingMinutes": 60},
+      "ingredients": [
+        {"name": "Mąka bezglutenowa do pieczywa", "quantity": 350, "unit": "g, plus do podsypania"}, {"name": "Skrobia kukurydziana", "quantity": 30, "unit": "g, 2 łyżki"},
+        {"name": "Cukier drobny", "quantity": 25, "unit": "g, 2 łyżki"}, {"name": "Drożdże instant", "quantity": 4, "unit": "g"},
+        {"name": "Jogurt naturalny", "quantity": 60, "unit": "g"}, {"name": "Oliwa", "quantity": 45, "unit": "ml, 3 łyżki plus do smażenia"},
+        {"name": "Masło", "quantity": 100, "unit": "g, opcjonalnie do polania"}, {"name": "Czosnek", "quantity": 1, "unit": "½ ząbka, starty do masła opcjonalnego"},
+        {"name": "Natka pietruszki", "quantity": 10, "unit": "g, posiekana, do masła opcjonalnego"}
+      ],
+      "nutrition": {"kcalPerServingSource": 297, "basis": "BBC Good Food: 297 kcal na jedną z 6 porcji; opcjonalne masło czosnkowe może nie być wliczone w wartość bazową."},
+      "deviceVariants": [{"device": "Miska, patelnia lub płyta grzewcza", "status": "Źródłowy wariant", "steps": [
+        "Wsyp mąkę bezglutenową i skrobię kukurydzianą do dużej miski i wymieszaj. Po jednej stronie miski wsyp cukier i drożdże, po przeciwnej sól, aby sól nie dotykała bezpośrednio drożdży. Wymieszaj składniki.",
+        "Dodaj jogurt i oliwę oraz około 220 ml ciepłej wody. Mieszaj łyżką, aż powstanie miękkie ciasto. Bezglutenowe mąki chłoną wodę różnie, więc wlewaj ją stopniowo; masa powinna być miękka, ale dać się złączyć w kulę.",
+        "Natłuść miskę, uformuj ciasto w kulę i włóż do środka. Przykryj i pozostaw w ciepłym miejscu co najmniej godzinę, aż wyraźnie napęcznieje.",
+        "Podziel ciasto na sześć równych porcji i przykryj wilgotną ściereczką. Rozgrzej dużą, ciężką patelnię na średnim lub mocnym ogniu.",
+        "Rozwałkuj jedną porcję na owal lub łezkę o długości około 20 cm. Lekko natłuść gorącą patelnię, połóż naan i smaż około 3 minuty, aż zacznie pęcznieć i pojawią się przypieczone plamki.",
+        "Odwróć i smaż drugą stronę kolejne 3–4 minuty, aż chlebek będzie miękki i całkowicie upieczony. Jeśli rumieni się zbyt szybko, zmniejsz ogień, aby środek zdążył się ściąć.",
+        "Powtórz z pozostałym ciastem, dodając trochę oleju w razie potrzeby. Opcjonalnie wymieszaj roztopione masło z czosnkiem i pietruszką i posmaruj naan tuż po zdjęciu z patelni."
+      ]}],
+      "coverageGaps": ["Źródłowa porcja 297 kcal jest dla naan z przepisu bez dodatkowego masła czosnkowego; jeśli zostanie użyte, zważyć i doliczyć.", "Mąki bezglutenowe różnią się chłonnością; wodę dodawać stopniowo, aż ciasto będzie miękkie, ale uformowane.", "Utrzymywać umiarkowanie wysoki, ale kontrolowany ogień: zbyt szybkie rumienienie może zostawić surowy środek.", "Brak potwierdzonego piekarnika, air fryer i multicookera."],
+      "sources": [{"title": "Gluten-free naan bread", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/gluten-free-naan-bread", "accessDate": "2026-12-09", "usedFor": ["gramatury", "kcal/porcję", "czasy i metodę"]}]
+    }
+  ]
+}

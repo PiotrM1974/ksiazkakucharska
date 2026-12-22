@@ -1,0 +1,165 @@
+{
+  "batchId": "chinese-07",
+  "purpose": "Siódma pula chińska: kaczka po pekińsku, kurczak po kantońsku metodą steeping, zupa jajeczna, tarty jajeczne Hong Kong i kulki sezamowe z pastą azuki.",
+  "cuisine": "Chińska",
+  "recipes": [
+    {
+      "id": "chinese-peking-duck-whole-01",
+      "title": "Kaczka po pekińsku z miodową skórką, naleśnikami i hoisin",
+      "category": "Dania główne",
+      "yield": {"quantity": 4, "unit": "porcje"},
+      "servings": 4,
+      "sourceTimesMinutes": {"preparation": 20, "cooking": 110, "dryingHours": 12},
+      "ingredients": [
+        {"name": "Cała kaczka", "quantity": 1700, "unit": "g, zakres źródła 1,6–1,8 kg, świeża lub całkowicie rozmrożona"},
+        {"name": "Sok z cytryny", "quantity": 45, "unit": "ml, z 1 cytryny"},
+        {"name": "Miód płynny", "quantity": 60, "unit": "g, 3 łyżki"},
+        {"name": "Ciemny sos sojowy", "quantity": 45, "unit": "ml, 3 łyżki"},
+        {"name": "Wino Shaoxing", "quantity": 150, "unit": "ml; źródłowo można użyć wytrawnego sherry"},
+        {"name": "Woda do syropu", "quantity": 1200, "unit": "ml"},
+        {"name": "Woda do brytfanny", "quantity": 150, "unit": "ml"},
+        {"name": "Naleśniki chińskie", "quantity": 20, "unit": "sztuk; masa różni się zależnie od producenta"},
+        {"name": "Dymka", "quantity": 100, "unit": "g, pokrojona w cienkie zapałki"},
+        {"name": "Sos hoisin", "quantity": 80, "unit": "g do podania, wartość kcal źródła może zależeć od ilości sosu"}
+      ],
+      "nutrition": {"kcalPerServingSource": 842, "basis": "BBC Good Food: 842 kcal, 70 g tłuszczu i 2,5 g soli na porcję; wartość należy traktować jako pełną porcję kaczki z naleśnikami i hoisin zgodnie z kartą źródła. Ilość wytopionego tłuszczu i sosu faktycznie zjedzonego zmienia wynik."},
+      "deviceVariants": [{"device": "Piekarnik", "status": "Źródłowy wariant", "stepTimersMinutes": {"4":15}, "steps": [
+        "W dużym garnku wymieszaj sok z cytryny, miód, sos sojowy, wino Shaoxing i 1,2 l wody. Doprowadź do wrzenia, zmniejsz ogień i gotuj łagodnie około 20 minut, aż płyn będzie aromatyczny.",
+        "Kaczkę wypłucz, jeśli wymaga tego instrukcja na opakowaniu, a następnie bardzo dokładnie osusz papierem także w środku. Ułóż na kratce nad brytfanną. Nabieraj syrop chochlą i polewaj kaczkę kilka razy ze wszystkich stron, obracając ją ostrożnie, by skóra była równomiernie pokryta.",
+        "Pozostaw kaczkę odkrytą na kratce w lodówce na noc, aby skóra obeschła. Ustaw ją tak, by surowy drób nie kapał na inne produkty. Gdy skóra jest sucha i matowa, rozgrzej piekarnik do 240°C (220°C termoobieg).",
+        "Ustaw kaczkę piersią do góry na kratce nad brytfanną. Wlej 150 ml wody na dno brytfanny, nie na skórę, aby ograniczyć pryskanie tłuszczu. Piecz 15 minut w wysokiej temperaturze.",
+        "Zmniejsz temperaturę do 180°C (160°C termoobieg) i piecz jeszcze około 70 minut. Czas zależy od rzeczywistej masy ptaka i piekarnika. Sprawdź najgrubszą część udka termometrem; mięso powinno osiągnąć bezpieczną temperaturę dla drobiu. Jeśli skórka za mocno ciemnieje, osłoń ją luźno folią.",
+        "Wyjmij kaczkę i odstaw co najmniej 10 minut. Ostrym nożem lub tasakiem oddziel skórę i mięso na porcjowane kawałki albo porwij mięso dwoma widelcami. Zbierz nadmiar tłuszczu z brytfanny ostrożnie.",
+        "Podawaj gorące mięso i skórę z podgrzanymi według opakowania naleśnikami, dymką oraz hoisin. Wartość kcal źródłowa jest wysoka i zmienia się przy zjedzeniu całej skóry lub dodatkowego sosu."
+      ]}],
+      "coverageGaps": ["To domowy wariant BBC Good Food opisany jako kaczka po pekińsku; nie odtwarza specjalistycznego suszenia, glazurowania i pieca tradycyjnej pekińskiej restauracji.", "842 kcal/porcję, 70 g tłuszczu i 2,5 g soli są wysokie. Całkowity tłuszcz wytopiony, masa jadalna tuszki i ilość hoisin oraz naleśników muszą być liczone według faktycznego podania.", "Osobny wpis z kaczką piersiową w hoisin to szybka potrawa z kawałków piersi; ten rekord to cała pieczona tuszka z wysuszaną skórą i naleśnikami, czyli odmienna technika i forma serwowania."],
+      "sources": [{"title": "Peking duck", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/peking-duck", "accessDate": "2026-12-09", "usedFor": ["gramatura całej kaczki", "kcal, tłuszcz i sól", "syrop, suszenie i pieczenie"]}]
+    },
+    {
+      "id": "chinese-cantonese-steeped-chicken-01",
+      "title": "Kurczak po kantońsku parzony w bulionie imbirowo-cebulowym z gorącym olejem dymkowym",
+      "category": "Dania główne",
+      "yield": {"quantity": 6, "unit": "porcji"},
+      "servings": 6,
+      "sourceTimesMinutes": {"preparation": 10, "cooking": 50, "steepingMinutes": 60},
+      "ingredients": [
+        {"name": "Cały kurczak", "quantity": 1400, "unit": "g, zakres źródła 1,3–1,5 kg; zważyć tuszkę"},
+        {"name": "Sól do natarcia kurczaka", "quantity": 15, "unit": "g, około 1 łyżka; źródłowa ilość jest wysoka"},
+        {"name": "Świeży imbir", "quantity": 30, "unit": "g, 6 plasterków do bulionu plus około 20 g do sosu"},
+        {"name": "Dymka do gotowania", "quantity": 6, "unit": "sztuk, całych"},
+        {"name": "Dymka do sosu", "quantity": 90, "unit": "g białych części, drobno posiekanych"},
+        {"name": "Sól morska do sosu", "quantity": 10, "unit": "g, około 2 łyżeczki; można zmniejszyć i przeliczyć"},
+        {"name": "Olej arachidowy", "quantity": 75, "unit": "ml, 5 łyżek"},
+        {"name": "Woda do bulionu", "quantity": 3000, "unit": "ml lub tyle, by całkowicie przykryć kurczaka w garnku"},
+        {"name": "Dymka zielona do dekoracji", "quantity": 30, "unit": "g, pokrojona w cienkie paski"}
+      ],
+      "nutrition": {"kcalPerServingSource": 326, "basis": "BBC Good Food: 326 kcal na porcję oraz 2,25 g soli. Wartość uwzględnia źródłowy sos olejowo-dymkowy; po zdjęciu skóry jedzone jest mięso bez skóry. Rzeczywista ilość soli wchłoniętej i oleju zjedzonego w sosie może się różnić."},
+      "deviceVariants": [{"device": "Duży garnek", "status": "Źródłowy wariant", "steps": [
+        "Jeśli kurczak jest związany, usuń sznurek. Osusz skórę i natrzyj całą tuszkę solą ze wszystkich stron, także w środku. Odstaw w chłodzie podczas przygotowania garnka.",
+        "Umieść kurczaka w garnku na tyle dużym, by swobodnie zmieściła się tuszka. Zalej zimną wodą tak, aby mięso było całkowicie przykryte; w razie potrzeby podziel kurczaka na ćwiartki. Dodaj plasterki imbiru i całe dymki.",
+        "Doprowadź do wrzenia, potem od razu zmniejsz ogień do spokojnego, ciągłego, ale łagodnego gotowania. Zbieraj szumowiny łyżką. Gotuj około 30 minut, obracając tuszkę raz w połowie czasu.",
+        "Przykryj garnek szczelnie, wyłącz palnik i pozostaw kurczaka zanurzonego w gorącym bulionie przez około 60 minut. Sprawdź temperaturę w najgrubszej części uda i piersi; w razie niedogotowania ponownie doprowadź wywar do lekkiego wrzenia i dogotuj, aż kurczak osiągnie bezpieczną temperaturę.",
+        "W czasie parzenia przygotuj sos. W żaroodpornej misce umieść drobno posiekane białe części dymki, starty lub drobno posiekany imbir i sól morską. Podgrzej olej arachidowy do bardzo gorącego, ale nie dymiącego. Zdejmij z ognia i ostrożnie wlej na dymkę; mieszanina będzie mocno skwierczeć. Wymieszaj i całkowicie ostudź.",
+        "Wyjmij kurczaka z bulionu. Jeśli nie podajesz go od razu, schłodź w bulionie w lodówce i zużyj w ciągu doby. Do podania usuń skórę, oddziel mięso od kości i porwij na podłużne kawałki.",
+        "Ułóż mięso na półmisku, posyp zieloną dymką i podawaj z sosem. Zachowaj czysty bulion w lodówce lub zamroź do późniejszego ugotowania ryżu albo zupy."
+      ]}],
+      "coverageGaps": ["Źródłowy czas obejmuje 30 minut gotowania i 60 minut stania pod przykryciem; ten drugi etap jest aktywnym parzeniem, nie należy go pomijać. Temperatura środka trzeba potwierdzić sondą.", "Źródłowa zawartość soli 2,25 g/porcję jest wysoka. Użytkownik może zmniejszyć sól, ale wówczas kcal i smak źródłowy muszą być oznaczone jako zmodyfikowane.", "Brak ustawień dla air fryer, wolnowaru i multicookera; tradycyjna metoda polega na kontrolowanym parzeniu całej tuszki w dużej objętości płynu."],
+      "sources": [{"title": "Cantonese steeped chicken", "publisher": "BBC Good Food / Ken Hom", "url": "https://www.bbcgoodfood.com/recipes/1370/cantonese-steeped-chicken", "accessDate": "2026-12-09", "usedFor": ["masa kurczaka i składniki", "kcal i sól na porcję", "gotowanie, parzenie i sos"]}]
+    },
+    {
+      "id": "chinese-egg-drop-soup-01",
+      "title": "Chińska zupa jajeczna z wstążkami jajka, szczypiorem i olejem sezamowym",
+      "category": "Zupy",
+      "yield": {"quantity": 4, "unit": "porcje"},
+      "servings": 4,
+      "sourceTimesMinutes": {"preparation": 5, "cooking": 15},
+      "ingredients": [
+        {"name": "Bulion drobiowy", "quantity": 1000, "unit": "ml"},
+        {"name": "Dymka", "quantity": 3, "unit": "sztuki, białe części całe, zielone cienko posiekane"},
+        {"name": "Czosnek", "quantity": 1, "unit": "ząbek, obrany i cały"},
+        {"name": "Olej sezamowy prażony", "quantity": 10, "unit": "ml, 2 łyżeczki"},
+        {"name": "Cukier", "quantity": 2, "unit": "g, ½ łyżeczki"},
+        {"name": "MSG", "quantity": 1, "unit": "g, ½ łyżeczki, opcjonalnie"},
+        {"name": "Biały pieprz mielony", "quantity": 0.3, "unit": "g, ⅛ łyżeczki"},
+        {"name": "Skrobia kukurydziana", "quantity": 17, "unit": "g, 2 łyżki plus 1 łyżeczka"},
+        {"name": "Jajka", "quantity": 2, "unit": "sztuki, około 100 g bez skorupek"},
+        {"name": "Woda zimna do skrobi", "quantity": 30, "unit": "ml, 2 łyżki"},
+        {"name": "Sól", "quantity": 3, "unit": "g orientacyjnie; dostosować do słoności bulionu"}
+      ],
+      "nutrition": {"kcalPerServingEstimate": 95, "basis": "Szacunek własny około 95 kcal na porcję przy podziale na 4, dla 1 l bulionu drobiowego, 2 jajek, 10 ml oleju sezamowego i skrobi; konkretna zawartość kcal i sodu zależy od użytego bulionu. Źródłowa strona BBC nie wyświetla tabeli wartości odżywczych."},
+      "deviceVariants": [{"device": "Płyta i rondel", "status": "Źródłowy wariant", "steps": [
+        "Wlej bulion do średniego rondla i doprowadź do wrzenia. Zmniejsz ogień do średniego. Dodaj białe części dymki, cały ząbek czosnku, olej sezamowy, cukier, opcjonalne MSG, biały pieprz oraz część soli.",
+        "Gotuj łagodnie około 10 minut, aby bulion nabrał aromatu od dymki i czosnku. Spróbuj płynu i dostosuj sól. Wyjmij i wyrzuć ząbek czosnku oraz białe części dymki.",
+        "W małej miseczce rozmieszaj 2 łyżki skrobi z 2 łyżkami zimnej wody na rzadką, gładką zawiesinę. Wlewaj ją cienkim strumieniem do zupy, cały czas mieszając. Gotuj spokojnie około minuty, aż bulion lekko zgęstnieje, ale pozostanie płynny.",
+        "W dzbanku roztrzep jajka z pozostałą 1 łyżeczką skrobi. Zmniejsz ogień, tak aby zupa tylko delikatnie wrzała, bez dużych bąbli. Mieszaj płyn w jednym kierunku, tworząc łagodny wir.",
+        "Drugą ręką wlewaj jajko cienką, nieprzerwaną strużką do wirującego bulionu, nadal mieszając. Jajko powinno ściąć się niemal natychmiast w delikatne wstążki. Po wlaniu całości wyłącz ogień i nie gotuj już mocno, aby wstążki się nie rozpadły.",
+        "Rozlej do czterech misek i posyp zieloną dymką. Podawaj gorące."
+      ]}],
+      "coverageGaps": ["To wariant typu American-Chinese opisany przez BBC; nie należy go mylić z każdą regionalną chińską zupą jajeczną.", "Kcal są estymacją z powodu braku wartości źródłowej; rozbieżności w soli zależą przede wszystkim od bulionu i opcjonalnego MSG.", "W instrukcji źródłowej jest 10 minut gotowania bulionu, mimo nagłówka 5 minut przygotowania i 5 minut gotowania; zapisano czas według kroków."],
+      "sources": [{"title": "Egg drop soup", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/egg-drop-soup", "accessDate": "2026-12-09", "usedFor": ["składniki", "czas i technika wstążek jajecznych"]}]
+    },
+    {
+      "id": "chinese-hong-kong-egg-tarts-01",
+      "title": "Hongkońskie tarty jajeczne dan tat z kruchym ciastem warstwowym",
+      "category": "Desery",
+      "yield": {"quantity": 16, "unit": "sztuk"},
+      "servings": 16,
+      "sourceTimesMinutes": {"preparation": 75, "cooking": 27, "restingMinutes": 80},
+      "ingredients": [
+        {"name": "Mąka pszenna", "quantity": 250, "unit": "g"},
+        {"name": "Sól", "quantity": 1, "unit": "g, ⅛ łyżeczki"},
+        {"name": "Masło niesolone", "quantity": 170, "unit": "g, lekko miękkie, w kostkę"},
+        {"name": "Zimna woda", "quantity": 30, "unit": "ml, 2 łyżki; ewentualnie do 45 ml łącznie"},
+        {"name": "Cukier drobny", "quantity": 100, "unit": "g, ½ szklanki"},
+        {"name": "Gorąca woda", "quantity": 240, "unit": "ml, 1 szklanka"},
+        {"name": "Mleko evaporated", "quantity": 120, "unit": "ml, ½ szklanki"},
+        {"name": "Jajka", "quantity": 3, "unit": "duże sztuki, około 150 g bez skorupek"},
+        {"name": "Ekstrakt waniliowy", "quantity": 5, "unit": "ml, 1 łyżeczka"}
+      ],
+      "nutrition": {"kcalPerServingSource": 180, "basis": "The Woks of Life: szacunkowo 180 kcal na 1 tartę z 16, zgodnie z ich tabelą; strona zastrzega, że wynik zależy od marek i kalkulatora. Wartość obejmuje skorupkę i nadzienie."},
+      "deviceVariants": [{"device": "Piekarnik", "status": "Źródłowy wariant", "steps": [
+        "Wymieszaj mąkę z solą. Masło powinno uginać się pod palcem, ale nie być tak miękkie, aby natychmiast zamieniło się w pastę. Pokrój je w kostkę około 1,3 cm i dodaj do mąki.",
+        "Palcami szybko rozcieraj masło z mąką tylko do uzyskania grubych okruchów z widocznymi kawałkami masła wielkości ziarnka grochu. Wlej 30 ml zimnej wody i zbierz ciasto dłonią. Jeśli nie łączy się i pęka, dodaj wodę po 2–3 ml; nie przekraczaj 45 ml.",
+        "Owiń ciasto i schłódź w lodówce 20 minut. Na lekko oprószonym blacie rozwałkuj na prostokąt około 15 × 38 cm. Złóż górną jedną trzecią do środka, następnie dolną nad nią. Obróć o ćwierć obrotu.",
+        "Ponownie rozwałkuj i złóż identycznie. Przykryj i schłodź godzinę. To krótkie składanie tworzy warstwy; pracuj szybko, aby masło się nie rozpuściło.",
+        "Rozpuść cukier w gorącej wodzie i pozostaw do całkowitego wystudzenia do temperatury pokojowej. Roztrzep mleko evaporated, jajka i wanilię. Wlej syrop cukrowy i dokładnie wymieszaj. Przecedź przez drobne sitko, aby usunąć pęcherzyki.",
+        "Rozgrzej piekarnik do 190°C, ustawiając ruszt w dolnej jednej trzeciej. Rozwałkuj ciasto na grubość 5 mm. Wytnij krążki średnicy około 10 cm i wylep nimi foremki do mini tart lub standardową formę muffinową, pozostawiając brzeg ponad rantem.",
+        "Zbierz resztki, delikatnie rozwałkuj ponownie i wytnij do uzyskania około 16 skorupek. Napełnij każdą masą jajeczną do około ¾ wysokości, nie po sam brzeg.",
+        "Ostrożnie i od razu wstaw formę do piekarnika; zmniejsz temperaturę do 180°C. Piecz 26–29 minut, aż nadzienie będzie prawie ścięte. Wykałaczka umieszczona w środku powinna stać pionowo, a krem pozostać gładki, bez mocnego przypieczenia.",
+        "Ostudź co najmniej 10 minut w formie. Najlepszą, warstwową teksturę mają lekko ciepłe tarty."
+      ]}],
+      "coverageGaps": ["Tarty Hong Kong są odrębne od portugalskich pastel de nata: mają gładki, jasno upieczony krem i warstwowe ciasto bez mocnego przypiekania powierzchni.", "Źródłowe kcal to oszacowanie autora strony, nie wartość laboratoryjna; rozmiar tart i ilość ciasta w foremkach wpływają na kcal/sztukę.", "Brak potwierdzonego air fryer; małe foremki i stabilne ustawienie kremu wymagają osobnej próby przed opisem alternatywy."],
+      "sources": [{"title": "Hong Kong Egg Tarts", "publisher": "The Woks of Life", "url": "https://thewoksoflife.com/hong-kong-egg-tarts/", "accessDate": "2026-12-09", "usedFor": ["ważone składniki i 16 sztuk", "180 kcal/szt. jako szacunek autora", "warstwowanie ciasta i pieczenie"]}]
+    },
+    {
+      "id": "chinese-jian-dui-sesame-balls-01",
+      "title": "Jian dui — smażone kulki sezamowe z kleistego ryżu i pastą azuki",
+      "category": "Desery",
+      "yield": {"quantity": 12, "unit": "kulek"},
+      "servings": 12,
+      "sourceTimesMinutes": {"preparation": 45, "cooking": 30},
+      "ingredients": [
+        {"name": "Cukier drobny", "quantity": 50, "unit": "g, ¼ szklanki"},
+        {"name": "Gorąca woda", "quantity": 180, "unit": "ml, ¾ szklanki; dolewać stopniowo"},
+        {"name": "Mąka ryżowa kleista", "quantity": 235, "unit": "g, nie zastępować zwykłą mąką ryżową"},
+        {"name": "Pasta z czerwonej fasoli azuki", "quantity": 200, "unit": "g, słodzona, 12 równych porcji"},
+        {"name": "Sezam biały", "quantity": 70, "unit": "g, ½ szklanki"},
+        {"name": "Zimna woda do zwilżania", "quantity": 30, "unit": "ml, do zwilżenia powierzchni"},
+        {"name": "Olej roślinny do głębokiego smażenia", "quantity": 1400, "unit": "ml, około 6 szklanek; ilość wchłonięta jest zmienna"}
+      ],
+      "nutrition": {"kcalPerServingSource": 200, "basis": "SiLOS: około 200 kcal na jedną kulkę 65 g, z przepisu na 12. Wartość uwzględnia typowy udział składników, lecz rzeczywista kaloryczność zależy od oleju wchłoniętego podczas smażenia i cukru w kupnej paście azuki."},
+      "deviceVariants": [{"device": "Płyta i ciężki garnek do głębokiego smażenia", "status": "Źródłowy wariant", "steps": [
+        "Uformuj pastę azuki w 12 równych kulek i włóż do lodówki, aby stwardniały. Dzięki temu łatwiej będzie szczelnie zamknąć je w cieście.",
+        "Wsyp cukier do gorącej wody i mieszaj do rozpuszczenia. Wlej do mąki ryżowej i mieszaj widelcem, aż powstaną grudki. Gdy masa przestanie parzyć, wyrabiaj ręką do miękkiego, gładkiego i plastycznego ciasta.",
+        "Jeśli ciasto pęka przy ściskaniu, dodawaj gorącą wodę po 1 łyżeczce. Jeśli jest lepkie, oprósz dłonie odrobiną mąki kleistej. Trzymaj gotowe ciasto przykryte, by nie wysychało.",
+        "Podziel ciasto na 12 równych części. Każdą spłaszcz w dłoni na krążek około 7–8 cm, pozostawiając środek nieco grubszy niż brzegi. Połóż kulkę azuki na środku i owiń ciastem, zsuwając brzegi do góry.",
+        "Zaciśnij łączenie, aby pasta nie wypłynęła, i roluj delikatnie między dłońmi do gładkiej kuli. Zwilż powierzchnię odrobiną wody, obtocz w sezamie i lekko dociśnij ziarna, by przylgnęły ze wszystkich stron.",
+        "Wlej olej do ciężkiego garnka na głębokość około 5 cm, napełniając go najwyżej do połowy. Rozgrzej do 163°C. Przygotuj termometr, kratkę do odsączania i szczypce; nie wkładaj wilgotnych kulek ani nie zostawiaj oleju bez nadzoru.",
+        "Smaż po 4 kulki na partię. Utrzymuj temperaturę oleju w zakresie 163–171°C. Delikatnie obracaj łyżką cedzakową i dociskaj kulki do boku garnka, aby równomiernie się napuszyły. Smaż 8–10 minut, aż będą złote i pęczniejące.",
+        "Wyjmij na kratkę ustawioną nad papierem. Przed kolejną partią przywróć olej do 163°C. Podawaj tego samego dnia, najlepiej ciepłe, gdy skórka jest chrupiąca."
+      ]}],
+      "coverageGaps": ["Około 200 kcal/sztukę jest wartością z receptury SiLOS; w tej samej tabeli redakcyjnej występuje także 205 kcal, więc w rekordzie 200 pozostaje liczbą orientacyjną do sprawdzenia po ważeniu porcji i oleju.", "Klejista mąka ryżowa nie zawiera glutenu mimo nazwy. Masa może pozostać trudna do pogryzienia, jeśli kulki są zbyt duże lub niedosmażone; podawać w mniejszych kawałkach dzieciom i seniorom.", "Głębokiego smażenia nie przenosić automatycznie do air fryer. Brak zweryfikowanych metod dla innych urządzeń."],
+      "sources": [{"title": "Chinese Sesame Balls", "publisher": "SiLOS", "url": "https://silos.com/recipes/chinese-sesame-balls/", "accessDate": "2026-12-09", "usedFor": ["gramatury i porcje", "kcal/sztukę", "temperatura i technika smażenia"]}]
+    }
+  ]
+}

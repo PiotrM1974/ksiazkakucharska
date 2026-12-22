@@ -1,0 +1,110 @@
+{
+  "batchId": "chinese-04",
+  "purpose": "Czwarta pula: jajeczne danie z woka, kurczak salt & pepper z wariantem piekarnika oraz neutralne bułeczki bao na parze.",
+  "cuisine": "Chińska",
+  "recipes": [
+    {
+      "id": "chinese-egg-foo-yung-01",
+      "title": "Egg foo yung z kurczakiem, jajkiem i warzywami",
+      "category": "Dania główne",
+      "yield": {"quantity": 2, "unit": "porcje"},
+      "servings": 2,
+      "sourceTimesMinutes": {"preparation": 5, "cooking": 5},
+      "ingredients": [
+        {"name": "Olej z orzeszków ziemnych", "quantity": 30, "unit": "ml"},
+        {"name": "Ugotowany kurczak lub tofu", "quantity": 150, "unit": "g, pokrojone w kostkę"},
+        {"name": "Cebula biała", "quantity": 1, "unit": "mała sztuka, w paski"},
+        {"name": "Pieczarki", "quantity": 40, "unit": "g, pokrojone"},
+        {"name": "Groszek", "quantity": 40, "unit": "g"},
+        {"name": "Biały pieprz", "quantity": 0.5, "unit": "g"},
+        {"name": "Jajka", "quantity": 4, "unit": "szt., roztrzepane"},
+        {"name": "Sól", "quantity": 2.5, "unit": "g, około ½ łyżeczki"}
+      ],
+      "nutrition": {"kcalPerServingSource": 432, "basis": "BBC Good Food: 432 kcal na porcję z dwóch; wersja źródłowa z 150 g wybranego białka. Ryż ani sos do podania nie są ujęte."},
+      "deviceVariants": [
+        {"device": "Wok", "status": "Źródłowy wariant", "steps": [
+          "Przygotuj wszystkie składniki przed rozgrzaniem woka: kurczaka lub tofu pokrój w małą kostkę, cebulę w cienkie paski, pieczarki w plasterki, a jajka roztrzep w osobnej misce.",
+          "Rozgrzej wok na średnio-wysokim ogniu, aż będzie gorący. Wlej olej, rozprowadź go po dnie i dodaj białko w jednej warstwie. Smaż, aż zacznie się rumienić; przy ugotowanym kurczaku tylko go podgrzej. Dodaj cebulę i smaż 1–2 minuty, regularnie mieszając, aż lekko zmięknie.",
+          "Dodaj pieczarki. Gdy zaczną mięknąć, wsyp groszek, biały pieprz i sól. Smaż, mieszając, przez około minutę.",
+          "Wlej roztrzepane jajka i nie mieszaj ich od razu. Unieś i lekko obracaj wok, aby jajko opłynęło składniki; kiedy zacznie tężeć, delikatnie złóż masę łopatką.",
+          "Zdejmij wok z ognia, gdy jajka są prawie ścięte, lecz nadal wilgotne. Podaj natychmiast. Opcjonalny ryż lub sos podawaj osobno i dolicz do kalorii."
+        ]}
+      ],
+      "coverageGaps": ["Źródłowe 432 kcal na porcję nie obejmuje ryżu ani sosu.", "Źródło dopuszcza kurczaka, tofu, krewetki lub char siu, a ich masę/kaloryczność trzeba przeliczać według faktycznie wybranego produktu.", "Nie ma zweryfikowanego wariantu piekarnika, air fryer ani multicookera.", "Olej arachidowy jest alergenem; zamiennik oleju zmienia nieco wartość energetyczną."],
+      "sources": [{"title": "Egg foo yung", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/egg-foo-yung", "accessDate": "2026-12-09", "usedFor": ["gramatury", "kcal/porcję", "czas i technikę woka"]}]
+    },
+    {
+      "id": "chinese-salt-pepper-chicken-01",
+      "title": "Kurczak salt & pepper z pak choi i miodowym sosem sojowym",
+      "category": "Dania główne",
+      "yield": {"quantity": 3, "unit": "porcje"},
+      "servings": 3,
+      "sourceTimesMinutes": {"preparation": 10, "cooking": 15},
+      "ingredients": [
+        {"name": "Udka kurczaka bez kości i skóry", "quantity": 500, "unit": "g, paski"},
+        {"name": "Sól morska w płatkach", "quantity": 5, "unit": "g"},
+        {"name": "Pieprz syczuański", "quantity": 2, "unit": "g, rozgnieciony; można zastąpić pieprzem czarnym"},
+        {"name": "Skrobia kukurydziana", "quantity": 8, "unit": "g, 1 łyżka"},
+        {"name": "Przyprawa pięciu smaków", "quantity": 2, "unit": "g, 1 łyżeczka"},
+        {"name": "Sezam", "quantity": 3, "unit": "g, 1 łyżeczka"},
+        {"name": "Oliwa", "quantity": 15, "unit": "ml, 1 łyżka"},
+        {"name": "Sos sojowy", "quantity": 15, "unit": "ml, 1 łyżka"},
+        {"name": "Miód", "quantity": 21, "unit": "g, 1 łyżka"},
+        {"name": "Warzywa azjatyckie, np. pak choi", "quantity": 250, "unit": "g"},
+        {"name": "Kolendra", "quantity": 10, "unit": "g, garść"},
+        {"name": "Dymka", "quantity": 3, "unit": "szt., do podania"}
+      ],
+      "nutrition": {"kcalPerServingSource": 279, "basis": "BBC Good Food: 279 kcal na jedną z 3 porcji; do podania sugeruje ryż, ale ryż nie wchodzi do tej wartości."},
+      "deviceVariants": [
+        {"device": "Patelnia lub wok", "status": "Źródłowy wariant", "steps": [
+          "Pokrój kurczaka w paski. Rozetrzyj sól z pieprzem syczuańskim w moździerzu, następnie wymieszaj ze skrobią i pięcioma smakami. Przełóż przyprawy oraz kurczaka do zamykanego woreczka i potrząsaj, aż każdy pasek będzie równo oprószony.",
+          "Rozgrzej suchą patelnię na średnim ogniu. Wsyp sezam i praż około minuty, poruszając patelnią, aż zacznie pachnieć. Dodaj oliwę i rozprowadź ją po dnie.",
+          "Dodaj kurczaka w jednej warstwie. Smaż 7–8 minut, obracając kawałki, aż będą złote i całkowicie ugotowane w środku. Nie przepełniaj patelni; smaż partiami, jeśli trzeba.",
+          "Wymieszaj sos sojowy z miodem. Wlej na patelnię, dodaj warzywa i smaż kolejne 2–3 minuty, aż warzywa zmiękną, a sos pokryje kurczaka.",
+          "Podaj z kolendrą i dymką. Ryż jest dodatkiem nieuwzględnionym w źródłowych 279 kcal. Alternatywa producenta: piecz oprószone kawałki na lekko natłuszczonej blasze w 200°C (180°C termoobieg) około 10 minut lub do pełnego ugotowania, a następnie krótko wykończ pod grillem; warzywa i sos przygotuj na patelni."
+        ]},
+        {"device": "Piekarnik", "status": "Alternatywa źródłowa producenta", "steps": [
+          "Rozgrzej piekarnik do 200°C (180°C termoobieg). Ułóż oprószone skrobią i przyprawami kawałki kurczaka na lekko natłuszczonej blasze, pozostawiając odstępy.",
+          "Piecz około 10 minut; grubość kawałków wpływa na czas. Przekrój największy kawałek i upewnij się, że środek całkowicie ugotowany; w razie potrzeby piecz dłużej. Opcjonalnie na końcu krótko włącz grill, pilnując, by skrobia się nie przypaliła.",
+          "Na patelni przygotuj sos z miodu i sosu sojowego, podgrzej w nim warzywa 2–3 minuty, po czym podawaj z upieczonym kurczakiem."
+        ]}
+      ],
+      "coverageGaps": ["Kcal nie obejmują ugotowanego ryżu podawanego do dania.", "Źródło wskazuje bardzo wysokie 2,8 g soli na porcję; zmniejszenie soli i sosu wymaga ponownego obliczenia wartości odżywczych.", "Czas pieczenia 10 minut jest orientacyjny i zależy od grubości pasków; sprawdzić pełne dogotowanie przed podaniem.", "Brak zweryfikowanego wariantu air fryer i multicookera."],
+      "sources": [{"title": "Salt and pepper chicken", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/salt-pepper-chicken", "accessDate": "2026-12-09", "usedFor": ["gramatury", "kcal/porcję", "kroki patelni i wariant piekarnika"]}]
+    },
+    {
+      "id": "chinese-steamed-bao-buns-01",
+      "title": "Puszyste chińskie bułeczki bao na parze",
+      "category": "Pieczywo i dodatki",
+      "yield": {"quantity": 18, "unit": "bułeczek"},
+      "servings": 18,
+      "sourceTimesMinutes": {"preparation": 40, "cooking": 24, "risingMinutes": 210},
+      "ingredients": [
+        {"name": "Mąka pszenna", "quantity": 525, "unit": "g, plus do podsypania"},
+        {"name": "Cukier drobny", "quantity": 19, "unit": "g, 1½ łyżki plus szczypta"},
+        {"name": "Drożdże instant", "quantity": 3, "unit": "g, 1 łyżeczka"},
+        {"name": "Mleko", "quantity": 50, "unit": "ml"},
+        {"name": "Olej słonecznikowy", "quantity": 15, "unit": "ml, plus do miski, wałkowania i pałeczki"},
+        {"name": "Ocet ryżowy", "quantity": 15, "unit": "ml, 1 łyżka"},
+        {"name": "Proszek do pieczenia", "quantity": 4, "unit": "g, 1 łyżeczka"},
+        {"name": "Woda", "quantity": 200, "unit": "ml, letnia"},
+        {"name": "Sól", "quantity": 3, "unit": "g, ½ łyżeczki"}
+      ],
+      "nutrition": {"kcalPerServingSource": 119, "basis": "BBC Good Food: 119 kcal na jedną z 18 neutralnych bułeczek; nadzienie, pikle i sos są osobne."},
+      "deviceVariants": [
+        {"device": "Mikser i parowar", "status": "Źródłowy wariant", "stepTimersMinutes": {"4":5}, "steps": [
+          "Wsyp mąkę, cukier i sól do dużej miski. W osobnym naczyniu rozpuść drożdże i szczyptę cukru w łyżce ciepłej wody; odstaw na kilka minut, aż drożdże się zwilżą.",
+          "Dodaj zaczyn, mleko, olej, ocet ryżowy i 200 ml wody do mąki. Mieszaj, aż powstanie zwarte ciasto. Jeśli zostały suche fragmenty mąki, dolewaj wodę małymi porcjami.",
+          "Wyrabiaj na lekko oprószonym blacie 10–15 minut, aż ciasto będzie gładkie i sprężyste; mikser z hakiem może wyrabiać do końca kolejnego etapu. Umieść ciasto w lekko natłuszczonej misce, przykryj wilgotną ściereczką i pozostaw na około 2 godziny, aż podwoi objętość.",
+          "Wyłóż ciasto na blat, delikatnie uderz, by usunąć nadmiar gazu, spłaszcz i rozsyp proszek do pieczenia. Wyrabiaj jeszcze 5 minut, żeby proszek równomiernie się rozprowadził.",
+          "Uformuj wałek o grubości około 3 cm i podziel na 18 równych kawałków. Każdy kawałek uformuj w kulkę i przykryj na 2–3 minuty. Rozwałkuj kulki kolejno na owale grubości 3–4 mm.",
+          "Posmaruj powierzchnię owali cienką warstwą oleju. Natłuść pałeczkę, połóż ją wzdłuż środka owalu, złóż ciasto na pałeczce i delikatnie ją wysuń, tworząc kieszonkę. Przygotuj 18 kwadratów papieru do pieczenia i połóż po jednej bułce na każdym.",
+          "Przykryj bułeczki i pozostaw w ciepłym miejscu na około 1 godzinę 30 minut, aż wyraźnie urosną. Zagotuj wodę w parowarze. Układaj bułki partiami z odstępem i paruj 8 minut, aż będą napuszone i sprężyste.",
+          "Otwórz jeszcze ciepłe bułeczki i nadziej gotowym char siu, piklowaną marchewką lub innym wybranym nadzieniem. Nadzienie i sosy dolicz oddzielnie."
+        ]}
+      ],
+      "coverageGaps": ["119 kcal dotyczy samej bułeczki; mięso char siu, pikle i majonez dodają istotną energię i sól.", "Olej do wałkowania, miski i pałeczki używa się oszczędnie, lecz wchłonięta masa nie jest źródłowo dokładnie określona.", "Źródło bazuje na parowarze; brak zweryfikowanych metod piekarnika, air fryer lub multicookera.", "Przy pracy z parą chronić dłonie i twarz przy otwieraniu pokrywy; kondensat jest bardzo gorący."],
+      "sources": [{"title": "Steamed bao buns", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/steamed-bao-buns", "accessDate": "2026-12-09", "usedFor": ["gramatury", "kcal/bułeczkę", "wydajność, czasy i technikę parowania"]}]
+    }
+  ]
+}

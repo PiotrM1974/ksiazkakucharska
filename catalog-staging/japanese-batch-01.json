@@ -1,0 +1,103 @@
+{
+  "batchId": "japanese-01",
+  "purpose": "Pierwsza źródłowa partia kuchni japońskiej; zupa miso z tofu już istnieje w aplikacji i nie jest tu powielana.",
+  "cuisine": "Japońska",
+  "recipes": [
+    {
+      "id": "japanese-chicken-katsu-curry-01",
+      "title": "Chicken katsu curry — chrupiący kurczak z sosem curry",
+      "category": "Dania główne",
+      "yield": {"quantity": 6, "unit": "porcji"}, "servings": 6,
+      "sourceTimesMinutes": {"preparation": 20, "marinatingMinutesMin": 20, "marinatingHoursMax": 24, "cookingMin": 45, "cookingMax": 45},
+      "ingredients": [
+        {"name":"Duże piersi z kurczaka","quantity":2,"unit":"szt., masa zmienna; zważ i wpisz rzeczywistą masę"},
+        {"name":"Mleko","quantity":400,"unit":"ml"},{"name":"Mąka pszenna","quantity":100,"unit":"g"},{"name":"Jajka","quantity":2,"unit":"szt."},{"name":"Panko","quantity":150,"unit":"g"},{"name":"Shichimi togarashi","quantity":null,"unit":"do smaku"},{"name":"Sos sojowy","quantity":15,"unit":"ml do jajek plus 15 ml do sosu"},{"name":"Olej słonecznikowy","quantity":null,"unit":"do smażenia"},
+        {"name":"Masło","quantity":50,"unit":"g"},{"name":"Marchew","quantity":1,"unit":"duża szt."},{"name":"Cebula","quantity":1,"unit":"szt."},{"name":"Czosnek","quantity":4,"unit":"ząbki"},{"name":"Imbir","quantity":30,"unit":"g"},{"name":"Łagodne curry w proszku","quantity":2,"unit":"łyżki"},{"name":"Miód","quantity":15,"unit":"ml"},{"name":"Ketchup","quantity":15,"unit":"ml"},{"name":"Miso","quantity":15,"unit":"ml"},{"name":"Kostka bulionu drobiowego","quantity":1,"unit":"szt."},{"name":"Gorąca woda","quantity":700,"unit":"ml"},{"name":"Kapusta biała","quantity":null,"unit":"cienko posiekana, do podania"},{"name":"Nori","quantity":null,"unit":"posiekane, do podania"},{"name":"Sezam","quantity":null,"unit":"do posypania"},{"name":"Ryż ugotowany","quantity":null,"unit":"do podania, kcal dodatku nie wliczono"}
+      ],
+      "nutrition":{"kcalPerServingSource":579,"basis":"Wartość źródłowa BBC Good Food na porcję w podziale na 6; ryż/dodatki do podania mogą zmienić wynik, a masa piersi wymaga wpisu użytkownika."},
+      "deviceVariants":[{"device":"Patelnia, garnek, blender i piekarnik","status":"Źródłowy wariant","stepTimersMinutes": {"4":5,"5":20}, "steps":[
+        "Przekrój piersi wzdłuż na cztery płaty. Zważ je, zapisz masę i rozbij każdy między arkuszami papieru do pieczenia, aby miały równą grubość.",
+        "Zanurz mięso w mleku z dużą szczyptą soli. Przykryj i schłodź co najmniej 20 minut, maksymalnie dobę.",
+        "Przygotuj trzy miski: mąkę wymieszaj z togarashi, jajka z sosem sojowym, a trzecią napełnij panko. Każdy płat obtocz kolejno w mące, jajku i panko. Odstaw na tacę.",
+        "W garnku roztop masło. Dodaj posiekaną marchew i cebulę, smaż 5 minut. Dodaj czosnek i imbir, po chwili curry, a następnie miód, ketchup, miso i sos sojowy. Mieszaj, wlej 700 ml wrzątku i rozkruszoną kostkę bulionu.",
+        "Przykryj sos i gotuj 20 minut, aż marchew zmięknie. Zmiksuj ostrożnie na gładko, najlepiej blenderem ręcznym; jeśli używasz kielichowego, nie wlewaj wrzącego płynu po sam brzeg i postępuj zgodnie z instrukcją producenta.",
+        "Rozgrzej warstwę oleju na patelni. Smaż kotlety partiami po 3–4 minuty z każdej strony, aż będą głęboko złote. Sprawdź najgrubszy środek kurczaka; w razie potrzeby dopiecz w piekarniku. Utrzymuj gotowe płaty w niskiej temperaturze piekarnika.",
+        "Podaj katsu z sosem curry, posiekaną kapustą, nori i sezamem. Ryż ugotuj osobno."
+      ]}],
+      "coverageGaps":["Dwie piersi w źródle nie mają masy; trzeba wprowadzić ich rzeczywistą wagę i skorygować kcal oraz czas.","Smażenie głęboką warstwą oleju jest źródłową metodą; wariant air fryer nie jest zweryfikowany.","Źródło kaloryczne liczy porcje jako sześć; przepis w opisie może być dzielony na 4–6 osób. Używać podstawy 6 do zgodności z kcal.","Przy miksowaniu gorącego sosu istnieje ryzyko rozprysku; preferować blender ręczny lub ostudzić sos przed kielichowym."] ,
+      "sources":[{"title":"Next level chicken katsu curry","publisher":"BBC Good Food","url":"https://www.bbcgoodfood.com/recipes/next-level-chicken-katsu-curry","accessDate":"2026-12-09","usedFor":["składniki","kcal/porcję","porcje","czasy i metoda"]}]
+    },
+    {
+      "id":"japanese-cheats-ramen-01","title":"Szybki ramen z wieprzowiną, jajkiem i szpinakiem","category":"Zupy","yield":{"quantity":4,"unit":"porcje"},"servings":4,
+      "sourceTimesMinutes":{"preparation":10,"cookingMin":20,"cookingMax":20},
+      "ingredients":[
+        {"name":"Bulion drobiowy","quantity":700,"unit":"ml"},{"name":"Woda do bulionu","quantity":300,"unit":"ml"},{"name":"Czosnek","quantity":3,"unit":"ząbki"},{"name":"Sos sojowy","quantity":60,"unit":"ml plus do smaku"},{"name":"Sos Worcestershire","quantity":5,"unit":"ml"},{"name":"Imbir","quantity":20,"unit":"g"},{"name":"Chińska przyprawa pięciu smaków","quantity":0.5,"unit":"łyżeczki"},{"name":"Chili w proszku","quantity":null,"unit":"szczypta"},{"name":"Cukier biały","quantity":5,"unit":"g, opcjonalnie"},{"name":"Makaron ramen","quantity":375,"unit":"g"},{"name":"Gotowana wieprzowina lub pierś kurczaka","quantity":400,"unit":"g, mięso już ugotowane"},{"name":"Olej sezamowy","quantity":10,"unit":"ml"},{"name":"Baby szpinak","quantity":100,"unit":"g"},{"name":"Kukurydza","quantity":60,"unit":"g"},{"name":"Jajka","quantity":4,"unit":"szt., ugotowane na twardo"},{"name":"Nori","quantity":1,"unit":"arkusz"},{"name":"Dymka","quantity":null,"unit":"do podania"},{"name":"Sezam","quantity":null,"unit":"do podania"}
+      ],
+      "nutrition":{"kcalPerServingSource":629,"basis":"Wartość źródłowa BBC Good Food na porcję, obejmuje 4 porcje z makaronem, mięsem i jajkiem."},
+      "deviceVariants":[{"device":"Garnek i wok/patelnia","status":"Źródłowy wariant","stepTimersMinutes": {"1":5}, "steps":[
+        "Zagotuj w garnku bulion i wodę. Dodaj przekrojony czosnek, sos sojowy, Worcestershire, pokrojony imbir, pięć smaków i chili. Zmniejsz ogień i gotuj 5 minut.",
+        "Spróbuj bulionu. Jeśli ma być łagodniejszy i bardziej słodki, dodaj opcjonalną łyżeczkę cukru; dosalaj sosem sojowym ostrożnie.",
+        "Ugotuj makaron ramen według opakowania, odcedź i odstaw. Nie przegotuj, bo makaron zmięknie jeszcze po zalaniu zupą.",
+        "Pokrój wcześniej ugotowane mięso na cienkie plastry. Na patelni lub w woku rozgrzej olej sezamowy i krótko podsmaż mięso, aż będzie gorące i lekko zrumienione.",
+        "Rozdziel makaron między cztery miski. Na każdą porcję ułóż ćwierć mięsa, 25 g szpinaku, 15 g kukurydzy i połówki jajka.",
+        "Przecedź bulion do czystego garnka i doprowadź ponownie do wrzenia. Rozlej do misek, aby szpinak zmiękł. Posyp nori, dymką i sezamem."
+      ]}],
+      "coverageGaps":["Źródło pozwala użyć już ugotowanego mięsa; nie opisuje bezpiecznej metody gotowania surowej piersi ani udek.","Sód 4,9 g na porcję jest wysoki w źródłowych danych; wartość zależy od bulionu i sosu sojowego.","Brak zweryfikowanych programów urządzeń automatycznych; makaron gotować oddzielnie."] ,
+      "sources":[{"title":"Cheat's ramen noodle soup","publisher":"BBC Good Food","url":"https://www.bbcgoodfood.com/recipes/japanese-ramen-noodle-soup","accessDate":"2026-12-09","usedFor":["składniki","kcal/porcję","porcje","czasy i metoda"]}]
+    },
+    {
+      "id":"japanese-teriyaki-salmon-pak-choi-01","title":"Łosoś teriyaki z pak choi i sezamem","category":"Dania główne","yield":{"quantity":2,"unit":"porcje"},"servings":2,
+      "sourceTimesMinutes":{"preparation":10,"cookingMin":10,"cookingMax":10},
+      "ingredients":[
+        {"name":"Filety z łososia bez skóry","quantity":2,"unit":"szt., masa do wpisania; źródło nie podaje gramów"},{"name":"Sos słodkie chili","quantity":15,"unit":"ml"},{"name":"Miód","quantity":15,"unit":"ml"},{"name":"Olej sezamowy","quantity":5,"unit":"ml do łososia"},{"name":"Mirin lub sherry","quantity":15,"unit":"ml"},{"name":"Sos sojowy","quantity":30,"unit":"ml"},{"name":"Imbir","quantity":10,"unit":"g, starty"},{"name":"Pak choi","quantity":250,"unit":"g, 2 duże główki"},{"name":"Olej roślinny","quantity":10,"unit":"ml"},{"name":"Olej sezamowy do pak choi","quantity":10,"unit":"ml"},{"name":"Czosnek","quantity":3,"unit":"ząbki"},{"name":"Bulion warzywny lub rybny","quantity":75,"unit":"ml"},{"name":"Sezam prażony","quantity":10,"unit":"g"},{"name":"Ryż brązowy lub makaron","quantity":null,"unit":"opcjonalnie, kcal poza źródłowym wynikiem"}
+      ],
+      "nutrition":{"kcalPerServingSource":517,"basis":"Wartość źródłowa BBC Good Food na porcję łososia z pak choi; dodatki skrobiowe opcjonalne są poza obliczeniem."},
+      "deviceVariants":[{"device":"Piekarnik i wok","status":"Źródłowy wariant","stepTimersMinutes": {"5":5}, "steps":[
+        "Rozgrzej piekarnik do 200°C (180°C termoobieg). Ułóż filety w naczyniu żaroodpornym i zanotuj ich masę, bo źródło podaje tylko liczbę sztuk.",
+        "Wymieszaj sos słodkie chili, miód, olej sezamowy, mirin, sos sojowy i starty imbir. Polej łososia tak, aby powierzchnia była pokryta sosem.",
+        "Piecz około 10 minut. Czas zależy od grubości filetu; sprawdź środek i wydłuż pieczenie, jeśli ryba nie jest gotowa. Zachowaj sok z naczynia do polania.",
+        "W międzyczasie odetnij twardą podstawę pak choi, aby rozdzielić liście. Rozgrzej olej roślinny i sezamowy w woku, dodaj starty czosnek i krótko smaż do aromatu.",
+        "Dodaj pak choi i smaż, aż liście zaczną więdnąć. Wlej bulion, przykryj szczelnie i duś 5 minut; łodygi mają zmięknąć, ale zachować lekką chrupkość.",
+        "Rozłóż pak choi w płytkich miskach, połóż łososia, polej sokiem z pieczenia i posyp prażonym sezamem. Ryż lub makaron podaj osobno."
+      ]}],
+      "coverageGaps":["Źródło podaje dwa filety bez masy; użytkownik powinien wpisać faktyczną wagę, by lepiej liczyć kcal i dostosować czas.","Pieczony wariant dla konkretnego modelu piekarnika nie był testowany; nie przenosić automatycznie tych nastaw do air fryera.","Kcal nie obejmuje opcjonalnego ryżu lub makaronu."] ,
+      "sources":[{"title":"Teriyaki salmon with sesame pak choi","publisher":"BBC Good Food","url":"https://www.bbcgoodfood.com/recipes/teriyaki-salmon-sesame-pak-choi","accessDate":"2026-12-09","usedFor":["składniki","kcal/porcję","porcje i metoda"]}]
+    },
+    {
+      "id":"japanese-miso-salmon-noodles-01","title":"Łosoś miso z makaronem ryżowym","category":"Dania główne","yield":{"quantity":4,"unit":"porcje"},"servings":4,
+      "sourceTimesMinutes":{"preparation":10,"cookingMin":20,"cookingMax":25},
+      "ingredients":[
+        {"name":"Filety z łososia","quantity":4,"unit":"szt. po ok. 140 g, 560 g łącznie"},{"name":"Olej słonecznikowy do natłuszczenia","quantity":null,"unit":"do posmarowania blachy"},{"name":"Miso brązowe","quantity":10,"unit":"g, 2 łyżeczki"},{"name":"Ocet balsamiczny","quantity":10,"unit":"ml"},{"name":"Sos sojowy","quantity":10,"unit":"ml"},{"name":"Papryka wędzona","quantity":5,"unit":"g, 1 łyżeczka"},{"name":"Makaron ryżowy suchy","quantity":200,"unit":"g"},{"name":"Olej słonecznikowy do makaronu","quantity":45,"unit":"ml"},{"name":"Czosnek","quantity":3,"unit":"ząbki, starty"},{"name":"Imbir","quantity":25,"unit":"g, starty"},{"name":"Dymka","quantity":8,"unit":"szt."},{"name":"Czerwone chili","quantity":2,"unit":"średnie szt."},{"name":"Kiełki fasoli mung","quantity":100,"unit":"g"},{"name":"Kolendra świeża","quantity":1,"unit":"mały pęczek"},{"name":"Sos rybny","quantity":15,"unit":"ml"}
+      ],
+      "nutrition":{"kcalPerServingSource":566,"basis":"Wartość źródłowa BBC Good Food na porcję; 4 filety po około 140 g i jedna czwarta makaronu."},
+      "deviceVariants":[{"device":"Garnek, grill piekarnikowy i wok","status":"Źródłowy wariant","steps":[
+        "Ugotuj makaron ryżowy 3 minuty lub zgodnie z opakowaniem. Odcedź, przepłucz zimną wodą przez sito i pozostaw do dobrego odcieknięcia.",
+        "Rozgrzej grill piekarnikowy na wysoką moc. Wymieszaj miso, ocet balsamiczny, sos sojowy i wędzoną paprykę. Posmaruj glazurą filety i ułóż je skórą w dół na natłuszczonej blasze.",
+        "Grilluj 6–8 minut, aż łosoś będzie gotowy, ale nadal soczysty. Dostosuj czas do grubości; sprawdź środek najgrubszego filetu.",
+        "Rozgrzej olej w woku. Dodaj starty czosnek i imbir, posiekaną dymkę oraz chili; krótko smaż, aż zmiękną i zaczną pachnieć.",
+        "Dodaj makaron, kiełki i posiekaną kolendrę. Przerzucaj, aż składniki się połączą i całość będzie gorąca. Zdejmij z ognia i wmieszaj sos rybny.",
+        "Podziel makaron na talerze i podaj z filetem miso na wierzchu."
+      ]}],
+      "coverageGaps":["Źródło stosuje grill piekarnikowy; ustawień nie przenosić do air fryera bez próby dla konkretnego modelu.","Czasy dla łososia zależą od grubości filetu; źródło określa orientacyjne 140 g na sztukę.","Brak wariantów urządzeń innych niż garnek, grill i wok."] ,
+      "sources":[{"title":"Miso salmon with rice noodles","publisher":"BBC Good Food","url":"https://www.bbcgoodfood.com/recipes/grilled-miso-salmon-rice-noodles","accessDate":"2026-12-09","usedFor":["składniki","kcal/porcję","porcje","czasy i metoda"]}]
+    },
+    {
+      "id":"japanese-gyoza-01","title":"Yaki gyoza — japońskie pierożki wieprzowe","category":"Przekąski i dodatki","yield":{"quantity":26,"unit":"pierożków; około 6 porcji"},"servings":6,
+      "sourceTimesMinutes":{"preparation":40,"cookingMin":10,"cookingMax":10},
+      "ingredients":[
+        {"name":"Skrobia kukurydziana","quantity":16,"unit":"g, 2 łyżki"},{"name":"Gotowe skórki gyoza","quantity":26,"unit":"szt."},{"name":"Olej roślinny","quantity":30,"unit":"ml do smażenia partiami"},{"name":"Dymka","quantity":4,"unit":"szt."},{"name":"Kapusta włoska lub stożkowa","quantity":2,"unit":"duże liście"},{"name":"Imbir","quantity":8,"unit":"g, kawałek 1,5 cm"},{"name":"Czosnek","quantity":1,"unit":"ząbek"},{"name":"Kasztany wodne","quantity":50,"unit":"g po odsączeniu"},{"name":"Sos sojowy do farszu","quantity":10,"unit":"ml"},{"name":"Sos ostrygowy","quantity":10,"unit":"ml"},{"name":"Sake do gotowania","quantity":5,"unit":"ml"},{"name":"Olej sezamowy","quantity":2.5,"unit":"ml"},{"name":"Wieprzowina mielona lub kurczak mielony","quantity":140,"unit":"g"},{"name":"Sos sojowy do dipu","quantity":30,"unit":"ml"},{"name":"Ocet ryżowy","quantity":15,"unit":"ml"},{"name":"Sok yuzu","quantity":30,"unit":"ml, opcjonalny drugi sos"},{"name":"Olej arachidowy","quantity":10,"unit":"ml, opcjonalny drugi sos"},{"name":"Woda","quantity":null,"unit":"do zwilżania brzegów i parowania"}
+      ],
+      "nutrition":{"kcalPerServingSource":197,"basis":"Wartość źródłowa BBC Good Food na porcję (6 porcji z 26 pierożków); podział porcji może się różnić."},
+      "deviceVariants":[{"device":"Robot kuchenny i patelnia z pokrywą","status":"Źródłowy wariant","steps":[
+        "Zmiksuj grubo dymkę, kapustę, imbir i czosnek lub drobno posiekaj ręcznie. Dodaj kasztany wodne i tylko krótko pulsuj, by zostały małe chrupiące kawałki.",
+        "Dodaj sos sojowy, ostrygowy, sake, olej sezamowy i szczyptę soli. Wymieszaj z mieloną wieprzowiną lub kurczakiem, aż farsz będzie równomierny. Schłodź do czasu lepienia.",
+        "Posyp talerz skrobią. Na środek skórki nałóż czubatą łyżeczkę farszu. Zwilż brzeg palcem zanurzonym w wodzie, złóż skórkę i zrób zakładki po jednej stronie, dociskając każdą do gładkiego brzegu. Zabezpiecz farsz w środku.",
+        "Rozgrzej nieprzywierającą patelnię z częścią oleju. Otrzep nadmiar skrobi i ułóż gyoza płaską stroną w dół w jednej warstwie. Smaż bez obracania około 2 minut, aż spód będzie złoty.",
+        "Wlej ostrożnie odrobinę wody, natychmiast przykryj pokrywą i gotuj na średnim ogniu 3–5 minut, aż woda odparuje, a farsz będzie ugotowany. Przy mięsie sprawdź środek pierożka.",
+        "Wymieszaj jeden lub oba sosy do maczania z podanych składników. Podawaj pierożki gorące; kolejne partie smaż w świeżej porcji oleju."
+      ]}],
+      "coverageGaps":["Kcal podano na porcję z 6 porcji; przepis daje 26 pierożków, dlatego liczba zjedzonych sztuk wpływa na kalorie.","Źródło nie podaje wagi pojedynczej skórki ani precyzyjnej ilości farszu w każdej sztuce; wielkość opakowań się różni.","Urządzenia inne niż robot i patelnia z pokrywą nie mają potwierdzonego wariantu."] ,
+      "sources":[{"title":"Gyoza recipe","publisher":"BBC Good Food","url":"https://www.bbcgoodfood.com/recipes/gyoza","accessDate":"2026-12-09","usedFor":["składniki","kcal/porcję","porcje i czasy","metoda"]}]
+    }
+  ]
+}

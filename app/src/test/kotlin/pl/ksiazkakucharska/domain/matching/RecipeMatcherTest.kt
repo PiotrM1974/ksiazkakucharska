@@ -15,6 +15,44 @@ import pl.ksiazkakucharska.domain.catalog.RecipeStep
 
 class RecipeMatcherTest {
     @Test
+    fun noMatchesForEmptyPantryZeroStockOrOnlyOptionalMatches() {
+        val dish = recipe(listOf(ingredient("Mleko"), ingredient("Cynamon", optional = true)))
+        for (stock in listOf(emptyList(), listOf(PantryStock("Cynamon")), listOf(stock("mleko", "0", IngredientUnit.LITER)))) {
+            assertTrue(rankedMatches(listOf(dish), stock, 2).isEmpty())
+        }
+    }
+
+    @Test
+    fun ranksReadyBeforeUnknownAndSkipsUnrelatedShortRecipes() {
+        val ready = recipe(listOf(ingredient("Duże jajka", "2", IngredientUnit.PIECE))).copy(id = "ready")
+        val check = recipe(listOf(ingredient("Pieczarki", "110", IngredientUnit.GRAM))).copy(id = "check")
+        val missing = recipe(listOf(ingredient("Jaja"), ingredient("Cebula"))).copy(id = "missing")
+        val unrelated = recipe(listOf(ingredient("Mleko")))
+        val matches = rankedMatches(listOf(unrelated, missing, check, ready), listOf(stock("Jajko", "2", IngredientUnit.PIECE), PantryStock("pieczarka")), 2)
+        assertEquals(listOf("ready", "check", "missing"), matches.map { it.first.id })
+        assertEquals(MatchTier.CHECK_STOCK, matches[1].second.tier)
+        assertTrue(matches[1].second.shortages.isEmpty())
+        assertEquals("Cebula", matches.last().second.shortages.single().name)
+    }
+
+    @Test
+    fun genericChickenNeedsConfirmationAndMixedQuantitiesDoNotInventShortage() {
+        val dish = recipe(listOf(ingredient("Pierś kurczaka", "500", IngredientUnit.GRAM)))
+        val generic = rankedMatches(listOf(dish), listOf(PantryStock("kurczak")), 2).single().second
+        assertEquals(MissingReason.CHECK_PRODUCT, generic.checks.single().reason)
+        val stock = listOf(stock("filet z kurczaka", "100", IngredientUnit.GRAM), PantryStock("pierś z kurczaka"))
+        assertEquals(MatchTier.CHECK_STOCK, matchRecipe(dish, stock).tier)
+    }
+
+    @Test
+    fun scalingDoesNotCreateMicroscopicShortagesAndPartialStocksStayVisible() {
+        val dish = recipe(listOf(ingredient("Ryż", "300", IngredientUnit.GRAM)), servings = 3)
+        val pantry = listOf(stock("ryz", "200", IngredientUnit.GRAM))
+        assertEquals(MatchTier.HAS_EVERYTHING, rankedMatches(listOf(dish), pantry, 2).single().second.tier)
+        assertEquals(BigDecimal("100"), rankedMatches(listOf(dish), pantry, 3).single().second.shortages.single().quantity)
+    }
+
+    @Test
     fun recognizesPolishSynonymsAndCombinesCompatibleMassUnits() {
         val recipe = recipe(listOf(ingredient("Mąka pszenna", "500", IngredientUnit.GRAM)))
 
@@ -65,6 +103,15 @@ class RecipeMatcherTest {
 
         assertEquals(MatchTier.HAS_EVERYTHING, result.tier)
         assertEquals(listOf("Cynamon"), result.optionalIngredients)
+    }
+
+    @Test
+    fun ranksSmallerProportionalShortageFirst() {
+        val four = recipe(listOf(ingredient("Jajka", "4", IngredientUnit.PIECE))).copy(id = "four")
+        val ten = recipe(listOf(ingredient("Jajka", "10", IngredientUnit.PIECE))).copy(id = "ten")
+        val ranked = rankedMatches(listOf(ten, four), listOf(stock("jajko", "3", IngredientUnit.PIECE)), 2)
+        assertEquals(listOf("four", "ten"), ranked.map { it.first.id })
+        assertEquals(0.75, ranked.first().second.coverage, 0.00001)
     }
 
     @Test

@@ -1,0 +1,370 @@
+{
+  "batchId": "american-06",
+  "purpose": "Cztery odrębne przepisy amerykańskie: chili con carne, key lime pie, kurczak gumbo i krewetki południowe.",
+  "cuisine": "Amerykańska",
+  "recipes": [
+    {
+      "id": "american-key-lime-pie-01",
+      "title": "Key lime pie — limonkowy placek z kremową bezą śmietankową",
+      "category": "Desery",
+      "yield": {
+        "quantity": 8,
+        "unit": "porcji"
+      },
+      "servings": 8,
+      "sourceTimesMinutes": {
+        "preparation": 30,
+        "cooking": 25,
+        "chilling": 360
+      },
+      "ingredients": [
+        {
+          "name": "Ciastka owsiane",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "name": "Masło",
+          "quantity": 110,
+          "unit": "g; roztopione"
+        },
+        {
+          "name": "Mleko skondensowane słodzone",
+          "quantity": 397,
+          "unit": "g; 1 puszka"
+        },
+        {
+          "name": "Żółtka jaj średnich",
+          "quantity": 54,
+          "unit": "g; 3 sztuki, zważyć"
+        },
+        {
+          "name": "Limonki",
+          "quantity": 400,
+          "unit": "g w całości; drobno starta skórka i sok z 4, uzysk soku różny"
+        },
+        {
+          "name": "Śmietanka 36%",
+          "quantity": 300,
+          "unit": "ml"
+        },
+        {
+          "name": "Cukier puder",
+          "quantity": 8,
+          "unit": "g; 1 łyżka"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingSource": 663,
+        "basis": "BBC Good Food reports 663 kcal/porcję, but its displayed sugar figure (3837.4 g) is corrupt. Independent rough sum from ingredient mass and generic references/representative labels: approx. 638 kcal per 1/8 (oat biscuits assumed 470 kcal/100 g; butter 717, sweetened condensed milk 321, raw yolk 322, UK double cream 467; lime juice/zest and icing sugar included). Treat as estimate; check the exact biscuit, cream and condensed-milk labels. Source value retained for comparison, not as verified exact.",
+        "kcalPerServingEstimate": 638
+      },
+      "deviceVariants": [
+        {
+          "device": "Piekarnik i forma do tarty 22 cm",
+          "status": "Wariant źródłowy",
+          "stepTimersMinutes": {"3":10},
+          "steps": [
+            "Rozgrzej piekarnik do 160°C (140°C termoobieg). Rozkrusz ciastka w malakserze lub włóż do mocnego worka i rozbij wałkiem na drobny, równy pył.",
+            "Wlej roztopione masło do okruchów i dokładnie wymieszaj. Wysyp masę do formy 22 cm z wyjmowanym dnem; łyżką dociśnij ją do dna i boków na jednakową grubość, bez dziur i luźnych fragmentów.",
+            "Piecz spód 10 minut, aż zacznie pachnieć i lekko stwardnieje. Wyjmij i pozostaw do ostygnięcia. Nie wlewaj nadzienia na gorący spód.",
+            "W czasie studzenia ubij żółtka mikserem przez minutę. Dodaj mleko skondensowane i ubijaj 3 minuty. Zetrzyj zieloną część skórek limonek, wyciśnij sok, dodaj oba składniki i ubijaj kolejne 3 minuty.",
+            "Wlej masę na schłodzony spód i wyrównaj. Piecz około 15 minut, aż nadzienie będzie ścięte przy brzegach, lecz może lekko drżeć w środku.",
+            "Ostudź ciasto do temperatury pokojowej, a następnie przykryj i schładzaj w lodówce minimum 6 godzin, najlepiej przez noc. To potrzebne, aby kroił się czysty kawałek.",
+            "Ubij zimną śmietankę z cukrem pudrem do miękkich szczytów, nie przebijając jej na masło. Rozsmaruj lub wyciśnij na wierzchu, udekoruj skórką limonki i podawaj schłodzone."
+          ]
+        }
+      ],
+      "coverageGaps": [
+        "Baza z ciastek owsianych to dostępna brytyjska odmiana; nie utożsamiać jej z jedyną tradycyjną recepturą Key West.",
+        "Żółtka trzeba oddzielić i ważyć; nie używać surowego nadzienia. W pieczeniu osiąga ścięcie, ale osoby z grup ryzyka powinny zastosować jajka pasteryzowane.",
+        "Źródło stosuje piekarnik; urządzenia beztłuszczowe nie mają potwierdzonego czasu ani temperatury.",
+        "Kalorie: wstępne przeliczenie składników daje ok. 638 kcal na 1/8, wobec 663 kcal źródła; różnica zależy głównie od ciastek owsianych i śmietanki. Przed finalnym wynikiem podmień założenia na etykiety użytych produktów."
+      ],
+      "sources": [
+        {
+          "title": "Key lime pie",
+          "publisher": "BBC Good Food",
+          "url": "https://www.bbcgoodfood.com/recipes/key-lime-pie-1",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "gramatury i osiem porcji",
+            "663 kcal na porcję; anomalia źródłowych cukrów oznaczona",
+            "pieczenie spodu i nadzienia oraz chłodzenie"
+          ]
+        },
+        {
+          "title": "FoodData Central entries: butter and egg yolk",
+          "publisher": "USDA",
+          "url": "https://fdc.nal.usda.gov/",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "butter 717 and raw yolk 322 kcal/100g generic reference values"
+          ]
+        },
+        {
+          "title": "Tesco British Double Cream nutrition label",
+          "publisher": "Tesco",
+          "url": "https://www.tesco.com/shop/en-GB/products/262479533",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "467 kcal/100 ml; illustrative label for the 300 ml double cream input"
+          ]
+        },
+        {
+          "title": "Sweetened condensed milk, butter and egg yolk (FoodData Central references)",
+          "publisher": "USDA FoodData Central",
+          "url": "https://fdc.nal.usda.gov/",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "generic composition values used in approximate recalculation: condensed milk 321, butter 717, egg yolk 322 kcal/100 g"
+          ]
+        },
+        {
+          "title": "McVities biscuit nutrition example",
+          "publisher": "ASDA / product data",
+          "url": "https://www.asda.com/groceries/product/plain-biscuits/mcvitie-s-digestives-the-original-2-x-315g/7600522",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "483 kcal/100 g digestive biscuit example; comparator only because exact oat biscuit brand is unspecified"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "american-chicken-gumbo-01",
+      "title": "Cajun chicken gumbo z okrą, boczkiem i papryką",
+      "category": "Dania jednogarnkowe",
+      "yield": {
+        "quantity": 4,
+        "unit": "porcje"
+      },
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 15,
+        "cooking": 40
+      },
+      "ingredients": [
+        {
+          "name": "Oliwa",
+          "quantity": 30,
+          "unit": "ml; 2 łyżki"
+        },
+        {
+          "name": "Boczek wędzony w lardons",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "name": "Cebula",
+          "quantity": 150,
+          "unit": "g; 1 sztuka"
+        },
+        {
+          "name": "Papryka padrón",
+          "quantity": 130,
+          "unit": "g; bez szypułek; można zastąpić 100 g zielonej papryki i chili"
+        },
+        {
+          "name": "Pierś kurczaka bez skóry",
+          "quantity": 600,
+          "unit": "g jako orientacyjny uzysk z 4 piersi; zważ dokładną masę"
+        },
+        {
+          "name": "Mąka pszenna",
+          "quantity": 24,
+          "unit": "g; 3 łyżki"
+        },
+        {
+          "name": "Przyprawa Cajun",
+          "quantity": 8,
+          "unit": "g; 1 łyżka"
+        },
+        {
+          "name": "Czosnek",
+          "quantity": 9,
+          "unit": "g; 3 ząbki"
+        },
+        {
+          "name": "Bulion drobiowy",
+          "quantity": 500,
+          "unit": "ml"
+        },
+        {
+          "name": "Okra",
+          "quantity": 175,
+          "unit": "g"
+        },
+        {
+          "name": "Passata",
+          "quantity": 500,
+          "unit": "g"
+        },
+        {
+          "name": "Szczypior dymka",
+          "quantity": 30,
+          "unit": "g; 2 sztuki"
+        },
+        {
+          "name": "Ryż gotowany i czarna fasola",
+          "quantity": 0,
+          "unit": "opcjonalny dodatek; kcal źródłowe poza dodatkiem"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingSource": 489,
+        "basis": "BBC Good Food: 489 kcal na porcję z 4, 48 g białka i 2,1 g soli. Źródło poleca ryż i czarną fasolę do podania, ale nie uwzględnia ich w kcal; marka bulionu i przyprawy wpływa na sód."
+      },
+      "deviceVariants": [
+        {
+          "device": "Duża patelnia lub garnek z grubym dnem",
+          "status": "Wariant źródłowy",
+          "stepTimersMinutes": {"2":5},
+          "steps": [
+            "Pokrój boczek w kostkę, cebulę w cienkie piórka, paprykę w paski, a pierś kurczaka po zważeniu w równe kawałki wielkości kęsa. Pokrój okrę na krążki i posiekaj szczypior.",
+            "Rozgrzej oliwę w dużym garnku. Dodaj boczek i cebulę, smaż 5 minut, aż boczek zacznie się rumienić, a cebula zmięknie.",
+            "Dodaj paprykę i kurczaka oraz mąkę. Smaż około 5 minut, mieszając, aż mięso zmatowieje i lekko się zezłoci, a mąka przestanie pachnieć surowo. Zeskrob dno, żeby zasmażka się nie przypaliła.",
+            "Dodaj przyprawę Cajun i czosnek, wymieszaj przez 30 sekund. Wlewaj bulion stopniowo, ciągle mieszając, aby nie powstały grudki mąki.",
+            "Dodaj okrę i passatę. Doprowadź do lekkiego wrzenia, po czym gotuj bez przykrycia na średnim ogniu około 20 minut. Mieszaj często przy dnie, by mąka nie przywarła.",
+            "Sprawdź, czy kurczak jest całkowicie ugotowany i osiągnął w środku co najmniej 74°C. Jeśli okra nadal jest twarda, gotuj kilka minut dłużej.",
+            "Posyp posiekanym szczypiorem. Podawaj samo lub z osobno ugotowanym ryżem i czarną fasolą; porcję dodatków zważ i dolicz do kalorii."
+          ]
+        }
+      ],
+      "coverageGaps": [
+        "Gumbo ma różne regionalne tradycje kreolskie i cajun; źródłowy przepis BBC jest nowoczesnym uproszczeniem, nie jedyną wersją.",
+        "Pierś źródłowa występuje jako 4 sztuki bez masy; 600 g to robocze założenie, które należy korygować po ważeniu.",
+        "Źródło nie obejmuje ryżu/fasoli w kcal. Sól 2,1 g jest wysoka i zależy od bulionu oraz mieszanki Cajun.",
+        "Garnek jest źródłowy; slow cooker, multicooker i air fryer wymagają oddzielnych prób."
+      ],
+      "sources": [
+        {
+          "title": "Easy chicken gumbo",
+          "publisher": "BBC Good Food",
+          "url": "https://www.bbcgoodfood.com/recipes/chicken-gumbo-0",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "składniki i czas 40 minut",
+            "489 kcal oraz sól na porcję",
+            "kolejność zasmażki, bulionu i gotowania okry"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "american-southern-fried-prawns-01",
+      "title": "Krewetki w panierce południowej z płatkami kukurydzianymi",
+      "category": "Owoce morza i przekąski",
+      "yield": {
+        "quantity": 6,
+        "unit": "porcji; 18 krewetek"
+      },
+      "servings": 6,
+      "sourceTimesMinutes": {
+        "preparation": 10,
+        "marinating": 30,
+        "cooking": 10
+      },
+      "ingredients": [
+        {
+          "name": "Maślanka",
+          "quantity": 100,
+          "unit": "ml"
+        },
+        {
+          "name": "Czosnek granulowany",
+          "quantity": 1.5,
+          "unit": "g; ½ łyżeczki"
+        },
+        {
+          "name": "Imbir mielony",
+          "quantity": 2,
+          "unit": "g; 1 łyżeczka"
+        },
+        {
+          "name": "Krewetki surowe jumbo",
+          "quantity": 540,
+          "unit": "g orientacyjnie dla 18; głowa pozostaje, ogon obrany, mięso rozcięte wzdłuż"
+        },
+        {
+          "name": "Mąka pszenna",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Skrobia kukurydziana",
+          "quantity": 8,
+          "unit": "g; 1 łyżka"
+        },
+        {
+          "name": "Pieprz cayenne",
+          "quantity": 1,
+          "unit": "g; ½ łyżeczki"
+        },
+        {
+          "name": "Tymianek suszony",
+          "quantity": 0.5,
+          "unit": "g; ½ łyżeczki"
+        },
+        {
+          "name": "Kolendra mielona",
+          "quantity": 1,
+          "unit": "g; ½ łyżeczki"
+        },
+        {
+          "name": "Płatki kukurydziane",
+          "quantity": 50,
+          "unit": "g; pokruszone na drobne okruchy"
+        },
+        {
+          "name": "Olej słonecznikowy",
+          "quantity": 0,
+          "unit": "do głębokiego smażenia; ilość i absorpcja zależna od garnka"
+        },
+        {
+          "name": "Kolendra świeża i cytryna",
+          "quantity": 0,
+          "unit": "do podania, opcjonalnie"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingSource": 243,
+        "basis": "BBC Good Food: 243 kcal na porcję z 6, 12 g białka i 1 g soli. Wartość obejmuje panierkę i źródłową metodę smażenia; wchłonięty olej w domu jest zmienny."
+      },
+      "deviceVariants": [
+        {
+          "device": "Garnek do głębokiego smażenia",
+          "status": "Wariant źródłowy",
+          "steps": [
+            "Wymieszaj maślankę, czosnek granulowany i imbir. Oczyść krewetki, pozostawiając głowę i końcówkę ogona, a mięso natnij wzdłuż tak, by się otworzyło, ale pozostało połączone.",
+            "Włóż krewetki do marynaty, dokładnie obtocz i przykryj. Schładzaj co najmniej 30 minut, maksymalnie przez noc. Trzymaj surowe owoce morza poniżej 5°C.",
+            "W płytkim naczyniu połącz mąkę, skrobię, cayenne, tymianek, kolendrę i drobno pokruszone płatki kukurydziane. Nie krusz ich na pył — małe kawałki tworzą chrupiącą powierzchnię.",
+            "Ogrzej olej do 180°C w głębokim garnku, napełniając go najwyżej do jednej trzeciej. Użyj termometru i trzymaj pokrywkę oraz szczypce w zasięgu ręki; woda nie może dostać się do oleju.",
+            "Pozwól nadmiarowi maślanki spłynąć. Obtocz każdą krewetkę w panierce, dociskając ją lekko do powierzchni. Smaż partiami po 3–4 sztuki około 2 minut, aż panierka będzie złota i mięso nieprzezroczyste.",
+            "Wyjmij łyżką cedzakową na kratkę lub ręcznik papierowy. Poczekaj, aż olej wróci do 180°C, zanim włożysz następną partię.",
+            "Podawaj natychmiast z posiekaną kolendrą, skórką cytrynową i klinami cytryny. Dodatkowy dip gumbo jest osobną recepturą i nie jest wliczony w 243 kcal."
+          ]
+        }
+      ],
+      "coverageGaps": [
+        "Masa krewetek podana orientacyjnie, bo źródło liczy 18 sztuk jumbo; waga jadalnego mięsa zależy od kalibru i pozostawionej głowy.",
+        "Wartość energii zależy od wchłoniętego oleju; do dokładnego wyniku należy kontrolować ilość oleju przed i po ostudzeniu oraz masę odsączenia.",
+        "Brak zweryfikowanej metody air fryer/piekarnik; panierka i czas dla surowych krewetek wymagają osobnych prób.",
+        "Krewetki muszą być całkowicie ugotowane; nie przepełniaj garnka i nie wlewaj wody do gorącego oleju."
+      ],
+      "sources": [
+        {
+          "title": "Southern-fried prawns",
+          "publisher": "BBC Good Food; Tom Kerridge",
+          "url": "https://www.bbcgoodfood.com/recipes/southern-fried-prawns",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "18 krewetek i panierka",
+            "243 kcal na porcję",
+            "marynowanie i smażenie w 180°C"
+          ]
+        }
+      ]
+    }
+  ]
+}

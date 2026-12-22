@@ -5,7 +5,6 @@ import java.math.MathContext
 import pl.ksiazkakucharska.domain.catalog.IngredientUnit
 import pl.ksiazkakucharska.domain.catalog.Recipe
 import pl.ksiazkakucharska.domain.matching.PantryStock
-import pl.ksiazkakucharska.domain.matching.UnitFamily
 import pl.ksiazkakucharska.domain.matching.canonicalIngredientName
 import pl.ksiazkakucharska.domain.matching.fromBase
 import pl.ksiazkakucharska.domain.matching.toBase
@@ -21,89 +20,85 @@ data class ShoppingNeed(
     val unit: IngredientUnit,
     val recipeTitles: Set<String>,
     val note: String? = null,
+    val id: String,
+    val recipeIds: Set<String>,
+    val adjusted: Boolean,
+    val customUnit: String? = null,
 )
 
-private data class ScaledIngredient(
-    val canonicalName: String,
-    val displayName: String,
-    val quantity: BigDecimal?,
-    val unit: IngredientUnit,
-    val recipeTitle: String,
+data class ShoppingAdjustment(val recipeId: String, val baseDelta: BigDecimal, val unit: IngredientUnit)
+
+private data class Contribution(
+    val id: String,
+    val canonical: String,
+    val recipe: Recipe,
+    val item: pl.ksiazkakucharska.domain.catalog.RecipeIngredient,
+    val amount: BigDecimal?,
 )
 
-/** Sums compatible units only and subtracts pantry amounts within the same unit family. */
+/** Group before subtracting pantry stock so each gram can only be used once. */
 fun calculateShoppingNeeds(
     recipePortions: List<RecipePortion>,
     pantry: List<PantryStock>,
+    omitted: Set<Pair<String, String>> = emptySet(),
+    adjustments: Map<String, ShoppingAdjustment> = emptyMap(),
 ): List<ShoppingNeed> {
     val requested = recipePortions.flatMap { portion ->
-        val factor = BigDecimal(portion.servings).divide(BigDecimal(portion.recipe.servings), MathContext.DECIMAL128)
-        portion.recipe.ingredients.filterNot { it.optional }.map { ingredient ->
-            ScaledIngredient(
-                canonicalName = canonicalIngredientName(ingredient.name),
-                displayName = ingredient.name,
-                quantity = ingredient.quantity?.multiply(factor),
-                unit = ingredient.unit,
-                recipeTitle = portion.recipe.title,
-            )
+        val recipe = portion.recipe
+        recipe.ingredients.mapIndexedNotNull { index, item ->
+            if (item.optional) return@mapIndexedNotNull null
+            val canonical = canonicalIngredientName(item.name)
+            val amount = item.quantity?.multiply(BigDecimal(portion.servings))
+                ?.divide(BigDecimal(recipe.servings), MathContext.DECIMAL128)
+            val family = toBase(BigDecimal.ONE, item.unit)?.family
+            val id = when {
+                amount == null -> "plan:unknown:${item.unit}:$canonical"
+                family != null -> "plan:$family:$canonical"
+                else -> "plan:custom:${recipe.id.length}:${recipe.id}:$index:$canonical"
+            }
+            if (recipe.id to id in omitted) null else Contribution(id, canonical, recipe, item, amount)
         }
     }
-    val stockByName = pantry.groupBy { canonicalIngredientName(it.name) }
-    val needs = mutableListOf<ShoppingNeed>()
-
-    requested.groupBy { it.canonicalName }.forEach { (canonical, sameIngredient) ->
-        val stock = stockByName[canonical].orEmpty()
-        val measured = sameIngredient.filter { it.quantity != null }
-        val unmeasured = sameIngredient.filter { it.quantity == null }
-
-        measured.filter { toBase(it.quantity!!, it.unit) == null }.forEach { item ->
-            needs += ShoppingNeed(
-                canonicalName = canonical,
-                displayName = item.displayName,
-                quantity = item.quantity,
-                unit = item.unit,
-                recipeTitles = setOf(item.recipeTitle),
-                note = "Jednostka wymaga doprecyzowania; nie została zsumowana.",
-            )
+    val stockByName = pantry.filter { it.quantity == null || it.quantity.signum() > 0 }
+        .groupBy { canonicalIngredientName(it.name) }
+    return requested.groupBy { it.id }.mapNotNull { (id, rows) ->
+        val first = rows.first()
+        val stock = stockByName[first.canonical].orEmpty()
+        val family = toBase(BigDecimal.ONE, first.item.unit)?.family
+        val ids = rows.map { it.recipe.id }.toSet()
+        val adjustment = adjustments[id]?.takeIf {
+            family != null && it.recipeId in ids && toBase(BigDecimal.ONE, it.unit)?.family == family
         }
-
-        val convertible = measured.mapNotNull { item ->
-            val base = toBase(item.quantity!!, item.unit) ?: return@mapNotNull null
-            item to base
-        }
-        convertible.groupBy { it.second.family }.forEach { (family, rows) ->
-            val requiredBase = rows.fold(BigDecimal.ZERO) { sum, row -> sum + row.second.value }
-            val outputUnit = rows.first().first.unit
-            val availableBase = stock.mapNotNull { item ->
-                item.quantity?.let { toBase(it, item.unit) }
-            }.filter { it.family == family }.fold(BigDecimal.ZERO) { sum, item -> sum + item.value }
-            val remaining = (requiredBase - availableBase).max(BigDecimal.ZERO)
-            if (remaining > BigDecimal.ZERO) {
-                val incompatibleMeasured = stock.any { item ->
-                    item.quantity?.let { toBase(it, item.unit)?.family != family } == true
+        val outputUnit = adjustment?.unit ?: first.item.unit
+        var note: String? = null
+        val quantity = when {
+            first.amount == null -> {
+                if (stock.isNotEmpty()) return@mapNotNull null
+                null
+            }
+            family == null -> {
+                note = "Sprawdź jednostkę."
+                first.amount
+            }
+            else -> {
+                val total = rows.sumOf { checkNotNull(toBase(it.amount!!, it.item.unit)).value }
+                val supply = stock.sumOf { item ->
+                    val base = item.quantity?.let { toBase(it, item.unit) }
+                    if (base?.family == family) base.value else {
+                        note = "Sprawdź zapas w spiżarni."
+                        BigDecimal.ZERO
+                    }
                 }
-                needs += ShoppingNeed(
-                    canonicalName = canonical,
-                    displayName = rows.first().first.displayName,
-                    quantity = fromBase(remaining, outputUnit),
-                    unit = outputUnit,
-                    recipeTitles = rows.map { it.first.recipeTitle }.toSet(),
-                    note = if (incompatibleMeasured) "Nie odjęto ilości w niezgodnej jednostce." else null,
-                )
+                val remaining = total + (adjustment?.baseDelta ?: BigDecimal.ZERO) - supply
+                if (remaining.signum() <= 0) return@mapNotNull null
+                fromBase(remaining, outputUnit)
             }
         }
-
-        unmeasured.groupBy { it.unit }.forEach { (unit, rows) ->
-            if (stock.isEmpty()) {
-                needs += ShoppingNeed(
-                    canonicalName = canonical,
-                    displayName = rows.first().displayName,
-                    quantity = null,
-                    unit = unit,
-                    recipeTitles = rows.map { it.recipeTitle }.toSet(),
-                )
-            }
-        }
+        ShoppingNeed(
+            canonicalName = first.canonical, displayName = first.item.name, quantity = quantity,
+            unit = outputUnit, recipeTitles = rows.map { it.recipe.title }.toSet(),
+            note = note, id = id, recipeIds = ids, adjusted = adjustment != null,
+            customUnit = first.item.preparation.takeIf { outputUnit == IngredientUnit.CUSTOM },
+        )
     }
-    return needs
 }

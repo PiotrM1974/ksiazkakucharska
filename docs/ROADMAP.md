@@ -1,5 +1,15 @@
 # Plan realizacji
 
+## Ustalony docelowy rozmiar katalogu
+
+Katalog ma zawierać 30 różnych dań dla każdej nazwanej kuchni: polskiej, włoskiej, francuskiej, meksykańskiej, indyjskiej, chińskiej, japońskiej, tajskiej, śródziemnomorskiej i amerykańskiej. To 300 dań łącznie. Warianty przepisu dla kompatybilnych urządzeń są metodami przygotowania tego samego dania, nie dodatkowymi pozycjami. Kategoria „inna” pozostaje otwarta i nie wlicza się do celu 300. Nowe przepisy będzie można dodawać później. Każdy wariant ma mieć własne, szczegółowe kroki i parametry poparte odpowiednimi źródłami lub oznaczone jako wymagające próby.
+
+Ponad tę bazę dodajemy 10 dodatkowych dań przeznaczonych dla air fryera (łącznie cel minimum 310 różnych dań). Zestaw ma obejmować dania wytrawne, ciasta i desery; air fryer jest priorytetowym urządzeniem użytkownika. W katalogu uwzględnij dania z piersi, udek i pałek kurczaka z edytowalną masą sztuki/części jadalnej, ziemniaki oraz gotowe mrożone mieszanki warzyw na patelnię z różnymi sensownymi metodami przygotowania i odrębnymi ustawieniami urządzeń.
+
+Do opracowania jako dodatkowe propozycje: udka kurczaka z chrupiącą skórką, łódeczki ziemniaczane, kurczak z mrożoną mieszanką warzyw, chrupiąca ciecierzyca, pieczony kalafior, jabłka z cynamonem, kieszonki z jabłkiem, mini serniczki, brownie z air fryera i ciasto cytrynowe z air fryera. Najpierw potwierdzić źródłami czasy, temperatury, porcje i typ foremek dla urządzenia; przepisy wymagające pomiaru oznaczyć do próby domowej.
+
+Media muszą skalować się z katalogiem: co najmniej jedno zdjęcie gotowego dania na przepis oraz dopasowany, wyciszony materiał wizualny dla każdego kroku gotowania. Krok może współdzielić klip tylko przy zgodności czynności, składnika i urządzenia. Najpierw sprawdzamy bibliotekę Canva i inne dostępne biblioteki; generujemy materiały dopiero dla potwierdzonych braków. Raport postępu ma podawać liczbę potrzebnych i obecnych zdjęć oraz pokrycie kroków, zamiast ogólnej deklaracji kompletności.
+
 ## Etap 0 — rozpoznanie i szkielet
 
 Potwierdzić stan zdalnego `main`, sprawdzić środowisko, utworzyć natywny projekt Kotlin/Compose/Room oraz instrukcje uruchomienia. Zamknąć po kompilacji projektu i synchronizacji dokumentacji oraz kodu.

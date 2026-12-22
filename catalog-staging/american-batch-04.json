@@ -1,0 +1,123 @@
+{
+  "batchId": "american-04",
+  "purpose": "Czwarta pula amerykańska: kreolska jambalaya, żeberka BBQ oraz południowe biscuits & gravy.",
+  "cuisine": "Amerykańska",
+  "recipes": [
+    {
+      "id": "american-jambalaya-chicken-seafood-01",
+      "title": "Kreolska jambalaya z kurczakiem, chorizo i owocami morza",
+      "category": "Dania główne",
+      "yield": {"quantity": 6, "unit": "porcji"},
+      "servings": 6,
+      "sourceTimesMinutes": {"preparation": 20, "cooking": 50},
+      "ingredients": [
+        {"name": "Oliwa", "quantity": 30, "unit": "ml"},
+        {"name": "Filety z udek kurczaka bez skóry i kości", "quantity": 600, "unit": "g, masa surowa; źródło: 6 sztuk, zważyć i skorygować"},
+        {"name": "Chorizo do gotowania", "quantity": 200, "unit": "g"},
+        {"name": "Cebula", "quantity": 300, "unit": "g, około 2 sztuki, drobno pokrojone"},
+        {"name": "Czosnek", "quantity": 4, "unit": "ząbki, przeciśnięte"},
+        {"name": "Czerwona papryka", "quantity": 300, "unit": "g, około 2 sztuki"},
+        {"name": "Seler naciowy", "quantity": 100, "unit": "g, około 2 łodygi"},
+        {"name": "Świeży tymianek", "quantity": 2, "unit": "g, 1 łyżeczka listków"},
+        {"name": "Suszone oregano", "quantity": 1, "unit": "g, 1 łyżeczka"},
+        {"name": "Sól czosnkowa", "quantity": 2, "unit": "g, ½ łyżeczki"},
+        {"name": "Papryka wędzona", "quantity": 2, "unit": "g, 1 łyżeczka"},
+        {"name": "Pieprz cayenne", "quantity": 1, "unit": "g, 1 łyżeczka"},
+        {"name": "Musztarda w proszku", "quantity": 1, "unit": "g, ½ łyżeczki"},
+        {"name": "Biały pieprz", "quantity": 0.3, "unit": "g, szczypta"},
+        {"name": "Ryż długoziarnisty", "quantity": 300, "unit": "g, suchy"},
+        {"name": "Pomidory koktajlowe z puszki", "quantity": 400, "unit": "g"},
+        {"name": "Bulion drobiowy", "quantity": 300, "unit": "ml"},
+        {"name": "Surowe krewetki tygrysie w skorupkach", "quantity": 12, "unit": "dużych sztuk; masa zmienna, zważyć po obraniu jeśli obrane"},
+        {"name": "Małże", "quantity": 12, "unit": "sztuk, oczyszczonych i bez brody; odrzucić pęknięte i nieotwarte po gotowaniu"},
+        {"name": "Małże wenus", "quantity": 24, "unit": "sztuk; odrzucić pęknięte i nieotwarte po gotowaniu"},
+        {"name": "Natka pietruszki", "quantity": 15, "unit": "g, posiekana"},
+        {"name": "Szczypior dymki", "quantity": 30, "unit": "g, około 4 sztuki"}
+      ],
+      "nutrition": {"kcalPerServingSource": 539, "basis": "BBC Good Food: źródłowo 539 kcal na porcję przy podziale na 6; źródło podaje także 2,8 g soli na porcję. Masa 6 udek jest estymacją do korekty po zważeniu; użycie innej masy zmieni wartość."},
+      "deviceVariants": [{"device": "Płyta i piekarnik", "status": "Źródłowy wariant", "stepTimersMinutes": {"4":2,"5":20}, "steps": [
+        "Nagrzej piekarnik do 200°C, grzanie góra-dół (180°C termoobieg). W ciężkim garnku żaroodpornym rozgrzej oliwę na średnio mocnym ogniu. Kurczaka pokrój na kawałki, lekko dopraw i obsmaż około 4 minuty, mieszając, aż zacznie się rumienić.",
+        "Dodaj pokrojone chorizo i smaż około 4 minuty, aż wytopi tłuszcz i brzegi się przyrumienią. Wyjmij mięso łyżką cedzakową na talerz, pozostawiając tłuszcz w garnku.",
+        "Dodaj cebulę, zmniejsz ogień i smaż 8 minut, mieszając, aż zmięknie. Dodaj czosnek, paprykę, seler, tymianek i oregano; smaż jeszcze 2 minuty.",
+        "Włóż kurczaka i chorizo z powrotem. Dodaj sól czosnkową, paprykę wędzoną, cayenne, musztardę w proszku i biały pieprz. Mieszaj przez 2 minuty, aż przyprawy zaczną pachnieć.",
+        "Wsyp suchy ryż i dokładnie wymieszaj z tłuszczem oraz przyprawami. Dodaj pomidory i bulion, ponownie wymieszaj, doprowadź do wrzenia, przykryj szczelną pokrywką i wstaw do piekarnika na 20 minut.",
+        "Wyjmij garnek ostrożnie, spulchnij ryż widelcem. Delikatnie wmieszaj krewetki, połóż na wierzchu małże i małże wenus. Przykryj i piecz kolejne 10 minut. Sprawdź, czy ryż jest miękki, krewetki nieprzezroczyste, a muszle otwarte; zamknięte muszle wyrzuć.",
+        "Wymieszaj potrawę, posyp pietruszką i dymką i podawaj od razu. Używaj wyłącznie małży przechowywanych i oczyszczonych zgodnie z zaleceniami sprzedawcy."
+      ]}],
+      "coverageGaps": ["Źródło podaje sześć udek i owoce morza w sztukach bez masy; ich rzeczywistą masę należy zapisać przed gotowaniem, a kalorie przeliczyć na faktyczne składniki.", "Źródłowe 539 kcal zakłada podział na 6 i źródłowy dobór składników; sól 2,8 g/porcję jest wysoka.", "Brak zweryfikowanego wariantu air fryer, wolnowaru i multicookera; ryż w naczyniu zamkniętym ma inne warunki niż koszyk air fryer."],
+      "sources": [{"title": "Jambalaya", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/johns-jambalaya", "accessDate": "2026-12-09", "usedFor": ["składniki", "gramatury", "kcal i sól na porcję", "czas i metoda piekarnikowa"]}]
+    },
+    {
+      "id": "american-sticky-bbq-ribs-01",
+      "title": "Żeberka wieprzowe BBQ z kleistą glazurą i dipem szczypiorkowym",
+      "category": "Dania główne",
+      "yield": {"quantity": 8, "unit": "porcji z dodatkami BBQ"},
+      "servings": 8,
+      "sourceTimesMinutes": {"preparation": 10, "cooking": 200, "marinationHours": "1–24"},
+      "ingredients": [
+        {"name": "Żeberka wieprzowe baby back", "quantity": 1800, "unit": "g, 2 ruszty; masa robocza, zważyć dokładnie"},
+        {"name": "Napój cola", "quantity": 660, "unit": "ml, około 2 puszki; ilość płynu do przykrycia mięsa może być większa"},
+        {"name": "Ketchup", "quantity": 120, "unit": "g, około 8 łyżek"},
+        {"name": "Cukier brązowy", "quantity": 100, "unit": "g, miękki, około 8 łyżek"},
+        {"name": "Sos sojowy", "quantity": 30, "unit": "ml, 2 łyżki"},
+        {"name": "Sos Worcestershire", "quantity": 30, "unit": "ml, 2 łyżki"},
+        {"name": "Sos sweet chilli", "quantity": 30, "unit": "ml, 2 łyżki"},
+        {"name": "Papryka mielona", "quantity": 2, "unit": "g, 1 łyżeczka"},
+        {"name": "Sezam prażony", "quantity": 6, "unit": "g, 2 łyżeczki, opcjonalnie"},
+        {"name": "Kwaśna śmietana light", "quantity": 300, "unit": "ml, około 300 g"},
+        {"name": "Sos sałatkowy typu salad cream", "quantity": 30, "unit": "ml, 2 łyżki"},
+        {"name": "Szczypiorek", "quantity": 15, "unit": "g, drobno posiekany"},
+        {"name": "Dymka", "quantity": 90, "unit": "g, około 6 sztuk, pokrojonych"}
+      ],
+      "nutrition": {"kcalPerServingSource": 450, "basis": "BBC Good Food: 450 kcal na jedną z 8 porcji; publikacja nie precyzuje, czy podstawa masy rusztów i cały dip są uwzględnione w wartości. 2 g soli/porcję źródłowo. Wartość traktować jako orientacyjną do czasu zważenia żeberek i sprawdzenia kalkulacji składników."},
+      "deviceVariants": [{"device": "Piekarnik lub grill", "status": "Źródłowy wariant", "steps": [
+        "Rozgrzej piekarnik do 160°C (140°C termoobieg). Ułóż ruszty żeber w naczyniu tak, aby mieściły się ciasno. Zalej colą i dolej wody, aż mięso będzie przykryte. Szczelnie zamknij naczynie folią.",
+        "Piecz 2–3 godziny, obracając ruszty w połowie czasu. Po 2 godzinach sprawdź: mięso powinno być bardzo miękkie, ale kości nie powinny same wypadać. Czas zależy od grubości rusztu; piecz dalej w krótkich odcinkach, jeśli trzeba.",
+        "W czasie pieczenia wymieszaj w rondelku ketchup, cukier, sos sojowy, Worcestershire, sweet chilli i paprykę. Podgrzewaj łagodnie, mieszając, aż zacznie bąbelkować; gotuj około 2 minuty i zdejmij z ognia.",
+        "Ostrożnie wyjmij żeberka, osusz papierem kuchennym. Wylej płyn z naczynia i wytrzyj je. Włóż mięso z powrotem, dokładnie obtocz w glazurze, przykryj i schłodź co najmniej godzinę, najlepiej do 24 godzin.",
+        "Wymieszaj śmietanę, salad cream, szczypiorek i dymkę. Schłodź dip do podania. Jeśli przygotowano go wcześniej, przechowuj przykryty w lodówce.",
+        "Rozgrzej grill lub piekarnik do 220°C (200°C termoobieg). Piecz żeberka w naczyniu około 20 minut, obracając co kilka minut i smarując pozostałą glazurą. Zakończ, gdy powierzchnia będzie lepka, gorąca i miejscami przypieczona; nie dopuść do spalenia cukru.",
+        "Pokrój ruszty pomiędzy kośćmi, posyp opcjonalnym sezamem. Podaj z dipem i pozostałą glazurą podgrzaną osobno."
+      ]}],
+      "coverageGaps": ["Źródło nie podaje masy rusztów ani objętości puszek coli; w rekordzie zastosowano masę startową 1,8 kg i trzeba ją zastąpić pomiarem rzeczywistym.", "450 kcal/porcję ze źródła ma niejasny zakres względem dipu i nieokreślonej masy żeber; wymaga kontroli przed publikacją jako dokładna wartość.", "Temperatury i czasy są dla piekarnika/grilla. Brak potwierdzonego bezpiecznego czasu dla air fryer, wolnowaru i multicookera; etap długiego duszenia nie może zostać przepisany do koszyka."],
+      "sources": [{"title": "Sticky oven BBQ ribs", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/us/recipes/stickiest-ever-bbq-ribs-chive-dip", "accessDate": "2026-12-09", "usedFor": ["składniki", "kcal i sól na porcję", "czas, marynowanie i metoda piekarnik/grill"]}]
+    },
+    {
+      "id": "american-biscuits-sausage-gravy-01",
+      "title": "Biscuits z maślanki jogurtowej i sos sausage gravy",
+      "category": "Śniadania",
+      "yield": {"quantity": 4, "unit": "porcji; 16 biscuits łącznie"},
+      "servings": 4,
+      "sourceTimesMinutes": {"preparation": 10, "cooking": 30},
+      "ingredients": [
+        {"name": "Mąka pszenna", "quantity": 250, "unit": "g plus niewielka ilość do podsypania"},
+        {"name": "Cukier drobny", "quantity": 12, "unit": "g, 1 łyżka"},
+        {"name": "Proszek do pieczenia", "quantity": 12, "unit": "g, 1 łyżka"},
+        {"name": "Soda oczyszczona", "quantity": 2.5, "unit": "g, ½ łyżeczki"},
+        {"name": "Masło zimne do ciastek", "quantity": 115, "unit": "g"},
+        {"name": "Jogurt naturalny niesłodzony", "quantity": 240, "unit": "ml, nie grecki"},
+        {"name": "Sól", "quantity": 12, "unit": "g łącznie w cieście i sosie według źródła; wysoka ilość, można zmniejszyć i przeliczyć"},
+        {"name": "Mięso kiełbasiane śniadaniowe", "quantity": 450, "unit": "g, bez osłonek"},
+        {"name": "Cebula", "quantity": 180, "unit": "g, około 2 małe sztuki, pokrojone w kostkę"},
+        {"name": "Masło niesolone do sosu", "quantity": 55, "unit": "g"},
+        {"name": "Mąka pszenna do sosu", "quantity": 30, "unit": "g"},
+        {"name": "Mleko pełne", "quantity": 950, "unit": "ml"},
+        {"name": "Czarny pieprz", "quantity": 2, "unit": "g, 1 łyżeczka lub do smaku"},
+        {"name": "Natka pietruszki", "quantity": 10, "unit": "g, posiekana do podania"}
+      ],
+      "nutrition": {"kcalPerServingSource": 1172, "basis": "BBC Good Food: 1172 kcal na porcję przy podziale na 4; sól 5,93 g/porcję. Porcja przypada średnio na 4 z 16 biscuits wraz z częścią sosu. Wartość i sól są bardzo wysokie; kontrolować porcję i nie traktować jej jako lekkiego śniadania."},
+      "deviceVariants": [{"device": "Piekarnik i płyta", "status": "Źródłowy wariant", "stepTimersMinutes": {"6":2}, "steps": [
+        "Rozgrzej piekarnik do 200°C (180°C termoobieg). Przesiej 250 g mąki do miski, dodaj cukier, proszek do pieczenia, sodę i część soli. Zetrzyj zimne masło na grubych oczkach bezpośrednio do mąki.",
+        "Szybko rozetrzyj masło z suchymi składnikami opuszkami palców, aż powstaną grudki wielkości okruszków. Wlej jogurt i wymieszaj tylko do połączenia w miękkie ciasto; nie wyrabiaj długo, żeby biscuits pozostały kruche i warstwowe.",
+        "Oprósz blat mąką. Przełóż ciasto i dłonią spłaszcz do kwadratu o grubości około 1 cm. Wytnij krążki prostą foremką lub szklanką o średnicy 4–5 cm. Zbierz skrawki, delikatnie połącz i ponownie wytnij, uzyskując 16 sztuk.",
+        "Ułóż krążki w ciężkim naczyniu lub żeliwnej patelni o średnicy około 25 cm. Piecz około 20 minut, aż wyrosną i zezłocą się. Odstaw w naczyniu na 5 minut, potem przełóż na kratkę.",
+        "Podczas pieczenia rozgrzej dużą patelnię na średnio mocnym ogniu. Dodaj mięso kiełbasiane i rozdrabniaj łopatką na małe kawałki. Po kilku minutach dodaj pokrojoną cebulę i część soli; smaż około 10 minut, aż mięso będzie całkowicie ugotowane, a cebula miękka i rumiana.",
+        "Jeśli mięso jest bardzo chude i na patelni brakuje tłuszczu, dodaj część masła. Dodaj resztę masła i mieszaj do roztopienia. Zmniejsz ogień do średniego, dopraw pieprzem, wsyp 30 g mąki i gotuj 2 minuty, stale mieszając, aby mąka połączyła się z tłuszczem.",
+        "Wlewaj mleko stopniowo, cały czas mieszając trzepaczką, aby nie powstały grudki. Gotuj łagodnie, aż sos zgęstnieje i będzie oblepiał łyżkę. Spróbuj i dopraw ostrożnie; źródłowa porcja ma dużo soli.",
+        "Przekrój biscuits lub pozostaw całe. Nałóż gorący sos, posyp natką i podawaj. Wartość kcal źródłowa dotyczy całej porcji, nie pojedynczego biscuit."
+      ]}],
+      "coverageGaps": ["Nagłówek źródła deklaruje 10 minut gotowania, lecz metoda piecze biscuits przez 20 minut i równolegle przygotowuje sos; zapisano 30 minut według rzeczywistych kroków.", "Źródło podaje 1172 kcal oraz 5,93 g soli na porcję; niezwykle wysokie wartości należy sprawdzić w przeliczeniu składników i porcji przed użyciem w aplikacji.", "Brak urządzeniowych wariantów poza piekarnikiem i płytą. Biscuits mogą być przygotowane osobno, lecz czasu piekarnika nie przenosić wprost do air fryer bez próby."],
+      "sources": [{"title": "Biscuits & gravy", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/biscuits-gravy-2", "accessDate": "2026-12-09", "usedFor": ["gramatury", "wartość kcal i sól", "porcje i opis metody"]}]
+    }
+  ]
+}

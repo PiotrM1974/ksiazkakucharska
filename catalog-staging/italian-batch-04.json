@@ -1,0 +1,129 @@
+{
+  "batchId": "italian-04",
+  "purpose": "Czwarta źródłowa partia kuchni włoskiej; rekordy staged przed walidacją i integracją.",
+  "cuisine": "Włoska",
+  "recipes": [
+    {
+      "id": "italian-cacio-e-pepe-01",
+      "title": "Spaghetti cacio e pepe",
+      "category": "Dania główne",
+      "yield": {"quantity": 4, "unit": "porcje"}, "servings": 4,
+      "sourceTimesMinutes": {"preparation": 10, "cookingMin": 10, "cookingMax": 10},
+      "ingredients": [
+        {"name": "Spaghetti", "quantity": 320, "unit": "g"}, {"name": "Pecorino Romano", "quantity": 200, "unit": "g, średnio dojrzałe, drobno starte"},
+        {"name": "Pieprz czarny w ziarnach", "quantity": null, "unit": "do smaku, świeżo rozgnieciony"},
+        {"name": "Sól", "quantity": null, "unit": "do wody, ostrożnie z uwagi na ser"}
+      ],
+      "nutrition": {"kcalPerServingSource": 491, "basis": "Wartość źródłowa GialloZafferano na porcję."},
+      "deviceVariants": [{"device": "Garnek i patelnia", "status": "Źródłowy wariant", "steps": [
+        "Zetrzyj pecorino na bardzo drobnych oczkach. Rozgnieć ziarna pieprzu tłuczkiem lub w moździerzu, aby uwolnić aromat.",
+        "Zagotuj mniejszą niż zwykle ilość wody w garnku, tak by po ugotowaniu była mocno skrobiowa. Posól oszczędnie i ugotuj spaghetti al dente.",
+        "W czasie gotowania podpraż część pieprzu na suchej patelni na małej mocy, aż zacznie pachnieć. Dodaj chochlę wody z makaronu, uważając na parę.",
+        "W misce wymieszaj starte pecorino z niewielką ilością ciepłej, ale nie wrzącej wody z makaronu. Dodawaj wodę stopniowo i mieszaj do uzyskania gładkiej pasty bez grudek.",
+        "Przełóż makaron na patelnię z pieprzem poza mocnym ogniem. Dodaj pastę serową i energicznie mieszaj. Jeśli sos jest zbyt gęsty, dolej po łyżce wody skrobiowej; wysoka temperatura może zwarzyć ser.",
+        "Dopraw pozostałym pieprzem i podawaj natychmiast. Sos powinien być kremowy i gładko pokrywać nitki, bez śmietany."
+      ]}],
+      "coverageGaps": ["Kalorie i gramatury źródłowe.", "Brak wariantów urządzeń innych niż garnek i patelnia."],
+      "sources": [{"title": "Spaghetti Cacio e Pepe", "publisher": "GialloZafferano", "url": "https://www.giallozafferano.com/recipes/Spaghetti-Cacio-e-Pepe-Pecorino-and-black-pepper-spaghetti.html", "accessDate": "2026-12-09", "usedFor": ["gramatury", "kcal/porcję", "porcje", "czasy i technika sosu"]}]
+    },
+    {
+      "id": "italian-pasta-alla-norma-01",
+      "title": "Pasta alla Norma",
+      "category": "Dania główne bez mięsa",
+      "yield": {"quantity": 6, "unit": "porcji"}, "servings": 6,
+      "sourceTimesMinutes": {"preparation": 25, "cookingMin": 60, "cookingMax": 70},
+      "ingredients": [
+        {"name": "Makaron sedani rigati", "quantity": 500, "unit": "g"}, {"name": "Bakłażan", "quantity": 1, "unit": "duży, masa do zważenia"},
+        {"name": "Ricotta salata", "quantity": 150, "unit": "g"}, {"name": "Pomidory", "quantity": 1500, "unit": "g"},
+        {"name": "Czosnek", "quantity": 4, "unit": "ząbki"}, {"name": "Bazylia", "quantity": 1, "unit": "pęczek"},
+        {"name": "Oliwa extra virgin i olej do smażenia", "quantity": null, "unit": "ilość według metody"}, {"name": "Sól", "quantity": null, "unit": "do smaku"}
+      ],
+      "nutrition": {"kcalPerServingEstimate": 520, "rangeKcalPerServing": {"min": 400, "max": 700}, "basis": "Szacunek własny; źródło nie podaje kcal i nie podaje masy bakłażana. Wartość mocno zależy od oleju wchłoniętego podczas smażenia."},
+      "deviceVariants": [{"device": "Garnek i patelnia", "status": "Źródłowy wariant", "steps": [
+        "Umyj i osusz bakłażana. Pokrój w plastry około 8 mm, ułóż na sicie, oprósz solą i odstaw, aby puścił wodę. Osusz dokładnie przed smażeniem.",
+        "Pokrój pomidory albo przygotuj passatę. Na patelni rozgrzej oliwę, dodaj czosnek i krótko podgrzewaj, nie dopuszczając do przypalenia. Dodaj pomidory i sól; gotuj łagodnie około 45–50 minut, aż sos zgęstnieje.",
+        "Smaż plastry bakłażana partiami na rozgrzanym oleju, aż będą miękkie i złote z obu stron. Odsączaj na kratce; nie przepełniaj patelni.",
+        "Nastaw wodę i ugotuj sedani rigati al dente według opakowania. Zachowaj trochę wody z gotowania.",
+        "Wymieszaj makaron z sosem pomidorowym i bazylią. Dodaj odrobinę wody makaronowej, jeśli sos jest zbyt gęsty.",
+        "Na wierzchu ułóż bakłażana i posyp startą ricottą salata. Podawaj gorące; przy liczeniu kalorii waż gotową porcję oraz uwzględnij olej do smażenia."
+      ]}],
+      "coverageGaps": ["Wartość kcal szacunkowa, masa bakłażana i ilość wchłoniętego oleju do ustalenia.", "Ricotta salata jest serem słonym; nie zastępować świeżą ricottą bez oznaczenia wariantu.", "Brak wariantów urządzeń poza garnkiem i patelnią."],
+      "sources": [{"title": "Pasta alla Norma", "publisher": "GialloZafferano", "url": "https://www.giallozafferano.com/recipes/Pasta-alla-Norma.html", "accessDate": "2026-12-09", "usedFor": ["składniki", "porcje", "czasy", "metoda"]}]
+    },
+    {
+      "id": "italian-spaghetti-amatriciana-01",
+      "title": "Spaghetti all’amatriciana",
+      "category": "Dania główne",
+      "yield": {"quantity": 4, "unit": "porcje"}, "servings": 4,
+      "sourceTimesMinutes": {"preparation": 10, "cookingMin": 25, "cookingMax": 25},
+      "ingredients": [
+        {"name": "Spaghetti", "quantity": 320, "unit": "g"}, {"name": "Pomidory obrane", "quantity": 400, "unit": "g"},
+        {"name": "Guanciale", "quantity": 150, "unit": "g"}, {"name": "Pecorino Romano", "quantity": 75, "unit": "g, starte"},
+        {"name": "Białe wino", "quantity": 50, "unit": "g"}, {"name": "Oliwa extra virgin", "quantity": null, "unit": "do patelni według źródła"},
+        {"name": "Świeże chili", "quantity": 1, "unit": "szt., opcjonalnie"}, {"name": "Sól", "quantity": null, "unit": "do wody i smaku"}
+      ],
+      "nutrition": {"kcalPerServingSource": 721, "basis": "Wartość źródłowa GialloZafferano na porcję."},
+      "deviceVariants": [{"device": "Garnek i patelnia", "status": "Źródłowy wariant", "steps": [
+        "Zagotuj wodę na makaron. Pokrój guanciale w paski; zetrzyj pecorino i przygotuj pomidory.",
+        "Włóż guanciale na patelnię i wytapiaj na średniej mocy, aż tłuszcz się uwolni, a mięso będzie złote. Nie przesuszaj go.",
+        "Wlej białe wino i pozwól mu odparować. Dodaj pomidory, rozgnieć je łyżką i gotuj na umiarkowanym ogniu, aż sos zgęstnieje. Dopraw chili według preferencji.",
+        "Ugotuj spaghetti al dente w osolonej wodzie. Przed odcedzeniem odlej kubek wody makaronowej.",
+        "Przełóż spaghetti do sosu i wymieszaj. Dolej odrobinę wody z gotowania, aby sos oblepił makaron.",
+        "Zdejmij patelnię z ognia, wmieszaj pecorino i podawaj od razu. Nie dosalaj przed spróbowaniem, bo guanciale i ser są słone."
+      ]}],
+      "coverageGaps": ["Kalorie i główne gramatury źródłowe.", "Ilość oliwy i chili może być zależna od wariantu; potwierdzić przy pełnej kontroli.", "Brak wariantów urządzeń poza garnkiem i patelnią."],
+      "sources": [{"title": "Spaghetti all’Amatriciana", "publisher": "GialloZafferano", "url": "https://www.giallozafferano.com/recipes/Spaghetti-Amatriciana-Bacon-and-tomato-spaghetti.html", "accessDate": "2026-12-09", "usedFor": ["składniki", "kcal/porcję", "porcje", "czasy i metoda"]}]
+    },
+    {
+      "id": "italian-sicilian-cannoli-01",
+      "title": "Cannoli siciliani",
+      "category": "Ciasta i desery",
+      "yield": {"quantity": 30, "unit": "rurek"}, "servings": 30,
+      "sourceTimesMinutes": {"preparation": 60, "cookingMin": 15, "cookingMax": 20},
+      "ingredients": [
+        {"name": "Mąka pszenna typ 00", "quantity": 250, "unit": "g"}, {"name": "Cukier do ciasta", "quantity": 30, "unit": "g"},
+        {"name": "Smalec", "quantity": 30, "unit": "g"}, {"name": "Wino Marsala", "quantity": 50, "unit": "g"},
+        {"name": "Jajko", "quantity": 1, "unit": "szt. średnie"}, {"name": "Ocet winny biały", "quantity": 10, "unit": "g"},
+        {"name": "Sól", "quantity": 1, "unit": "szczypta"}, {"name": "Skórka pomarańczowa", "quantity": 1, "unit": "szt."},
+        {"name": "Cynamon", "quantity": 2, "unit": "g"}, {"name": "Ricotta owcza", "quantity": 1000, "unit": "g, dobrze odsączona"},
+        {"name": "Cukier do nadzienia", "quantity": 300, "unit": "g"}, {"name": "Czekolada gorzka", "quantity": null, "unit": "kropelki do nadzienia"},
+        {"name": "Olej do głębokiego smażenia", "quantity": 1000, "unit": "ml orientacyjnie"},
+        {"name": "Żółtko do sklejenia, kandyzowana skórka", "quantity": null, "unit": "do wykończenia"}
+      ],
+      "nutrition": {"kcalPerServingEstimate": 290, "rangeKcalPerServing": {"min": 240, "max": 360}, "basis": "Wstępny szacunek na jednego cannolo; wartość porównawcza około 291 kcal z powiązanego przepisu GialloZafferano, nie z tej konkretnej karty. Nadzienie i wchłonięty olej wymagają wyliczenia."},
+      "deviceVariants": [{"device": "Mikser lub blat, wałek i garnek do smażenia", "status": "Źródłowy wariant; szczegóły i narzędzia wymagają walidacji", "steps": [
+        "Przesiej mąkę z cynamonem. Dodaj cukier, smalec, skórkę pomarańczową, jajko, sól, ocet i Marsalę. Wyrób zwarte, gładkie ciasto; jeśli jest zbyt suche, zwilż dłonie odrobiną wody.",
+        "Przykryj ciasto i pozostaw do odpoczynku. Odsącz ricottę bardzo dokładnie, a następnie utrzyj ją z cukrem na gładki krem. Schłodź nadzienie i wmieszaj czekoladę.",
+        "Rozwałkuj ciasto bardzo cienko i wytnij owalne lub okrągłe płaty. Owiń każdy wokół metalowej rurki do cannoli, zakładając brzegi na zakładkę i sklejając odrobiną żółtka.",
+        "Rozgrzej olej w głębokim naczyniu; temperaturę smażenia trzeba potwierdzić w pełnym źródle. Smaż rurki partiami do złotego koloru i odkładaj na kratkę.",
+        "Po ostudzeniu delikatnie zdejmij metalowe rurki. Napełniaj skorupki kremem dopiero krótko przed podaniem, aby pozostały chrupiące.",
+        "Oprósz cukrem pudrem i udekoruj kandyzowaną skórką. Nie napełniaj gorących rurek ani nie używaj metalowych form bez szczypiec ochronnych."
+      ]}],
+      "coverageGaps": ["Kalorie szacunkowe i porównawcze; olej oraz wielkość rurek zmieniają kcal.", "Temperaturę smażenia i dokładne etapy odpoczynku ciasta należy zweryfikować w pełnym źródle.", "Narzędzia do formowania i bezpieczeństwo gorącego oleju wymagają czytelnego materiału krokowego."],
+      "sources": [{"title": "Sicilian Cannoli", "publisher": "GialloZafferano", "url": "https://www.giallozafferano.com/recipes/sicilian-cannoli.html", "accessDate": "2026-12-09", "usedFor": ["składniki", "wydajność", "czasy", "metoda"]}, {"title": "Homemade Sicilian Cannoli", "publisher": "GialloZafferano Cia Cook Italian Abroad", "url": "https://blog.giallozafferano.com/ciacookitalianabroad/homemade-sicilian-cannoli-recipe/", "accessDate": "2026-12-09", "usedFor": ["orientacyjna kaloryczność porcji"]}]
+    },
+    {
+      "id": "italian-potato-frittata-01",
+      "title": "Frittata ziemniaczana",
+      "category": "Dania główne",
+      "yield": {"quantity": 6, "unit": "porcji"}, "servings": 6,
+      "sourceTimesMinutes": {"preparation": 10, "cookingMin": 25, "cookingMax": 30},
+      "ingredients": [
+        {"name": "Jajka", "quantity": 6, "unit": "szt."}, {"name": "Ziemniaki", "quantity": 500, "unit": "g"},
+        {"name": "Parmigiano Reggiano", "quantity": 100, "unit": "g"}, {"name": "Natka pietruszki", "quantity": null, "unit": "do smaku"},
+        {"name": "Olej roślinny", "quantity": null, "unit": "do smażenia"}, {"name": "Sól i pieprz", "quantity": null, "unit": "do smaku"}
+      ],
+      "nutrition": {"kcalPerServingSource": 252, "basis": "Wartość źródłowa GialloZafferano na porcję."},
+      "deviceVariants": [{"device": "Garnek i patelnia 24 cm", "status": "Źródłowy wariant", "steps": [
+        "Posiekaj natkę. Obierz ziemniaki i pokrój w plastry około 1 cm, aby ugotowały się równomiernie.",
+        "Zagotuj wodę i blanszuj plastry ziemniaków 4–5 minut. Odcedź dokładnie; powinny lekko zmięknąć, ale zachować kształt.",
+        "Roztrzep jajka z tartym parmezanem, natką, solą i pieprzem. Delikatnie połącz z przestudzonymi ziemniakami, aby nie połamać plastrów.",
+        "Rozgrzej cienką warstwę oleju na patelni 24 cm. Wlej masę i wyrównaj. Smaż na małej lub średniej mocy, aż brzegi się zetną, a spód będzie rumiany.",
+        "Przykryj patelnię dużym talerzem, odwróć zdecydowanym ruchem i zsuń frittatę z powrotem na patelnię nieusmażoną stroną w dół.",
+        "Dosmaż do ścięcia środka. Po przekrojeniu masa jajeczna nie powinna być płynna; odstaw na kilka minut i podziel na sześć porcji."
+      ]}],
+      "coverageGaps": ["Kalorie, porcje i główne gramatury źródłowe.", "Ilość oleju podano jako 'do smaku'; wpływa na rzeczywistą kaloryczność.", "Brak wariantów urządzeń innych niż garnek i patelnia."],
+      "sources": [{"title": "Potato frittata", "publisher": "GialloZafferano", "url": "https://www.giallozafferano.com/recipes/potato-frittata.html", "accessDate": "2026-12-09", "usedFor": ["składniki", "porcje", "kcal/porcję", "czasy i metoda"]}]
+    }
+  ]
+}

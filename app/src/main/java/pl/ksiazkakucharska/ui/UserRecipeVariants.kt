@@ -15,7 +15,10 @@ internal data class UserRecipeVariantDraft(
 internal fun buildUserRecipeVariants(drafts: List<UserRecipeVariantDraft>): List<PreparationVariant> =
     drafts.mapNotNull { draft ->
         val steps = draft.stepsText.lines().map(String::trim).filter(String::isNotBlank)
-            .mapIndexed { index, text -> RecipeStep(index + 1, text) }
+            .mapIndexed { index, text ->
+                draft.existing?.steps?.getOrNull(index)?.takeIf { it.instruction == text && draft.device == draft.existing.device }
+                    ?: RecipeStep(index + 1, text)
+            }
         if (steps.isEmpty()) return@mapNotNull null
         draft.existing?.copy(device = draft.device, title = draft.device.label, steps = steps)
             ?: PreparationVariant(

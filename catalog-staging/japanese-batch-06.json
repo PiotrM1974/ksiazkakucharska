@@ -1,0 +1,87 @@
+{
+  "batchId": "japanese-06",
+  "purpose": "Szósta pula japońska: yakitori z dymką, wołowa miska ryżowa oraz puszyste pancakes soufflé.",
+  "cuisine": "Japońska",
+  "recipes": [
+    {
+      "id": "japanese-yakitori-chicken-01",
+      "title": "Yakitori — kurczak i dymka w sosie tare",
+      "category": "Dania główne i przekąski",
+      "yield": {"quantity": 4, "unit": "szaszłyki"}, "servings": 4,
+      "sourceTimesMinutes": {"preparation": 15, "cooking": 25, "skewerSoakingMinutes": 15},
+      "ingredients": [
+        {"name": "Sos sojowy", "quantity": 100, "unit": "ml"}, {"name": "Mirin", "quantity": 100, "unit": "ml"},
+        {"name": "Sake", "quantity": 50, "unit": "ml"}, {"name": "Cukier drobny", "quantity": 25, "unit": "g, 2 łyżki"},
+        {"name": "Udka kurczaka bez kości i skóry", "quantity": 500, "unit": "g, pokrojone w kostkę 3 cm"},
+        {"name": "Dymka", "quantity": 120, "unit": "g, 4 sztuki, każda pocięta na 3 kawałki"},
+        {"name": "Płaskie bambusowe patyczki teppo gushi", "quantity": 4, "unit": "szt., moczone w wodzie"}
+      ],
+      "nutrition": {"kcalPerServingSource": 265, "basis": "BBC Good Food: 265 kcal na jedną z 4 porcji; 3,7 g soli na porcję. Ryż nie jest wymieniony ani doliczony."},
+      "deviceVariants": [{"device": "Rondelek i duża patelnia", "status": "Wariant źródłowy", "steps": [
+        "Zanurz bambusowe patyczki w misce zimnej wody na około 15 minut, aby ograniczyć przypalanie podczas smażenia.",
+        "Wlej sos sojowy, mirin i sake do małego rondelka. Wsyp cukier. Podgrzewaj na średnim ogniu około 15 minut, mieszając na początku, aż płyn odparuje, stanie się błyszczący i lekko syropowy. Zdejmij z ognia, gdy pokrywa tył łyżki; ostygnie i jeszcze zgęstnieje.",
+        "Pokrój uda kurczaka w równe kawałki około 3 cm. Osusz powierzchnię, aby sos łatwiej przywierał. Pokrój dymkę na odcinki długości około 3–4 cm.",
+        "Nadziewaj każdy patyczek naprzemiennie kawałkiem kurczaka i dymki. Powtórz układ trzykrotnie, zostawiając wolny koniec do trzymania. Nie ściskaj składników, bo środek będzie się ogrzewał wolniej.",
+        "Rozgrzej dużą patelnię na średnim ogniu. Ułóż szaszłyki i posmaruj z każdej strony cienką warstwą sosu. Smaż łagodnie około 10 minut, obracając co 1–2 minuty i regularnie nanosząc sos, aż kurczak będzie dokładnie ugotowany.",
+        "Sprawdź temperaturę w środku największego kawałka kurczaka; powinna wynosić co najmniej 74°C. Jeśli sos zaczyna się przypalać, zmniejsz ogień i dodaj łyżkę wody. Podawaj od razu; ryż lub dodatkowy sos licz osobno."
+      ]}],
+      "coverageGaps": ["265 kcal na porcję zachowuje wartość źródłową, lecz 3,7 g soli jest bardzo wysokie. Sos sojowy zawiera większość sodu; nie dodawać dodatkowej soli.", "Do źródła użyto 100 ml sosu sojowego, 100 ml mirinu i 50 ml sake na cztery szaszłyki; część sosu może zostać na patelni lub w rondlu, więc faktyczne spożycie i kcal różnią się.", "Nie ma wariantu z grillem ani air fryer. Źródłowa metoda na patelni pozwala często obracać i glazurować, czego nie należy zakładać dla innych urządzeń.", "Rozmiar kawałków i układ na patyczku wpływają na czas; wprowadzić faktyczną masę udka zamiast przyjmować stałą masę sztuki."],
+      "sources": [{"title": "Yakitori chicken", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/yakitori-chicken", "accessDate": "2026-12-09", "usedFor": ["gramatury i 4 porcje", "265 kcal i 3,7 g soli", "redukcja sosu tare i smażenie na patelni"]}]
+    },
+    {
+      "id": "japanese-teriyaki-beef-rice-bowl-01",
+      "title": "Japońska miska ryżowa z wołowiną teriyaki, imbirem i dymką",
+      "category": "Dania główne i miski ryżowe",
+      "yield": {"quantity": 2, "unit": "miski"}, "servings": 2,
+      "sourceTimesMinutes": {"preparation": 5, "cooking": 10},
+      "ingredients": [
+        {"name": "Oliwa", "quantity": 15, "unit": "ml, 1 łyżka"}, {"name": "Cebula", "quantity": 150, "unit": "g, 1 sztuka pokrojona w grube piórka"},
+        {"name": "Stek wołowy do szybkiego smażenia", "quantity": 250, "unit": "g, cienko pokrojony w poprzek włókien"},
+        {"name": "Sos teriyaki", "quantity": 60, "unit": "ml, 4 łyżki"}, {"name": "Imbir", "quantity": 15, "unit": "g, 1 łyżka drobno starta"},
+        {"name": "Czosnek", "quantity": 3, "unit": "g, 1 ząbek drobno starty"}, {"name": "Woda", "quantity": 15, "unit": "ml, 1 łyżka do sosu"},
+        {"name": "Ryż długoziarnisty gotowy", "quantity": 250, "unit": "g, opakowanie do mikrofalówki, zgodnie ze źródłem"},
+        {"name": "Dymka", "quantity": 30, "unit": "g, 2 sztuki pokrojone"}, {"name": "Marynowany imbir", "quantity": 20, "unit": "g, opcjonalnie do podania"}
+      ],
+      "nutrition": {"kcalPerServingSource": 488, "basis": "BBC Good Food: 488 kcal na miskę przy podziale na 2; 2,7 g soli na porcję. Wartość obejmuje 125 g gotowego ryżu na porcję, wołowinę i sos teriyaki; marynowany imbir jest dodatkiem opcjonalnym."},
+      "deviceVariants": [{"device": "Patelnia i kuchenka mikrofalowa", "status": "Wariant źródłowy", "steps": [
+        "Ugotuj ryż w kuchence mikrofalowej zgodnie z instrukcją na opakowaniu. Rozdziel go do dwóch ciepłych misek i przykryj luźno.",
+        "Rozgrzej oliwę na patelni na średnim ogniu. Dodaj cebulę i smaż około 5 minut, mieszając, aż zmięknie i stanie się szklista.",
+        "Zwiększ ogień do średnio wysokiego. Osusz cienkie paski wołowiny i dodaj do patelni. Rozłóż je luźno, aby szybko się zrumieniły, a następnie smaż około 2 minut, obracając.",
+        "W małej misce wymieszaj teriyaki, starty imbir, czosnek i 15 ml wody. Wlej do mięsa i mieszaj przez 1–2 minuty, aż sos zacznie błyszczeć i równomiernie pokryje wołowinę.",
+        "Zdejmij patelnię z ognia, gdy wołowina jest gorąca i ugotowana według preferencji. Nałóż mięso z cebulą i sosem na ryż.",
+        "Posyp pokrojoną dymką i podawaj z marynowanym imbirem, jeśli go używasz. Wartość kcal źródłowa obejmuje danie z ryżem, ale dodatki spoza listy licz osobno."
+      ]}],
+      "coverageGaps": ["488 kcal obejmuje ryż, ale masa opakowania 250 g może się różnić między markami; przy liczeniu użyć etykiety konkretnego produktu.", "Źródło jest japońsko-inspirowane i bazuje na kupnym sosie teriyaki; nie należy opisywać tego jako historycznie tradycyjnego gyudon.", "Sód w sosie teriyaki i marynowanym imbirze zależy od marki; źródłowe 2,7 g soli na porcję jest wysokie.", "Źródłowy przepis używa patelni i mikrofalówki. Brak zweryfikowanego air fryer lub multicookera."],
+      "sources": [{"title": "Japanese-style beef bowl", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/japanese-style-beef-bowl", "accessDate": "2026-12-09", "usedFor": ["gramatury", "488 kcal i sól", "szybkie smażenie wołowiny i podanie z ryżem"]}]
+    },
+    {
+      "id": "japanese-souffle-pancakes-01",
+      "title": "Puszyste japońskie pancakes soufflé",
+      "category": "Śniadania i desery",
+      "yield": {"quantity": 4, "unit": "porcje według źródła"}, "servings": 4,
+      "sourceTimesMinutes": {"preparation": 25, "cookingMin": 6, "cookingMax": 8},
+      "ingredients": [
+        {"name": "Jajka", "quantity": 2, "unit": "szt., rozdzielone na białka i żółtka; pozostanie 1 żółtko"},
+        {"name": "Jogurt naturalny pełnotłusty", "quantity": 25, "unit": "g"}, {"name": "Mleko pełne", "quantity": 70, "unit": "g, około 70 ml"},
+        {"name": "Mąka pszenna", "quantity": 70, "unit": "g"}, {"name": "Ekstrakt waniliowy", "quantity": 1, "unit": "ml, ¼ łyżeczki"},
+        {"name": "Masło niesolone", "quantity": 13, "unit": "g"}, {"name": "Cukier drobny", "quantity": 25, "unit": "g"},
+        {"name": "Olej roślinny", "quantity": 5, "unit": "ml, cienka warstwa lub spray do patelni"},
+        {"name": "Masło, syrop klonowy, miód, owoce lub bita śmietana", "quantity": 0, "unit": "opcjonalne do podania, kcal nieuwzględnione"}
+      ],
+      "nutrition": {"kcalPerServingSource": 89, "basis": "BBC Good Food: 89 kcal na porcję według tabeli źródłowej; receptura opisuje 4 porcje. Suma energii z podanych ilości składników wydaje się wyższa niż 4 × 89 kcal, a źródło dopuszcza kaloryczne dodatki — wartość wymaga ponownego przeliczenia przed użyciem."},
+      "deviceVariants": [{"device": "Mikser i duża przykrywana patelnia", "status": "Wariant źródłowy", "steps": [
+        "Oddziel białka od żółtek, pilnując, aby do białek nie dostała się ani kropla żółtka. Wstaw białka do zamrażarki na około 10 minut — powinny zacząć zamarzać przy brzegach, ale pozostać płynne w środku.",
+        "W misce połącz jedno żółtko, jogurt i mleko. Przesiej mąkę i delikatnie wmieszaj trzepaczką, następnie dodaj wanilię. Masa powinna przypominać rzadki krem. Ustaw miskę na większym naczyniu z lodem, by ciasto pozostało chłodne.",
+        "Roztop masło na małym ogniu. Wlej do ciasta i lekko wymieszaj tylko do połączenia. Wyjmij schłodzone białka i ubij krótko w czystej misie miksera.",
+        "Stopniowo wsypuj cukier, cały czas ubijając. Ubijaj około 3 minut, aż piana będzie gęsta, puszysta i utrzyma sztywne szczyty.",
+        "Dodawaj pianę do ciasta w dwóch partiach i składaj szeroką metalową łyżką od dna ku górze. Zatrzymaj mieszanie, gdy nie widać białych smug; nie wyciskaj powietrza z masy.",
+        "Rozgrzej patelnię z pokrywką na małym lub średnio małym ogniu i rozprowadź bardzo cienką warstwę oleju. Wytrzyj nadmiar ręcznikiem papierowym, aby powierzchnia nie była tłusta.",
+        "Przełóż ciasto do rękawa z otworem około 1,5 cm. Wyciśnij okrąg, a następnie kolejne warstwy na wierzchu, aż kopczyk będzie miał około 5–8 cm wysokości. Zostaw odstępy; pancakes urosną.",
+        "Przykryj patelnię i smaż około 3 minuty na małym ogniu. Delikatnie podważ szeroką łopatką, odwróć jednym zdecydowanym ruchem i przykryj ponownie. Smaż kolejne około 3 minuty, aż środek będzie sprężysty i ścięty.",
+        "Powtórz z pozostałym ciastem, regulując ogień, jeśli spód szybko się rumieni. Podawaj od razu. Masło, syrop, owoce i śmietana są dodatkami poza wartością źródłową."
+      ]}],
+      "coverageGaps": ["89 kcal na porcję wygląda niespójnie z gramaturami całego wsadu; nie używać tej liczby do wiarygodnego liczenia przed ponownym przeliczeniem składników i ustaleniem liczby pancakes.", "Źródło podaje cztery porcje, ale nie precyzuje liczby sztuk. Średnicę i masę każdej porcji ciasta ustalić w próbie domowej.", "Źródłowa metoda używa przykrywanej patelni; grubość 5–8 cm wymaga niskiego, równomiernego grzania i może wymagać wielu krótkich partii.", "Opcjonalne masło, syrop, miód, owoce i śmietana nie są ujęte. Brak wariantu air fryer lub piekarnika."],
+      "sources": [{"title": "Fluffy Japanese soufflé pancakes", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/fluffy-japanese-pancakes-2", "accessDate": "2026-12-09", "usedFor": ["gramatury", "89 kcal podane przez źródło", "ubijanie bezy i formowanie wysokich pancakes", "smażenie pod przykryciem"]}]
+    }
+  ]
+}

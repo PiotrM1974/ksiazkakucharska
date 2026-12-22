@@ -1,0 +1,389 @@
+{
+  "cuisine": "Ukraińska",
+  "recipes": [
+    {
+      "id": "ukrainian-borshch-polissia-01",
+      "title": "Barszcz ukraiński z Polesia z kiszoną kapustą",
+      "category": "Zupy",
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 15,
+        "cooking": 35
+      },
+      "ingredients": [
+        {
+          "name": "Woda",
+          "quantity": 2,
+          "unit": "l"
+        },
+        {
+          "name": "Buraki",
+          "quantity": 250,
+          "unit": "g"
+        },
+        {
+          "name": "Ziemniaki",
+          "quantity": 400,
+          "unit": "g"
+        },
+        {
+          "name": "Marchew",
+          "quantity": 50,
+          "unit": "g"
+        },
+        {
+          "name": "Cebula",
+          "quantity": 1,
+          "unit": "szt."
+        },
+        {
+          "name": "Papryka",
+          "quantity": 75,
+          "unit": "g",
+          "preparation": "czerwona"
+        },
+        {
+          "name": "Olej słonecznikowy",
+          "quantity": 1,
+          "unit": "łyżki"
+        },
+        {
+          "name": "Koncentrat pomidorowy",
+          "quantity": 30,
+          "unit": "g"
+        },
+        {
+          "name": "Kapusta kiszona",
+          "quantity": 200,
+          "unit": "g",
+          "preparation": "z odrobiną soku"
+        },
+        {
+          "name": "Miód",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "name": "Sól",
+          "unit": "do smaku"
+        },
+        {
+          "name": "Pieprz",
+          "unit": "do smaku"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 187,
+        "basis": "Szacunek dla 4 dużych porcji. Uwzględnia 20 g miodu, łyżkę oleju i cebulę o masie około 110 g."
+      },
+      "variants": [
+        {
+          "id": "pot",
+          "device": "Garnek",
+          "verification": "Przepis na podstawie źródła kulinarnego. Czas jest orientacyjny i zależy od wielkości porcji.",
+          "timeMinutes": 35,
+          "stepTimersMinutes": {"2":10},
+          "steps": [
+            "Obierz buraki i marchew. Zetrzyj buraki na dużych oczkach tarki.",
+            "W dużym garnku zagotuj wodę z połową obranej cebuli. Wsyp starte buraki. Gotuj na małym ogniu przez 10 minut.",
+            "Obierz ziemniaki i pokrój je w małą kostkę, a marchew w cienkie plasterki. Wrzuć do garnka. Gotuj około 15 minut, aż ziemniaki będą miękkie.",
+            "Pokrój resztę cebuli i paprykę w kostkę. Smaż na oleju przez 4 minuty. Dodaj koncentrat i mieszaj jeszcze 2 minuty.",
+            "Gdy ziemniaki zmiękną, dodaj do barszczu podsmażone warzywa i kiszoną kapustę z odrobiną soku. Gotuj jeszcze 3–5 minut. Zdejmij garnek z ognia, dodaj miód i dopraw solą oraz pieprzem."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Пісний борщ Полісся",
+          "publisher": "Jewhen Kłopotenko",
+          "url": "https://klopotenko.com/pisnyj-borshh-polissya/",
+          "accessDate": "2026-12-22",
+          "usedFor": [
+            "Wariant z kiszoną kapustą i miodem. Tu ścieramy buraki przed gotowaniem, żeby skrócić czas przygotowania."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ukrainian-varenyky-potato-01",
+      "title": "Warenyky z ziemniakami i złotą cebulką",
+      "category": "Dania główne",
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 50,
+        "cooking": 25
+      },
+      "ingredients": [
+        {
+          "name": "Ziemniaki",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "name": "Mąka pszenna",
+          "quantity": 380,
+          "unit": "g",
+          "preparation": "360 g do ciasta i 20 g do podsypania"
+        },
+        {
+          "name": "Woda",
+          "quantity": 180,
+          "unit": "ml",
+          "preparation": "ciepła, do ciasta"
+        },
+        {
+          "name": "Olej słonecznikowy",
+          "quantity": 5,
+          "unit": "łyżki",
+          "preparation": "2 łyżki do ciasta, 3 do smażenia"
+        },
+        {
+          "name": "Cebula",
+          "quantity": 2,
+          "unit": "szt."
+        },
+        {
+          "name": "Sól",
+          "unit": "do smaku"
+        },
+        {
+          "name": "Pieprz",
+          "unit": "do smaku"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 576,
+        "basis": "Szacunek dla 4 porcji, wliczając mąkę do podsypania i cały olej do cebuli."
+      },
+      "variants": [
+        {
+          "id": "pot",
+          "device": "Garnek",
+          "verification": "Przepis na podstawie źródła kulinarnego. Czas jest orientacyjny i zależy od wielkości porcji.",
+          "timeMinutes": 25,
+          "stepTimersMinutes": {"2":15},
+          "steps": [
+            "Obierz ziemniaki, pokrój w kostkę i zalej wodą. Gotuj 15–20 minut, aż widelec wejdzie w nie bez oporu.",
+            "W misce połącz 360 g mąki z połową łyżeczki soli, ciepłą wodą i 2 łyżkami oleju. Wyrób gładkie ciasto. Przykryj je i odstaw na 15 minut.",
+            "Pokrój cebule w drobną kostkę. Na pozostałych 3 łyżkach oleju smaż je na złoty kolor. Odłóż połowę cebuli do podania.",
+            "Odcedź ziemniaki i rozgnieć je tłuczkiem. Wymieszaj z drugą połową cebulki, dopraw solą i pieprzem. Ostudź farsz.",
+            "Oprósz blat mąką. Rozwałkuj ciasto na grubość około 2 mm. Szklanką wytnij krążki. Na każdy nałóż łyżeczkę farszu, złóż na pół i mocno sklej brzegi.",
+            "Wrzucaj warenyky partiami do osolonego wrzątku. Gotuj przy lekkim bulgotaniu przez około 5 minut. Wyjmij łyżką cedzakową i posyp odłożoną cebulką."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Класичні вареники з картоплею",
+          "publisher": "Jewhen Kłopotenko",
+          "url": "https://klopotenko.com/klasychni-varenyky-z-kartopleyu-za-reczeptom-yevgena-klopotenka/",
+          "accessDate": "2026-12-22",
+          "usedFor": [
+            "Ciasto bez jajka oraz farsz z ziemniaków i cebuli. Całość podzielono tutaj na 4 mniejsze porcje."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ukrainian-linyvi-varenyky-01",
+      "title": "Leniwe warenyky z cytryną i jogurtem miętowym",
+      "category": "Śniadania",
+      "servings": 2,
+      "sourceTimesMinutes": {
+        "preparation": 15,
+        "cooking": 5
+      },
+      "ingredients": [
+        {
+          "name": "Twaróg półtłusty",
+          "quantity": 300,
+          "unit": "g",
+          "preparation": "dobrze odciśnięty"
+        },
+        {
+          "name": "Jajko",
+          "quantity": 1,
+          "unit": "szt."
+        },
+        {
+          "name": "Cukier",
+          "quantity": 25,
+          "unit": "g"
+        },
+        {
+          "name": "Skórka z cytryny",
+          "quantity": 3,
+          "unit": "g",
+          "preparation": "z umytej cytryny"
+        },
+        {
+          "name": "Mąka pszenna",
+          "quantity": 40,
+          "unit": "g"
+        },
+        {
+          "name": "Sól",
+          "unit": "do smaku"
+        },
+        {
+          "name": "Jogurt naturalny",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "name": "Cukier puder",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "name": "Mięta",
+          "quantity": 2,
+          "unit": "szt.",
+          "preparation": "gałązki"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 422,
+        "basis": "Szacunek dla 2 porcji z sosem. Przyjęto twaróg o wartości 122 kcal na 100 g i jogurt o wartości 61 kcal na 100 g."
+      },
+      "variants": [
+        {
+          "id": "pot",
+          "device": "Garnek",
+          "verification": "Przepis na podstawie źródła kulinarnego. Czas jest orientacyjny i zależy od wielkości porcji.",
+          "timeMinutes": 5,
+          "steps": [
+            "Rozgnieć twaróg widelcem w misce. Na drobnych oczkach zetrzyj tylko żółtą część skórki z cytryny. Biała warstwa pod spodem jest gorzka.",
+            "Dodaj do twarogu skórkę, jajko, cukier i szczyptę soli. Wymieszaj. Wsyp mąkę i krótko zagnieć miękkie ciasto.",
+            "Podziel ciasto na kilka części. Z każdej utocz wałek grubości kciuka i pokrój go ukośnie na małe kluski.",
+            "Posiekaj listki mięty. W małej misce wymieszaj je trzepaczką z jogurtem i cukrem pudrem.",
+            "Wkładaj kluski partiami do lekko wrzącej, osolonej wody. Gdy wypłyną, gotuj jeszcze 2 minuty. Wyjmij łyżką cedzakową i podaj z miętowym jogurtem."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Ліниві вареники з йогуртовим соусом",
+          "publisher": "Jewhen Kłopotenko",
+          "url": "https://klopotenko.com/lenuvi-vareniki-z-jogurtovym-sousom/",
+          "accessDate": "2026-12-22",
+          "usedFor": [
+            "Warenyky z dodatkiem skórki cytrynowej i sos jogurtowy z miętą. Mąkę i cukier przeliczono na gramy."
+          ]
+        },
+        {
+          "title": "Twaróg półtłusty",
+          "publisher": "Mlekovita",
+          "url": "https://mlekovita.com.pl/produkt/twarog-poltlusty-proznia-ok-400-g-455",
+          "accessDate": "2026-12-22",
+          "usedFor": [
+            "Do obliczeń przyjęto 122 kcal na 100 g."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ukrainian-holubtsi-buckwheat-01",
+      "title": "Hołubci z kaszą gryczaną i pieczarkami",
+      "category": "Dania główne",
+      "servings": 8,
+      "sourceTimesMinutes": {
+        "preparation": 45,
+        "cooking": 80
+      },
+      "ingredients": [
+        {
+          "name": "Kapusta biała",
+          "quantity": 1,
+          "unit": "szt.",
+          "preparation": "główka około 1,7 kg"
+        },
+        {
+          "name": "Kasza gryczana",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "name": "Woda",
+          "quantity": 700,
+          "unit": "ml",
+          "preparation": "200 ml do kaszy i 500 ml do sosu"
+        },
+        {
+          "name": "Pieczarki",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "name": "Cebula",
+          "quantity": 2,
+          "unit": "szt."
+        },
+        {
+          "name": "Marchew",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Czosnek",
+          "quantity": 5,
+          "unit": "ząbki"
+        },
+        {
+          "name": "Olej słonecznikowy",
+          "quantity": 3,
+          "unit": "łyżki"
+        },
+        {
+          "name": "Koncentrat pomidorowy",
+          "quantity": 45,
+          "unit": "g"
+        },
+        {
+          "name": "Cukier",
+          "quantity": 1,
+          "unit": "g",
+          "preparation": "szczypta"
+        },
+        {
+          "name": "Sól",
+          "unit": "do smaku"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 237,
+        "basis": "Szacunek dla 8 porcji z sosem. Z całej główki przyjęto około 1 kg liści do zawijania. Kaszę zważono przed gotowaniem."
+      },
+      "variants": [
+        {
+          "id": "oven",
+          "device": "Piekarnik",
+          "verification": "Przepis na podstawie źródła kulinarnego. Czas jest orientacyjny i zależy od wielkości porcji.",
+          "timeMinutes": 80,
+          "steps": [
+            "Wsyp kaszę do garnka. Zalej ją 200 ml wrzątku, przykryj i odstaw na czas przygotowania warzyw. Kasza ma pozostać lekko twarda, bo zmięknie podczas pieczenia.",
+            "Drobno posiekaj cebule i czosnek. Zetrzyj marchew. Oczyść pieczarki, pokrój je w plasterki, a następnie na drobniejsze kawałki.",
+            "Na oleju zeszklij cebulę. Dodaj marchew, czosnek i pieczarki. Smaż około 10 minut na średnim ogniu, aż odparuje woda. Wymieszaj z odsączoną kaszą i dopraw solą.",
+            "Wytnij twardy głąb kapusty. W dużym garnku parz główkę we wrzątku. Zdejmuj mięknące liście szczypcami i odkładaj do ostygnięcia. Z każdego liścia zetnij zgrubienie.",
+            "Rozgrzej piekarnik do 180°C, grzanie góra–dół. Na każdy liść nałóż łyżkę farszu. Złóż boki do środka i zwiń liść. Układaj gołąbki ciasno w garnku żaroodpornym, łączeniem do dołu.",
+            "Wymieszaj koncentrat z 500 ml wody, cukrem i szczyptą soli. Zalej gołąbki sosem. W razie potrzeby dolej wody, aby je przykryć.",
+            "Przykryj garnek żaroodporną pokrywką i wstaw do piekarnika. Piecz około 80 minut w 180°C. Sprawdź widelcem, czy kapusta i kasza są miękkie. Podaj z sosem z garnka."
+          ],
+          "temperatureCelsius": 180,
+          "program": "Grzanie góra–dół"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Пісні голубці з гречкою та грибами",
+          "publisher": "Jewhen Kłopotenko",
+          "url": "https://klopotenko.com/smachne-poyednannya-pisni-golubczi-z-grechkoyu-ta-grybamy-vid-yevgena-klopotenka/",
+          "accessDate": "2026-12-22",
+          "usedFor": [
+            "Farsz z kaszy gryczanej i pieczarek, proporcje sosu i pieczenie pod przykryciem."
+          ]
+        }
+      ]
+    }
+  ]
+}

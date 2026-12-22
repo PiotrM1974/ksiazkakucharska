@@ -1,0 +1,128 @@
+{
+  "batchId": "italian-03",
+  "purpose": "Trzecia źródłowa partia kuchni włoskiej; rekordy staged przed walidacją i integracją.",
+  "cuisine": "Włoska",
+  "recipes": [
+    {
+      "id": "italian-pasta-broccoli-pesto-01",
+      "title": "Makaron z pesto brokułowym",
+      "category": "Dania główne",
+      "yield": {"quantity": 4, "unit": "porcje"}, "servings": 4,
+      "sourceTimesMinutes": {"preparation": 15, "cookingMin": 15, "cookingMax": 20},
+      "ingredients": [
+        {"name": "Makaron farfalle", "quantity": 320, "unit": "g"}, {"name": "Brokuł", "quantity": 320, "unit": "g"},
+        {"name": "Orzeszki piniowe", "quantity": 30, "unit": "g"}, {"name": "Migdały obrane", "quantity": 10, "unit": "g"},
+        {"name": "Bazylia", "quantity": 10, "unit": "g"}, {"name": "Grana Padano", "quantity": 30, "unit": "g"},
+        {"name": "Oliwa extra virgin", "quantity": 70, "unit": "g"}, {"name": "Sól", "quantity": null, "unit": "do smaku"}
+      ],
+      "nutrition": {"kcalPerServingSource": 564, "basis": "Wartość źródłowa GialloZafferano na porcję."},
+      "deviceVariants": [{"device": "Garnek, blender i patelnia", "status": "Źródłowy wariant", "steps": [
+        "Podziel brokuł na różyczki, łodygę obierz z twardej skórki i pokrój. Zagotuj osoloną wodę. Ugotuj brokuł do miękkości, ale nie rozgotuj; odcedź, zachowując trochę wody.",
+        "Zblenduj brokuł z piniami, migdałami, bazylią, startym serem i oliwą. Miksuj krótkimi impulsami, aż powstanie gęste pesto z drobnymi kawałkami. Jeśli jest zbyt gęste, rozrzedź łyżką wody po brokule.",
+        "Ugotuj farfalle al dente w osolonej wodzie według opakowania. Przed odcedzeniem odlej kubek wody z gotowania.",
+        "Przełóż makaron do szerokiej patelni lub garnka poza mocnym ogniem. Dodaj pesto i mieszaj; dolewaj po trochu wodę z makaronu, aż sos równomiernie oblepi kokardki.",
+        "Spróbuj, dopraw solą i podawaj z tartym Grana Padano. Nie gotuj długo po dodaniu pesto, by ser i oliwa nie rozdzieliły się."
+      ]}],
+      "coverageGaps": ["Kalorie i ilości są źródłowe; czas gotowania brokułu wymaga dopasowania do wielkości różyczek.", "Brak wariantów urządzeń innych niż garnek, blender i patelnia."],
+      "sources": [{"title": "Pasta with broccoli pesto", "publisher": "GialloZafferano", "url": "https://www.giallozafferano.com/recipes/pasta-with-broccoli-pesto.html", "accessDate": "2026-12-09", "usedFor": ["gramatury", "porcje", "kcal/porcję", "czasy"]}]
+    },
+    {
+      "id": "italian-focaccia-01",
+      "title": "Focaccia z rozmarynem",
+      "category": "Pieczywo",
+      "yield": {"quantity": 1, "unit": "blacha około 35 × 28 cm"}, "servings": 8,
+      "sourceTimesMinutes": {"preparation": 35, "risingHours": 2, "bakingMin": 40, "bakingMax": 45},
+      "ingredients": [
+        {"name": "Mąka pszenna typ 0", "quantity": 470, "unit": "g"}, {"name": "Drożdże piekarskie", "quantity": 5, "unit": "g"},
+        {"name": "Cukier", "quantity": 16, "unit": "g"}, {"name": "Woda w temperaturze pokojowej", "quantity": 230, "unit": "g"},
+        {"name": "Mleko pełne", "quantity": 115, "unit": "g"}, {"name": "Oliwa do ciasta", "quantity": 45, "unit": "g"},
+        {"name": "Sól", "quantity": 12, "unit": "g"}, {"name": "Oliwa do blachy i wierzchu", "quantity": 40, "unit": "g"},
+        {"name": "Rozmaryn i sól gruboziarnista", "quantity": null, "unit": "do smaku"}
+      ],
+      "nutrition": {"kcalPerServingEstimate": 300, "rangeKcalPerServing": {"min": 230, "max": 380}, "basis": "Szacunek własny z podanych składników podzielonych na 8 kawałków; źródło nie dostarczyło wartości kcal. Dodatkowa oliwa na wierzchu zmienia wynik."},
+      "deviceVariants": [{"device": "Mikser z hakiem i piekarnik", "status": "Źródłowy wariant", "steps": [
+        "Wymieszaj drożdże z cukrem i mąką. Połącz mleko z wodą i dolewaj stopniowo do suchych składników podczas mieszania na wolnych obrotach.",
+        "Dodawaj oliwę małymi porcjami. Gdy ciasto zgęstnieje, załóż hak, dodaj sól i wyrabiaj około 15 minut, aż będzie sprężyste i będzie odchodzić od ścianek, choć pozostanie wilgotne.",
+        "Przełóż ciasto na lekko oprószony blat, złóż kilka razy do środka. Włóż do natłuszczonej miski, przykryj i pozostaw w wyłączonym piekarniku z włączonym światłem około 2 godzin, aż podwoi objętość.",
+        "Natłuść prostokątną blachę oliwą. Przełóż na nią ciasto, rozciągnij delikatnie ku brzegom i pozostaw do napuszenia. Nie rozrywaj pęcherzyków powietrza.",
+        "Zwilż palce oliwą i zrób głębokie wgłębienia w całym cieście. Skrop powierzchnię oliwą, dodaj rozmaryn i gruboziarnistą sól.",
+        "Piecz w temperaturze potwierdzonej dla wariantu źródłowego do złotego koloru i wypieczonego spodu. Ostudź na kratce; temperatura piekarnika pozostaje do sprawdzenia w pełnym źródle."
+      ]}],
+      "coverageGaps": ["Kalorie szacunkowe.", "Temperaturę pieczenia i wymiary blachy trzeba potwierdzić w pełnym źródle.", "Brak wariantów urządzeń poza mikserem i piekarnikiem."],
+      "sources": [{"title": "Focaccia", "publisher": "GialloZafferano", "url": "https://www.giallozafferano.com/recipes/Focaccia.html", "accessDate": "2026-12-09", "usedFor": ["gramatury", "czas przygotowania i pieczenia", "technika wyrabiania i wyrastania"]}]
+    },
+    {
+      "id": "italian-tomato-bruschetta-01",
+      "title": "Bruschetta z pomidorami",
+      "category": "Przystawki",
+      "yield": {"quantity": 8, "unit": "kromek"}, "servings": 4,
+      "sourceTimesMinutes": {"preparation": 10, "restingMin": 30, "cookingMin": 5, "cookingMax": 8},
+      "ingredients": [
+        {"name": "Chleb domowy", "quantity": 8, "unit": "kromek"}, {"name": "Dojrzałe pomidory", "quantity": 500, "unit": "g"},
+        {"name": "Bazylia świeża", "quantity": 8, "unit": "liści"}, {"name": "Oregano", "quantity": null, "unit": "do smaku"},
+        {"name": "Oliwa extra virgin", "quantity": null, "unit": "do smaku"}, {"name": "Sól i pieprz", "quantity": null, "unit": "do smaku"},
+        {"name": "Czosnek", "quantity": 1, "unit": "ząbek opcjonalnie do natarcia pieczywa"}
+      ],
+      "nutrition": {"kcalPerServingEstimate": 260, "rangeKcalPerServing": {"min": 180, "max": 350}, "basis": "Szacunek dla dwóch kromek na osobę; rodzaj pieczywa i ilość oliwy nie są stałe. Źródło nie podawało kcal."},
+      "deviceVariants": [{"device": "Grill lub patelnia grillowa", "status": "Źródłowy wariant", "steps": [
+        "Umyj pomidory, usuń twarde gniazda i pokrój w drobną kostkę. Przełóż do miski, dodaj poszarpane liście bazylii, oregano, sól, pieprz i oliwę.",
+        "Delikatnie wymieszaj i odstaw około 30 minut, by pomidory puściły sok i połączyły aromaty. Jeśli mieszanka jest bardzo wodnista, odcedź nadmiar płynu przed nakładaniem.",
+        "Pokrój chleb na osiem kromek. Rozgrzej grill lub patelnię grillową i opiecz obie strony do chrupkości oraz wyraźnych śladów grillowania.",
+        "Opcjonalnie natrzyj gorące pieczywo przekrojonym ząbkiem czosnku. Nałóż pomidory tuż przed podaniem, aby kromki nie nasiąkły.",
+        "Skrop odrobiną oliwy i podawaj od razu. Nie nakładaj dodatku wcześniej niż kilka minut przed jedzeniem."
+      ]}],
+      "coverageGaps": ["Kalorie szacunkowe, zależne głównie od pieczywa i oliwy.", "Brak wariantów urządzeń poza grillem i patelnią grillową."],
+      "sources": [{"title": "Tomato bruschetta", "publisher": "GialloZafferano", "url": "https://www.giallozafferano.com/recipes/tomato-bruschetta.html", "accessDate": "2026-12-09", "usedFor": ["składniki", "wydajność", "czasy", "metoda"]}]
+    },
+    {
+      "id": "italian-spaghetti-puttanesca-01",
+      "title": "Spaghetti alla puttanesca",
+      "category": "Dania główne",
+      "yield": {"quantity": 4, "unit": "porcje"}, "servings": 4,
+      "sourceTimesMinutes": {"preparation": 20, "cookingMin": 20, "cookingMax": 20},
+      "ingredients": [
+        {"name": "Spaghetti", "quantity": 320, "unit": "g"}, {"name": "Pomidory obrane", "quantity": 800, "unit": "g"},
+        {"name": "Anchois w oleju", "quantity": 25, "unit": "g"}, {"name": "Kapary solone", "quantity": 10, "unit": "g, przepłukane"},
+        {"name": "Oliwki Gaeta bez pestek", "quantity": 100, "unit": "g"}, {"name": "Czosnek", "quantity": 3, "unit": "ząbki"},
+        {"name": "Suszone chili", "quantity": 2, "unit": "szt."}, {"name": "Natka pietruszki", "quantity": 1, "unit": "pęczek"},
+        {"name": "Oliwa extra virgin", "quantity": 30, "unit": "g"}, {"name": "Sól", "quantity": null, "unit": "ostrożnie, kapary i anchois są słone"}
+      ],
+      "nutrition": {"kcalPerServingSource": 471, "basis": "Wartość źródłowa GialloZafferano na porcję."},
+      "deviceVariants": [{"device": "Garnek i patelnia", "status": "Źródłowy wariant", "steps": [
+        "Przepłucz kapary pod zimną wodą, osusz i grubo posiekaj. Oliwki bez pestek lekko zgnieć płaską stroną noża. Posiekaj natkę.",
+        "Nastaw wodę na makaron. Na dużej patelni rozgrzej oliwę z całymi obranymi ząbkami czosnku, chili i anchois. Podgrzewaj około 5 minut na średniej mocy, mieszając, aż anchois się rozpadną.",
+        "Dodaj kapary. Rozgnieć pomidory widelcem i przełóż na patelnię. Gotuj około 10 minut na średnim ogniu, aż sos lekko zgęstnieje; usuń czosnek.",
+        "Ugotuj spaghetti w osolonej wodzie al dente. Zachowaj trochę wody z gotowania przed odcedzeniem.",
+        "Dodaj do sosu oliwki, natkę i makaron. Wymieszaj energicznie, podlewając małą ilością wody makaronowej, aby sos przylgnął do nitek.",
+        "Spróbuj przed dosoleniem. Podawaj od razu; anchois, kapary i oliwki dają słony, intensywny smak."
+      ]}],
+      "coverageGaps": ["Kalorie i porcje źródłowe.", "Ilość soli jest zmienna zależnie od kaparów i anchois.", "Brak wariantów urządzeń innych niż garnek i patelnia."],
+      "sources": [{"title": "Spaghetti alla puttanesca", "publisher": "GialloZafferano", "url": "https://www.giallozafferano.com/recipes/Spaghetti-alla-puttanesca.html", "accessDate": "2026-12-09", "usedFor": ["składniki", "kcal/porcję", "porcje", "czasy i metoda"]}]
+    },
+    {
+      "id": "italian-saffron-risotto-01",
+      "title": "Risotto alla milanese z szafranem",
+      "category": "Dania główne",
+      "yield": {"quantity": 4, "unit": "porcje"}, "servings": 4,
+      "sourceTimesMinutes": {"preparation": 5, "cookingMin": 25, "cookingMax": 30},
+      "ingredients": [
+        {"name": "Ryż Carnaroli", "quantity": 320, "unit": "g"}, {"name": "Masło", "quantity": 125, "unit": "g"},
+        {"name": "Cebula", "quantity": 1, "unit": "szt."}, {"name": "Grana Padano", "quantity": 80, "unit": "g"},
+        {"name": "Białe wino", "quantity": 40, "unit": "g"}, {"name": "Bulion warzywny gorący", "quantity": 1000, "unit": "ml"},
+        {"name": "Szafran", "quantity": 1, "unit": "łyżeczka nitek"}, {"name": "Woda do zaparzenia szafranu", "quantity": null, "unit": "niewielka ilość"},
+        {"name": "Sól", "quantity": null, "unit": "do smaku"}
+      ],
+      "nutrition": {"kcalPerServingSource": 626, "basis": "Wartość źródłowa GialloZafferano na porcję; 125 g masła jest częścią receptury, nie zamieniać na mniejszą ilość bez ponownego przeliczenia kcal."},
+      "deviceVariants": [{"device": "Rondel i szeroki garnek", "status": "Źródłowy wariant", "steps": [
+        "Utrzymuj bulion w drugim rondlu na bardzo małym ogniu. Jeśli używasz nitek szafranu, namocz je w niewielkiej ilości ciepłego bulionu lub wody, aby uwolnić kolor i aromat.",
+        "Posiekaj cebulę bardzo drobno. W szerokim rondlu rozpuść część masła i zeszklij cebulę na małym ogniu, bez przypiekania.",
+        "Wsyp ryż Carnaroli i praż 1–2 minuty, mieszając, aż ziarenka staną się gorące i lekko przezroczyste na brzegach.",
+        "Wlej białe wino i mieszaj, aż odparuje. Dodawaj gorący bulion po jednej chochli, często mieszając; następną porcję wlewaj dopiero, gdy poprzednia zostanie prawie wchłonięta.",
+        "Po około 15 minutach dodaj szafran wraz z płynem. Kontynuuj gotowanie do al dente, zwykle łącznie około 18–20 minut; ryż powinien pozostać kremowy, nie suchy.",
+        "Zdejmij z ognia, wmieszaj pozostałe zimne masło i starty Grana Padano. Przykryj na minutę, energicznie zamieszaj i podawaj natychmiast."
+      ]}],
+      "coverageGaps": ["Kalorie źródłowe; ważna zgodność ilości masła i parmezanu.", "Dokładny czas dodania szafranu i całkowite gotowanie należy porównać z pełnym źródłem.", "Brak wariantów urządzeń innych niż rondel."],
+      "sources": [{"title": "Saffron risotto", "publisher": "GialloZafferano", "url": "https://www.giallozafferano.com/recipes/saffron-risotto.html", "accessDate": "2026-12-09", "usedFor": ["składniki", "porcje", "kcal/porcję", "czasy"]}]
+    }
+  ]
+}

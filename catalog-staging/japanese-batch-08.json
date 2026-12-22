@@ -1,0 +1,135 @@
+{
+  "batchId": "japanese-08",
+  "purpose": "Ósma pula domykająca 30 dań japońskich: saba shioyaki, tamagoyaki, chawanmushi, daifuku i takoyaki.",
+  "cuisine": "Japońska",
+  "recipes": [
+    {
+      "id": "japanese-saba-shioyaki-01",
+      "title": "Saba shioyaki — pieczona makrela z daikonem i cytryną",
+      "category": "Dania rybne",
+      "yield": {"quantity": 2, "unit": "porcje"}, "servings": 2,
+      "sourceTimesMinutes": {"preparation": 5, "resting": 20, "cooking": 20},
+      "ingredients": [
+        {"name": "Filety makreli saba ze skórą", "quantity": 280, "unit": "g; 2 filety, zważyć i podać dokładną masę"},
+        {"name": "Sake", "quantity": 30, "unit": "ml; 2 łyżki, następnie wylać"}, {"name": "Sól koszerna", "quantity": 1, "unit": "g; ½ łyżeczki Diamond Crystal lub równoważna masa zwykłej soli"},
+        {"name": "Rzodkiew daikon", "quantity": 75, "unit": "g; około 2,5 cm korzenia, starta"}, {"name": "Cytryna", "quantity": 20, "unit": "g; klin, przekrojony na pół"},
+        {"name": "Sos sojowy", "quantity": 5, "unit": "ml; 1 łyżeczka do daikonu"}
+      ],
+      "nutrition": {"kcalPerServingSource": 272, "basis": "Just One Cookbook: szacunkowo 272 kcal na porcję z dwóch; autor podaje 34 g białka i 306 mg sodu. Podawany ryż, miso i sałatka są osobnymi dodatkami i nie są doliczone."},
+      "deviceVariants": [{"device": "Piekarnik z rusztem środkowym", "status": "Wariant źródłowy", "steps": [
+        "Nagrzej piekarnik do 218°C, z rusztem pośrodku. Przy termoobiegu obniż temperaturę do około 203°C. Wyłóż blachę papierem do pieczenia.",
+        "Ułóż filety na talerzu i polej sake z obu stron. Po chwili osusz dokładnie ręcznikiem papierowym, a sake wylej.",
+        "Odmierz sól po masie: sól koszerna Diamond Crystal jest bardziej puszysta niż zwykła drobna sól. Posyp obie strony równomiernie. Odstaw w temperaturze pokojowej na dokładnie 20 minut.",
+        "Osusz kropelki wilgoci, które pojawiły się na powierzchni. Ułóż rybę skórą do dołu na papierze. Piecz 15–20 minut, aż mięso będzie matowe i łatwo rozdzieli się na płatki, a wierzch się zarumieni.",
+        "W czasie pieczenia zetrzyj daikon i odciśnij nadmiar soku. Podawaj rybę z daikonem, cytryną i kilkoma kroplami sosu sojowego."
+      ]}],
+      "coverageGaps": ["272 kcal pochodzi z kalkulatora autora. Podstawowe danie to makrela; ryż i pozostałe dodatki serwowane w opisie nie wchodzą do wartości.", "Brak zweryfikowanego air fryer, grilla zewnętrznego i multicookera. Nie należy przenosić ustawień piekarnika na konkretne urządzenie.", "Temperatura i czas zależą od grubości oraz faktycznej masy filetu; ważenie każdej porcji jest wymagane.", "Makrela jest rybą tłustą z ośćmi i alergenem rybnym; przed podaniem dokładnie sprawdzić ości."],
+      "sources": [{"title": "Grilled Mackerel (Saba Shioyaki)", "publisher": "Just One Cookbook", "url": "https://www.justonecookbook.com/grilled-mackerel-saba-shioyaki/", "accessDate": "2026-12-09", "usedFor": ["2 filety o łącznej masie 280 g", "272 kcal i 306 mg sodu na porcję", "20 minut odpoczynku i pieczenie 218°C"]}]
+    },
+    {
+      "id": "japanese-classic-tamagoyaki-01",
+      "title": "Tamagoyaki — klasyczny japoński omlet zwijany",
+      "category": "Śniadania i dodatki",
+      "yield": {"quantity": 2, "unit": "porcje"}, "servings": 2,
+      "sourceTimesMinutes": {"preparation": 5, "cooking": 10},
+      "ingredients": [
+        {"name": "Jajka", "quantity": 150, "unit": "g bez skorupek; 3 duże jajka po około 50 g"}, {"name": "Cukier", "quantity": 6, "unit": "g; ½ łyżki, można zwiększyć według źródła"},
+        {"name": "Sól", "quantity": 1, "unit": "g; szczypta"}, {"name": "Jasny sos sojowy usukuchi", "quantity": 5, "unit": "ml; 1 łyżeczka"},
+        {"name": "Woda", "quantity": 15, "unit": "ml; 1 łyżka, opcjonalnie dla puszystości"}, {"name": "Olej neutralny", "quantity": 15, "unit": "ml; 1 łyżka do smarowania patelni, użyć cienkiej warstwy"}
+      ],
+      "nutrition": {"kcalPerServingSource": 162, "basis": "Just One Cookbook: szacunkowo 162 kcal na porcję; 3 jajka tworzą 2 porcje. Autor informuje, że dane są wyliczeniem kalkulatora, a nie analizą laboratoryjną."},
+      "deviceVariants": [{"device": "Prostokątna patelnia tamagoyaki lub mała patelnia stalowa", "status": "Wariant źródłowy", "steps": [
+        "Wbij jajka do naczynia z dzióbkiem. Dodaj cukier, szczyptę soli, sos sojowy i wodę. Pałeczkami delikatnie przecinaj białka ruchem zygzakowatym, dotykając dna; nie ubijaj i nie napowietrzaj. Dla gładkiej struktury można przecedzić masę przez drobne sitko.",
+        "Rozgrzej patelnię tamagoyaki na średnim ogniu. Złóż ręcznik papierowy, zanurz w odrobinie oleju i przetrzyj dno oraz boki bardzo cienko. Kropla jajka powinna od razu zasyczeć.",
+        "Wlej cienką warstwę masy, tylko tyle, by przykryć dno. Szybko przechyl patelnię. Gdy wierzch jest jeszcze lekko wilgotny, lecz spód już ścięty, zacznij zwijać omlet od dalszego brzegu w swoją stronę pałeczkami lub łopatką.",
+        "Przesuń zwinięty omlet na dalszy brzeg. Ponownie natłuść odsłonięte dno i przestrzeń pod rulonem. Wlej następną cienką warstwę, unieś rulon, by płynna masa wpłynęła pod spód, a po ścięciu zwiń wszystko w stronę siebie.",
+        "Powtarzaj cienkie warstwy, aż zużyjesz masę, zwykle uzyskując 4 warstwy w małej prostokątnej patelni. Reguluj temperaturę, odsuwając patelnię od palnika, gdy jajko brązowieje za szybko.",
+        "Na końcu uformuj rulon przy ściankach patelni i krótko dopiecz boki. Zdejmij, ostudź kilka minut, a następnie pokrój na porcje."
+      ]}],
+      "coverageGaps": ["162 kcal na porcję pochodzi z kalkulatora autora; wynik zależy od ilości oleju, która pozostaje na patelni lub omlecie.", "Źródło omawia patelnię prostokątną oraz stalową; brak sprawdzonego wariantu piekarnika, air fryer i multicookera.", "Nie ma bezpośrednio bezpiecznego zamiennika tej techniki w urządzeniu, które nie pozwala wylewać cienkich warstw i zwijać ich narzędziem.", "Zwykła patelnia może zmienić wysokość, długość i liczbę warstw; pełna masa jajek jest podana bez skorupek i regulowana."],
+      "sources": [{"title": "Classic Tamagoyaki (Japanese Rolled Omelette)", "publisher": "Just One Cookbook", "url": "https://www.justonecookbook.com/tamagoyaki/", "accessDate": "2026-12-09", "usedFor": ["gramatura 3 jajek i składniki", "162 kcal na porcję", "zwijanie cienkich warstw w patelni tamagoyaki"]}]
+    },
+    {
+      "id": "japanese-chawanmushi-01",
+      "title": "Chawanmushi — jedwabisty japoński krem jajeczny na parze",
+      "category": "Przystawki i dania na parze",
+      "yield": {"quantity": 4, "unit": "kubeczki po 200 ml"}, "servings": 4,
+      "sourceTimesMinutes": {"preparation": 20, "cooking": 30},
+      "ingredients": [
+        {"name": "Polędwiczki z piersi kurczaka", "quantity": 100, "unit": "g; 2 sztuki ze źródła, koniecznie zważyć faktyczną masę"},
+        {"name": "Kamaboko, japońska rolada rybna", "quantity": 80, "unit": "g; 8 cienkich plasterków, orientacyjnie"}, {"name": "Grzyby shimeji", "quantity": 51, "unit": "g; 1,8 oz ze źródła"},
+        {"name": "Mitsuba lub dymka", "quantity": 8, "unit": "g; 4 gałązki mitsuba albo 1 dymka, orientacyjnie"}, {"name": "Orzechy ginkgo gotowane", "quantity": 8, "unit": "g; 8 sztuk, opcjonalnie"},
+        {"name": "Sake", "quantity": 15, "unit": "ml; 1 łyżka do krótkiej marynaty kurczaka"}, {"name": "Jajka", "quantity": 150, "unit": "g bez skorupek; 3 duże jajka"},
+        {"name": "Dashi", "quantity": 375, "unit": "ml; w proporcji 2,5 ml bulionu na każdy 1 g jajka"}, {"name": "Mirin", "quantity": 5, "unit": "ml; 1 łyżeczka"},
+        {"name": "Jasny sos sojowy usukuchi", "quantity": 5, "unit": "ml; 1 łyżeczka"}, {"name": "Sól koszerna", "quantity": 1, "unit": "g; ½ łyżeczki Diamond Crystal lub według tej samej masy"}
+      ],
+      "nutrition": {"kcalPerServingSource": 96, "basis": "Just One Cookbook: szacunkowo 96 kcal na jeden z 4 kubeczków; autor podaje 11 g białka i 397 mg sodu. Kcal to kalkulacja autora."},
+      "deviceVariants": [{"device": "Garnek z pokrywką i koszyczkiem do gotowania na parze / kąpielą wodną", "status": "Wariant źródłowy", "steps": [
+        "Ugotuj dashi i ostudź do temperatury pokojowej lub letniej. Gorący bulion ściąłby jajka. Zważ jajka po wybiciu do naczynia; odmierz bulion w proporcji 2,5 ml na każdy gram jajek, czyli 375 ml dla 150 g.",
+        "Dodaj mirin, sos sojowy i sól. Mieszaj do połączenia, nie napowietrzając. Przecedź przez drobne sitko, aby usunąć pasma białka i uzyskać gładki krem.",
+        "Pokrój kurczaka na kostki około 1,3 cm i wymieszaj z sake; marynuj 10 minut. Pokrój kamaboko na cienkie plasterki, oddziel grzyby shimeji, zawiąż gałązki mitsuba luźno lub pokrój dymkę.",
+        "Ustaw puste kubeczki w dużym garnku i dolej wody do połowy ich wysokości. Wyjmij kubki, przykryj garnek i zagotuj wodę, następnie wyłącz palnik. Ten etap nagrzewa kąpiel wodną równomiernie.",
+        "Rozdziel kurczaka między cztery kubki. Dodaj grzyby i opcjonalne ginkgo, na wierzchu ułóż kamaboko i zioła. Wlej masę jajeczną do około 80% objętości, pozostawiając widoczne dodatki. Zbierz pęcherzyki łyżeczką lub patyczkiem.",
+        "Ponownie zagotuj wodę w garnku, zmniejsz ogień do minimum i sprawdź temperaturę: utrzymuj 80–90°C, bez wrzenia. Ostrożnie włóż kubki, przykryj każdy pokrywką lub folią, a pokrywę garnka pozostaw lekko uchyloną.",
+        "Paruj 20 minut; bez kurczaka źródło podaje 15 minut. Wbij patyczek w środek: powinien wypłynąć klarowny płyn, a krem ma być ścięty i lekko drżący. Jeśli płyn jest mętny, paruj jeszcze krótko i ponów kontrolę.",
+        "Wyjmij kubeczki chwytakiem odpornym na ciepło. Załóż pokrywki i podawaj gorące lub ciepłe małą łyżeczką."
+      ]}],
+      "coverageGaps": ["Gramatury sztuk kamaboko, kurczaka i ziół są orientacyjne; do dokładnego liczenia kalorii oraz czasu należy wprowadzić faktyczne masy.", "96 kcal i makroskładniki są kalkulacją źródła. Wersja wegetariańska wymaga dashi z kombu i pominięcia kurczaka oraz kamaboko; wartości trzeba przeliczyć.", "Źródło opisuje garnek i parowanie; brak zweryfikowanego trybu Instant Pot, piekarnika lub air fryer w tym wariancie.", "Temperatura wody musi być kontrolowana, bo wrzenie powoduje porowaty, ziarnisty krem. Kubeczki i pojemność mogą zmienić czas."],
+      "sources": [{"title": "Chawanmushi (Japanese Savory Steamed Egg Custard)", "publisher": "Just One Cookbook", "url": "https://www.justonecookbook.com/chawanmushi-savory-steamed-egg-custard/", "accessDate": "2026-12-09", "usedFor": ["składniki i 4 kubeczki", "96 kcal na kubeczek", "proporcja 1:2,5 jajko–dashi i parowanie 80–90°C"]}]
+    },
+    {
+      "id": "japanese-daifuku-01",
+      "title": "Daifuku — miękkie mochi nadziewane słodką pastą azuki",
+      "category": "Desery",
+      "yield": {"quantity": 12, "unit": "sztuk"}, "servings": 12,
+      "sourceTimesMinutes": {"preparation": 30, "cooking": 3, "chilling": 15},
+      "ingredients": [
+        {"name": "Mąka shiratamako lub mochiko", "quantity": 115, "unit": "g; przybliżony przelicznik ¾ szklanki, sprawdzić masę opakowania"},
+        {"name": "Cukier", "quantity": 50, "unit": "g; przybliżony przelicznik ¼ szklanki"}, {"name": "Woda", "quantity": 180, "unit": "ml; ¾ szklanki"},
+        {"name": "Skrobia ziemniaczana lub kukurydziana", "quantity": 64, "unit": "g; przybliżony przelicznik ½ szklanki, do podsypywania"},
+        {"name": "Słodka pasta z czerwonej fasoli azuki (anko)", "quantity": 360, "unit": "g; przybliżony przelicznik 1½ szklanki, do nadzienia"}
+      ],
+      "nutrition": {"kcalPerServingSource": 140, "basis": "Just One Cookbook: szacunkowo 140 kcal na 1 sztukę z partii 12 daifuku. Dane pochodzą z kalkulatora autora; marka i wilgotność anko wpływają na wynik."},
+      "deviceVariants": [{"device": "Mikrofalówka i blat podsypany skrobią", "status": "Wariant źródłowy", "steps": [
+        "Podziel pastę anko na 12 równych porcji, najlepiej zważyć całą masę i odmierzać po 30 g. Uformuj kulki, przykryj i schładzaj, by łatwiej zawijać je w ciasto.",
+        "W misce odpornej na mikrofalówkę połącz shiratamako z cukrem. Wlej wodę i mieszaj trzepaczką, aż nie będzie suchych grudek. Przykryj luźno folią odporną na mikrofalę z małym otworem wentylacyjnym.",
+        "Podgrzewaj zgodnie z metodą źródłową krótkimi cyklami, mieszając silikonową łopatką między cyklami, aż ciasto stanie się sprężyste, kleiste i prawie przejrzyste. Sama moc urządzenia nie została podana, więc kontroluj stan, nie kopiuj jednego czasu do wszystkich mikrofalówek.",
+        "Obficie oprósz blat i wałek skrobią. Przełóż gorące ciasto, posyp wierzch i rozwałkuj na cienki, równy placek. Odstaw do lekkiego przestudzenia, ale nie dopuszczaj do wyschnięcia.",
+        "Wytnij około 12 krążków. Ułóż każdy na kawałku folii, połóż po jednej porcji anko na środku i zbierz przeciwległe brzegi ciasta nad nadzieniem. Zaciśnij szew i odwróć łączeniem do dołu.",
+        "Oprósz zamknięcie skrobią i strząśnij jej nadmiar. Pozostaw do pełnego ostygnięcia. Przechowuj szczelnie w chłodnym miejscu i zjedz w ciągu 2 dni; chłodzenie w lodówce może utwardzić mochi."
+      ]}],
+      "coverageGaps": ["Źródłowe miary mąki, cukru i pasty podano w szklankach; gramatury są przeliczeniem roboczym i powinny być potwierdzone przez ważenie konkretnych produktów.", "140 kcal/sztuka jest wyliczeniem kalkulatora autora; ½ szklanki skrobi do podsypania nie oznacza, że cała skrobia zostaje spożyta.", "Źródło podaje również gotowanie na parze; brak zweryfikowanych parametrów dla konkretnego modelu mikrofalówki/tabletu i dla innych urządzeń.", "Mochi jest bardzo kleiste i może stwarzać ryzyko zadławienia; podawać małe kawałki, szczególnie dzieciom i osobom z problemami połykania."],
+      "sources": [{"title": "Daifuku Mochi", "publisher": "Just One Cookbook", "url": "https://www.justonecookbook.com/daifuku/", "accessDate": "2026-12-09", "usedFor": ["12 sztuk i składniki", "140 kcal na sztukę", "przygotowanie ciasta, nadziewanie i przechowywanie"]}]
+    },
+    {
+      "id": "japanese-takoyaki-01",
+      "title": "Takoyaki — kuliste przekąski z ośmiornicą",
+      "category": "Przekąski i street food",
+      "yield": {"quantity": 26, "unit": "sztuk"}, "servings": 26,
+      "sourceTimesMinutes": {"preparation": 15, "cooking": 20},
+      "ingredients": [
+        {"name": "Ośmiornica gotowana", "quantity": 119, "unit": "g; 4,2 oz; pokrojona w kostkę około 1,3 cm"},
+        {"name": "Mąka pszenna", "quantity": 120, "unit": "g; przybliżony przelicznik 1 szklanki"}, {"name": "Proszek do pieczenia", "quantity": 8, "unit": "g; 2 łyżeczki"},
+        {"name": "Sól koszerna", "quantity": 1, "unit": "g; ½ łyżeczki Diamond Crystal lub równa masa zwykłej soli"},
+        {"name": "Jajka", "quantity": 100, "unit": "g bez skorupek; 2 duże jajka"}, {"name": "Sos sojowy", "quantity": 5, "unit": "ml; 1 łyżeczka"},
+        {"name": "Dashi", "quantity": 360, "unit": "ml; 1½ szklanki"}, {"name": "Płatki bonito katsuobushi", "quantity": 8, "unit": "g; około ¼ szklanki, zmielone"},
+        {"name": "Dymka", "quantity": 30, "unit": "g; 2 sztuki, cienko pokrojone"}, {"name": "Marynowany czerwony imbir", "quantity": 15, "unit": "g; 1 łyżka, drobno posiekana"},
+        {"name": "Olej neutralny", "quantity": 30, "unit": "ml; 2 łyżki do obfitego natłuszczenia formy"}, {"name": "Tenkasu, chrupiące okruchy tempury", "quantity": 30, "unit": "g; przybliżony przelicznik ⅓ szklanki"},
+        {"name": "Sos takoyaki", "quantity": 120, "unit": "ml; ½ szklanki do podania, ilość faktycznie zjedzona zależy od polania"},
+        {"name": "Majonez Kewpie, aonori i dodatkowe bonito", "quantity": 0, "unit": "do podania; ilości dobierane, kalorie dodatkowych polew nie są osobno podane"}
+      ],
+      "nutrition": {"kcalPerServingSource": 51, "basis": "Just One Cookbook: szacunkowo 51 kcal na 1 kulkę, 26 sztuk w partii. To wyliczenie autora; źródło nie rozstrzyga osobno, jak obficie doliczono sos i majonez."},
+      "deviceVariants": [{"device": "Elektryczna lub żeliwna patelnia do takoyaki z półokrągłymi gniazdami", "status": "Wariant źródłowy", "steps": [
+        "Zmiel płatki katsuobushi na drobny proszek. Pokrój dymkę i marynowany imbir. Ośmiornicę potnij w małe kawałki około 1,3 cm, by łatwo mieściły się w gniazdach i były wygodne do gryzienia.",
+        "Wymieszaj mąkę, proszek do pieczenia i sól. W osobnym naczyniu połącz jajka, sos sojowy i dashi. Wlej płyn do mąki i krótko mieszaj do uzyskania rzadkiego ciasta bez suchych kieszeni.",
+        "Rozgrzej płytę do około 200°C. Pędzelkiem obficie natłuść okrągłe gniazda i płaską powierzchnię wokół nich. Wlej ciasto do pełna, nawet lekko ponad krawędzie.",
+        "Włóż po 1–3 kawałki ośmiornicy do każdego gniazda, zależnie od ich wielkości. Posyp proszkiem katsuobushi, tenkasu, dymką i imbirem.",
+        "Po około 3 minutach, gdy spód się zetnie i lekko zrumieni, cienkim patyczkiem natnij ciasto pomiędzy kulkami. Obróć każdą o 90° w stronę dna gniazda, a luźne ciasto wepchnij do środka. Pozwól, by płynne ciasto wypłynęło i utworzyło kolejną ściankę.",
+        "Po około 4 minutach obróć każdą kulkę o kolejne 90°. Zamieniaj kulki miejscami w gniazdach, bo domowe płyty nagrzewają się nierówno. Smaż jeszcze około 4 minuty, obracając do równomiernego złocistego koloru.",
+        "Przenieś na talerz. Polej sosem takoyaki i majonezem, posyp aonori oraz dodatkowym katsuobushi. Podawaj natychmiast, ostrzegając, że środek jest bardzo gorący."
+      ]}],
+      "coverageGaps": ["Objętości mąki, tenkasu i sosu przełożono orientacyjnie na gramy/ml; kalorie 51 kcal są na kulkę, a górna polewa może istotnie zwiększyć energię i sód.", "Nie ma zatwierdzonego wariantu do air fryer, zwykłego piekarnika ani multicookera. Czytelny kształt wymaga płyty z gniazdami.", "Rozkład temperatury w domowej płycie jest nierówny; kontroluj rumienienie i rotuj kulki między polami.", "Ośmiornica i dashi mogą zawierać alergeny; sprawdzić skład gotowego bulionu, sosu, bonito i majonezu."],
+      "sources": [{"title": "Takoyaki (Grilled Octopus Balls)", "publisher": "Just One Cookbook", "url": "https://www.justonecookbook.com/takoyaki-recipe/", "accessDate": "2026-12-09", "usedFor": ["gramatury i wydajność 26 sztuk", "51 kcal na sztukę", "kształtowanie kulek i kolejność obracania na płycie"]}]
+    }
+  ]
+}

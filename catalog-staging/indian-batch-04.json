@@ -1,0 +1,119 @@
+{
+  "batchId": "indian-04",
+  "purpose": "Czwarta pula indyjska: przekąska z warzyw smażonych w cieście oraz dwa odmienne curry z krewetkami.",
+  "cuisine": "Indyjska",
+  "recipes": [
+    {
+      "id": "indian-vegetable-pakora-01",
+      "title": "Warzywne pakory z kalafiorem, ziemniakiem i bakłażanem",
+      "category": "Przekąski",
+      "yield": {"quantity": 6, "unit": "porcji"},
+      "servings": 6,
+      "sourceTimesMinutes": {"preparation": 25, "cooking": 25},
+      "ingredients": [
+        {"name": "Zielona papryczka chili", "quantity": 1, "unit": "szt., posiekana"},
+        {"name": "Imbir", "quantity": 20, "unit": "g"},
+        {"name": "Pomidor", "quantity": 1, "unit": "szt., posiekany"},
+        {"name": "Mąka z ciecierzycy", "quantity": 200, "unit": "g"},
+        {"name": "Chili mielone", "quantity": 3, "unit": "g, 1½ łyżeczki"},
+        {"name": "Garam masala", "quantity": 3, "unit": "g, 1½ łyżeczki"},
+        {"name": "Kolendra mielona", "quantity": 3, "unit": "g, 1½ łyżeczki"},
+        {"name": "Ziemniaki", "quantity": 300, "unit": "g, 2 średnie, obrane"},
+        {"name": "Bakłażan", "quantity": 150, "unit": "g, około połowy sztuki"},
+        {"name": "Kalafior", "quantity": 350, "unit": "g, około połowy główki"},
+        {"name": "Cebula", "quantity": 1, "unit": "duża sztuka, cienko pokrojona"},
+        {"name": "Sok z cytryny", "quantity": 15, "unit": "ml, z połowy cytryny"},
+        {"name": "Olej roślinny", "quantity": 500, "unit": "ml, do smażenia; zużycie i wchłonięcie do zmierzenia"}
+      ],
+      "nutrition": {"kcalPerServingSource": 309, "basis": "BBC Good Food: 309 kcal na porcję przy podziale na 6; chutney do podania nie jest uwzględniony."},
+      "deviceVariants": [
+        {"device": "Garnek do głębokiego smażenia", "status": "Źródłowy wariant", "steps": [
+          "Zblenduj chili, imbir i pomidora z 1–2 łyżkami wody na pastę. Ziemniaki i bakłażana pokrój w cienkie ćwierćplasterki, a kalafior podziel na małe, podobnej wielkości różyczki.",
+          "Wsyp mąkę z ciecierzycy do dużej miski. Dodaj pastę, mielone chili, garam masalę, kolendrę i około 1 łyżeczki soli. Wymieszaj z warzywami i cebulą, aby każdy kawałek pokrył się suchymi składnikami.",
+          "Dodawaj wodę po łyżce, mieszając dłonią, aż powstanie wilgotna, lepka masa, która spaja warzywa, ale nie spływa z nich jak rzadkie ciasto. Skrop sokiem z cytryny.",
+          "Napełnij ciężki garnek olejem najwyżej do jednej trzeciej wysokości. Rozgrzej do 180°C i sprawdź termometrem kuchennym. Nie zostawiaj rozgrzanego oleju bez nadzoru.",
+          "Zwilżoną łyżką nabieraj niewielkie porcje masy, lekko ściskając, i ostrożnie opuszczaj do oleju. Nie przepełniaj garnka; smaż małymi partiami, aby temperatura oleju nie spadła gwałtownie.",
+          "Smaż około 5–7 minut, obracając, aż panierka będzie głęboko złota, a ziemniaki i kalafior miękkie po nakłuciu. Przekrój największą pakorę, aby sprawdzić środek.",
+          "Odsączaj na ręczniku papierowym. Powtarzaj partiami i podawaj gorące z chutney; dodatki są oddzielne od źródłowych kalorii."
+        ]}
+      ],
+      "coverageGaps": ["Źródło nie podaje dokładnej objętości wody do związania masy; dodawać stopniowo, aby pakory nie rozpadały się w oleju.", "500 ml oleju to ilość do naczynia, nie ilość spożyta; rzeczywiste kcal zależą od absorpcji tłuszczu i wymagają pomiaru po usmażeniu.", "309 kcal na porcję nie obejmuje chutney.", "Brak źródłowo zweryfikowanego wariantu piekarnika lub air fryer; nie przenosić automatycznie czasu ani kalorii na te urządzenia."],
+      "sources": [{"title": "Pakora", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/pakora", "accessDate": "2026-12-09", "usedFor": ["składniki", "kcal/porcję", "czas i technikę smażenia"]}]
+    },
+    {
+      "id": "indian-kerala-prawn-curry-01",
+      "title": "Keralijskie curry z krewetkami, kokosem i gorczycą",
+      "category": "Dania główne",
+      "yield": {"quantity": 2, "unit": "porcje"},
+      "servings": 2,
+      "sourceTimesMinutes": {"preparation": 20, "cooking": 15},
+      "ingredients": [
+        {"name": "Czerwone chili", "quantity": 2, "unit": "szt., bez pestek, wzdłuż na ćwiartki"},
+        {"name": "Czerwona cebula", "quantity": 1, "unit": "mała sztuka, posiekana"},
+        {"name": "Świeży imbir", "quantity": 15, "unit": "g, obrany i posiekany"},
+        {"name": "Olej roślinny", "quantity": 15, "unit": "ml, 1 łyżka"},
+        {"name": "Czarna gorczyca", "quantity": 2, "unit": "g, 1 łyżeczka"},
+        {"name": "Nasiona kozieradki", "quantity": 1, "unit": "g, ½ łyżeczki"},
+        {"name": "Liście curry", "quantity": 14, "unit": "szt., świeże lub suszone"},
+        {"name": "Kurkuma", "quantity": 1, "unit": "g, ½ łyżeczki"},
+        {"name": "Czarny pieprz", "quantity": 1, "unit": "g, grubo rozgnieciony"},
+        {"name": "Duże krewetki", "quantity": 250, "unit": "g, surowe, obrane"},
+        {"name": "Mleczko kokosowe light", "quantity": 150, "unit": "ml"},
+        {"name": "Sok z limonki", "quantity": 10, "unit": "ml, do smaku"},
+        {"name": "Kolendra świeża", "quantity": 10, "unit": "g"}
+      ],
+      "nutrition": {"kcalPerServingSource": 294, "basis": "BBC Good Food: 294 kcal na porcję curry; gotowany ryż basmati do podania jest dodatkowy i nieuwzględniony."},
+      "deviceVariants": [
+        {"device": "Robot kuchenny i ciężka patelnia", "status": "Źródłowy wariant", "steps": [
+          "Usuń pestki z chili. Zmiksuj chili, cebulę i obrany imbir z 3 łyżkami wody na możliwie gładką pastę. Zeskrob składniki ze ścianek, jeśli przykleją się do misy.",
+          "Rozgrzej olej w ciężkiej patelni lub woku. Wsyp gorczycę, kozieradkę i liście curry; smaż około 10 sekund, aż nasiona zaczną strzelać. Zachowaj dystans od patelni.",
+          "Zmniejsz ogień i dodaj pastę cebulową. Smaż bez rumienienia około 5 minut, mieszając. Jeśli zaczyna przywierać, dolej łyżkę wody.",
+          "Dodaj kurkumę i rozgnieciony czarny pieprz. Mieszaj kilkanaście sekund, by uwolnić aromat przypraw, lecz nie dopuść do przypalenia kurkumy.",
+          "Dodaj obrane krewetki i wlej mleczko kokosowe. Doprowadź do delikatnego simmeru, cały czas mieszając. Gotuj krótko, aż krewetki zmienią kolor z szarego na różowy i będą całkowicie ugotowane; nie przedłużaj, bo staną się gumowate.",
+          "Skrop sokiem z limonki, posyp kolendrą i podaj z osobno ugotowanym ryżem. Ryż dolicza się do kcal oddzielnie."
+        ]}
+      ],
+      "coverageGaps": ["Wysoka źródłowa sól: 2,76 g na porcję; wartość pozostawiona jawnie i wymaga ostrożnego doprawienia bez dosalania.", "Źródło wymienia gotowany ryż do podania, ale nie określa jego ilości ani kalorii.", "Krewetki powinny być ważone po obraniu; źródłowa masa 250 g opisuje już produkt jadalny.", "Brak zweryfikowanego wariantu piekarnika, air fryer i multicookera."],
+      "sources": [{"title": "Kerala prawn curry", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/kerala-prawn-curry", "accessDate": "2026-12-09", "usedFor": ["gramatury", "kcal/porcję", "czas i technikę curry"]}]
+    },
+    {
+      "id": "indian-prawn-pea-tomato-curry-01",
+      "title": "Curry z krewetkami, groszkiem i świeżym pomidorem",
+      "category": "Dania główne",
+      "yield": {"quantity": 4, "unit": "porcje"},
+      "servings": 4,
+      "sourceTimesMinutes": {"preparation": 5, "cooking": 15},
+      "ingredients": [
+        {"name": "Olej roślinny", "quantity": 15, "unit": "ml, 1 łyżka"},
+        {"name": "Cebula", "quantity": 2, "unit": "szt., każda na 6 cząstek"},
+        {"name": "Dojrzałe pomidory", "quantity": 6, "unit": "szt., każdy na 8 cząstek"},
+        {"name": "Świeży imbir", "quantity": 30, "unit": "g, posiekany"},
+        {"name": "Czosnek", "quantity": 6, "unit": "ząbków, grubo posiekanych"},
+        {"name": "Pasta curry tikka masala", "quantity": 45, "unit": "ml, 3 łyżki"},
+        {"name": "Krewetki tygrysie surowe, obrane", "quantity": 400, "unit": "g"},
+        {"name": "Groszek mrożony", "quantity": 250, "unit": "g"},
+        {"name": "Kolendra świeża", "quantity": 15, "unit": "g, mały pęczek"},
+        {"name": "Ryż basmati lub chapati", "quantity": 0, "unit": "opcjonalnie do podania, kcal osobno"}
+      ],
+      "nutrition": {"kcalPerServingSource": 210, "basis": "BBC Good Food: 210 kcal na porcję curry; ryż lub chapati do podania jest poza wartością."},
+      "deviceVariants": [
+        {"device": "Patelnia", "status": "Źródłowy wariant", "steps": [
+          "Rozgrzej olej na patelni na średnim ogniu. Dodaj cząstki cebuli i smaż około 5 minut, aż będą miękkie i zaczną się rumienić na brzegach.",
+          "W międzyczasie odłóż 8 cząstek pomidora. Zmiksuj pozostałe pomidory z imbirem i czosnkiem na rzadką, aromatyczną masę.",
+          "Dodaj pastę curry do cebuli i smaż około 30 sekund, stale mieszając, aby przyprawy uwolniły aromat. Wlej zmiksowaną masę pomidorową, dodaj odłożone cząstki i doprowadź do wyraźnego bulgotania.",
+          "Gotuj sos na dość mocnym ogniu około 5 minut, mieszając regularnie, żeby nie przywarł. Dodaj krewetki oraz mrożony groszek i zmniejsz ogień do spokojnego simmeru.",
+          "Gotuj tylko do chwili, gdy krewetki staną się różowe, nieprzezroczyste i całkowicie ugotowane. Rozetnij największą w najszerszym miejscu, jeśli nie masz pewności; unikaj długiego gotowania.",
+          "Posyp posiekaną kolendrą i podawaj z ryżem lub chapati. Źródłowe 210 kcal dotyczy samego curry i nie zawiera dodatku skrobiowego."
+        ]},
+        {"device": "Wolnowar", "status": "Źródłowy wariant z dodatkowym czasem", "steps": [
+          "Zmiksuj olej, imbir, czosnek, pastę curry i wszystkie pomidory oprócz 8 odłożonych cząstek. Przełóż masę do misy wolnowaru i wmieszaj cebulę.",
+          "Przykryj i gotuj na ustawieniu High przez 3 godziny. Dodaj pozostałe cząstki pomidora, krewetki i groszek.",
+          "Przykryj ponownie i gotuj jeszcze 30–60 minut, kontrolując krewetki. Zakończ gotowanie, gdy będą różowe i całkowicie ugotowane; dłuższy czas może pogorszyć ich teksturę.",
+          "Posyp świeżą kolendrą i podawaj z ryżem lub chapati, których kalorie należy dodać osobno."
+        ]}
+      ],
+      "coverageGaps": ["Curry z pastą sklepową może mieć zróżnicowaną sól i kaloryczność; źródłowe 210 kcal należy wiązać z konkretną pastą tikka masala.", "Ryż basmati i chapati są dodatkami poza bazowym obliczeniem kcal.", "Dla wolnowaru źródło dopuszcza czas 30–60 minut po dodaniu krewetek; kontrolować ich dogotowanie i nie przedłużać ponad potrzebę.", "Brak zweryfikowanego wariantu air fryer i piekarnika."],
+      "sources": [{"title": "Prawn, pea & tomato curry", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/prawn-pea-tomato-curry", "accessDate": "2026-12-09", "usedFor": ["gramatury", "kcal/porcję", "wariant patelni i wolnowaru"]}]
+    }
+  ]
+}

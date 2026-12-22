@@ -1,0 +1,42 @@
+{
+  "batchId": "thai-08",
+  "purpose": "Domknięcie puli tajskiej: klasyczny kai jeow, puszysty omlet smażony na mocnym ogniu.",
+  "cuisine": "Tajska",
+  "recipes": [
+    {
+      "id": "thai-kai-jeow-omelette-01",
+      "title": "Kai jeow — tajski omlet z sosem rybnym",
+      "category": "Dania główne i jajeczne",
+      "yield": {"quantity": 2, "unit": "porcje"},
+      "servings": 2,
+      "sourceTimesMinutes": {"preparation": 5, "cooking": 5},
+      "ingredients": [
+        {"name": "Jaja kurze", "quantity": 100, "unit": "g bez skorupek; 2 duże jaja źródłowe, zważyć zawartość"},
+        {"name": "Sos rybny", "quantity": 5, "unit": "ml; 1 łyżeczka"},
+        {"name": "Olej rzepakowy lub arachidowy", "quantity": 55, "unit": "ml; źródłowe ¼ cup do smażenia; ilość faktycznie wchłonięta jest niższa i zmienna"},
+        {"name": "Ryż jaśminowy ugotowany", "quantity": 0, "unit": "opcjonalnie do podania; poza kaloriami omletu"},
+        {"name": "Sriracha", "quantity": 0, "unit": "opcjonalnie do podania; poza kaloriami omletu"}
+      ],
+      "nutrition": {"kcalPerServingSource": 325, "basis": "Rachel Cooks Thai podaje 325 kcal na porcję i 2 porcje z receptury na 2 jaja oraz ¼ cup oleju. To wyliczenie strony dla dużej ilości oleju, którego realna absorpcja zależy od średnicy patelni, temperatury i odsączenia; ryż i sriracha do podania są poza daniem."},
+      "deviceVariants": [
+        {"device": "Wok lub mała głęboka patelnia", "status": "Wariant źródłowy", "steps": [
+          "Odmierz składniki i rozbij jaja do miski. Dodaj sos rybny, po czym energicznie ubijaj widelcem około minuty, aż masa będzie równomierna i pokryta drobnymi pęcherzykami. Napowietrzenie pomaga uzyskać lekki środek.",
+          "Wlej olej na wok lub patelnię i ogrzewaj na dużym ogniu. Zachowaj odstęp od twarzy i dłoni: mokra masa jajeczna może gwałtownie pryskać w gorącym oleju.",
+          "Sprawdź temperaturę, upuszczając z widelca jedną kroplę masy. Jeśli natychmiast mocno syczy i się ścina, olej jest gotowy. Jeżeli kropla tylko leży, odczekaj chwilę i sprawdź ponownie.",
+          "Wlej masę jajeczną na środek gorącego oleju. Powinna od razu napuszyć się i zaszumić. Delikatnie poruszaj patelnią, aby surowe jajo dotknęło oleju, ale nie rozrywaj omletu.",
+          "Smaż do głębokiego złotego koloru i ścięcia spodu. Wsuń szeroką łopatkę pod całość i jednym zdecydowanym ruchem odwróć. Smaż drugą stronę, aż będzie złota i bez płynnego jaja w środku.",
+          "Wyjmij na kratkę lub papier kuchenny, pozwól nadmiarowi oleju odpłynąć i podziel na dwie porcje. Podawaj od razu; ryż i srirachę waż oraz licz osobno, jeśli mają wejść do kalkulacji posiłku."
+        ]}
+      ],
+      "coverageGaps": [
+        "To tradycyjny prosty wariant jajka z sosem rybnym; szczypior, szalotka i mięso mielone są osobnymi popularnymi odmianami, nie są częścią tego rekordu.",
+        "Wartość 325 kcal na porcję pochodzi z kalkulacji źródłowej z ¼ cup oleju na 2 porcje. Absorpcja tłuszczu i odsączenie są zmienne; dla dokładniejszego wyniku należy zważyć olej przed i po smażeniu oraz zanotować pozostałość na patelni.",
+        "Źródło mierzy jaja sztukami; masa 100 g jest wartością startową. Zważ rzeczywistą masę jaj bez skorupek.",
+        "Potwierdzony jest tylko wariant w woku/patelni z dużą ilością oleju. Piekarnik, multicooker i air fryer nie odtworzą wiarygodnie charakterystycznego napuszenia bez osobnych prób."
+      ],
+      "sources": [
+        {"title": "Thai Omelette | Kai Jeow", "publisher": "Rachel Cooks Thai", "url": "https://rachelcooksthai.com/thai-omelet/", "accessDate": "2026-12-09", "usedFor": ["proporcje dwóch jaj, sosu rybnego i ¼ cup oleju", "325 kcal na porcję", "ubijanie do piany i smażenie w bardzo gorącym oleju", "opis tradycyjnego wariantu i podania"]}
+      ]
+    }
+  ]
+}

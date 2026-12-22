@@ -1,0 +1,90 @@
+{
+  "batchId": "indian-07",
+  "purpose": "Siódma pula indyjska: Goan lamb vindaloo, ziemniaki Bombay z pomidorami oraz mrożone kulfi z karmelizowanymi bananami.",
+  "cuisine": "Indyjska",
+  "recipes": [
+    {
+      "id": "indian-lamb-vindaloo-01",
+      "title": "Goańskie vindaloo z jagnięciną, chili i ziemniakiem",
+      "category": "Dania główne",
+      "yield": {"quantity": 4, "unit": "porcje"}, "servings": 4,
+      "sourceTimesMinutes": {"preparation": 30, "cooking": 60, "marinatingHours": 12},
+      "ingredients": [
+        {"name": "Jagnięcina z karkówki", "quantity": 500, "unit": "g, kostka"}, {"name": "Olej rzepakowy", "quantity": 120, "unit": "ml, 120 ml; zużycie do pomiaru"},
+        {"name": "Cebula", "quantity": 250, "unit": "g, plasterki"}, {"name": "Czosnek", "quantity": 4, "unit": "ząbki, grubo posiekane"},
+        {"name": "Imbir", "quantity": 25, "unit": "g, grubo posiekany"}, {"name": "Ziemniak", "quantity": 1, "unit": "średni, kostka"},
+        {"name": "Bulion", "quantity": 240, "unit": "ml, podgrzany; ilość dopasować do mięsa"}, {"name": "Kolendra świeża", "quantity": 10, "unit": "g, posiekana"},
+        {"name": "Kardamon", "quantity": 2, "unit": "łyżeczki nasion"}, {"name": "Goździki", "quantity": 2, "unit": "łyżeczki"},
+        {"name": "Kolendra w ziarnach", "quantity": 2, "unit": "łyżeczki"}, {"name": "Kumin w ziarnach", "quantity": 1, "unit": "łyżeczka"},
+        {"name": "Kurkuma", "quantity": 1, "unit": "łyżeczka"}, {"name": "Ocet słodowy", "quantity": 15, "unit": "ml, 1 łyżka"},
+        {"name": "Chili suszone czerwone", "quantity": 40, "unit": "g, bez ogonków i nasion; ilość zmienić według ostrości"},
+        {"name": "Zielone warzywa", "quantity": 0, "unit": "opcjonalnie do podania"}, {"name": "Czerwona cebula smażona", "quantity": 0, "unit": "opcjonalnie do podania"}
+      ],
+      "nutrition": {"kcalPerServingSource": 437, "basis": "BBC Good Food: 437 kcal na porcję; źródło opisuje wydajność 4–6 porcji, więc podstawę dokładnego podziału kcal trzeba potwierdzić."},
+      "deviceVariants": [{"device": "Blender, patelnia i ciężki rondel", "status": "Źródłowy wariant", "steps": [
+        "Zmiel kardamon, goździki, kolendrę w ziarnach, kumin, kurkumę, ocet i suszone chili w blenderze lub moździerzu na możliwie gładką pastę. Jeśli masa jest zbyt sucha, dodaj łyżeczkę wody.",
+        "Wetrzyj połowę pasty w jagnięcinę. Przykryj i marynuj w lodówce przez noc, co najmniej 8 godzin, aby ostre przyprawy i ocet przeniknęły mięso.",
+        "Rozgrzej większą część oleju w ciężkim rondlu na średnim ogniu. Dodaj cebulę, czosnek i imbir. Smaż powoli, aż cebula będzie przezroczysta i miękka.",
+        "Dodaj pozostałą pastę curry i mieszaj kilka minut, aż przyprawy zaczną intensywnie pachnieć. Zmniejsz ogień, wmieszaj ziemniaka w kostkę i smaż około 5 minut.",
+        "Wlej bulion i gotuj na małym ogniu, aż ziemniak będzie miękki. Rozgnieć część ziemniaka łopatką, by zagęścić sos. Dodaj posiekaną kolendrę, zdejmij z ognia, ostudź i schładzaj w lodówce przez noc.",
+        "Następnego dnia rozgrzej pozostały olej na patelni. Osusz i dopraw jagnięcinę, obsmaż z każdej strony, aż będzie złota i zacznie mięknąć. Wlej schłodzony sos i soki z mięsa.",
+        "Duś pod przykryciem na małym ogniu, aż jagnięcina będzie miękka; w razie potrzeby dolej trochę gorącego bulionu. Podawaj z kolendrą, zielonymi warzywami i lekko smażoną czerwoną cebulą."
+      ]}],
+      "coverageGaps": ["Źródłowa porcja kcal jest podana przy wydajności 4–6; ustalić bazowy rozmiar porcji przed użyciem wartości 437 kcal.", "120 ml oleju jest ilością całkowitą; niewchłonięty olej wpływa na rzeczywistą energię dania.", "Źródło zaleca 40 g suszonego chili, co jest bardzo ostre; zmianę ilości należy odzwierciedlić w przeliczeniu kalorii i ostrości.", "Ziemniak ma niepodaną masę; do obliczeń zważ średnią sztukę po obraniu."],
+      "sources": [{"title": "Lamb vindaloo", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/lamb-vindaloo", "accessDate": "2026-12-09", "usedFor": ["gramatury", "kcal/porcję", "czas i technikę"]}]
+    },
+    {
+      "id": "indian-bombay-potatoes-01",
+      "title": "Bombay potatoes z pomidorami, gorczycą i świeżą kolendrą",
+      "category": "Dodatki",
+      "yield": {"quantity": 4, "unit": "porcje"}, "servings": 4,
+      "sourceTimesMinutes": {"preparation": 15, "cooking": 25},
+      "ingredients": [
+        {"name": "Imbir", "quantity": 15, "unit": "g, starty"}, {"name": "Czosnek", "quantity": 2, "unit": "duże ząbki"},
+        {"name": "Pomidory gałązkowe", "quantity": 6, "unit": "duże, przekrojone, bez pestek"}, {"name": "Ziemniaki młode", "quantity": 800, "unit": "g, przekrojone na pół"},
+        {"name": "Olej słonecznikowy", "quantity": 45, "unit": "ml, 3 łyżki"}, {"name": "Cebula", "quantity": 1, "unit": "duża, cienkie piórka"},
+        {"name": "Chili zielone", "quantity": 2, "unit": "szt., bez pestek, paski"}, {"name": "Gorczyca czarna", "quantity": 2, "unit": "g, 1 łyżeczka"},
+        {"name": "Kolendra mielona", "quantity": 4, "unit": "g, 2 łyżeczki"}, {"name": "Kurkuma", "quantity": 1, "unit": "g, ½ łyżeczki"},
+        {"name": "Kumin mielony", "quantity": 2, "unit": "g, 1 łyżeczka"}, {"name": "Garam masala", "quantity": 4, "unit": "g, 2 łyżeczki"},
+        {"name": "Kolendra świeża", "quantity": 15, "unit": "g, mały pęczek"}
+      ],
+      "nutrition": {"kcalPerServingSource": 268, "basis": "BBC Good Food: 268 kcal na jedną z 4 porcji; przepis jest wegański i może być podany jako dodatek."},
+      "deviceVariants": [{"device": "Garnek, blender i patelnia", "status": "Źródłowy wariant", "stepTimersMinutes": {"4":2}, "steps": [
+        "Zmiksuj imbir, czosnek i cztery z sześciu pomidorów na gładką masę. Pozostałe dwa pomidory zachowaj, aby dodać kawałki pod koniec.",
+        "Włóż ziemniaki do dużego rondla, zalej zimną wodą i doprowadź do lekkiego wrzenia. Gotuj 8–10 minut, aż będą prawie miękkie, ale nie rozgotowane. Odcedź i pozostaw na kilka minut do odparowania.",
+        "W tym czasie rozgrzej olej na dużej nieprzywierającej patelni. Dodaj cebulę i smaż około 15 minut, mieszając, aż będzie miękka, złocista i lekko skarmelizowana.",
+        "Dodaj zielone chili, gorczycę, mieloną kolendrę, kurkumę, kumin i garam masalę. Smaż jeszcze 2 minuty, ciągle mieszając, by przyprawy się nie przypaliły.",
+        "Wlej zmiksowaną masę pomidorową i doprowadź do łagodnego simmeru. Ostrożnie dodaj ziemniaki oraz pozostałe pomidory. Mieszaj, by sos oblepił powierzchnię ziemniaków.",
+        "Duś kilka minut, aż ziemniaki będą gorące, a sos gęsty. Posyp świeżą kolendrą i podaj jako dodatek do curry, grillowanego mięsa lub naan."
+      ]}],
+      "coverageGaps": ["268 kcal na porcję może zostać użyte jako dodatek lub lekkie danie; nie obejmuje curry ani pieczywa podawanego obok.", "Źródło podaje 6 pomidorów bez gramatury; przy dużym rozmiarze masa pomidorów może istotnie się różnić.", "Ziemniaki młode ważyć przed gotowaniem; czas wstępnego gotowania zależy od wielkości połówek.", "Brak wariantu air fryer lub multicooker."],
+      "sources": [{"title": "Bombay potatoes", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/bombay-potatoes", "accessDate": "2026-12-09", "usedFor": ["gramatury", "kcal/porcję", "czas i metodę"]}]
+    },
+    {
+      "id": "indian-kulfi-malted-caramel-bananas-01",
+      "title": "Maltowe kulfi z karmelizowanymi bananami i orzeszkami",
+      "category": "Desery",
+      "yield": {"quantity": 4, "unit": "porcje"}, "servings": 4,
+      "sourceTimesMinutes": {"preparation": 10, "cooking": 20, "freezingHours": 12},
+      "ingredients": [
+        {"name": "Jaggery lub cukier palmowy", "quantity": 130, "unit": "g"}, {"name": "Mleko evaporated", "quantity": 300, "unit": "ml"},
+        {"name": "Śmietanka 30–36%", "quantity": 300, "unit": "ml"}, {"name": "Napój słodowy w proszku", "quantity": 20, "unit": "g, np. Horlicks"},
+        {"name": "Sól", "quantity": 5, "unit": "g, 1 łyżeczka"}, {"name": "Orzeszki ziemne solone", "quantity": 100, "unit": "g, posiekane"},
+        {"name": "Cukier", "quantity": 30, "unit": "g, do karmelu"}, {"name": "Miód", "quantity": 60, "unit": "ml"},
+        {"name": "Olej kokosowy", "quantity": 10, "unit": "ml"}, {"name": "Banany", "quantity": 2, "unit": "szt., plastry 1 cm"}
+      ],
+      "nutrition": {"kcalPerServingSource": 935, "basis": "BBC Good Food: 935 kcal na porcję przy podziale na 4; zawiera kulfi, karmelizowane banany i słone orzeszki."},
+      "deviceVariants": [{"device": "Rondelek, patelnia i zamrażarka", "status": "Źródłowy wariant", "steps": [
+        "Włóż jaggery do rondelka i podgrzewaj na średnim ogniu, mieszając, aż się rozpuści i zacznie płynąć. Uważaj, by cukier się nie przypalił.",
+        "Wlej mleko evaporated i śmietankę, dodaj napój słodowy. Ubij trzepaczką na gładko, zmniejsz ogień do lekkiego simmeru i gotuj około 5 minut, aż masa lekko zgęstnieje.",
+        "Dodaj sól i dokładnie wymieszaj. Zdejmij z ognia i całkowicie ostudź, by masa nie ogrzała zamrażarki ani nie utworzyła nadmiernych kryształków lodu.",
+        "Przelej do płaskiego pojemnika lub czterech foremek, przykryj szczelnie i zamrażaj co najmniej 6 godzin, najlepiej przez noc, aż kulfi będzie całkowicie twarde.",
+        "Przed podaniem rozgrzej na małej patelni cukier, miód i olej kokosowy na małym ogniu, aż powstanie ciemny karmel. Mieszaj ostrożnie; karmel jest bardzo gorący.",
+        "Dodaj plastry banana i glazuruj około 2 minut z każdej strony. Zdejmij na papier do pieczenia, nie dotykając gorącego karmelu.",
+        "Nakładaj kulfi do miseczek, dodaj karmelizowane banany i posyp solonymi orzeszkami."
+      ]}],
+      "coverageGaps": ["935 kcal na porcję jest bardzo wysokie; zawiera karmel i orzechy, a ich gramatura powinna być zachowana.", "Źródło podaje całonocne mrożenie bez dokładnej liczby godzin; minimum 6 godzin to praktyczne założenie, które należy zweryfikować konsystencją.", "Jaggery i napój słodowy mogą mieć zmienne wartości odżywcze zależnie od marki.", "Brak wariantu urządzenia innego niż rondel, patelnia i zamrażarka."],
+      "sources": [{"title": "Malted kulfi with caramel bananas", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/malted-kulfi-caramel-bananas", "accessDate": "2026-12-09", "usedFor": ["gramatury", "kcal/porcję", "czasy i metodę"]}]
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "batchId": "mexican-06",
+  "purpose": "Szósta pula meksykańska: huevos rancheros, pieczony kurczak limonkowy oraz burger z kurczakiem chipotle.",
+  "cuisine": "Meksykańska",
+  "recipes": [
+    {
+      "id": "mexican-huevos-rancheros-01",
+      "title": "Huevos rancheros z fasolą, tortillą, awokado i jalapeño",
+      "category": "Śniadania",
+      "yield": {"quantity": 4, "unit": "porcje"},
+      "servings": 4,
+      "sourceTimesMinutes": {"preparation": 10, "cooking": 15},
+      "ingredients": [
+        {"name": "Oliwa", "quantity": 30, "unit": "ml, 2 łyżki"},
+        {"name": "Cebula", "quantity": 100, "unit": "g, 1 mała, w drobną kostkę"},
+        {"name": "Czosnek", "quantity": 2, "unit": "ząbki, przeciśnięte"},
+        {"name": "Czerwona fasola konserwowa", "quantity": 240, "unit": "g po odsączeniu z puszki 400 g"},
+        {"name": "Kmin rzymski mielony", "quantity": 2, "unit": "g, 1 łyżeczka"},
+        {"name": "Chili mielone", "quantity": 0.5, "unit": "g, ¼ łyżeczki lub do smaku"},
+        {"name": "Oregano suszone", "quantity": 0.5, "unit": "g, ½ łyżeczki"},
+        {"name": "Woda", "quantity": 100, "unit": "ml"},
+        {"name": "Jajka", "quantity": 4, "unit": "szt., około 200 g bez skorupki"},
+        {"name": "Tortille pszenne małe", "quantity": 4, "unit": "szt., zważyć; źródło nie podaje masy"},
+        {"name": "Pomidor", "quantity": 150, "unit": "g, 1 duży, pokrojony w kostkę"},
+        {"name": "Marynowane papryczki jalapeño", "quantity": 30, "unit": "g, odsączone, posiekane; dostosować ostrość"},
+        {"name": "Ser cheddar", "quantity": 30, "unit": "g, starty"},
+        {"name": "Awokado", "quantity": 150, "unit": "g miąższu, 1 sztuka; zważyć po obraniu"},
+        {"name": "Limonka", "quantity": 1, "unit": "szt., połowa do soku, połowa w cząstkach"},
+        {"name": "Kolendra świeża", "quantity": 10, "unit": "g, posiekana"}
+      ],
+      "nutrition": {"kcalPerServingSource": 540, "basis": "BBC Good Food: 540 kcal i 1,5 g soli na porcję przy podziale na 4. Tortille, awokado i jajka mają zmienną masę; dla dokładnego przeliczenia należy zważyć produkt faktycznie użyty."},
+      "deviceVariants": [{"device": "Płyta i patelnia", "status": "Źródłowy wariant", "steps": [
+        "Rozgrzej 15 ml oliwy na dużej patelni na średnim ogniu. Dodaj cebulę i szczyptę soli. Smaż 3–4 minuty, mieszając, aż zmięknie i stanie się szklista; dodaj czosnek i smaż jeszcze minutę, nie dopuszczając do przypalenia.",
+        "Dodaj odsączoną fasolę, kmin rzymski, chili, oregano, wodę oraz pieprz. Gotuj 5–7 minut, co jakiś czas mieszając, aż fasola będzie gorąca i miękka. Zdejmij z ognia i rozgnieć część ziaren widelcem lub tłuczkiem, pozostawiając trochę całych; odstaw pod przykryciem.",
+        "Na drugiej dużej patelni rozgrzej pozostałe 15 ml oliwy na średnio mocnym ogniu. Wbijaj jajka pojedynczo, zmniejsz ogień i smaż spokojnie, aż białko całkowicie się zetnie. Żółtko pozostaw płynne albo dosmaż do preferowanej konsystencji.",
+        "Podgrzej tortille na suchej patelni po kilkanaście sekund z każdej strony, aż będą ciepłe i elastyczne. Nie przesusz ich. Rozłóż na talerzach i posmaruj warstwą fasoli.",
+        "Na każdej tortilli ułóż pomidor i jalapeño, posyp cheddarem, dodaj awokado oraz sok z limonki. Na wierzchu połóż jajko sadzone, posyp kolendrą i podaj z cząstkami limonki."
+      ]}],
+      "coverageGaps": ["Jest to wariant inspirowany meksykańskim śniadaniem, opracowany źródłowo przez BBC Good Food; tortille pszenne różnią się od tradycyjnych tortilli kukurydzianych i należy umożliwić wybór oraz ważenie.", "Brak ustawień dla air fryer, wolnowaru i multicookera; jajko na patelni jest metodą źródłową."],
+      "sources": [{"title": "Huevos rancheros", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/huevos-rancheros", "accessDate": "2026-12-09", "usedFor": ["gramatury i składniki", "kcal i sól na porcję", "czas i technika przygotowania"]}]
+    },
+    {
+      "id": "mexican-lime-roast-chicken-01",
+      "title": "Pieczone piersi kurczaka z limonką, czosnkiem i kolendrą",
+      "category": "Dania główne",
+      "yield": {"quantity": 2, "unit": "porcje"},
+      "servings": 2,
+      "sourceTimesMinutes": {"preparation": 35, "cooking": 35, "marinationMinutes": 30},
+      "ingredients": [
+        {"name": "Piersi kurczaka ze skórą", "quantity": 350, "unit": "g, 2 sztuki jako wartość startowa; obowiązkowo wpisać faktyczną masę"},
+        {"name": "Oliwa", "quantity": 30, "unit": "ml, 2 łyżki"},
+        {"name": "Ziarna kolendry", "quantity": 2, "unit": "g, 1 łyżeczka, rozgniecione"},
+        {"name": "Skórka z limonki", "quantity": 2, "unit": "g, drobno starta z 1 limonki"},
+        {"name": "Papryka mielona", "quantity": 1, "unit": "g, ½ łyżeczki"},
+        {"name": "Cukier muscovado jasny", "quantity": 2, "unit": "g, ½ łyżeczki"},
+        {"name": "Limonka", "quantity": 1, "unit": "szt., sok i kilka plasterków pod skórę"},
+        {"name": "Czosnek", "quantity": 6, "unit": "ząbków nieobranych"},
+        {"name": "Świeże czerwone chili", "quantity": 2, "unit": "sztuki, opcjonalnie łagodniejsze po usunięciu pestek"},
+        {"name": "Sól i pieprz", "quantity": 3, "unit": "g soli orientacyjnie oraz pieprz do smaku"},
+        {"name": "Sałata i salsa", "quantity": 0, "unit": "nieujęte w kcal; opcjonalny dodatek do podania"}
+      ],
+      "nutrition": {"kcalPerServingEstimate": 410, "basis": "BBC Good Food wyświetla błędne 0 kcal dla tego przepisu. Wstępny szacunek 410 kcal/porcję dla 2 porcji zakłada 350 g surowej piersi ze skórą, 30 ml oliwy i zjedzoną skórę; kalorie należy przeliczyć z rzeczywistej masy i ilości oliwy, która pozostała w naczyniu. Wartość nie jest zweryfikowana laboratoryjnie."},
+      "deviceVariants": [{"device": "Piekarnik", "status": "Źródłowy wariant", "stepTimersMinutes": {"2":30}, "steps": [
+        "Wymieszaj oliwę, rozgniecione ziarna kolendry, skórkę z limonki, paprykę i muscovado. Zetrzyj marynatę równomiernie na skórze piersi i pod nią, jeśli skóra da się delikatnie odsunąć bez odrywania.",
+        "Ułóż piersi w naczyniu, polej marynatą i wyciśnij na nie trochę soku z limonki. Przykryj i marynuj 30 minut w lodówce. Przed pieczeniem wyjmij z lodówki na czas nagrzewania piekarnika, nie pozostawiając surowego drobiu długo w temperaturze pokojowej.",
+        "Rozgrzej piekarnik do 190°C (170°C termoobieg). Pod skórę każdej piersi wsuń 1–2 cienkie plasterki limonki. Dopraw solą i pieprzem. Rozłóż ząbki nieobranego czosnku i całe chili wokół mięsa w naczyniu.",
+        "Piecz odkryte przez 30–35 minut, zależnie od grubości i rzeczywistej masy piersi. Najgrubszy środek sprawdź termometrem kuchennym; osiągnij bezpieczną temperaturę wewnętrzną dla drobiu zgodną z lokalnymi zaleceniami. Jeśli piersi mają różną masę, wyjmuj każdą po osiągnięciu właściwej temperatury.",
+        "Odstaw mięso na kilka minut, aby soki się ustabilizowały. Podawaj z upieczonym czosnkiem i chili, sałatą oraz salsą. Wartość kaloryczna nie obejmuje tych dodatków."
+      ]}],
+      "coverageGaps": ["Źródło pokazuje 0 kcal, czyli brak użytecznej kalkulacji. Wpis zawiera jawny szacunek, który musi zostać wyliczony ponownie przez aplikację według rzeczywistej masy drobiu, skóry i wchłoniętego oleju.", "Źródło nie podaje masy dwóch piersi. Wpisana masa 350 g jest wartością startową i musi być edytowalna.", "Temperatura piekarnika jest źródłowa; brak zweryfikowanego czasu i temperatury dla air fryer, multicookera lub grilla."],
+      "sources": [{"title": "Mexican lime chicken", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/mexican-lime-chicken", "accessDate": "2026-12-09", "usedFor": ["składniki", "marynowanie", "temperatura i czas pieczenia"], "nutritionNote": "Źródło raportuje 0 kcal; wartość w rekordzie jest wstępnym szacunkiem, nie źródłową liczbą."}]
+    },
+    {
+      "id": "mexican-chipotle-chicken-burger-01",
+      "title": "Burger z kurczakiem chipotle, guacamole i jalapeño",
+      "category": "Dania główne",
+      "yield": {"quantity": 1, "unit": "porcja"},
+      "servings": 1,
+      "sourceTimesMinutes": {"preparation": 10, "cooking": 8},
+      "ingredients": [
+        {"name": "Pierś kurczaka", "quantity": 150, "unit": "g, 1 sztuka jako wartość startowa; zważona masa jest wymagana"},
+        {"name": "Pasta chipotle", "quantity": 5, "unit": "g, 1 łyżeczka"},
+        {"name": "Limonka", "quantity": 1, "unit": "szt., sok"},
+        {"name": "Ser", "quantity": 20, "unit": "g, 1–2 cienkie plastry; rodzaj sera wpływa na kcal"},
+        {"name": "Bułka brioche", "quantity": 80, "unit": "g, 1 sztuka, zważyć"},
+        {"name": "Awokado", "quantity": 75, "unit": "g miąższu, połowa małej sztuki"},
+        {"name": "Pomidory koktajlowe", "quantity": 30, "unit": "g, około 2 sztuki"},
+        {"name": "Jalapeño marynowane", "quantity": 15, "unit": "g, 3–4 plastry, posiekane"},
+        {"name": "Czosnek", "quantity": 1, "unit": "g, około ½ małego ząbka, drobno starty"},
+        {"name": "Sól i pieprz", "quantity": 1, "unit": "g soli orientacyjnie, pieprz do smaku"}
+      ],
+      "nutrition": {"kcalPerServingSource": 709, "basis": "BBC Good Food: 709 kcal oraz 2,2 g soli dla jednego burgera, wliczając składniki farszu, bułkę i ser zgodne z przepisem źródłowym. Wartość zależy od masy piersi, bułki i wyboru sera."},
+      "deviceVariants": [{"device": "Patelnia grillowa", "status": "Źródłowy wariant", "steps": [
+        "Połóż pierś między dwoma arkuszami folii spożywczej. Uderzaj płaską stroną tłuczka lub dnem patelni, aż mięso będzie miało około 1 cm grubości na całej powierzchni. Dzięki temu upiecze się równomiernie; zważ mięso po przygotowaniu i przed doprawieniem.",
+        "Wymieszaj pastę chipotle z połową soku z limonki. Rozprowadź cienką warstwę marynaty po obu stronach mięsa i odstaw na czas rozgrzewania patelni.",
+        "Rozgrzej patelnię grillową na dużym ogniu, aż będzie gorąca. Ułóż pierś bez nakładania. Smaż około 3 minuty z pierwszej strony, odwróć i smaż około 3 minuty z drugiej. Połóż ser na kurczaku na ostatnie 2 minuty, aby się roztopił. Grubość po rozbiciu skraca czas, ale temperaturę wewnętrzną sprawdź termometrem w najgrubszym miejscu.",
+        "Połóż przekrojoną bułkę brioche przecięciem do dołu na wolnym fragmencie patelni i krótko podpiecz, aż będzie ciepła i lekko złota. Nie zostawiaj jej na dużym ogniu, bo cukier w pieczywie szybko ciemnieje.",
+        "Rozgnieć awokado z pozostałym sokiem z limonki. Wmieszaj pokrojone pomidory, jalapeño i czosnek, lekko dopraw solą. Rozsmaruj guacamole na dolnej połówce bułki, połóż kurczaka z serem i przykryj górną częścią."
+      ]}],
+      "coverageGaps": ["Źródło podaje jedną pierś bez masy; masa 150 g to wartość startowa i ma być zastąpiona rzeczywistym pomiarem.", "709 kcal/porcję i 2,2 g soli obejmuje źródłową bułkę, ser oraz awokado; lokalne zamienniki mogą istotnie zmienić wynik.", "Metoda grill-pan jest źródłowa. Brak potwierdzonego wariantu air fryer; nie kopiować 3 minut na stronę do koszyka bez kontroli wymiaru i modelu."],
+      "sources": [{"title": "Mexican chicken burger", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/mexican-chicken-burger", "accessDate": "2026-12-09", "usedFor": ["składniki i kcal", "czas", "technika grillowania i montaż burgera"]}]
+    }
+  ]
+}

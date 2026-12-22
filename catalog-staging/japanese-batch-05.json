@@ -1,0 +1,86 @@
+{
+  "batchId": "japanese-05",
+  "purpose": "Piąta pula japońska: warzywne yaki udon, kotlet tonkatsu z wieprzowiny oraz puszysty sernik chizu keki.",
+  "cuisine": "Japońska",
+  "recipes": [
+    {
+      "id": "japanese-veggie-yaki-udon-01",
+      "title": "Warzywne yaki udon z pak choi i marynowanym imbirem",
+      "category": "Dania główne",
+      "yield": {"quantity": 2, "unit": "porcje"}, "servings": 2,
+      "sourceTimesMinutes": {"preparation": 10, "cooking": 15},
+      "ingredients": [
+        {"name": "Olej sezamowy", "quantity": 22, "unit": "ml, 1½ łyżki"}, {"name": "Czerwona cebula", "quantity": 1, "unit": "szt., cienkie cząstki"},
+        {"name": "Groszek cukrowy", "quantity": 160, "unit": "g"}, {"name": "Mini kukurydza", "quantity": 70, "unit": "g, przekrojona na pół"},
+        {"name": "Baby pak choi", "quantity": 2, "unit": "szt., ćwiartki wzdłuż"}, {"name": "Dymka", "quantity": 3, "unit": "szt., plasterki"},
+        {"name": "Czosnek", "quantity": 1, "unit": "duży ząbek, zgnieciony"}, {"name": "Łagodne curry w proszku", "quantity": 3, "unit": "g, ½ łyżki"},
+        {"name": "Sos sojowy o obniżonej zawartości soli", "quantity": 20, "unit": "ml, 4 łyżeczki"}, {"name": "Makaron udon gotowy", "quantity": 300, "unit": "g, do krótkiego gotowania"},
+        {"name": "Imbir marynowany", "quantity": 15, "unit": "g, 1 łyżka, opcjonalnie"}, {"name": "Zalewa z marynowanego imbiru", "quantity": 30, "unit": "ml, 2 łyżki, opcjonalnie"},
+        {"name": "Gorąca woda", "quantity": 45, "unit": "ml, 3 łyżki do podgrzania makaronu"}
+      ],
+      "nutrition": {"kcalPerServingSource": 366, "basis": "BBC Good Food: 366 kcal na jedną z dwóch porcji; sól 1,4 g na porcję."},
+      "deviceVariants": [{"device": "Wok lub patelnia nieprzywierająca", "status": "Źródłowy wariant", "steps": [
+        "Pokrój cebulę w cienkie cząstki, groszek cukrowy wzdłuż, mini kukurydzę na pół, pak choi na ćwiartki, a dymkę w plasterki. Przygotuj czosnek i odcedź makaron zgodnie z instrukcją, jeśli wymaga płukania.",
+        "Rozgrzej olej w woku lub dużej nieprzywierającej patelni na mocnym ogniu. Dodaj cebulę i smaż około 5 minut, mieszając, aż zmięknie i miejscami się zezłoci.",
+        "Dodaj groszek, kukurydzę, pak choi i dymkę. Smaż jeszcze około 5 minut, aż warzywa będą miękkie na brzegach, lecz nadal chrupkie w środku.",
+        "Dodaj czosnek i curry w proszku, wlej sos sojowy i smaż minutę, stale mieszając, żeby czosnek i przyprawa nie przywarły.",
+        "Dodaj makaron udon oraz opcjonalny marynowany imbir i zalewę. Wlej 2–3 łyżki gorącej wody i mieszaj, aż makaron będzie gorący w całej objętości i oddzieli się od grudek.",
+        "Podziel do misek i podawaj od razu; opcjonalnie dodaj kolejną porcję imbiru."
+      ]}],
+      "coverageGaps": ["366 kcal i 1,4 g soli to źródłowa porcja z konkretnym makaronem i sosem o obniżonej zawartości soli.", "Opcjonalny imbir i zalewa zmieniają sól, cukier i kaloryczność; w źródłowym wariancie kcal są liczone według receptury bazowej.", "Źródło określa danie jako inspirowane kuchnią japońską; łagodne curry nie jest jedynym tradycyjnym przyprawieniem yakisoba.", "Brak wariantów urządzeń innych niż wok/patelnia."],
+      "sources": [{"title": "Veggie yaki udon", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/veggie-yaki-udon", "accessDate": "2026-12-09", "usedFor": ["gramatury", "kcal/porcję", "czas i technikę"]}]
+    },
+    {
+      "id": "japanese-tonkatsu-pork-01",
+      "title": "Tonkatsu — panierowany kotlet wieprzowy z sosem",
+      "category": "Dania główne",
+      "yield": {"quantity": 4, "unit": "kotlety"}, "servings": 4,
+      "sourceTimesMinutes": {"preparation": 20, "cooking": 6},
+      "ingredients": [
+        {"name": "Schab bez kości", "quantity": 4, "unit": "grube kotlety; zważyć faktyczną masę"}, {"name": "Mąka pszenna", "quantity": 100, "unit": "g"},
+        {"name": "Jajka", "quantity": 2, "unit": "szt., roztrzepane"}, {"name": "Panko", "quantity": 100, "unit": "g"},
+        {"name": "Olej roślinny", "quantity": 0, "unit": "ml według potrzeb, warstwa około 2 cm; zużycie do pomiaru"},
+        {"name": "Ketchup", "quantity": 30, "unit": "ml, 2 łyżki"}, {"name": "Sos Worcestershire", "quantity": 30, "unit": "ml, 2 łyżki"},
+        {"name": "Sos ostrygowy", "quantity": 15, "unit": "ml, 1 łyżka"}, {"name": "Cukier", "quantity": 8, "unit": "g, 2 łyżeczki"}
+      ],
+      "nutrition": {"kcalPerServingSource": 576, "basis": "BBC Good Food: 576 kcal na porcję; 1,5 g soli. Ryż, kapusta i inne dodatki nie są ujęte."},
+      "deviceVariants": [{"device": "Patelnia do płytkiego smażenia", "status": "Źródłowy wariant", "steps": [
+        "Odetnij gruby fragment tłuszczu z krawędzi kotleta. Włóż mięso między dwa arkusze papieru do pieczenia i rozbij tłuczkiem lub wałkiem do grubości około 1 cm. Następnie rękoma uformuj kotlet z powrotem w równą grubość, aby nie wysuszył się przy smażeniu.",
+        "Przygotuj trzy szerokie miski: mąkę, roztrzepane jajka i panko. Lekko dopraw mięso. Każdy kotlet obtocz najpierw w mące, strząśnij nadmiar, potem zanurz w jajku i na końcu dokładnie dociśnij do panko z obu stron.",
+        "Wlej do dużej patelni tyle oleju, by sięgał około 2 cm wysokości. Rozgrzej do 180°C i sprawdź termometrem. Jeśli go nie masz, wrzuć okruszek panko: powinien lekko opaść i zaraz zacząć skwierczeć.",
+        "Smaż po dwa kotlety naraz około 1 minuty 30 sekund z każdej strony, aż panierka będzie złota i chrupiąca. Nie przepełniaj patelni, by olej nie stracił temperatury.",
+        "Przełóż kotlety na kratkę i odpocznij 5 minut. Powtórz z pozostałymi kotletami. Wymieszaj ketchup, sos Worcestershire, sos ostrygowy i cukier; dodaj odrobinę wody, jeśli sos jest zbyt gęsty.",
+        "Pokrój tonkatsu w paski i polej sosem lub podaj sos osobno. Sprawdź najgrubszy kotlet: jeśli środek nie jest całkowicie ugotowany, dokończ smażenie krótkimi odcinkami i zmierz temperaturę wewnętrzną."
+      ]}],
+      "coverageGaps": ["Źródło podaje cztery grube kotlety bez wagi; należy wpisać rzeczywistą masę surowego schabu.", "Olej do smażenia jest ilością do naczynia, nie ilością zjedzoną; rzeczywiste kcal zależą od absorpcji tłuszczu.", "576 kcal obejmuje kotlet i sos, nie ryż ani kapustę.", "Brak zweryfikowanego wariantu air fryer; nie kopiować czasu smażenia do koszyka."],
+      "sources": [{"title": "Tonkatsu pork", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/tonkatsu-pork", "accessDate": "2026-12-09", "usedFor": ["gramatury", "kcal/porcję", "czas i metodę"]}]
+    },
+    {
+      "id": "japanese-cheesecake-chizu-keki-01",
+      "title": "Puszysty japoński sernik chizu keki z yuzu",
+      "category": "Desery",
+      "yield": {"quantity": 10, "unit": "porcji"}, "servings": 10,
+      "sourceTimesMinutes": {"preparation": 20, "cooking": 80, "coolingMinutes": 120},
+      "ingredients": [
+        {"name": "Serek kremowy", "quantity": 250, "unit": "g, w temperaturze pokojowej"}, {"name": "Masło niesolone", "quantity": 35, "unit": "g, miękkie"},
+        {"name": "Mleko", "quantity": 60, "unit": "ml"}, {"name": "Jajka", "quantity": 3, "unit": "szt., żółtka i białka osobno"},
+        {"name": "Sok yuzu", "quantity": 30, "unit": "ml, 2 łyżki"}, {"name": "Skrobia kukurydziana", "quantity": 20, "unit": "g, przesiana"},
+        {"name": "Mąka pszenna", "quantity": 15, "unit": "g, przesiana"}, {"name": "Cukier drobny", "quantity": 75, "unit": "g"},
+        {"name": "Truskawki i borówki", "quantity": 100, "unit": "g, do dekoracji"}, {"name": "Mięta", "quantity": 5, "unit": "g, kilka listków"}
+      ],
+      "nutrition": {"kcalPerServingSource": 158, "basis": "BBC Good Food: 158 kcal na jedną z 10 porcji; źródło dopuszcza dekorację owocami i miętą."},
+      "deviceVariants": [{"device": "Piekarnik, kąpiel wodna i mikser", "status": "Źródłowy wariant", "steps": [
+        "Rozgrzej piekarnik do 200°C (180°C termoobieg). Wyłóż spód i boki tortownicy 18 cm papierem do pieczenia. Owiń zewnętrzne ścianki szczelnie folią aluminiową, aby zabezpieczyć formę przed wodą z kąpieli.",
+        "W garnku zagotuj wodę i postaw na nim dużą miskę żaroodporną tak, by jej dno nie dotykało wody. Włóż do miski serek, masło i mleko. Poczekaj kilka minut, aż masło się rozpuści, po czym mieszaj łopatką do uzyskania gładkiej masy.",
+        "Zdejmij miskę z pary. Dodaj żółtka i sok yuzu. Delikatnie wmieszaj przesiane mąkę i skrobię, tylko do połączenia. Przetrzyj masę przez sitko do czystej miski i wstaw do lodówki na czas ubijania białek.",
+        "W czystej, suchej misce ubij białka, stopniowo dosypując cukier, aż powstaną miękkie szczyty. Nie ubijaj do sztywności, bo ciasto może popękać lub opaść.",
+        "Wmieszaj jedną trzecią piany do serowej masy, aby ją rozluźnić. Resztę piany delikatnie złóż łopatką w dwóch partiach, ruchem od dna ku górze, aby zachować powietrze.",
+        "Przelej ciasto do przygotowanej tortownicy. Ustaw ją w głębokiej brytfannie i wlej do niej świeżo zagotowaną wodę do połowy wysokości tortownicy.",
+        "Piecz 20 minut w 200°C, następnie bez otwierania piekarnika zmniejsz temperaturę do 110°C (90°C termoobieg) i piecz jeszcze 60 minut, aż wierzch będzie złoty. Nie otwieraj drzwiczek w trakcie, aby ograniczyć gwałtowne opadnięcie.",
+        "Wyjmij formę z kąpieli wodnej natychmiast po upieczeniu. Ostrożnie zdejmij folię i pozostaw sernik do całkowitego ostygnięcia w formie, co pomaga ograniczyć kurczenie. Udekoruj owocami i miętą; przechowuj przykryty w lodówce do 5 dni."
+      ]}],
+      "coverageGaps": ["Źródłowe kcal na 10 kawałków; przy podziale na 8 porcji kcal będą większe.", "Yuzu może być trudne do kupienia; zamiennik cytryną lub limonką zmieni smak i wartości, choć mały wpływ na kaloryczność.", "Sernik wymaga kąpieli wodnej i precyzyjnego obniżenia temperatury; różnice między piekarnikami wpływają na wysokość i teksturę.", "Brak potwierdzonego air fryer i multicookera."],
+      "sources": [{"title": "Japanese cheesecake (chizu keki)", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/us/recipes/japanese-cheesecake-chizu-keki", "accessDate": "2026-12-09", "usedFor": ["gramatury", "kcal/porcję", "czasy i metodę kąpieli wodnej"]}]
+    }
+  ]
+}

@@ -1,0 +1,613 @@
+{
+  "batchId": "mexican-01",
+  "purpose": "Pierwsza źródłowa partia kuchni meksykańskiej; materiały staged przed pełną walidacją i integracją.",
+  "cuisine": "Meksykańska",
+  "recipes": [
+    {
+      "id": "mexican-chicken-bean-enchiladas-01",
+      "title": "Enchiladas z kurczakiem i fasolą",
+      "category": "Dania główne",
+      "yield": {
+        "quantity": 4,
+        "unit": "porcje"
+      },
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 10,
+        "cookingMin": 55,
+        "cookingMax": 60
+      },
+      "ingredients": [
+        {
+          "name": "Olej rzepakowy",
+          "quantity": 15,
+          "unit": "ml"
+        },
+        {
+          "name": "Czerwona cebula",
+          "quantity": 2,
+          "unit": "szt., pokrojone"
+        },
+        {
+          "name": "Czerwona papryka",
+          "quantity": 2,
+          "unit": "szt."
+        },
+        {
+          "name": "Czosnek",
+          "quantity": 2,
+          "unit": "ząbki"
+        },
+        {
+          "name": "Pasta chipotle",
+          "quantity": 2,
+          "unit": "łyżeczki"
+        },
+        {
+          "name": "Pierś kurczaka",
+          "quantity": 2,
+          "unit": "szt., masa do zważenia"
+        },
+        {
+          "name": "Czarna fasola lub fasola kidney",
+          "quantity": 400,
+          "unit": "g, puszka po odsączeniu"
+        },
+        {
+          "name": "Kolendra świeża",
+          "quantity": 1,
+          "unit": "mały pęczek"
+        },
+        {
+          "name": "Passata",
+          "quantity": 500,
+          "unit": "ml"
+        },
+        {
+          "name": "Ketchup lub cukier",
+          "quantity": 1,
+          "unit": "łyżeczka"
+        },
+        {
+          "name": "Tortille średnie",
+          "quantity": 6,
+          "unit": "szt."
+        },
+        {
+          "name": "Dojrzały cheddar",
+          "quantity": 50,
+          "unit": "g"
+        },
+        {
+          "name": "Sałata",
+          "quantity": null,
+          "unit": "do podania"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingSource": 484,
+        "basis": "Wartość źródłowa BBC Good Food na porcję."
+      },
+      "deviceVariants": [
+        {
+          "device": "Patelnia i piekarnik",
+          "status": "Źródłowy wariant",
+          "steps": [
+            "Nagrzej piekarnik do temperatury podanej w źródle. Pokrój cebulę i paprykę, posiekaj czosnek, a pierś kurczaka potnij na równe cienkie paski; zważ mięso, bo rozmiar sztuki się różni.",
+            "Rozgrzej olej na dużej patelni. Duś cebulę i paprykę do zmięknięcia, dodaj czosnek i chipotle, mieszaj krótko, aby czosnek się nie przypalił.",
+            "Dodaj paski kurczaka i smaż, mieszając, aż powierzchnia zmieni kolor. Dodaj odsączoną fasolę, część kolendry oraz część passaty; gotuj do pełnego ścięcia najgrubszego kawałka mięsa.",
+            "Rozprowadź pozostałą passatę na dnie naczynia. Napełnij każdą tortillę farszem, ciasno zwiń i ułóż łączeniem w dół.",
+            "Polej resztą sosu, posyp cheddarem i piecz około 20 minut, aż sos będzie gorący, a ser roztopiony i lekko zrumieniony.",
+            "Sprawdź, czy kurczak jest w pełni ugotowany, posyp pozostałą kolendrą i podawaj z sałatą."
+          ]
+        }
+      ],
+      "coverageGaps": [
+        "Kalorie i wydajność źródłowe.",
+        "Liczba piersi jest zmienna; aplikacja powinna pytać o ich rzeczywistą masę i uwzględniać ją w kcal oraz czasie.",
+        "Temperaturę piekarnika potwierdzić w pełnym źródle; brak innych wariantów urządzeń."
+      ],
+      "sources": [
+        {
+          "title": "Chicken & bean enchiladas",
+          "publisher": "BBC Good Food",
+          "url": "https://www.bbcgoodfood.com/recipes/chicken-bean-enchiladas",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "składniki",
+            "kcal/porcję",
+            "porcje",
+            "czasy i metoda"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mexican-beef-tacos-01",
+      "title": "Tacos z mieloną wołowiną i piklowaną cebulą",
+      "category": "Dania główne",
+      "yield": {
+        "quantity": 3,
+        "unit": "porcje po 2–3 tacos"
+      },
+      "servings": 3,
+      "sourceTimesMinutes": {
+        "preparation": 10,
+        "cookingMin": 30,
+        "cookingMax": 35
+      },
+      "ingredients": [
+        {
+          "name": "Olej słonecznikowy",
+          "quantity": 15,
+          "unit": "ml"
+        },
+        {
+          "name": "Wołowina mielona",
+          "quantity": 500,
+          "unit": "g"
+        },
+        {
+          "name": "Bulion wołowy",
+          "quantity": 300,
+          "unit": "ml"
+        },
+        {
+          "name": "Kmin rzymski w ziarnach",
+          "quantity": 2,
+          "unit": "łyżki"
+        },
+        {
+          "name": "Kolendra w ziarnach",
+          "quantity": 1,
+          "unit": "łyżka"
+        },
+        {
+          "name": "Pieprz w ziarnach",
+          "quantity": 1,
+          "unit": "łyżeczka"
+        },
+        {
+          "name": "Płatki chipotle",
+          "quantity": 1,
+          "unit": "łyżeczka"
+        },
+        {
+          "name": "Papryka",
+          "quantity": 1,
+          "unit": "łyżka"
+        },
+        {
+          "name": "Oregano suszone",
+          "quantity": 1,
+          "unit": "łyżka"
+        },
+        {
+          "name": "Czosnek i cebula granulowane",
+          "quantity": 1,
+          "unit": "łyżeczka każdego"
+        },
+        {
+          "name": "Skrobia kukurydziana",
+          "quantity": 2,
+          "unit": "łyżeczki"
+        },
+        {
+          "name": "Czerwona cebula do piklowania",
+          "quantity": 1,
+          "unit": "duża"
+        },
+        {
+          "name": "Limonka",
+          "quantity": 1,
+          "unit": "sok + cząstki do podania"
+        },
+        {
+          "name": "Małe tortille kukurydziane lub pszenne",
+          "quantity": 8,
+          "unit": "szt."
+        },
+        {
+          "name": "Awokado",
+          "quantity": 1,
+          "unit": "szt."
+        },
+        {
+          "name": "Pomidor",
+          "quantity": 1,
+          "unit": "szt."
+        },
+        {
+          "name": "Feta lub cheddar",
+          "quantity": null,
+          "unit": "opcjonalnie"
+        },
+        {
+          "name": "Chipsy tortilla",
+          "quantity": null,
+          "unit": "opcjonalnie"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingSource": 792,
+        "basis": "Wartość źródłowa BBC Good Food na porcję, obejmuje dodatki i 6–8 tortilli rozdzielonych na 3 porcje."
+      },
+      "deviceVariants": [
+        {
+          "device": "Patelnia i moździerz",
+          "status": "Źródłowy wariant",
+          "steps": [
+            "Upraż na suchej patelni kmin rzymski, kolendrę i pieprz, aż zaczną pachnieć. Ostudź i rozgnieć w moździerzu; wymieszaj z chipotle, papryką, oregano, czosnkiem, cebulą i skrobią.",
+            "Cienko pokrój czerwoną cebulę i wymieszaj z sokiem z limonki oraz szczyptą soli. Odstaw, aby zmiękła i stała się lekko piklowana.",
+            "Rozgrzej olej na patelni i obsmaż wołowinę, rozdrabniając ją łopatką, aż straci surowy kolor. Dodaj mieszankę przypraw i dokładnie pokryj nią mięso.",
+            "Wlej bulion, doprowadź do łagodnego wrzenia i duś, aż płyn zredukuje się do gęstego sosu. Mieszaj, by skrobia nie przywarła do dna.",
+            "Podgrzej tortille krótko na suchej patelni i trzymaj pod ściereczką. Pokrój awokado i pomidora w kostkę.",
+            "Nałóż mięso na tortille, dodaj cebulę, awokado, pomidor i opcjonalnie ser lub pokruszone chipsy. Podawaj z cząstkami limonki."
+          ]
+        }
+      ],
+      "coverageGaps": [
+        "Kalorie źródłowe; wielkość tortilli i dodatki opcjonalne zmieniają kcal porcji.",
+        "Źródło obejmuje przyprawy i opcjonalne dodatki, które należy włączać do wyliczenia tylko po zaznaczeniu.",
+        "Brak wariantów urządzeń poza patelnią."
+      ],
+      "sources": [
+        {
+          "title": "Beef tacos",
+          "publisher": "BBC Good Food",
+          "url": "https://www.bbcgoodfood.com/recipes/next-level-minced-beef-tacos",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "składniki",
+            "kcal/porcję",
+            "porcje",
+            "czasy i metoda"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mexican-guacamole-01",
+      "title": "Guacamole z pomidorem i limonką",
+      "category": "Dodatki i dipy",
+      "yield": {
+        "quantity": 8,
+        "unit": "porcji"
+      },
+      "servings": 8,
+      "sourceTimesMinutes": {
+        "preparation": 10,
+        "cookingMin": 0,
+        "cookingMax": 0
+      },
+      "ingredients": [
+        {
+          "name": "Dojrzałe awokado",
+          "quantity": 3,
+          "unit": "szt., bez pestek"
+        },
+        {
+          "name": "Dojrzały pomidor",
+          "quantity": 1,
+          "unit": "duży"
+        },
+        {
+          "name": "Limonka",
+          "quantity": 1,
+          "unit": "duża, sok"
+        },
+        {
+          "name": "Czerwona cebula",
+          "quantity": 1,
+          "unit": "mała"
+        },
+        {
+          "name": "Kolendra świeża",
+          "quantity": 1,
+          "unit": "garść, liście i miękkie łodygi"
+        },
+        {
+          "name": "Czerwona lub zielona papryczka chili",
+          "quantity": 1,
+          "unit": "szt., bez pestek"
+        },
+        {
+          "name": "Chipsy tortilla",
+          "quantity": null,
+          "unit": "do podania"
+        },
+        {
+          "name": "Sól",
+          "quantity": null,
+          "unit": "do smaku"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingSource": 103,
+        "basis": "Wartość źródłowa BBC Good Food na porcję guacamole bez chipsów."
+      },
+      "deviceVariants": [
+        {
+          "device": "Miska i widelec",
+          "status": "Źródłowy wariant",
+          "steps": [
+            "Wybierz awokado miękkie pod lekkim naciskiem, ale bez ciemnych uszkodzeń. Przekrój wzdłuż pestki, obróć połówki, usuń pestkę i wyjmij miąższ łyżką.",
+            "Rozgnieć awokado widelcem w misce do pożądanej tekstury; zostaw kilka małych kawałków, jeśli lubisz guacamole chunky.",
+            "Pokrój pomidor na małą kostkę i usuń nadmiar wodnistych nasion. Drobno posiekaj cebulę, chili i kolendrę.",
+            "Dodaj warzywa do awokado, wlej sok z limonki i wymieszaj. Zacznij od części soku i doprawiaj stopniowo solą oraz limonką.",
+            "Przykryj powierzchnię bezpośrednio folią lub szczelną pokrywką i schłodź krótko, aby ograniczyć ciemnienie. Podawaj z chipsami tortilla."
+          ]
+        }
+      ],
+      "coverageGaps": [
+        "Kalorie źródłowe bez chipsów.",
+        "Masa awokado na sztukę jest zmienna; w aplikacji warto umożliwić wpisanie masy miąższu.",
+        "Brak wariantów urządzeń innych niż przygotowanie ręczne."
+      ],
+      "sources": [
+        {
+          "title": "Best guacamole recipe",
+          "publisher": "BBC Good Food",
+          "url": "https://www.bbcgoodfood.com/recipes/best-ever-chunky-guacamole",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "składniki",
+            "kcal/porcję",
+            "wydajność i czas"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mexican-tres-leches-cake-01",
+      "title": "Tres leches — meksykański biszkopt nasączany trzema mlekami",
+      "category": "Desery",
+      "yield": {
+        "quantity": 16,
+        "unit": "kawałków"
+      },
+      "servings": 16,
+      "sourceTimesMinutes": {
+        "preparation": 30,
+        "cooking": 45,
+        "coolingMinutes": 90
+      },
+      "ingredients": [
+        {
+          "name": "Olej neutralny",
+          "quantity": 15,
+          "unit": "ml, do formy"
+        },
+        {
+          "name": "Jajka",
+          "quantity": 4,
+          "unit": "szt., żółtka i białka osobno"
+        },
+        {
+          "name": "Cukier drobny",
+          "quantity": 200,
+          "unit": "g, podzielony"
+        },
+        {
+          "name": "Ekstrakt waniliowy",
+          "quantity": 5,
+          "unit": "ml, 1 łyżeczka"
+        },
+        {
+          "name": "Mąka pszenna",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "name": "Proszek do pieczenia",
+          "quantity": 4,
+          "unit": "g, 1 łyżeczka"
+        },
+        {
+          "name": "Mleko",
+          "quantity": 100,
+          "unit": "ml"
+        },
+        {
+          "name": "Mleko evaporated",
+          "quantity": 410,
+          "unit": "g, puszka"
+        },
+        {
+          "name": "Mleko skondensowane słodzone",
+          "quantity": 200,
+          "unit": "ml"
+        },
+        {
+          "name": "Śmietanka 30–36%",
+          "quantity": 300,
+          "unit": "ml, 3 łyżki do nasączenia, reszta do ubicia"
+        },
+        {
+          "name": "Cukier puder",
+          "quantity": 15,
+          "unit": "g, 2 łyżki"
+        },
+        {
+          "name": "Cynamon",
+          "quantity": 1,
+          "unit": "g, szczypta"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingSource": 301,
+        "basis": "BBC Good Food: 301 kcal na jeden z 16 kawałków z bitą śmietaną i cynamonem."
+      },
+      "deviceVariants": [
+        {
+          "device": "Mikser i piekarnik",
+          "status": "Źródłowy wariant",
+          "stepTimersMinutes": {"6":10},
+          "steps": [
+            "Rozgrzej piekarnik do 180°C (160°C termoobieg). Natłuść olejem i wyłóż papierem spód oraz boki kwadratowej formy 20 × 20 cm.",
+            "Ubij białka z małą szczyptą soli mikserem około 3 minuty, aż będą pieniste. Nie przerywając ubijania, dodawaj 150 g cukru po jednej łyżce, aż piana będzie gęsta i błyszcząca.",
+            "W drugiej misce ubij żółtka z pozostałym cukrem i wanilią około 2 minuty, aż masa będzie jasna i puszysta. Dodaj mąkę, proszek do pieczenia i 100 ml mleka; wymieszaj łopatką do uzyskania gładkiego ciasta.",
+            "Dodaj dużą łyżkę piany do ciasta i wymieszaj, by je rozluźnić. Delikatnie złóż resztę piany metalową łyżką w dwóch partiach, nie mieszając nadmiernie, by nie wypuścić powietrza.",
+            "Przelej do formy, wyrównaj wierzch i piecz 40–45 minut. Patyczek wbity w środek powinien wyjść czysty. Jeśli widać mokre ciasto, dopiekaj po 5 minut.",
+            "Wymieszaj mleko evaporated, słodzone skondensowane i 3 łyżki śmietanki. Ostudź biszkopt w formie 10 minut, obrysuj brzegi nożem, a powierzchnię gęsto ponakłuwaj patyczkiem.",
+            "Wlej połowę mieszanki mlecznej po całej powierzchni. Odczekaj około 5 minut, aż nasiąknie, następnie wlej więcej, aż biszkopt zacznie delikatnie przeciekać. Resztę, której ciasto nie wchłonie, podaj w dzbanuszku. Ostudź całkowicie.",
+            "Ubij pozostałą śmietankę z cukrem pudrem do miękkich szczytów, rozprowadź na cieście i posyp cynamonem. Schładzaj w lodówce, a przed podaniem pokrój na 16 równych kwadratów."
+          ]
+        }
+      ],
+      "coverageGaps": [
+        "301 kcal na kawałek zależy od równego podziału na 16; resztkowe mleko do podania może być dodatkowe.",
+        "Przy nasączaniu ilość mleka, jaką biszkopt wchłonie, różni się; dokładny bilans kalorii wymaga zważenia pozostałej mieszanki.",
+        "Prawidłowa tekstura zależy od delikatnego składania piany i pełnego ostudzenia przed kremowaniem.",
+        "Brak zweryfikowanego air fryer lub multicooker."
+      ],
+      "sources": [
+        {
+          "title": "Tres leches cake (milk cake)",
+          "publisher": "BBC Good Food",
+          "url": "https://www.bbcgoodfood.com/recipes/tres-leches-cake",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "gramatury",
+            "kcal/porcję",
+            "czasy i metodę"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mexican-black-bean-burritos-01",
+      "title": "Wegetariańskie burrito z czarną fasolą",
+      "category": "Dania główne",
+      "yield": {
+        "quantity": 4,
+        "unit": "porcje"
+      },
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 20,
+        "cookingMin": 60,
+        "cookingMax": 65
+      },
+      "ingredients": [
+        {
+          "name": "Ryż brązowy",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "name": "Kolendra świeża",
+          "quantity": 1,
+          "unit": "mały pęczek"
+        },
+        {
+          "name": "Limonka",
+          "quantity": 3,
+          "unit": "szt., sok"
+        },
+        {
+          "name": "Oliwa",
+          "quantity": 5,
+          "unit": "ml"
+        },
+        {
+          "name": "Czosnek",
+          "quantity": 2,
+          "unit": "ząbki"
+        },
+        {
+          "name": "Pasta chipotle",
+          "quantity": 1,
+          "unit": "łyżka"
+        },
+        {
+          "name": "Kmin rzymski mielony",
+          "quantity": 2,
+          "unit": "łyżki"
+        },
+        {
+          "name": "Cukier brązowy",
+          "quantity": 1,
+          "unit": "łyżka"
+        },
+        {
+          "name": "Ocet jabłkowy",
+          "quantity": 1,
+          "unit": "łyżka"
+        },
+        {
+          "name": "Czarna fasola",
+          "quantity": 800,
+          "unit": "g, 2 puszki odsączone"
+        },
+        {
+          "name": "Pomidory krojone",
+          "quantity": 400,
+          "unit": "g"
+        },
+        {
+          "name": "Pomidory świeże",
+          "quantity": 2,
+          "unit": "duże"
+        },
+        {
+          "name": "Czerwona cebula",
+          "quantity": 1,
+          "unit": "szt."
+        },
+        {
+          "name": "Awokado",
+          "quantity": 2,
+          "unit": "szt."
+        },
+        {
+          "name": "Duże tortille pełnoziarniste",
+          "quantity": 4,
+          "unit": "szt."
+        },
+        {
+          "name": "Jogurt naturalny i cheddar",
+          "quantity": null,
+          "unit": "opcjonalnie do podania"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingSource": 518,
+        "basis": "Wartość źródłowa BBC Good Food na porcję; opcjonalny jogurt i ser mogą zwiększyć wynik."
+      },
+      "deviceVariants": [
+        {
+          "device": "Garnek i patelnia",
+          "status": "Źródłowy wariant",
+          "steps": [
+            "Ugotuj brązowy ryż w wodzie zgodnie z czasem podanym na opakowaniu. Odcedź, a następnie wymieszaj z posiekaną kolendrą i sokiem z limonki.",
+            "Na patelni rozgrzej oliwę i krótko podsmaż czosnek. Dodaj chipotle, kmin rzymski i cukier, mieszaj przez chwilę, by przyprawy uwolniły aromat.",
+            "Dodaj ocet, odsączoną czarną fasolę i pomidory z puszki. Duś, aż płyn zredukuje się do gęstego nadzienia; rozgnieć część fasoli, by związać sos.",
+            "Zrób świeżą salsę z posiekanych pomidorów, czerwonej cebuli, kolendry i soku z limonki. Rozgnieć awokado z resztą limonki i szczyptą soli.",
+            "Podgrzej tortille krótko na suchej patelni, aby stały się elastyczne. Na środku rozłóż ryż, fasolę, salsę i guacamole, pozostawiając wolny brzeg.",
+            "Zawiń boki do środka i ciasno zwiń burrito. Podawaj od razu z jogurtem lub serem, jeśli są wliczone do wartości porcji."
+          ]
+        }
+      ],
+      "coverageGaps": [
+        "Kalorie źródłowe bez opcjonalnego sera i jogurtu.",
+        "Źródło obejmuje dodatkowe przekąski i podaje 4 porcje jako posiłek; ilość ryżu, fasoli i tortilli należy odmierzać osobno.",
+        "Brak wariantów urządzeń poza garnkiem i patelnią."
+      ],
+      "sources": [
+        {
+          "title": "Vegetarian black bean burritos",
+          "publisher": "BBC Good Food",
+          "url": "https://www.bbcgoodfood.com/recipes/marathon-burritos",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "składniki",
+            "kcal/porcję",
+            "wydajność",
+            "czasy i metoda"
+          ]
+        }
+      ]
+    }
+  ]
+}

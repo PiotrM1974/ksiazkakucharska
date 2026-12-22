@@ -1,0 +1,429 @@
+{
+  "ey8328-fries": {
+    "Wsyp 500 g mrożonych frytek do kosza i rozprowadź równą warstwą.": "Wsyp {500} g mrożonych frytek do kosza i rozprowadź równą warstwą."
+  },
+  "bonus-airfryer-roast-potatoes": {
+    "Rozgrzej piekarnik do 200°C (180°C termoobieg). Rozprowadź całe odmierzone 15 ml oleju na metalowej blasze i nagrzej ją kilka minut. Ostrożnie dodaj ziemniaki, obracając je w oleju.": "Rozgrzej piekarnik do 200°C (180°C termoobieg). Rozprowadź całe odmierzone {15} ml oleju na metalowej blasze i nagrzej ją kilka minut. Ostrożnie dodaj ziemniaki, obracając je w oleju."
+  },
+  "bonus-airfryer-frozen-stirfry-vegetables": {
+    "Rozgrzej 10 ml oleju na średnio wysokim ogniu. Wsyp 283 g warzyw bez rozmrażania, o ile opakowanie nie zaleca inaczej.": "Rozgrzej {10} ml oleju na średnio wysokim ogniu. Wsyp {283} g warzyw bez rozmrażania, o ile opakowanie nie zaleca inaczej."
+  },
+  "bonus-airfryer-cinnamon-rolls": {
+    "Wymieszaj obie mąki, drożdże, cukier i sól w misie. Podgrzej mleko z 25 g masła tylko do ciepła; nie doprowadzaj do wrzenia. Zdejmij z ognia, wbij jajko i energicznie roztrzep.": "Wymieszaj obie mąki, drożdże, cukier i sól w misie. Podgrzej mleko z {25} g masła tylko do ciepła; nie doprowadzaj do wrzenia. Zdejmij z ognia, wbij jajko i energicznie roztrzep.",
+    "Utrzyj 25 g miękkiego masła z brązowym cukrem, wanilią i cynamonem. Rozwałkuj ciasto na kwadrat 25 × 25 cm i rozsmaruj nadzienie aż do brzegów. Zwiń ciasno, pokrój na 6 równych plastrów.": "Utrzyj {25} g miękkiego masła z brązowym cukrem, wanilią i cynamonem. Rozwałkuj ciasto na kwadrat 25 × 25 cm i rozsmaruj nadzienie aż do brzegów. Zwiń ciasno, pokrój na {6|plaster|plastry|plastrów}.",
+    "W trakcie pieczenia utrzyj pozostałe 40 g masła z serkiem, cukrem pudrem i wanilią na gładki lukier. Po wyjęciu przykryj ślimaczki czystą ściereczką i lekko przestudź.": "W trakcie pieczenia utrzyj pozostałe {40} g masła z serkiem, cukrem pudrem i wanilią na gładki lukier. Po wyjęciu przykryj ślimaczki czystą ściereczką i lekko przestudź."
+  },
+  "american-clam-chowder-01": {
+    "Włóż małże do dużego garnka z 500 ml wody. Przykryj, doprowadź do wrzenia i gotuj 2 minuty, aż muszle się otworzą. Nie gotuj dłużej.": "Włóż małże do dużego garnka z {500} ml wody. Przykryj, doprowadź do wrzenia i gotuj 2 minuty, aż muszle się otworzą. Nie gotuj dłużej."
+  },
+  "american-pulled-pork-01": {
+    "Ułóż mięso w dużej brytfannie tłustą stroną do góry. Wlej około 500 ml cydru wokół mięsa. Przykryj szczelną pokrywką.": "Ułóż mięso w dużej brytfannie tłustą stroną do góry. Wlej około {500} ml cydru wokół mięsa. Przykryj szczelną pokrywką.",
+    "Zbierz nadmiar tłuszczu z powierzchni sosu. Wmieszaj około 250 ml sosu BBQ do płynu z pieczenia; odlej część do miseczki jako dip.": "Zbierz nadmiar tłuszczu z powierzchni sosu. Wmieszaj około {250} ml sosu BBQ do płynu z pieczenia; odlej część do miseczki jako dip."
+  },
+  "american-easy-apple-pie-01": {
+    "Usuń gniazda nasienne i pokrój jabłka w równe kawałki. Przełóż do naczynia do zapiekania, polej miodem, dodaj cynamon, przyprawę korzenną i około 30 ml wody.": "Usuń gniazda nasienne i pokrój jabłka w równe kawałki. Przełóż do naczynia do zapiekania, polej miodem, dodaj cynamon, przyprawę korzenną i około {30} ml wody."
+  },
+  "american-chicken-pot-pie-01": {
+    "Rozkrusz kostkę bulionową do sosu i wlej 250 ml wody. Doprowadź do łagodnego simmeru, dodaj mięso i warzywa, musztardę, tymianek oraz pieprz. Przykryj i duś 15–20 minut na małym ogniu, mieszając co jakiś czas, aż kurczak będzie miękki. Rozdziel go na kęsy dwoma widelcami. Całkowicie ostudź nadzienie, jeśli przygotowujesz je z wyprzedzeniem.": "Rozkrusz kostkę bulionową do sosu i wlej {250} ml wody. Doprowadź do łagodnego simmeru, dodaj mięso i warzywa, musztardę, tymianek oraz pieprz. Przykryj i duś 15–20 minut na małym ogniu, mieszając co jakiś czas, aż kurczak będzie miękki. Rozdziel go na kęsy dwoma widelcami. Całkowicie ostudź nadzienie, jeśli przygotowujesz je z wyprzedzeniem."
+  },
+  "american-biscuits-sausage-gravy-01": {
+    "Rozgrzej piekarnik do 200°C (180°C termoobieg). Przesiej 250 g mąki do miski, dodaj cukier, proszek do pieczenia, sodę i część soli. Zetrzyj zimne masło na grubych oczkach bezpośrednio do mąki.": "Rozgrzej piekarnik do 200°C (180°C termoobieg). Przesiej {250} g mąki do miski, dodaj cukier, proszek do pieczenia, sodę i część soli. Zetrzyj zimne masło na grubych oczkach bezpośrednio do mąki.",
+    "Jeśli mięso jest bardzo chude i na patelni brakuje tłuszczu, dodaj część masła. Dodaj resztę masła i mieszaj do roztopienia. Zmniejsz ogień do średniego, dopraw pieprzem, wsyp 30 g mąki i gotuj 2 minuty, stale mieszając, aby mąka połączyła się z tłuszczem.": "Jeśli mięso jest bardzo chude i na patelni brakuje tłuszczu, dodaj część masła. Dodaj resztę masła i mieszaj do roztopienia. Zmniejsz ogień do średniego, dopraw pieprzem, wsyp {30} g mąki i gotuj 2 minuty, stale mieszając, aby mąka połączyła się z tłuszczem.",
+    "Oprósz blat mąką. Przełóż ciasto i dłonią spłaszcz do kwadratu o grubości około 1 cm. Wytnij krążki prostą foremką lub szklanką o średnicy 4–5 cm. Zbierz skrawki, delikatnie połącz i ponownie wytnij, uzyskując 16 sztuk.": "Oprósz blat mąką. Przełóż ciasto i dłonią spłaszcz do kwadratu o grubości około 1 cm. Wytnij krążki prostą foremką lub szklanką o średnicy 4–5 cm. Zbierz skrawki, delikatnie połącz i ponownie wytnij, uzyskując {16|sztukę|sztuki|sztuk}."
+  },
+  "american-detroit-pizza-01": {
+    "Wsyp mąkę do miski, wymieszaj z drożdżami. Wlej 200 ml zimnej wody i dodaj dużą szczyptę soli. Mieszaj, aż nie będzie suchych miejsc, a następnie wyrabiaj na lekko oprószonym blacie około 5 minut do gładkiego miękkiego ciasta.": "Wsyp mąkę do miski, wymieszaj z drożdżami. Wlej {200} ml zimnej wody i dodaj dużą szczyptę soli. Mieszaj, aż nie będzie suchych miejsc, a następnie wyrabiaj na lekko oprószonym blacie około 5 minut do gładkiego miękkiego ciasta."
+  },
+  "american-muffuletta-sandwich-01": {
+    "Przygotuj pikle: wlej biały ocet i 100 ml wody do rondla, dodaj cukier oraz szczyptę soli. Podgrzej, aż cukier i sól się rozpuszczą.": "Przygotuj pikle: wlej biały ocet i {100} ml wody do rondla, dodaj cukier oraz szczyptę soli. Podgrzej, aż cukier i sól się rozpuszczą.",
+    "Do malaksera włóż 75 g pikli, oba rodzaje oliwek, pieczoną paprykę, kapary, drugi ząbek czosnku i natkę. Pulsuj krótko, tak by powstały drobne kawałki, nie gładka pasta.": "Do malaksera włóż {75} g pikli, oba rodzaje oliwek, pieczoną paprykę, kapary, drugi ząbek czosnku i natkę. Pulsuj krótko, tak by powstały drobne kawałki, nie gładka pasta.",
+    "Połóż na nim deskę lub tacę i obciąż dwiema puszkami. Odstaw w temperaturze pokojowej na godzinę, po czym pokrój na 6 równych porcji. Dla klasycznego piknikowego efektu schłodź jeszcze godzinę przed krojeniem.": "Połóż na nim deskę lub tacę i obciąż dwiema puszkami. Odstaw w temperaturze pokojowej na godzinę, po czym pokrój na {6|porcję|porcje|porcji}. Dla klasycznego piknikowego efektu schłodź jeszcze godzinę przed krojeniem."
+  },
+  "american-smores-dip-01": {
+    "Upewnij się, że patelnia nadaje się do piekarnika z grillem. Pokrój czekoladę na małe, równe kawałki i odważ 200 g pianek na spód oraz 150 g na wierzch.": "Upewnij się, że patelnia nadaje się do piekarnika z grillem. Pokrój czekoladę na małe, równe kawałki i odważ {200} g pianek na spód oraz {150} g na wierzch.",
+    "Włóż czekoladę, mleko i 200 g pianek do patelni. Podgrzewaj na małym ogniu, ciągle mieszając silikonową łopatką, aż czekolada i pianki rozpuszczą się w gładki, lepki krem.": "Włóż czekoladę, mleko i {200} g pianek do patelni. Podgrzewaj na małym ogniu, ciągle mieszając silikonową łopatką, aż czekolada i pianki rozpuszczą się w gładki, lepki krem."
+  },
+  "american-new-york-cheesecake-01": {
+    "Roztop 85 g masła i wymieszaj z drobnymi okruchami digestive oraz łyżką cukru. Wysyp na dno i dociśnij równą warstwą. Piecz 10 minut, następnie studź na kratce.": "Roztop {85} g masła i wymieszaj z drobnymi okruchami digestive oraz łyżką cukru. Wysyp na dno i dociśnij równą warstwą. Piecz 10 minut, następnie studź na kratce.",
+    "Odmierz 200 ml kwaśnej śmietany, resztę zachowaj na wierzch. Wmieszaj odmierzoną śmietanę na niskich obrotach do gładkiej, dość płynnej masy.": "Odmierz {200} ml kwaśnej śmietany, resztę zachowaj na wierzch. Wmieszaj odmierzoną śmietanę na niskich obrotach do gładkiej, dość płynnej masy.",
+    "Przed wyjęciem przeciągnij cienkim nożem przy bokach, otwórz obręcz i przenieś ciasto na talerz. Pokrój ostrym nożem na 12 równych plastrów.": "Przed wyjęciem przeciągnij cienkim nożem przy bokach, otwórz obręcz i przenieś ciasto na talerz. Pokrój ostrym nożem na {12|plaster|plastry|plastrów}."
+  },
+  "american-oreo-cheesecake-no-bake-01": {
+    "Wyłóż papierem do pieczenia dno tortownicy 20 cm z odpinaną obręczą. Odważ 300 g ciastek na spód; resztę zachowaj do nadzienia i dekoracji.": "Wyłóż papierem do pieczenia dno tortownicy 20 cm z odpinaną obręczą. Odważ {300} g ciastek na spód; resztę zachowaj do nadzienia i dekoracji.",
+    "Odczep obręcz i przełóż sernik na talerz. Polej czekoladą, udekoruj odłożonymi ciastkami i ponownie schłodź krótko, by polewa zastygła. Pokrój na 10 równych plastrów gorącym, suchym nożem.": "Odczep obręcz i przełóż sernik na talerz. Polej czekoladą, udekoruj odłożonymi ciastkami i ponownie schłodź krótko, by polewa zastygła. Pokrój na {10|plaster|plastry|plastrów} gorącym, suchym nożem."
+  },
+  "chinese-sweet-sour-chicken-01": {
+    "Zważ piersi, zapisz masę, a następnie potnij na równe kawałki. Roztrzep mąkę samorosnącą z 100 ml zimnej wody gazowanej i 100 ml zimnej wody, dodając małą szczyptę soli. Ciasto powinno oblepiać kawałek, ale spływać powoli.": "Zważ piersi, zapisz masę, a następnie potnij na równe kawałki. Roztrzep mąkę samorosnącą z {100} ml zimnej wody gazowanej i {100} ml zimnej wody, dodając małą szczyptę soli. Ciasto powinno oblepiać kawałek, ale spływać powoli."
+  },
+  "chinese-wonton-soup-01": {
+    "W garnku zagotuj 1,4 l wody z bulionetką. Dodaj imbir, sos sojowy i olej sezamowy. Zmniejsz ogień do spokojnego wrzenia.": "W garnku zagotuj {1,4} l wody z bulionetką. Dodaj imbir, sos sojowy i olej sezamowy. Zmniejsz ogień do spokojnego wrzenia."
+  },
+  "chinese-chow-mein-chicken-01": {
+    "Ugotuj makaron zgodnie z opakowaniem, odcedź i krótko przepłucz zimną wodą, by zatrzymać gotowanie. Odsącz bardzo dokładnie, wymieszaj z 15 ml oleju sezamowego i odstaw.": "Ugotuj makaron zgodnie z opakowaniem, odcedź i krótko przepłucz zimną wodą, by zatrzymać gotowanie. Odsącz bardzo dokładnie, wymieszaj z {15} ml oleju sezamowego i odstaw.",
+    "Pokrój kurczaka w cienkie paski. Wymieszaj z 10 ml jasnego sosu sojowego, 10 ml Shaoxing, 5 ml oleju sezamowego, połową białego pieprzu i szczyptą soli. Odstaw na 10 minut w chłodzie.": "Pokrój kurczaka w cienkie paski. Wymieszaj z {10} ml jasnego sosu sojowego, {10} ml Shaoxing, {5} ml oleju sezamowego, połową białego pieprzu i szczyptą soli. Odstaw na 10 minut w chłodzie.",
+    "Rozgrzej wok mocno. Wlej 15 ml oleju arachidowego i dodaj kurczaka jedną warstwą. Smaż, mieszając energicznie, około 2 minut; przełóż na czysty talerz, zachowując soki.": "Rozgrzej wok mocno. Wlej {15} ml oleju arachidowego i dodaj kurczaka jedną warstwą. Smaż, mieszając energicznie, około 2 minut; przełóż na czysty talerz, zachowując soki."
+  },
+  "chinese-gong-bao-chicken-01": {
+    "Pokrój mięso z udek w równe kawałki 2 cm. Wymieszaj z 15 ml sosu sojowego, 15 ml wina i skrobią. Przykryj i marynuj w lodówce co najmniej 30 minut.": "Pokrój mięso z udek w równe kawałki 2 cm. Wymieszaj z {15} ml sosu sojowego, {15} ml wina i skrobią. Przykryj i marynuj w lodówce co najmniej 30 minut."
+  },
+  "chinese-chilli-beef-broccoli-01": {
+    "Rozgrzej wok bardzo mocno i wlej około 30 ml oleju. Dodaj mięso w jednej warstwie, nie przepełniaj woka. Smaż energicznie około 3 minuty, aż zbrązowieje i lekko się zrumieni. Jeśli potrzeba, smaż partiami; przełóż mięso na talerz.": "Rozgrzej wok bardzo mocno i wlej około {30} ml oleju. Dodaj mięso w jednej warstwie, nie przepełniaj woka. Smaż energicznie około 3 minuty, aż zbrązowieje i lekko się zrumieni. Jeśli potrzeba, smaż partiami; przełóż mięso na talerz."
+  },
+  "chinese-general-tsos-chicken-01": {
+    "W woku podgrzej 15 ml oleju arachidowego. Dodaj czosnek, imbir i chili; smaż na średnim ogniu, aż zaczną pachnieć i zmiękną, bez brązowienia.": "W woku podgrzej {15} ml oleju arachidowego. Dodaj czosnek, imbir i chili; smaż na średnim ogniu, aż zaczną pachnieć i zmiękną, bez brązowienia."
+  },
+  "chinese-scallion-pancakes-01": {
+    "Wsyp 300 g mąki i ½ łyżeczki soli do miski, wymieszaj i zrób wgłębienie. Stopniowo wlewaj 150 ml wrzątku, mieszając pałeczkami lub tępą stroną noża, aż zaczną tworzyć się grudki ciasta.": "Wsyp {300} g mąki i ½ łyżeczki soli do miski, wymieszaj i zrób wgłębienie. Stopniowo wlewaj {150} ml wrzątku, mieszając pałeczkami lub tępą stroną noża, aż zaczną tworzyć się grudki ciasta.",
+    "W małej misce połącz pozostałe 50 g mąki, olej roślinny i sezamowy na gęstą pastę. Wmieszaj opcjonalne pięć smaków i szczyptę soli. W osobnej misce wymieszaj składniki dipu.": "W małej misce połącz pozostałe {50} g mąki, olej roślinny i sezamowy na gęstą pastę. Wmieszaj opcjonalne pięć smaków i szczyptę soli. W osobnej misce wymieszaj składniki dipu.",
+    "Podziel ciasto na 6 równych porcji i przykryj ściereczką. Każdą rozwałkuj na lekko natłuszczonym blacie w prostokąt około 10 × 25 cm.": "Podziel ciasto na {6|porcję|porcje|porcji} i przykryj ściereczką. Każdą rozwałkuj na lekko natłuszczonym blacie w prostokąt około 10 × 25 cm."
+  },
+  "chinese-congee-chicken-01": {
+    "Gotuj bez przykrycia około 15 minut, mieszając co kilka minut, aby ryż nie przywarł. Ziarna mają się rozpaść, a całość zgęstnieć do konsystencji owsianki. Dolej do 500 ml gorącego bulionu lub wody, jeśli wolisz rzadszą zupę.": "Gotuj bez przykrycia około 15 minut, mieszając co kilka minut, aby ryż nie przywarł. Ziarna mają się rozpaść, a całość zgęstnieć do konsystencji owsianki. Dolej do {500} ml gorącego bulionu lub wody, jeśli wolisz rzadszą zupę."
+  },
+  "chinese-steamed-bao-buns-01": {
+    "Dodaj zaczyn, mleko, olej, ocet ryżowy i 200 ml wody do mąki. Mieszaj, aż powstanie zwarte ciasto. Jeśli zostały suche fragmenty mąki, dolewaj wodę małymi porcjami.": "Dodaj zaczyn, mleko, olej, ocet ryżowy i {200} ml wody do mąki. Mieszaj, aż powstanie zwarte ciasto. Jeśli zostały suche fragmenty mąki, dolewaj wodę małymi porcjami.",
+    "Uformuj wałek o grubości około 3 cm i podziel na 18 równych kawałków. Każdy kawałek uformuj w kulkę i przykryj na 2–3 minuty. Rozwałkuj kulki kolejno na owale grubości 3–4 mm.": "Uformuj wałek o grubości około 3 cm i podziel na {18|kawałek|kawałki|kawałków}. Każdy kawałek uformuj w kulkę i przykryj na 2–3 minuty. Rozwałkuj kulki kolejno na owale grubości 3–4 mm."
+  },
+  "chinese-aubergine-dandan-noodles-01": {
+    "W miseczce połącz tahini, hoisin, sos sojowy, ocet i olej chili. Rozprowadź 50 ml gorącej wody, ubij na gładki sos i wlej do woka. Gotuj 1–2 minuty, aż bakłażan pokryje się błyszczącym sosem.": "W miseczce połącz tahini, hoisin, sos sojowy, ocet i olej chili. Rozprowadź {50} ml gorącej wody, ubij na gładki sos i wlej do woka. Gotuj 1–2 minuty, aż bakłażan pokryje się błyszczącym sosem."
+  },
+  "chinese-steamed-sea-bass-01": {
+    "Włóż połowę imbiru do jamy ryby. Ułóż rybę na dużym arkuszu folii aluminiowej. Podnieś boki, tworząc szczelny pakiet z miską, i wlej 15 ml wody; płyn będzie tworzył parę.": "Włóż połowę imbiru do jamy ryby. Ułóż rybę na dużym arkuszu folii aluminiowej. Podnieś boki, tworząc szczelny pakiet z miską, i wlej {15} ml wody; płyn będzie tworzył parę.",
+    "Przenieś rybę na półmisek, zachowując soki z folii. W małym rondlu zagotuj oba sosy sojowe, olej, cukier palmowy i 15 ml wody, aż cukier się rozpuści i płyn zacznie bulgotać.": "Przenieś rybę na półmisek, zachowując soki z folii. W małym rondlu zagotuj oba sosy sojowe, olej, cukier palmowy i {15} ml wody, aż cukier się rozpuści i płyn zacznie bulgotać."
+  },
+  "chinese-peking-duck-whole-01": {
+    "W dużym garnku wymieszaj sok z cytryny, miód, sos sojowy, wino Shaoxing i 1,2 l wody. Doprowadź do wrzenia, zmniejsz ogień i gotuj łagodnie około 20 minut, aż płyn będzie aromatyczny.": "W dużym garnku wymieszaj sok z cytryny, miód, sos sojowy, wino Shaoxing i {1,2} l wody. Doprowadź do wrzenia, zmniejsz ogień i gotuj łagodnie około 20 minut, aż płyn będzie aromatyczny."
+  },
+  "chinese-hong-kong-egg-tarts-01": {
+    "Palcami szybko rozcieraj masło z mąką tylko do uzyskania grubych okruchów z widocznymi kawałkami masła wielkości ziarnka grochu. Wlej 30 ml zimnej wody i zbierz ciasto dłonią. Jeśli nie łączy się i pęka, dodaj wodę po 2–3 ml; nie przekraczaj 45 ml.": "Palcami szybko rozcieraj masło z mąką tylko do uzyskania grubych okruchów z widocznymi kawałkami masła wielkości ziarnka grochu. Wlej {30} ml zimnej wody i zbierz ciasto dłonią. Jeśli nie łączy się i pęka, dodaj wodę po 2–3 ml; nie przekraczaj {45} ml."
+  },
+  "french-tarte-tatin-01": {
+    "Wsyp cukier do żaroodpornej formy tatin o średnicy 20 cm lub ciężkiej patelni z metalową rączką. Podgrzewaj na średnio mocnym ogniu 5–7 minut, nie mieszając nadmiernie, aż powstanie ciemnozłoty karmel. Wyłącz palnik i ostrożnie wmieszaj 60 g zimnego masła w kostkach.": "Wsyp cukier do żaroodpornej formy tatin o średnicy 20 cm lub ciężkiej patelni z metalową rączką. Podgrzewaj na średnio mocnym ogniu 5–7 minut, nie mieszając nadmiernie, aż powstanie ciemnozłoty karmel. Wyłącz palnik i ostrożnie wmieszaj {60} g zimnego masła w kostkach."
+  },
+  "french-creme-brulee-01": {
+    "Ubij żółtka z 50 g cukru około minutę, aż rozjaśnią się i lekko napuszą. Podgrzej śmietankę do chwili, gdy przy brzegu pojawią się pierwsze bąbelki; nie gotuj mocno.": "Ubij żółtka z {50} g cukru około minutę, aż rozjaśnią się i lekko napuszą. Podgrzej śmietankę do chwili, gdy przy brzegu pojawią się pierwsze bąbelki; nie gotuj mocno."
+  },
+  "french-chicken-provencal-01": {
+    "Włóż porcje kurczaka do dużego naczynia. Dodaj cienko pokrojony czosnek, wino, tymianek, 30 ml oliwy i sól. Wymieszaj, przykryj i marynuj w lodówce co najmniej 3 godziny, najlepiej przez noc.": "Włóż porcje kurczaka do dużego naczynia. Dodaj cienko pokrojony czosnek, wino, tymianek, {30} ml oliwy i sól. Wymieszaj, przykryj i marynuj w lodówce co najmniej 3 godziny, najlepiej przez noc.",
+    "Rozgrzej grill do wysokiej temperatury. Ułóż przekrojone pomidory stroną cięcia do góry na blasze, skrop około 15 ml oliwy i grilluj około 15 minut, aż się przypieką. Odstaw.": "Rozgrzej grill do wysokiej temperatury. Ułóż przekrojone pomidory stroną cięcia do góry na blasze, skrop około {15} ml oliwy i grilluj około 15 minut, aż się przypieką. Odstaw."
+  },
+  "french-steak-frites-01": {
+    "Przygotuj sos wcześniej: roztop 25 g masła w małym rondlu na małym ogniu. Dodaj szalotkę i duś około 5 minut, aż zmięknie, nie rumieniąc jej.": "Przygotuj sos wcześniej: roztop {25} g masła w małym rondlu na małym ogniu. Dodaj szalotkę i duś około 5 minut, aż zmięknie, nie rumieniąc jej."
+  },
+  "french-mousse-au-chocolat-01": {
+    "Odważ 50 g czekolady i zetrzyj ją na drobno; odłóż do dekoracji. Resztę połam na równe kawałki.": "Odważ {50} g czekolady i zetrzyj ją na drobno; odłóż do dekoracji. Resztę połam na równe kawałki."
+  },
+  "french-croque-monsieur-01": {
+    "W drugim rondelku roztop 20 g masła, wsyp mąkę i mieszaj na małym ogniu, aż zasmażka zacznie pachnieć biszkoptowo. Stopniowo wlewaj ciepłe mleko ze śmietanką, ubijając trzepaczką. Doprowadź do delikatnego wrzenia, aby sos zgęstniał, po czym wmieszaj łyżeczkę musztardy, gałkę, pieprz i odrobinę soli.": "W drugim rondelku roztop {20} g masła, wsyp mąkę i mieszaj na małym ogniu, aż zasmażka zacznie pachnieć biszkoptowo. Stopniowo wlewaj ciepłe mleko ze śmietanką, ubijając trzepaczką. Doprowadź do delikatnego wrzenia, aby sos zgęstniał, po czym wmieszaj łyżeczkę musztardy, gałkę, pieprz i odrobinę soli."
+  },
+  "french-pissaladiere-01": {
+    "Wsyp mąkę, sól i drożdże do dużej miski. Wlej ciepłą, nie gorącą wodę i 15 ml oliwy. Mieszaj, aż powstanie miękkie ciasto.": "Wsyp mąkę, sól i drożdże do dużej miski. Wlej ciepłą, nie gorącą wodę i {15} ml oliwy. Mieszaj, aż powstanie miękkie ciasto.",
+    "W czasie wyrastania rozgrzej 60 ml oliwy na dużej głębokiej patelni. Dodaj cebulę i smaż łagodnie około 10 minut, mieszając, aż zmięknie, ale nie zbrązowieje.": "W czasie wyrastania rozgrzej {60} ml oliwy na dużej głębokiej patelni. Dodaj cebulę i smaż łagodnie około 10 minut, mieszając, aż zmięknie, ale nie zbrązowieje."
+  },
+  "french-gateau-basque-01": {
+    "Zdejmij krem z ognia, wmieszaj 25 g masła. Przykryj powierzchnię krążkiem papieru do pieczenia stykającym się z kremem i całkowicie ostudź.": "Zdejmij krem z ognia, wmieszaj {25} g masła. Przykryj powierzchnię krążkiem papieru do pieczenia stykającym się z kremem i całkowicie ostudź."
+  },
+  "french-duck-a-lorange-01": {
+    "Wlej bulion, dodaj liście laurowe i gotuj łagodnie 40–45 minut, zbierając nadmiar tłuszczu z powierzchni. Zredukuj do około 300 ml. Przecedź przez drobne sito, ostudź i schłodź.": "Wlej bulion, dodaj liście laurowe i gotuj łagodnie 40–45 minut, zbierając nadmiar tłuszczu z powierzchni. Zredukuj do około {300} ml. Przecedź przez drobne sito, ostudź i schłodź.",
+    "Dodaj około 300 ml wywaru i gotuj 8–10 minut. Rozprowadź skrobię w 15 ml zimnej wody i wlewaj po trochu, aż sos będzie lekko gęsty i błyszczący. Nie trzeba użyć całej skrobi.": "Dodaj około {300} ml wywaru i gotuj 8–10 minut. Rozprowadź skrobię w {15} ml zimnej wody i wlewaj po trochu, aż sos będzie lekko gęsty i błyszczący. Nie trzeba użyć całej skrobi."
+  },
+  "french-macarons-raspberry-chocolate-01": {
+    "Podziel białka jaj na dwie równe porcje po około 60 g. Pierwszą porcję wmieszaj do suchej mieszanki, aż powstanie bardzo gęsta pasta migdałowa. Odstaw.": "Podziel białka jaj na dwie równe porcje po około {60} g. Pierwszą porcję wmieszaj do suchej mieszanki, aż powstanie bardzo gęsta pasta migdałowa. Odstaw.",
+    "Wsyp cukier drobny do małego rondelka i wlej 50 ml wody. Podgrzewaj, aż cukier się rozpuści i syrop dojdzie do 110°C. W tym momencie zacznij ubijać białka na wysokiej prędkości.": "Wsyp cukier drobny do małego rondelka i wlej {50} ml wody. Podgrzewaj, aż cukier się rozpuści i syrop dojdzie do 110°C. W tym momencie zacznij ubijać białka na wysokiej prędkości."
+  },
+  "indian-chicken-tikka-masala-01": {
+    "Dodaj kurczaka i dokładnie obtocz go w paście. Smaż 2 minuty, następnie wlej pomidory, koncentrat i 200 ml wody. Przykryj i duś łagodnie około 15 minut, mieszając od czasu do czasu.": "Dodaj kurczaka i dokładnie obtocz go w paście. Smaż 2 minuty, następnie wlej pomidory, koncentrat i {200} ml wody. Przykryj i duś łagodnie około 15 minut, mieszając od czasu do czasu."
+  },
+  "indian-saag-paneer-01": {
+    "Dodaj szpinak i 100 ml wody. Mieszaj 2–3 minuty, zbierając aromaty z dna. Dopraw i sprawdź, czy szpinak jest gorący.": "Dodaj szpinak i {100} ml wody. Mieszaj 2–3 minuty, zbierając aromaty z dna. Dopraw i sprawdź, czy szpinak jest gorący."
+  },
+  "indian-makhani-dhal-01": {
+    "Opłucz czarną soczewicę i włóż do garnka z 800 ml wody. Doprowadź do wrzenia i gotuj 15 minut, aż ziarna będą prawie miękkie; odcedź tylko wtedy, gdy pozostał nadmiar płynu, zachowując go do regulacji gęstości.": "Opłucz czarną soczewicę i włóż do garnka z {800} ml wody. Doprowadź do wrzenia i gotuj 15 minut, aż ziarna będą prawie miękkie; odcedź tylko wtedy, gdy pozostał nadmiar płynu, zachowując go do regulacji gęstości.",
+    "W dużym rondlu roztop 50 g masła. Dodaj cebulę i chili, gotuj około 7 minut, mieszając, aż cebula zmięknie i zacznie się szklić.": "W dużym rondlu roztop {50} g masła. Dodaj cebulę i chili, gotuj około 7 minut, mieszając, aż cebula zmięknie i zacznie się szklić.",
+    "Wlej 800 ml wrzącej wody, dodaj ugotowaną soczewicę wraz z pozostałym płynem, liście laurowe i opłukaną fasolę. Doprowadź do lekkiego wrzenia.": "Wlej {800} ml wrzącej wody, dodaj ugotowaną soczewicę wraz z pozostałym płynem, liście laurowe i opłukaną fasolę. Doprowadź do lekkiego wrzenia."
+  },
+  "indian-roasted-aloo-gobi-01": {
+    "Na dużej blasze wymieszaj ziemniaki i różyczki kalafiora z kuminem, kolendrą, czarnuszką, cynamonem, kurkumą, chili i 30 ml oleju. Rozłóż pojedynczą warstwą, nie ściskając warzyw.": "Na dużej blasze wymieszaj ziemniaki i różyczki kalafiora z kuminem, kolendrą, czarnuszką, cynamonem, kurkumą, chili i {30} ml oleju. Rozłóż pojedynczą warstwą, nie ściskając warzyw."
+  },
+  "indian-potato-pea-samosas-01": {
+    "Wymieszaj mąkę z 30 ml oleju. Dolewaj ciepłą wodę stopniowo, zagniatając, aż powstanie zwarte, elastyczne ciasto, które nie klei się do dłoni. Przykryj i odpocznij 30 minut.": "Wymieszaj mąkę z {30} ml oleju. Dolewaj ciepłą wodę stopniowo, zagniatając, aż powstanie zwarte, elastyczne ciasto, które nie klei się do dłoni. Przykryj i odpocznij 30 minut.",
+    "Rozgrzej 30 ml oleju na patelni. Dodaj cebulę, czosnek, imbir i drobno posiekane chili; smaż minutę. Wsyp ziemniaki i smaż na małym ogniu, często mieszając. Jeśli przywierają, dolej łyżkę wody; gotuj do miękkości ziemniaków.": "Rozgrzej {30} ml oleju na patelni. Dodaj cebulę, czosnek, imbir i drobno posiekane chili; smaż minutę. Wsyp ziemniaki i smaż na małym ogniu, często mieszając. Jeśli przywierają, dolej łyżkę wody; gotuj do miękkości ziemniaków.",
+    "Rozgrzej piekarnik do 200°C (180°C termoobieg). Podziel ciasto na 8 kulek. Każdą rozwałkuj w cienki krążek i przetnij na pół.": "Rozgrzej piekarnik do 200°C (180°C termoobieg). Podziel ciasto na {8|kulkę|kulki|kulek}. Każdą rozwałkuj w cienki krążek i przetnij na pół."
+  },
+  "indian-feta-sweetcorn-samosas-01": {
+    "Rozgrzej 30 ml oleju na woku lub dużej patelni. Dodaj kmin i praż około 30 sekund, potrząsając patelnią, aż zacznie pachnieć.": "Rozgrzej {30} ml oleju na woku lub dużej patelni. Dodaj kmin i praż około 30 sekund, potrząsając patelnią, aż zacznie pachnieć.",
+    "Powtórz z pozostałymi arkuszami i farszem, zostawiając około 15 ml oleju do posmarowania wierzchu. Rozmieszaj skrobię z odrobiną wody na pastę i użyj do szczelnego sklejenia brzegów.": "Powtórz z pozostałymi arkuszami i farszem, zostawiając około {15} ml oleju do posmarowania wierzchu. Rozmieszaj skrobię z odrobiną wody na pastę i użyj do szczelnego sklejenia brzegów."
+  },
+  "indian-gulab-jamun-01": {
+    "Do rondla wsyp cukier, dodaj kardamon i 500 ml wody. Podgrzewaj łagodnie, nie dopuszczając do wrzenia, dopóki cukier całkowicie się nie rozpuści.": "Do rondla wsyp cukier, dodaj kardamon i {500} ml wody. Podgrzewaj łagodnie, nie dopuszczając do wrzenia, dopóki cukier całkowicie się nie rozpuści.",
+    "Przesiej mleko w proszku, mąkę i proszek do pieczenia do miski, dodaj kardamon. Wetrzyj 50 g ghee opuszkami palców, aż powstaną okruszki.": "Przesiej mleko w proszku, mąkę i proszek do pieczenia do miski, dodaj kardamon. Wetrzyj {50} g ghee opuszkami palców, aż powstaną okruszki.",
+    "Dodaj jogurt, sok z cytryny i mleko stopniowo, tylko do uzyskania miękkiego ciasta. Nie wyrabiaj mocno. Natłuść dłonie olejem i uformuj 16 gładkich kulek po około 20 g, bez pęknięć.": "Dodaj jogurt, sok z cytryny i mleko stopniowo, tylko do uzyskania miękkiego ciasta. Nie wyrabiaj mocno. Natłuść dłonie olejem i uformuj {16|kulkę|kulki|kulek} po około 20 g, bez pęknięć."
+  },
+  "indian-lamb-rogan-josh-01": {
+    "Dodaj jagnięcinę pokrojoną w równe kawałki i dokładnie wymieszaj. Wlej 300 ml wody, zmniejsz ogień, a następnie wmieszaj jogurt, by połączył się z sosem.": "Dodaj jagnięcinę pokrojoną w równe kawałki i dokładnie wymieszaj. Wlej {300} ml wody, zmniejsz ogień, a następnie wmieszaj jogurt, by połączył się z sosem."
+  },
+  "indian-chicken-jalfrezi-quinoa-01": {
+    "Wlej 300 ml wrzącej wody i gotuj około 10 minut, aż powstanie intensywny czerwony sos i kurczak będzie prawie całkowicie ugotowany.": "Wlej {300} ml wrzącej wody i gotuj około 10 minut, aż powstanie intensywny czerwony sos i kurczak będzie prawie całkowicie ugotowany."
+  },
+  "indian-gluten-free-naan-01": {
+    "Dodaj jogurt i oliwę oraz około 220 ml ciepłej wody. Mieszaj łyżką, aż powstanie miękkie ciasto. Bezglutenowe mąki chłoną wodę różnie, więc wlewaj ją stopniowo; masa powinna być miękka, ale dać się złączyć w kulę.": "Dodaj jogurt i oliwę oraz około {220} ml ciepłej wody. Mieszaj łyżką, aż powstanie miękkie ciasto. Bezglutenowe mąki chłoną wodę różnie, więc wlewaj ją stopniowo; masa powinna być miękka, ale dać się złączyć w kulę."
+  },
+  "indian-samosa-chaat-01": {
+    "Dodaj około 1 łyżeczkę soli, kurkumę, chili, mielony kumin oraz 60 ml wody. Rozetnij torebkę herbaty i wsyp zawartość do garnka. Wymieszaj, przykryj i duś na małym ogniu około 15 minut, aby przyprawy przeniknęły ciecierzycę.": "Dodaj około 1 łyżeczkę soli, kurkumę, chili, mielony kumin oraz {60} ml wody. Rozetnij torebkę herbaty i wsyp zawartość do garnka. Wymieszaj, przykryj i duś na małym ogniu około 15 minut, aby przyprawy przeniknęły ciecierzycę."
+  },
+  "indian-chicken-65-01": {
+    "Pokrój udka na równe kawałki. W misce połącz jogurt, sok z limonki i sól; dodaj starty imbir i czosnek, posiekane liście curry i kolendrę, chili, amchoor, cukier, 15 ml oleju oraz ketchup. Wymieszaj z mięsem, przykryj i marynuj w lodówce przez 3 godziny.": "Pokrój udka na równe kawałki. W misce połącz jogurt, sok z limonki i sól; dodaj starty imbir i czosnek, posiekane liście curry i kolendrę, chili, amchoor, cukier, {15} ml oleju oraz ketchup. Wymieszaj z mięsem, przykryj i marynuj w lodówce przez 3 godziny.",
+    "Rozgrzej pozostałe 30 ml oleju w woku na średnio wysokim ogniu. Dodaj nacięte chili, posiekany czosnek i całe liście curry; smaż około minuty, uważając na pryskający olej.": "Rozgrzej pozostałe {30} ml oleju w woku na średnio wysokim ogniu. Dodaj nacięte chili, posiekany czosnek i całe liście curry; smaż około minuty, uważając na pryskający olej."
+  },
+  "indian-aloo-stuffed-paratha-01": {
+    "W dużej misce wymieszaj mąkę z 5 g soli, olejem i 225 ml wody. Wyrób zwarte, elastyczne ciasto; jeśli jest suche, dodaj wodę po łyżeczce. Przykryj i odstaw na 15 minut.": "W dużej misce wymieszaj mąkę z {5} g soli, olejem i {225} ml wody. Wyrób zwarte, elastyczne ciasto; jeśli jest suche, dodaj wodę po łyżeczce. Przykryj i odstaw na 15 minut.",
+    "Wymieszaj ziemniaki z posiekanym chili, imbirem, kolendrą, cebulą, ajwainem, chili w proszku i pozostałą solą. Rozdziel farsz na 12 równych porcji. Podziel ciasto na 12 kulek.": "Wymieszaj ziemniaki z posiekanym chili, imbirem, kolendrą, cebulą, ajwainem, chili w proszku i pozostałą solą. Rozdziel farsz na {12|porcję|porcje|porcji}. Podziel ciasto na {12|kulkę|kulki|kulek}."
+  },
+  "japanese-chicken-katsu-curry-01": {
+    "W garnku roztop masło. Dodaj posiekaną marchew i cebulę, smaż 5 minut. Dodaj czosnek i imbir, po chwili curry, a następnie miód, ketchup, miso i sos sojowy. Mieszaj, wlej 700 ml wrzątku i rozkruszoną kostkę bulionu.": "W garnku roztop masło. Dodaj posiekaną marchew i cebulę, smaż 5 minut. Dodaj czosnek i imbir, po chwili curry, a następnie miód, ketchup, miso i sos sojowy. Mieszaj, wlej {700} ml wrzątku i rozkruszoną kostkę bulionu."
+  },
+  "japanese-chicken-onigiri-01": {
+    "Przełóż ryż do rondla, wlej 350 ml wody i dodaj szczyptę soli. Doprowadź do wrzenia, przykryj szczelną pokrywką i zmniejsz ogień do minimum. Gotuj 10 minut; nie podnoś pokrywki.": "Przełóż ryż do rondla, wlej {350} ml wody i dodaj szczyptę soli. Doprowadź do wrzenia, przykryj szczelną pokrywką i zmniejsz ogień do minimum. Gotuj 10 minut; nie podnoś pokrywki."
+  },
+  "japanese-sticky-miso-aubergine-01": {
+    "Wymieszaj miso, mirin, miód i 15 ml wody na gładką glazurę. Wyjmij bakłażany, odwróć miąższem do góry i posmaruj glazurą.": "Wymieszaj miso, mirin, miód i {15} ml wody na gładką glazurę. Wyjmij bakłażany, odwróć miąższem do góry i posmaruj glazurą."
+  },
+  "japanese-veggie-soba-sesame-01": {
+    "Wymieszaj tahini z 30 ml wody, aż rozrzedzi się bez grudek. Dodaj sos sojowy, ocet ryżowy i cukier, dokładnie ubij. Odstaw dressing.": "Wymieszaj tahini z {30} ml wody, aż rozrzedzi się bez grudek. Dodaj sos sojowy, ocet ryżowy i cukier, dokładnie ubij. Odstaw dressing."
+  },
+  "japanese-vegan-tofu-katsu-curry-01": {
+    "Rozgrzej 15 ml oleju w rondlu. Dodaj cebulę i posiekaną marchew; smaż około 8 minut, aż będą miękkie i zaczną się karmelizować.": "Rozgrzej {15} ml oleju w rondlu. Dodaj cebulę i posiekaną marchew; smaż około 8 minut, aż będą miękkie i zaczną się karmelizować.",
+    "Dodaj czosnek i starty imbir, smaż minutę. Wmieszaj curry i kurkumę, podgrzej przyprawy, po czym dolej mleczko kokosowe, syrop klonowy i 100 ml wody.": "Dodaj czosnek i starty imbir, smaż minutę. Wmieszaj curry i kurkumę, podgrzej przyprawy, po czym dolej mleczko kokosowe, syrop klonowy i {100} ml wody.",
+    "W szerokiej misce wymieszaj skrobię z 45 ml wody i przyprawą. Wsyp panko do drugiej miski. Zanurz każdy kawałek tofu w mieszance skrobi, następnie dokładnie obtocz w panko i dociśnij panierkę.": "W szerokiej misce wymieszaj skrobię z {45} ml wody i przyprawą. Wsyp panko do drugiej miski. Zanurz każdy kawałek tofu w mieszance skrobi, następnie dokładnie obtocz w panko i dociśnij panierkę."
+  },
+  "japanese-salmon-cucumber-sushi-rolls-01": {
+    "Przełóż ryż do rondla z 200 ml wody i opcjonalnym sake lub mirin. Doprowadź do wrzenia, przykryj szczelnie i gotuj na małym ogniu 20 minut, aż płyn zostanie wchłonięty.": "Przełóż ryż do rondla z {200} ml wody i opcjonalnym sake lub mirin. Doprowadź do wrzenia, przykryj szczelnie i gotuj na małym ogniu 20 minut, aż płyn zostanie wchłonięty."
+  },
+  "japanese-dorayaki-anko-01": {
+    "Przełóż azuki wraz z zalewą do rondla, dodaj 30 g cukru i szczyptę soli. Duś na średnio małym ogniu 15 minut, mieszając od czasu do czasu, aż masa zgęstnieje.": "Przełóż azuki wraz z zalewą do rondla, dodaj {30} g cukru i szczyptę soli. Duś na średnio małym ogniu 15 minut, mieszając od czasu do czasu, aż masa zgęstnieje.",
+    "Ubij jajka z cukrem, aż masa będzie jasna i puszysta. Dodaj mirin, miód i 30 ml wody, wymieszaj.": "Ubij jajka z cukrem, aż masa będzie jasna i puszysta. Dodaj mirin, miód i {30} ml wody, wymieszaj."
+  },
+  "japanese-teriyaki-beef-rice-bowl-01": {
+    "W małej misce wymieszaj teriyaki, starty imbir, czosnek i 15 ml wody. Wlej do mięsa i mieszaj przez 1–2 minuty, aż sos zacznie błyszczeć i równomiernie pokryje wołowinę.": "W małej misce wymieszaj teriyaki, starty imbir, czosnek i {15} ml wody. Wlej do mięsa i mieszaj przez 1–2 minuty, aż sos zacznie błyszczeć i równomiernie pokryje wołowinę."
+  },
+  "mediterranean-hummus-01": {
+    "Włóż ciecierzycę i 60 ml oleju do misy malaksera. Miksuj, aż masa będzie prawie gładka.": "Włóż ciecierzycę i {60} ml oleju do misy malaksera. Miksuj, aż masa będzie prawie gładka.",
+    "Dodaj rozgnieciony czosnek, sok i skórkę z cytryny oraz tahini. Miksuj ponownie; jeśli pasta jest za gęsta, dodawaj po trochu do 30 ml wody, aż stanie się jedwabista.": "Dodaj rozgnieciony czosnek, sok i skórkę z cytryny oraz tahini. Miksuj ponownie; jeśli pasta jest za gęsta, dodawaj po trochu do {30} ml wody, aż stanie się jedwabista."
+  },
+  "mediterranean-greek-moussaka-01": {
+    "W naczyniu żaroodpornym na płycie rozgrzej 15 ml oliwy. Obsmaż jagnięcinę 8–10 minut, rozdrabniając, aż mocno się zrumieni; przełóż do miski.": "W naczyniu żaroodpornym na płycie rozgrzej {15} ml oliwy. Obsmaż jagnięcinę 8–10 minut, rozdrabniając, aż mocno się zrumieni; przełóż do miski.",
+    "Wlej czerwone wino i pozwól mu odparować mniej więcej o połowę. Dodaj pomidory, koncentrat, cukier i 200 ml wody. Dopraw i duś bez przykrycia około 20 minut, aż sos zgęstnieje.": "Wlej czerwone wino i pozwól mu odparować mniej więcej o połowę. Dodaj pomidory, koncentrat, cukier i {200} ml wody. Dopraw i duś bez przykrycia około 20 minut, aż sos zgęstnieje."
+  },
+  "mediterranean-baklava-01": {
+    "W czasie pieczenia zagotuj w rondlu cukier, 200 ml wody, 50 g miodu, wodę kwiatową, cynamon i kardamon. Rozpuść cukier, potem gotuj 8–10 minut, aż syrop będzie miał konsystencję płynnego miodu.": "W czasie pieczenia zagotuj w rondlu cukier, {200} ml wody, {50} g miodu, wodę kwiatową, cynamon i kardamon. Rozpuść cukier, potem gotuj 8–10 minut, aż syrop będzie miał konsystencję płynnego miodu."
+  },
+  "mediterranean-stuffed-peppers-01": {
+    "Wsyp kuskus do miski i zalej 125 ml wrzątku. Wymieszaj, przykryj i odstaw na 10 minut. Rozdziel ziarna widelcem.": "Wsyp kuskus do miski i zalej {125} ml wrzątku. Wymieszaj, przykryj i odstaw na 10 minut. Rozdziel ziarna widelcem."
+  },
+  "med-spanakopita-01": {
+    "Włóż szpinak do dużego rondla z 30 ml wody. Podgrzewaj do zwiędnięcia, mieszając; nie gotuj go w dużej ilości płynu.": "Włóż szpinak do dużego rondla z {30} ml wody. Podgrzewaj do zwiędnięcia, mieszając; nie gotuj go w dużej ilości płynu."
+  },
+  "med-pork-souvlaki-greek-rice-01": {
+    "W misce wymieszaj starty czosnek z 10 ml oliwy, skórką z cytryny, 5 ml soku, czarnym pieprzem i połową oregano. Dodaj wieprzowinę i dokładnie obtocz. Jeśli masz czas, marynuj 30 minut w lodówce.": "W misce wymieszaj starty czosnek z {10} ml oliwy, skórką z cytryny, {5} ml soku, czarnym pieprzem i połową oregano. Dodaj wieprzowinę i dokładnie obtocz. Jeśli masz czas, marynuj 30 minut w lodówce.",
+    "Rozgrzej 5 ml oliwy w rondlu nieprzywierającym. Dodaj posiekaną cebulę, przykryj i gotuj 5 minut.": "Rozgrzej {5} ml oliwy w rondlu nieprzywierającym. Dodaj posiekaną cebulę, przykryj i gotuj 5 minut.",
+    "Zdejmij pokrywkę, dodaj ryż, suszoną miętę i bulion w proszku. Wlej 300 ml wrzątku, przykryj i gotuj 30–35 minut, aż woda zostanie wchłonięta, a ryż będzie miękki. Wmieszaj koperek i odrobinę soku z cytryny.": "Zdejmij pokrywkę, dodaj ryż, suszoną miętę i bulion w proszku. Wlej {300} ml wrzątku, przykryj i gotuj 30–35 minut, aż woda zostanie wchłonięta, a ryż będzie miękki. Wmieszaj koperek i odrobinę soku z cytryny."
+  },
+  "mediterranean-turkey-stuffed-peppers-01": {
+    "W tym czasie rozgrzej 15 ml oliwy na patelni. Dodaj mielonego indyka, rozbij grudki i smaż 2–3 minuty, aż zniknie surowy kolor. Przełóż na talerz.": "W tym czasie rozgrzej {15} ml oliwy na patelni. Dodaj mielonego indyka, rozbij grudki i smaż 2–3 minuty, aż zniknie surowy kolor. Przełóż na talerz."
+  },
+  "mediterranean-griddled-chicken-quinoa-greek-salad-01": {
+    "Osusz kurczaka i sprawdź masę. Skrop 10 ml oliwy, dopraw pieprzem i niewielką ilością soli. Rozgrzej patelnię grillową do mocnego, równomiernego grzania.": "Osusz kurczaka i sprawdź masę. Skrop {10} ml oliwy, dopraw pieprzem i niewielką ilością soli. Rozgrzej patelnię grillową do mocnego, równomiernego grzania."
+  },
+  "mediterranean-fish-couscous-01": {
+    "W czasie pieczenia zalej kuskus 100 ml wrzątku, przykryj i zostaw na 5 minut. Rozdziel ziarenka widelcem.": "W czasie pieczenia zalej kuskus {100} ml wrzątku, przykryj i zostaw na 5 minut. Rozdziel ziarenka widelcem."
+  },
+  "mediterranean-falafel-tabbouleh-01": {
+    "Zagotuj wodę. Wsyp suchy kuskus do dużej miski, zalej 325 ml wrzątku, przykryj i odstaw na 5 minut, aż płyn zostanie wchłonięty.": "Zagotuj wodę. Wsyp suchy kuskus do dużej miski, zalej {325} ml wrzątku, przykryj i odstaw na 5 minut, aż płyn zostanie wchłonięty."
+  },
+  "mediterranean-lamb-chops-hummus-tomatoes-01": {
+    "Wymieszaj 30 ml oliwy z czterema rozgniecionymi ząbkami czosnku. Osusz kotlety, zważ je i wetrzyj połowę mieszanki z obu stron. Przykryj i marynuj 30 minut w lodówce.": "Wymieszaj {30} ml oliwy z czterema rozgniecionymi ząbkami czosnku. Osusz kotlety, zważ je i wetrzyj połowę mieszanki z obu stron. Przykryj i marynuj 30 minut w lodówce.",
+    "W czasie pieczenia zblenduj odsączoną ciecierzycę, sok z cytryny, jeden ząbek czosnku, tahini, 15 ml oliwy i 2–3 łyżki zimnej wody. Miksuj do gładkości, zeskrobując ścianki.": "W czasie pieczenia zblenduj odsączoną ciecierzycę, sok z cytryny, jeden ząbek czosnku, tahini, {15} ml oliwy i 2–3 łyżki zimnej wody. Miksuj do gładkości, zeskrobując ścianki."
+  },
+  "mediterranean-salad-hummus-dressing-01": {
+    "Osusz cukinie papierem. Posmaruj przekrojone strony 15 ml oliwy i posyp suszonymi ziołami.": "Osusz cukinie papierem. Posmaruj przekrojone strony {15} ml oliwy i posyp suszonymi ziołami.",
+    "W szerokiej misce wymieszaj hummus, sok z cytryny i 30 ml oliwy na dressing. Rozprowadź go cienką warstwą na półmisku.": "W szerokiej misce wymieszaj hummus, sok z cytryny i {30} ml oliwy na dressing. Rozprowadź go cienką warstwą na półmisku."
+  },
+  "mexican-tres-leches-cake-01": {
+    "Ubij białka z małą szczyptą soli mikserem około 3 minuty, aż będą pieniste. Nie przerywając ubijania, dodawaj 150 g cukru po jednej łyżce, aż piana będzie gęsta i błyszcząca.": "Ubij białka z małą szczyptą soli mikserem około 3 minuty, aż będą pieniste. Nie przerywając ubijania, dodawaj {150} g cukru po jednej łyżce, aż piana będzie gęsta i błyszcząca.",
+    "W drugiej misce ubij żółtka z pozostałym cukrem i wanilią około 2 minuty, aż masa będzie jasna i puszysta. Dodaj mąkę, proszek do pieczenia i 100 ml mleka; wymieszaj łopatką do uzyskania gładkiego ciasta.": "W drugiej misce ubij żółtka z pozostałym cukrem i wanilią około 2 minuty, aż masa będzie jasna i puszysta. Dodaj mąkę, proszek do pieczenia i {100} ml mleka; wymieszaj łopatką do uzyskania gładkiego ciasta."
+  },
+  "mexican-pork-carnitas-01": {
+    "Rozgrzej 15 ml oleju w dużym garnku na średnim ogniu. Dodaj czerwoną cebulę i smaż 10–12 minut, od czasu do czasu mieszając, aż zmięknie i zacznie się karmelizować.": "Rozgrzej {15} ml oleju w dużym garnku na średnim ogniu. Dodaj czerwoną cebulę i smaż 10–12 minut, od czasu do czasu mieszając, aż zmięknie i zacznie się karmelizować."
+  },
+  "mexican-churros-chocolate-01": {
+    "Odmierz 300 ml wrzątku, dodaj roztopione masło i wanilię. Przesiej mąkę z proszkiem do pieczenia i dużą szczyptą soli do miski, zrób wgłębienie, wlej płyn i szybko wymieszaj drewnianą łyżką do gładkiej masy. Odstaw na 10–15 minut.": "Odmierz {300} ml wrzątku, dodaj roztopione masło i wanilię. Przesiej mąkę z proszkiem do pieczenia i dużą szczyptą soli do miski, zrób wgłębienie, wlej płyn i szybko wymieszaj drewnianą łyżką do gładkiej masy. Odstaw na 10–15 minut."
+  },
+  "mexican-flan-01": {
+    "Wsyp cukier do rondla z 30 ml wody. Podgrzewaj na dużym ogniu bez mieszania; gdy cukier zacznie się rozpuszczać, możesz delikatnie poruszać rondlem. Po około 5 minutach powinien powstać złoty karmel.": "Wsyp cukier do rondla z {30} ml wody. Podgrzewaj na dużym ogniu bez mieszania; gdy cukier zacznie się rozpuszczać, możesz delikatnie poruszać rondlem. Po około 5 minutach powinien powstać złoty karmel."
+  },
+  "mexican-chicken-tinga-tacos-01": {
+    "Włóż pierś kurczaka do średniego rondla. Dodaj pomidory, jedną połowę cebuli i czosnek, wsyp sól i wlej 500 ml wody. Doprowadź do wrzenia, a następnie zmniejsz ogień do spokojnego simmeru.": "Włóż pierś kurczaka do średniego rondla. Dodaj pomidory, jedną połowę cebuli i czosnek, wsyp sól i wlej {500} ml wody. Doprowadź do wrzenia, a następnie zmniejsz ogień do spokojnego simmeru.",
+    "Wlej sos na patelnię z cebulą. Dodaj 150 ml zachowanego bulionu oraz oregano. Przykryj i duś 15 minut na małym ogniu, by sos zgęstniał i przestał pachnieć surowym pomidorem.": "Wlej sos na patelnię z cebulą. Dodaj {150} ml zachowanego bulionu oraz oregano. Przykryj i duś 15 minut na małym ogniu, by sos zgęstniał i przestał pachnieć surowym pomidorem."
+  },
+  "mexican-chicken-tamales-chipotle-01": {
+    "Posiekaj pozostały kawałek cebuli. Rozgrzej 15 ml oleju w rondlu. Smaż cebulę 2–3 minuty, dodaj dwa posiekane ząbki czosnku i smaż kolejne 30 sekund. Dodaj posiekane pomidory; gotuj 3–5 minut, aż odparują i utworzą gęstą masę.": "Posiekaj pozostały kawałek cebuli. Rozgrzej {15} ml oleju w rondlu. Smaż cebulę 2–3 minuty, dodaj dwa posiekane ząbki czosnku i smaż kolejne 30 sekund. Dodaj posiekane pomidory; gotuj 3–5 minut, aż odparują i utworzą gęstą masę.",
+    "Rozdrobnij ugotowanego kurczaka. Dodaj go do pomidorów wraz z chipotle, adobo, oregano, pieprzem i 120 ml bulionu. Wsyp 1 g soli, doprowadź do wrzenia, a następnie przykryj i gotuj na małym ogniu 5 minut. Odstaw farsz.": "Rozdrobnij ugotowanego kurczaka. Dodaj go do pomidorów wraz z chipotle, adobo, oregano, pieprzem i {120} ml bulionu. Wsyp {1} g soli, doprowadź do wrzenia, a następnie przykryj i gotuj na małym ogniu 5 minut. Odstaw farsz.",
+    "Jeśli używasz świeżej masy, zagnieć ją z 120 ml bulionu. Jeśli używasz masa harina, wsyp mąkę do miski i stopniowo wmieszaj 540 ml bulionu, aż powstanie wilgotne, miękkie ciasto. Zatrzymaj dolewanie, gdy masa daje się rozsmarować i nie spływa z łopatki.": "Jeśli używasz świeżej masy, zagnieć ją z {120} ml bulionu. Jeśli używasz masa harina, wsyp mąkę do miski i stopniowo wmieszaj {540} ml bulionu, aż powstanie wilgotne, miękkie ciasto. Zatrzymaj dolewanie, gdy masa daje się rozsmarować i nie spływa z łopatki.",
+    "Wlej pozostałe około 300 ml oleju do misy miksera z końcówką mieszającą. Przy pracującym mikserze dodawaj ciasto po łyżce, początkowo na niskich obrotach. Gdy składniki się połączą, zwiększ do średnich obrotów.": "Wlej pozostałe około {300} ml oleju do misy miksera z końcówką mieszającą. Przy pracującym mikserze dodawaj ciasto po łyżce, początkowo na niskich obrotach. Gdy składniki się połączą, zwiększ do średnich obrotów."
+  },
+  "mexican-huevos-rancheros-01": {
+    "Rozgrzej 15 ml oliwy na dużej patelni na średnim ogniu. Dodaj cebulę i szczyptę soli. Smaż 3–4 minuty, mieszając, aż zmięknie i stanie się szklista; dodaj czosnek i smaż jeszcze minutę, nie dopuszczając do przypalenia.": "Rozgrzej {15} ml oliwy na dużej patelni na średnim ogniu. Dodaj cebulę i szczyptę soli. Smaż 3–4 minuty, mieszając, aż zmięknie i stanie się szklista; dodaj czosnek i smaż jeszcze minutę, nie dopuszczając do przypalenia.",
+    "Na drugiej dużej patelni rozgrzej pozostałe 15 ml oliwy na średnio mocnym ogniu. Wbijaj jajka pojedynczo, zmniejsz ogień i smaż spokojnie, aż białko całkowicie się zetnie. Żółtko pozostaw płynne albo dosmaż do preferowanej konsystencji.": "Na drugiej dużej patelni rozgrzej pozostałe {15} ml oliwy na średnio mocnym ogniu. Wbijaj jajka pojedynczo, zmniejsz ogień i smaż spokojnie, aż białko całkowicie się zetnie. Żółtko pozostaw płynne albo dosmaż do preferowanej konsystencji."
+  },
+  "mexican-chicken-mole-rice-01": {
+    "W blenderze zmiksuj namoczone ancho z 60 ml wody z moczenia, czosnkiem i rodzynkami na gładką pastę. Wlej ją do garnka. Dodaj masło orzechowe, chipotle, pomidory oraz 400 ml wody. Wymieszaj i włóż kurczaka z powrotem do sosu. Doprowadź do lekkiego wrzenia.": "W blenderze zmiksuj namoczone ancho z {60} ml wody z moczenia, czosnkiem i rodzynkami na gładką pastę. Wlej ją do garnka. Dodaj masło orzechowe, chipotle, pomidory oraz {400} ml wody. Wymieszaj i włóż kurczaka z powrotem do sosu. Doprowadź do lekkiego wrzenia."
+  },
+  "mexican-chiles-en-nogada-01": {
+    "Przekrój pomidory na pół i zmiksuj z około 120 ml zachowanego wywaru na gładkie purée z niewielką teksturą. Nie rozcieńczaj nadmiarem płynu.": "Przekrój pomidory na pół i zmiksuj z około {120} ml zachowanego wywaru na gładkie purée z niewielką teksturą. Nie rozcieńczaj nadmiarem płynu."
+  },
+  "polish-zurek-staropolski-01": {
+    "Wymieszaj zakwas z osiadłą mąką, wlej początkowo 300 ml i dodaj chrzan. Doprowadź do krótkiego zagotowania i gotuj bez przykrycia na minimalnym ogniu około 2 minut. Spróbuj; dolej więcej zakwasu tylko jeśli chcesz kwaśniejszy, gęstszy żurek.": "Wymieszaj zakwas z osiadłą mąką, wlej początkowo {300} ml i dodaj chrzan. Doprowadź do krótkiego zagotowania i gotuj bez przykrycia na minimalnym ogniu około 2 minut. Spróbuj; dolej więcej zakwasu tylko jeśli chcesz kwaśniejszy, gęstszy żurek."
+  },
+  "polish-barszcz-czerwony-01": {
+    "Przygotuj 2 litry klarownego bulionu warzywnego lub drobiowego. Jeśli gotujesz go od podstaw, potraktuj to jako oddzielny przepis; barszcz ma własny etap po przecedzeniu wywaru.": "Przygotuj {2} l klarownego bulionu warzywnego lub drobiowego. Jeśli gotujesz go od podstaw, potraktuj to jako oddzielny przepis; barszcz ma własny etap po przecedzeniu wywaru."
+  },
+  "polish-rosol-chicken-01": {
+    "Opcjonalnie mocz ptaka w zimnej wodzie około 2 godzin. Usuń kuper i nadmiar tłuszczu z podbrzusza. Zagotuj 2 litry wody, włóż kurczaka i po około 2 minutach odlej mętną wodę.": "Opcjonalnie mocz ptaka w zimnej wodzie około 2 godzin. Usuń kuper i nadmiar tłuszczu z podbrzusza. Zagotuj {2} l wody, włóż kurczaka i po około 2 minutach odlej mętną wodę.",
+    "Gotuj kurczaka około 60–90 minut albo kurę około 2–3 godzin. Nie dopuszczaj do gwałtownego wrzenia; sprawdzaj miękkość mięsa. Przy cięższej kurze dolej około 500 ml wody, jeśli wywar nadmiernie odparuje.": "Gotuj kurczaka około 60–90 minut albo kurę około 2–3 godzin. Nie dopuszczaj do gwałtownego wrzenia; sprawdzaj miękkość mięsa. Przy cięższej kurze dolej około {500} ml wody, jeśli wywar nadmiernie odparuje."
+  },
+  "polish-kopytka-01": {
+    "Ugotuj ziemniaki do miękkości. Odcedź, odparuj przez minutę na małym ogniu i przeciśnij przez praskę, najlepiej jeszcze ciepłe. Odważ 1 kg gotowej masy.": "Ugotuj ziemniaki do miękkości. Odcedź, odparuj przez minutę na małym ogniu i przeciśnij przez praskę, najlepiej jeszcze ciepłe. Odważ {1} kg gotowej masy."
+  },
+  "polish-ogorkowa-turkey-01": {
+    "Umyj warzywa i mięso, włóż porcję indyka do garnka. Dodaj pokrojone warzywa korzeniowe, por albo przypieczoną połówkę cebuli, liść laurowy, ziele angielskie, pieprz i sól. Zalej 1,25 l wody.": "Umyj warzywa i mięso, włóż porcję indyka do garnka. Dodaj pokrojone warzywa korzeniowe, por albo przypieczoną połówkę cebuli, liść laurowy, ziele angielskie, pieprz i sól. Zalej {1,25} l wody."
+  },
+  "polish-pyzy-potato-01": {
+    "Użyj dojrzałych ziemniaków, nie młodych. Obierz i odważ około 1,5 kg. Jedną trzecią ugotuj w osolonej wodzie do miękkości i odcedź dokładnie.": "Użyj dojrzałych ziemniaków, nie młodych. Obierz i odważ około {1,5} kg. Jedną trzecią ugotuj w osolonej wodzie do miękkości i odcedź dokładnie.",
+    "po obraniu około 1,5 kg; 1/3 gotować, 2/3 zetrzeć na surowo": "po obraniu około {1,5} kg; 1/3 gotować, 2/3 zetrzeć na surowo"
+  },
+  "polish-kluski-leniwe-01": {
+    "Wymieszaj masę serową z mąką i solą. Nie przekraczaj 100–130 g mąki, bo kluski mogą wyjść twarde.": "Wymieszaj masę serową z mąką i solą. Nie przekraczaj {100}–{130} g mąki, bo kluski mogą wyjść twarde."
+  },
+  "polish-flaki-wolowe-01": {
+    "Umyj wołowinę i włóż do dużego garnka z 2,5 l zimnej wody. Dodaj marchew, por, seler i pietruszkę, sól oraz pieprz. Doprowadź do wrzenia, zbierz szumowiny i gotuj bardzo łagodnie pod przykryciem około 3 godzin.": "Umyj wołowinę i włóż do dużego garnka z {2,5} l zimnej wody. Dodaj marchew, por, seler i pietruszkę, sól oraz pieprz. Doprowadź do wrzenia, zbierz szumowiny i gotuj bardzo łagodnie pod przykryciem około 3 godzin."
+  },
+  "polish-grochowka-boczek-01": {
+    "Groch zalej dużą ilością zimnej wody i mocz około 12 godzin. Odlej wodę, przepłucz i przełóż do garnka z 750 ml świeżej wody oraz solą.": "Groch zalej dużą ilością zimnej wody i mocz około 12 godzin. Odlej wodę, przepłucz i przełóż do garnka z {750} ml świeżej wody oraz solą."
+  },
+  "polish-kapusniak-kiszona-kapusta-01": {
+    "Włóż żeberka do dużego garnka z około 1,25 l zimnej wody. Dodaj liście laurowe i ziele angielskie. Przykryj, zagotuj, zmniejsz moc i gotuj spokojnie 90–120 minut, aż mięso będzie odchodzić od kości.": "Włóż żeberka do dużego garnka z około {1,25} l zimnej wody. Dodaj liście laurowe i ziele angielskie. Przykryj, zagotuj, zmniejsz moc i gotuj spokojnie 90–120 minut, aż mięso będzie odchodzić od kości.",
+    "Pokrój ziemniaki w kostkę i ugotuj osobno w około 250 ml wody z odrobiną soli przez około 20 minut. Zachowaj ziemniaki razem z wodą z gotowania.": "Pokrój ziemniaki w kostkę i ugotuj osobno w około {250} ml wody z odrobiną soli przez około 20 minut. Zachowaj ziemniaki razem z wodą z gotowania."
+  },
+  "pl20-06": {
+    "W garnku duś kapustę z liściem laurowym, zielem angielskim i 150 ml wody pod przykryciem przez 25 minut, mieszając od czasu do czasu. W razie potrzeby dolej trochę wody. Na patelni rozgrzej olej i smaż kiełbasę z cebulą przez około 10 minut.": "W garnku duś kapustę z liściem laurowym, zielem angielskim i {150} ml wody pod przykryciem przez 25 minut, mieszając od czasu do czasu. W razie potrzeby dolej trochę wody. Na patelni rozgrzej olej i smaż kiełbasę z cebulą przez około 10 minut."
+  },
+  "pl20-10": {
+    "Ugotuj 6 jajek na twardo przez 10 minut od zagotowania wody. Ostudź je, obierz i posiekaj. Drobno posiekaj szczypiorek. Wymieszaj jajka z 2 surowymi jajkami, 60 g bułki tartej, musztardą i szczypiorkiem, dopraw solą i pieprzem. Uformuj 8 kotletów.": "Ugotuj jajka ({6} szt.) na twardo przez 10 minut od zagotowania wody. Ostudź je, obierz i posiekaj. Drobno posiekaj szczypiorek. Wymieszaj jajka z surowym jajkiem ({2} szt.), {60} g bułki tartej, musztardą i szczypiorkiem, dopraw solą i pieprzem. Uformuj {8|kotlet|kotlety|kotletów}.",
+    "60 g do masy, 40 g do panierowania": "{60} g do masy, {40} g do panierowania",
+    "6 ugotowanych na twardo, 2 surowe do masy": "na twardo {6} szt., do masy {2} szt."
+  },
+  "pl20-15": {
+    "Obierz marchewki i pokrój w kostkę o boku około 7 mm. Włóż do garnka, dodaj sól, masło i 150 ml wody. Duś pod przykryciem przez 15 minut od zagotowania, aż marchew zmięknie.": "Obierz marchewki i pokrój w kostkę o boku około 7 mm. Włóż do garnka, dodaj sól, masło i {150} ml wody. Duś pod przykryciem przez 15 minut od zagotowania, aż marchew zmięknie.",
+    "Dodaj odsączony groszek do marchewki z wywarem. Rozprowadź mąkę w pozostałych 30 ml zimnej wody. Wlej do warzyw, mieszając. Gotuj bez pokrywki przez 3 minuty na małym ogniu.": "Dodaj odsączony groszek do marchewki z wywarem. Rozprowadź mąkę w pozostałych {30} ml zimnej wody. Wlej do warzyw, mieszając. Gotuj bez pokrywki przez 3 minuty na małym ogniu."
+  },
+  "pl20-18": {
+    "Zetrzyj miąższ jabłek na grubych oczkach. W drugim garnku rozpuść 10 g masła, dodaj jabłka, cukier i połowę mielonego cynamonu. Praż przez 8 minut, mieszając, aż nadmiar soku odparuje.": "Zetrzyj miąższ jabłek na grubych oczkach. W drugim garnku rozpuść {10} g masła, dodaj jabłka, cukier i połowę mielonego cynamonu. Praż przez 8 minut, mieszając, aż nadmiar soku odparuje."
+  },
+  "pl20-19": {
+    "Wymieszaj mąkę z proszkiem do pieczenia, solą i 80 g cukru pudru. Rozetrzyj z pokrojonym masłem na okruchy. Dodaj jajko i szybko zagnieć ciasto. Podziel ciasto w proporcji 2 do 1. Spłaszcz i owiń każdą część osobno. Na 30 minut włóż większą do lodówki, a mniejszą do zamrażarki.": "Wymieszaj mąkę z proszkiem do pieczenia, solą i {80} g cukru pudru. Rozetrzyj z pokrojonym masłem na okruchy. Dodaj jajko i szybko zagnieć ciasto. Podziel ciasto w proporcji 2 do 1. Spłaszcz i owiń każdą część osobno. Na 30 minut włóż większą do lodówki, a mniejszą do zamrażarki."
+  },
+  "pl20-20": {
+    "Opłucz truskawki i usuń szypułki. Odłóż kilka do dekoracji, a duże owoce przekrój na pół. Włóż owoce do garnka, dodaj cukier i 300 ml wody. Gotuj na małym ogniu przez 5 minut od zagotowania.": "Opłucz truskawki i usuń szypułki. Odłóż kilka do dekoracji, a duże owoce przekrój na pół. Włóż owoce do garnka, dodaj cukier i {300} ml wody. Gotuj na małym ogniu przez 5 minut od zagotowania.",
+    "Rozmieszaj skrobię w pozostałych 100 ml zimnej wody. Wlewaj cienką strużką do owoców, delikatnie mieszając. Gdy kisiel ponownie zawrze, gotuj jeszcze 1 minutę, aż zgęstnieje.": "Rozmieszaj skrobię w pozostałych {100} ml zimnej wody. Wlewaj cienką strużką do owoców, delikatnie mieszając. Gdy kisiel ponownie zawrze, gotuj jeszcze 1 minutę, aż zgęstnieje."
+  },
+  "pl50-06": {
+    "Wymieszaj jajka, mleko i wodę. Dodaj mąkę i sól, roztrzep na gładko. Dolej 10 ml oleju, wymieszaj i odstaw na 10 minut.": "Wymieszaj jajka, mleko i wodę. Dodaj mąkę i sól, roztrzep na gładko. Dolej {10} ml oleju, wymieszaj i odstaw na 10 minut."
+  },
+  "pl50-08": {
+    "Odmierz kaszę i cukier. Wlej do rondla 400 ml mleka, dodaj cukier i podgrzej. W pozostałych 100 ml zimnego mleka rozmieszaj kaszę.": "Odmierz kaszę i cukier. Wlej do rondla {400} ml mleka, dodaj cukier i podgrzej. W pozostałych {100} ml zimnego mleka rozmieszaj kaszę."
+  },
+  "pl50-18": {
+    "Rozetrzyj drożdże z 40 g mąki, cukrem i 125 ml letniego mleka. Przykryj i odstaw na 20 minut, aż rozczyn się spieni.": "Rozetrzyj drożdże z {40} g mąki, cukrem i {125} ml letniego mleka. Przykryj i odstaw na 20 minut, aż rozczyn się spieni.",
+    "Dodaj resztę mleka, mąki, jajka, masło i sól. Wyrób gładkie ciasto. Przykryj i odstaw w ciepłe miejsce na 60 minut do podwojenia objętości.": "Dodaj pozostałe {125} ml mleka i {460} g mąki, jajka, masło i sól. Wyrób gładkie ciasto. Przykryj i odstaw w ciepłe miejsce na 60 minut do podwojenia objętości.",
+    "Podziel ciasto na 12 bułeczek i odstaw pod przykryciem na 15 minut. Ułóż je luźno na sicie parowaru.": "Podziel ciasto na {12|bułeczkę|bułeczki|bułeczek} i odstaw pod przykryciem na 15 minut. Ułóż je luźno na sicie parowaru."
+  },
+  "pl50-34": {
+    "Pokrój obraną cebulę w grubą kostkę. Przelej wrzątkiem na sitku, odsącz i ostudź. Wymieszaj z makiem, 10 ml oleju oraz 2 g soli.": "Pokrój obraną cebulę w grubą kostkę. Przelej wrzątkiem na sitku, odsącz i ostudź. Wymieszaj z makiem, {10} ml oleju oraz {2} g soli."
+  },
+  "pl50-35": {
+    "Wymieszaj mąkę, drożdże i sól. Dodaj 175 ml letniej wody i olej. Wyrabiaj, aż ciasto będzie gładkie. Przykryj i odstaw w ciepłe miejsce na 45 minut, aż wyraźnie urośnie.": "Wymieszaj mąkę, drożdże i sól. Dodaj {175} ml letniej wody i olej. Wyrabiaj, aż ciasto będzie gładkie. Przykryj i odstaw w ciepłe miejsce na 45 minut, aż wyraźnie urośnie.",
+    "Roztrzep żółtko z pozostałymi 5 ml wody. Posmaruj paluchy i oprósz makiem. Piecz około 15 minut w 200°C, grzanie góra i dół.": "Roztrzep żółtko z pozostałymi {5} ml wody. Posmaruj paluchy i oprósz makiem. Piecz około 15 minut w 200°C, grzanie góra i dół."
+  },
+  "pl50-42": {
+    "Zagotuj wodę z 150 g masła, wsyp mąkę i energicznie mieszaj około 10 minut, aż ciasto utworzy kulę. Przestudź i wmieszaj jajka po jednym.": "Zagotuj wodę z {150} g masła, wsyp mąkę i energicznie mieszaj około 10 minut, aż ciasto utworzy kulę. Przestudź i wmieszaj jajka po jednym.",
+    "Ugotuj gęsty budyń z mleka, cukru i proszku. Przykryj przy powierzchni i studź około 60 minut. Utrzyj 200 g miękkiego masła, stopniowo dodaj budyń. Przełóż blaty kremem i schłódź w lodówce przez 30 minut. Oprósz cukrem pudrem.": "Ugotuj gęsty budyń z mleka, cukru i proszku. Przykryj przy powierzchni i studź około 60 minut. Utrzyj {200} g miękkiego masła, stopniowo dodaj budyń. Przełóż blaty kremem i schłódź w lodówce przez 30 minut. Oprósz cukrem pudrem."
+  },
+  "pl50-50": {
+    "Każde opakowanie galaretki rozpuść osobno w 500 ml wrzątku, mieszając do zaniku kryształków. Ostudź płyny.": "Odmierzoną ilość każdego smaku galaretki rozpuść osobno w {500} ml wrzątku, mieszając do zaniku kryształków. Ostudź płyny."
+  },
+  "thai-beef-massaman-curry-01": {
+    "W żaroodpornym, dużym rondlu rozgrzej 30 ml gęstej części mleczka kokosowego. Dodaj pastę massaman i smaż minutę, stale mieszając.": "W żaroodpornym, dużym rondlu rozgrzej {30} ml gęstej części mleczka kokosowego. Dodaj pastę massaman i smaż minutę, stale mieszając."
+  },
+  "thai-tom-kha-gai-01": {
+    "Dodaj cukier, 45 ml sosu rybnego i 45 ml soku z limonki. Spróbuj; dolej pozostały sos i sok stopniowo, aby uzyskać równowagę słonego, kwaśnego i słodkiego smaku.": "Dodaj cukier, {45} ml sosu rybnego i {45} ml soku z limonki. Spróbuj; dolej pozostały sos i sok stopniowo, aby uzyskać równowagę słonego, kwaśnego i słodkiego smaku."
+  },
+  "thai-panang-gai-curry-01": {
+    "Ucieraj małymi porcjami, aż powstanie wilgotna, gruboziarnista pasta bez dużych kawałków. Alternatywnie zmiksuj składniki w robocie z 30–45 ml mleka kokosowego, pulsując, aby masa nie nagrzała się. Porcja daje około 225 g; odważ 30 g do curry, a resztę przechowuj szczelnie w lodówce do 2 tygodni.": "Ucieraj małymi porcjami, aż powstanie wilgotna, gruboziarnista pasta bez dużych kawałków. Alternatywnie zmiksuj składniki w robocie z {30}–{45} ml mleka kokosowego, pulsując, aby masa nie nagrzała się. Porcja daje około {225} g; odważ {30} g do curry, a resztę przechowuj szczelnie w lodówce do 2 tygodni.",
+    "Otwórz puszkę mleka kokosowego bez potrząsania. Zbierz 30–45 ml gęstej warstwy z wierzchu i włóż do rondla na średnio wysokim ogniu.": "Otwórz puszkę mleka kokosowego bez potrząsania. Zbierz {30}–{45} ml gęstej warstwy z wierzchu i włóż do rondla na średnio wysokim ogniu.",
+    "Gdy gęsta śmietanka kokosowa zacznie bulgotać, dodaj 30 g pasty panang. Mieszaj około minuty, aż aromat przypraw się uwolni. Nie przypalaj pasty.": "Gdy gęsta śmietanka kokosowa zacznie bulgotać, dodaj {30} g pasty panang. Mieszaj około minuty, aż aromat przypraw się uwolni. Nie przypalaj pasty."
+  },
+  "thai-pumpkin-soup-01": {
+    "Dodaj czerwoną pastę curry i smaż przez minutę, stale mieszając. Przełóż upieczoną dynię, wlej bulion i większość mleka kokosowego, zachowując około 45 ml do dekoracji. Doprowadź do łagodnego wrzenia i gotuj 5 minut.": "Dodaj czerwoną pastę curry i smaż przez minutę, stale mieszając. Przełóż upieczoną dynię, wlej bulion i większość mleka kokosowego, zachowując około {45} ml do dekoracji. Doprowadź do łagodnego wrzenia i gotuj 5 minut."
+  },
+  "ukrainian-deruny-mushrooms-01": {
+    "Odciśnij masę na sicie nad miską. Gdy skrobia opadnie na dno, zlej wodę. Wymieszaj skrobię z ziemniakami, startym czosnkiem, jajkami i 30 g śmietany. Dopraw solą i pieprzem.": "Odciśnij masę na sicie nad miską. Gdy skrobia opadnie na dno, zlej wodę. Wymieszaj skrobię z ziemniakami, startym czosnkiem, jajkami i {30} g śmietany. Dopraw solą i pieprzem.",
+    "30 g do masy, reszta do podania": "{30} g do masy, reszta do podania"
+  },
+  "ukrainian-varenyky-potato-01": {
+    "W misce połącz 360 g mąki z połową łyżeczki soli, ciepłą wodą i 2 łyżkami oleju. Wyrób gładkie ciasto. Przykryj je i odstaw na 15 minut.": "W misce połącz {360} g mąki z połową łyżeczki soli, ciepłą wodą i 2 łyżkami oleju. Wyrób gładkie ciasto. Przykryj je i odstaw na 15 minut.",
+    "360 g do ciasta i 20 g do podsypania": "{360} g do ciasta i {20} g do podsypania"
+  },
+  "ukrainian-holubtsi-buckwheat-01": {
+    "Wsyp kaszę do garnka. Zalej ją 200 ml wrzątku, przykryj i odstaw na czas przygotowania warzyw. Kasza ma pozostać lekko twarda, bo zmięknie podczas pieczenia.": "Wsyp kaszę do garnka. Zalej ją {200} ml wrzątku, przykryj i odstaw na czas przygotowania warzyw. Kasza ma pozostać lekko twarda, bo zmięknie podczas pieczenia.",
+    "Wymieszaj koncentrat z 500 ml wody, cukrem i szczyptą soli. Zalej gołąbki sosem. W razie potrzeby dolej wody, aby je przykryć.": "Wymieszaj koncentrat z {500} ml wody, cukrem i szczyptą soli. Zalej gołąbki sosem. W razie potrzeby dolej wody, aby je przykryć.",
+    "200 ml do kaszy i 500 ml do sosu": "{200} ml do kaszy i {500} ml do sosu"
+  },
+  "chinese-sesame-tofu-noodles-01": {
+    "Pokrój tofu na 12 kawałków. Wymieszaj z 1 łyżką sosu sojowego i 1 łyżeczką oleju sezamowego; pozostaw na czas przygotowania warzyw.": "Pokrój tofu na {12|kawałek|kawałki|kawałków}. Wymieszaj z 1 łyżką sosu sojowego i 1 łyżeczką oleju sezamowego; pozostaw na czas przygotowania warzyw."
+  },
+  "chinese-jian-dui-sesame-balls-01": {
+    "Uformuj pastę azuki w 12 równych kulek i włóż do lodówki, aby stwardniały. Dzięki temu łatwiej będzie szczelnie zamknąć je w cieście.": "Uformuj pastę azuki w {12|kulkę|kulki|kulek} i włóż do lodówki, aby stwardniały. Dzięki temu łatwiej będzie szczelnie zamknąć je w cieście.",
+    "Podziel ciasto na 12 równych części. Każdą spłaszcz w dłoni na krążek około 7–8 cm, pozostawiając środek nieco grubszy niż brzegi. Połóż kulkę azuki na środku i owiń ciastem, zsuwając brzegi do góry.": "Podziel ciasto na {12|część|części|części}. Każdą spłaszcz w dłoni na krążek około 7–8 cm, pozostawiając środek nieco grubszy niż brzegi. Połóż kulkę azuki na środku i owiń ciastem, zsuwając brzegi do góry."
+  },
+  "italian-arancini-01": {
+    "Podziel masę na 18 porcji. Spłaszcz porcję w dłoni, umieść w środku kawałek mozzarelli i dokładnie zamknij ryż wokół sera. Uformuj kulę bez pęknięć.": "Podziel masę na {18|porcję|porcje|porcji}. Spłaszcz porcję w dłoni, umieść w środku kawałek mozzarelli i dokładnie zamknij ryż wokół sera. Uformuj kulę bez pęknięć."
+  },
+  "italian-eggplant-parmigiana-01": {
+    "Podziel na 8 porcji. Przy obliczaniu kcal waż gotową porcję; ilość oleju pozostałego po smażeniu jest trudna do oszacowania.": "Podziel na {8|porcję|porcje|porcji}. Przy obliczaniu kcal waż gotową porcję; ilość oleju pozostałego po smażeniu jest trudna do oszacowania."
+  },
+  "italian-torta-caprese-01": {
+    "Ostudź ciasto w formie, następnie wyjmij i oprósz cukrem pudrem. Pokrój na 10 kawałków po całkowitym wystudzeniu.": "Ostudź ciasto w formie, następnie wyjmij i oprósz cukrem pudrem. Pokrój na {10|kawałek|kawałki|kawałków} po całkowitym wystudzeniu."
+  },
+  "japanese-teriyaki-tempeh-canapes-01": {
+    "Pokrój tempeh na 16 równych plastrów. Rozgrzej oliwę na dużej patelni na średnim ogniu.": "Pokrój tempeh na {16|plaster|plastry|plastrów}. Rozgrzej oliwę na dużej patelni na średnim ogniu."
+  },
+  "japanese-daifuku-01": {
+    "Podziel pastę anko na 12 równych porcji, najlepiej zważyć całą masę i odmierzać po 30 g. Uformuj kulki, przykryj i schładzaj, by łatwiej zawijać je w ciasto.": "Podziel pastę anko na {12|porcję|porcje|porcji}, najlepiej zważyć całą masę i odmierzać po 30 g. Uformuj kulki, przykryj i schładzaj, by łatwiej zawijać je w ciasto.",
+    "Wytnij około 12 krążków. Ułóż każdy na kawałku folii, połóż po jednej porcji anko na środku i zbierz przeciwległe brzegi ciasta nad nadzieniem. Zaciśnij szew i odwróć łączeniem do dołu.": "Wytnij około {12|krążek|krążki|krążków}. Ułóż każdy na kawałku folii, połóż po jednej porcji anko na środku i zbierz przeciwległe brzegi ciasta nad nadzieniem. Zaciśnij szew i odwróć łączeniem do dołu."
+  },
+  "mediterranean-antipasti-salmon-parcel-01": {
+    "Natnij filet poprzecznie na 6 porcji, nie przecinając skóry do końca, aby kawałki pozostały połączone. Rozprowadź aromatyczne masło na wierzchu oraz w nacięciach.": "Natnij filet poprzecznie na {6|porcję|porcje|porcji}, nie przecinając skóry do końca, aby kawałki pozostały połączone. Rozprowadź aromatyczne masło na wierzchu oraz w nacięciach."
+  },
+  "polish-kotlety-mielone-01": {
+    "Podziel na 8 równych części i uformuj kotlety. Jeśli masa jest luźna, dodaj niewielką ilość bułki tartej. Obtocz cienko w tartej bułce.": "Podziel na {8|część|części|części} i uformuj kotlety. Jeśli masa jest luźna, dodaj niewielką ilość bułki tartej. Obtocz cienko w tartej bułce."
+  },
+  "pl50-11": {
+    "Pokrój wołowinę w 8 plastrów grubości około 1 cm i rozbij cienko. Pokrój ogórki oraz boczek w paski, cebulę w kostkę. Posmaruj mięso musztardą, ułóż boczek i ogórek, zwiń ciasno i zabezpiecz wykałaczką.": "Pokrój wołowinę w {8|plaster|plastry|plastrów} grubości około 1 cm i rozbij cienko. Pokrój ogórki oraz boczek w paski, cebulę w kostkę. Posmaruj mięso musztardą, ułóż boczek i ogórek, zwiń ciasno i zabezpiecz wykałaczką."
+  },
+  "pl50-16": {
+    "Osusz filety i sprawdź, czy nie mają ości. Pokrój na 4 porcje, skrop cytryną, posól i popieprz. Obtocz cienko w mące.": "Osusz filety i sprawdź, czy nie mają ości. Pokrój na {4|porcję|porcje|porcji}, skrop cytryną, posól i popieprz. Obtocz cienko w mące."
+  },
+  "pl50-21": {
+    "Oczyść pieczarki i zetrzyj na grubych oczkach. Zetrzyj ser. Pokrój bagietkę na 4 porcje i przekrój wzdłuż.": "Oczyść pieczarki i zetrzyj na grubych oczkach. Zetrzyj ser. Pokrój bagietkę na {4|porcję|porcje|porcji} i przekrój wzdłuż."
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "batchId": "polish-01",
+  "purpose": "Pierwsza źródłowa partia uzupełniająca kuchnię polską; dane staged, jeszcze bez integracji.",
+  "cuisine": "Polska",
+  "recipes": [
+    {
+      "id": "polish-pierogi-ruskie-01",
+      "title": "Pierogi ruskie z ziemniakami i twarogiem",
+      "category": "Dania główne",
+      "yield": {"quantity": 75, "unit": "szt."},
+      "servings": 6,
+      "sourceTimesMinutes": {"preparation": 60, "cookingMin": 15, "cookingMax": 20, "status": "Czas roboczy oszacowany na podstawie opisanych etapów; źródło nie podaje łącznego czasu."},
+      "ingredients": [
+        {"name": "Mąka pszenna", "quantity": 600, "unit": "g"}, {"name": "Sól", "quantity": 2, "unit": "szczypty"}, {"name": "Woda", "quantity": 400, "unit": "ml", "preparation": "wrząca"}, {"name": "Masło lub olej", "quantity": 60, "unit": "g lub ml"},
+        {"name": "Twaróg", "quantity": 500, "unit": "g"}, {"name": "Ziemniaki", "quantity": 500, "unit": "g", "preparation": "waga surowa, obrane"}, {"name": "Sól do farszu", "quantity": 2, "unit": "łyżeczki", "approximate": true}, {"name": "Pieprz ziołowy lub czarny", "quantity": 0.5, "unit": "łyżeczki"}, {"name": "Cebula", "quantity": 1, "unit": "mała szt.", "optional": true}
+      ],
+      "nutrition": {"kcalPerServingEstimate": 610, "basis": "Szacunek z mas składników na 6 porcji, bez okrasy i śmietany; przeliczyć ponownie z wybranego twarogu i tłuszczu."},
+      "deviceVariants": [
+        {"device": "Garnek — gotowanie pierogów", "status": "Źródłowy wariant", "steps": ["Wsyp mąkę i sól do miski. Rozpuść masło we wrzątku albo odmierz olej; wlewaj płyn stopniowo do mąki, mieszając łyżką.", "Zagnieć na blacie 5–10 minut, aż ciasto będzie gładkie i elastyczne. Przykryj i odstaw na około 30 minut.", "Ugotuj obrane ziemniaki w osolonej wodzie do miękkości. Odcedź, odparuj w garnku bez pokrywki, ostudź i dokładnie utłucz. Rozgnieć twaróg widelcem; połącz z ziemniakami, pieprzem i opcjonalnie zeszkloną, ostudzoną cebulą.", "Rozwałkuj część ciasta cienko, wycinaj krążki. Nakładaj porcję farszu, złóż i starannie zlep brzegi. Gotowe pierogi przykrywaj ściereczką, żeby nie obsychały.", "Gotuj partiami w szerokim garnku z lekko wrzącą osoloną wodą. Po wypłynięciu gotuj jeszcze około 1,5 minuty, wyjmij łyżką cedzakową i sprawdź pierwszą sztukę. Podawaj bez dodatków albo z osobno wybraną okrasą."]}
+      ],
+      "coverageGaps": ["Kcal to szacunek składnikowy, nie wartość opublikowana przez źródło.", "Brak zweryfikowanych wariantów urządzeń innych niż garnek.", "Wymiary produktu na sztukę zależą od grubości ciasta i ilości farszu."],
+      "sources": [{"title": "Pierogi ruskie", "publisher": "Kwestia Smaku", "url": "https://www.kwestiasmaku.com/kuchnia_polska/pierogi/pierogi_ruskie/przepis.html", "accessDate": "2026-12-09", "usedFor": ["proporcje na około 75 sztuk", "składniki", "kolejność przygotowania"]}]
+    },
+    {
+      "id": "polish-golabki-meat-01",
+      "title": "Gołąbki z mięsem bez ryżu",
+      "category": "Dania główne",
+      "yield": {"quantity": 17, "unit": "szt. orientacyjnie"},
+      "servings": 6,
+      "sourceTimesMinutes": {"preparation": 60, "cookingMin": 90, "cookingMax": 90},
+      "ingredients": [
+        {"name": "Mielona łopatka wieprzowa", "quantity": 700, "unit": "g"}, {"name": "Kapusta biała lub włoska", "quantity": 1, "unit": "główka", "edibleMassGrams": null, "weightStatus": "Wielkość i masa liści różnią się; w aplikacji podać liczbę liści i masę farszu na sztukę."}, {"name": "Bulion lub rosół", "quantity": 375, "unit": "ml"}, {"name": "Cebula", "quantity": 200, "unit": "g"}, {"name": "Olej roślinny", "quantity": 15, "unit": "ml"}, {"name": "Bułka tarta", "quantity": 2, "unit": "łyżki"}, {"name": "Przecier lub koncentrat pomidorowy", "quantity": 2, "unit": "łyżki"}, {"name": "Sól i pieprz", "quantity": 1, "unit": "łyżeczka każdego"}
+      ],
+      "nutrition": {"kcalPer100gSource": 107, "kcalPerServingEstimate": 320, "basis": "107 kcal/100 g według źródła; porcja w aplikacji roboczo przyjęta jako 300 g. Sos i dodatki wymagają osobnego doliczenia."},
+      "deviceVariants": [
+        {"device": "Garnek — duszenie", "status": "Źródłowy wariant", "steps": ["Drobno posiekaj cebulę i duś na oleju około 5 minut, aż zmięknie. Ostudź. Połącz z łopatką, bułką tartą, solą i pieprzem; wyrób i odstaw do lodówki.", "Wytnij głąb kapusty. Włóż główkę do dużego garnka z wrzątkiem otworem po głąbie w dół; po około 2 minutach odwróć. Zdejmuj mięknące liście partiami i zetnij z nich grube nerwy.", "Na każdy liść nałóż porcję farszu, zawiń boki i zwiń ciasny pakiecik. Zachowaj uszkodzone liście do wyłożenia dna garnka.", "Wyłóż dno garnka liśćmi, układaj gołąbki łączeniem w dół. Zalej bulionem, przykryj i duś łagodnie około 90 minut, kontrolując poziom płynu.", "Pod koniec wmieszaj przecier lub koncentrat do wywaru. Sprawdź najgrubszy gołąbek: farsz ma być całkowicie ugotowany, a liść miękki. W razie wątpliwości użyj termometru dla mięsa mielonego."]}
+      ],
+      "coverageGaps": ["Wartość kcal/100 g jest ze źródła; kcal porcji zależą od rzeczywistej masy gołąbków.", "Źródło opisuje też wersję pieczoną, lecz ustawienia dla konkretnych piekarników wymagają oddzielnego rekordu.", "Wielkość główki kapusty i liści wymaga wpisu masy lub liczby liści."],
+      "sources": [{"title": "Gołąbki", "publisher": "AniaGotuje.pl", "url": "https://aniagotuje.pl/przepis/golabki-tradycyjne", "accessDate": "2026-12-09", "usedFor": ["składniki", "wydajność", "czas", "kalorie na 100 g", "metoda i wskazówki bezpieczeństwa"]}]
+    },
+    {
+      "id": "polish-kotlety-mielone-01",
+      "title": "Kotlety mielone z łopatki",
+      "category": "Dania główne",
+      "yield": {"quantity": 8, "unit": "kotletów"},
+      "servings": 4,
+      "sourceTimesMinutes": {"preparation": 70, "cookingMin": 20, "cookingMax": 30, "status": "Czas źródłowy obejmuje przygotowanie; czas smażenia porcji zależy od średnicy patelni."},
+      "ingredients": [
+        {"name": "Łopatka wieprzowa mielona", "quantity": 500, "unit": "g"}, {"name": "Kajzerka", "quantity": 0.5, "unit": "szt.", "edibleMassPerPieceGrams": null, "weightStatus": "Masa zależy od pieczywa; namoczyć i dobrze odcisnąć."}, {"name": "Jajko", "quantity": 1, "unit": "szt."}, {"name": "Cebula", "quantity": 180, "unit": "g"}, {"name": "Czosnek", "quantity": 1, "unit": "ząbek", "optional": true}, {"name": "Bułka tarta do masy", "quantity": 2, "unit": "łyżki"}, {"name": "Majeranek", "quantity": 1, "unit": "płaska łyżka"}, {"name": "Bułka tarta do panierowania", "quantity": 2, "unit": "łyżki"}, {"name": "Olej lub smalec", "quantity": 45, "unit": "ml", "preparation": "do smażenia; faktycznie wchłonięta ilość zmienna"}, {"name": "Sól i pieprz", "quantity": null, "unit": "do smaku"}
+      ],
+      "nutrition": {"kcalPer100gSource": 286, "kcalPerServingEstimate": 515, "basis": "Źródło podaje 286 kcal/100 g. Porcja robocza: 2 kotlety, około 180 g; ilość wchłoniętego tłuszczu zmienia wynik."},
+      "deviceVariants": [
+        {"device": "Patelnia — smażenie", "status": "Źródłowy wariant", "steps": ["Namocz kajzerkę w wodzie, mleku lub bulionie i bardzo dokładnie odciśnij. Drobno posiekaj cebulę i zeszklij na niewielkiej ilości tłuszczu; ostudź.", "Połącz mięso, odciśniętą bułkę, jajko, cebulę, czosnek, bułkę tartą i majeranek. Wyrabiaj kilka minut, aż masa będzie jednolita. Dopraw solą i pieprzem; nie próbuj surowej masy.", "Podziel na 8 równych części i uformuj kotlety. Jeśli masa jest luźna, dodaj niewielką ilość bułki tartej. Obtocz cienko w tartej bułce.", "Rozgrzej warstwę oleju na patelni na średnim ogniu. Smaż partiami, nie przepełniając patelni; po zrumienieniu jednej strony odwróć i dosmaż drugą, obniżając ogień, jeśli panierka ciemnieje za szybko.", "Sprawdź największy kotlet w środku: wieprzowina mielona ma być całkowicie ścięta; bezpieczny pomiar termometrem to co najmniej 71°C. Odsącz na ręczniku papierowym."]}
+      ],
+      "coverageGaps": ["Kcal na porcję jest przybliżeniem na podstawie 2 kotletów; użytkownik powinien móc wpisać masę każdego kotleta.", "Brak źródłowego wariantu air fryer i piekarnika.", "Czas smażenia zależy od grubości; nie podano w źródle dokładnego czasu na stronę."],
+      "sources": [{"title": "Kotlety mielone", "publisher": "AniaGotuje.pl", "url": "https://aniagotuje.pl/przepis/kotlety-mielone", "accessDate": "2026-12-09", "usedFor": ["składniki", "kalorie/100 g", "wydajność", "metoda"]}]
+    },
+    {
+      "id": "polish-silesian-dumplings-01",
+      "title": "Kluski śląskie",
+      "category": "Dodatki",
+      "yield": {"quantity": 47, "unit": "klusek"},
+      "servings": 4,
+      "sourceTimesMinutes": {"preparation": 20, "cookingMin": 15, "cookingMax": 15},
+      "ingredients": [
+        {"name": "Ziemniaki ugotowane", "quantity": 1000, "unit": "g", "preparation": "waga po ugotowaniu i obraniu"}, {"name": "Skrobia ziemniaczana", "quantity": 200, "unit": "g"}, {"name": "Jajko", "quantity": 1, "unit": "średnie", "optional": true}, {"name": "Sól", "quantity": 0.5, "unit": "płaskiej łyżeczki"}
+      ],
+      "nutrition": {"kcalPer100gSource": 138, "kcalPerServingEstimate": 414, "basis": "Źródło podaje 138 kcal/100 g; oszacowano porcję 300 g. Okrasę i sos doliczyć oddzielnie."},
+      "deviceVariants": [
+        {"device": "Garnek — gotowanie", "status": "Źródłowy wariant", "steps": ["Ugotuj ziemniaki do miękkości, odcedź i jeszcze ciepłe przeciśnij przez praskę. Ostudź, ale nie dopuszczaj do wyschnięcia.", "Przełóż masę do miski, wyrównaj i podziel na cztery równe części. Jedną część wyjmij, a wolne miejsce wypełnij skrobią ziemniaczaną; odłożoną porcję dołóż z powrotem.", "Dodaj sól i opcjonalnie jajko. Krótko zagnieć do połączenia; długie wyrabianie może rozluźnić masę.", "Formuj kulki wielkości małego orzecha włoskiego, lekko spłaszczaj i palcem zrób w środku wgłębienie. Trzymaj je przykryte, by nie obsychały.", "Wkładaj partiami do osolonego wrzątku. Po wypłynięciu gotuj około 2–3 minuty na łagodnym ogniu; wyjmij cedzakiem. Pierwszą kluskę przekrój, by upewnić się, że środek jest ugotowany."]}
+      ],
+      "coverageGaps": ["Wartość kalorii źródłowej jest na 100 g; porcja 300 g jest założeniem, nie wagą z przepisu.", "Nie ma wariantu urządzenia poza garnkiem; smażenie cebuli do okrasy jest opcjonalnym oddzielnym etapem.", "Waga ziemniaków podana po ugotowaniu; straty i odmiana zmieniają masę."],
+      "sources": [{"title": "Kluski śląskie", "publisher": "AniaGotuje.pl", "url": "https://aniagotuje.pl/przepis/jak-zrobic-kluski-slaskie", "accessDate": "2026-12-09", "usedFor": ["składniki", "wydajność", "kalorie/100 g", "proporcje i metoda"]}]
+    },
+    {
+      "id": "polish-bigos-basic-01",
+      "title": "Bigos z kapusty świeżej i kiszonej",
+      "category": "Dania główne",
+      "yield": {"quantity": 8, "unit": "porcji"},
+      "servings": 8,
+      "sourceTimesMinutes": {"preparation": 45, "cookingMin": 165, "cookingMax": 165, "status": "Suma źródłowych etapów duszenia: 45 + 30 + 30 + 60 min; nie uwzględnia czasu obsmażania, krojenia ani moczenia grzybów."},
+      "ingredients": [
+        {"name": "Grzyby suszone", "quantity": 40, "unit": "g"}, {"name": "Boczek", "quantity": 200, "unit": "g"}, {"name": "Wieprzowina gulaszowa", "quantity": 400, "unit": "g"}, {"name": "Wołowina gulaszowa", "quantity": 400, "unit": "g"}, {"name": "Olej", "quantity": 45, "unit": "ml"}, {"name": "Bulion wołowy", "quantity": 1000, "unit": "ml"}, {"name": "Kapusta biała", "quantity": 1000, "unit": "g", "preparation": "poszatkowana"}, {"name": "Kapusta kiszona", "quantity": 500, "unit": "g", "preparation": "po odciśnięciu"}, {"name": "Śliwki suszone", "quantity": 100, "unit": "g"}, {"name": "Cebula", "quantity": 2, "unit": "szt.", "edibleMassPerPieceGrams": null}, {"name": "Kiełbasa wiejska", "quantity": 250, "unit": "g"}, {"name": "Koncentrat pomidorowy", "quantity": 1, "unit": "łyżka"}, {"name": "Liść laurowy, ziele angielskie, jałowiec, kminek, chili", "quantity": null, "unit": "do smaku", "preparation": "źródło podaje po 3 liście/ziarna i 1/2 łyżeczki kminku"}
+      ],
+      "nutrition": {"kcalPerServingEstimate": 610, "estimateRangeKcal": {"min": 550, "max": 700}, "basis": "Szacunek z gramatur składników i typowych wartości żywieniowych; tłustość boczku, mięsa oraz kiełbasy może przesunąć wynik. Przeliczyć po wyborze etykiet produktów."},
+      "deviceVariants": [
+        {"device": "Garnek z grubym dnem", "status": "Źródłowy wariant — parametry czasu wymagają dopięcia z pełnej strony źródłowej", "steps": ["Połam suszone grzyby, zalej ciepłą wodą i namocz. Pokrój boczek i oba rodzaje mięsa w niewielką kostkę.", "Podsmaż boczek na patelni około 5 minut, aż wytopi się część tłuszczu; przełóż do dużego garnka. Na tej samej patelni obsmażaj mięso partiami.", "Przełóż mięso do garnka, dodaj gorący bulion i zagotuj. Duś pod przykryciem około 45 minut. Drobno poszatkuj świeżą kapustę bez głąba, dodaj do mięsa i duś około 30 minut. Następnie dodaj grzyby z wodą z moczenia, odciśniętą kapustę kiszoną, posiekane śliwki oraz przyprawy; gotuj kolejne 30 minut.", "Pokrój cebulę w kostkę, zeszklij na ostatniej łyżce oleju i dodaj do garnka. Pokrój kiełbasę i podsmaż ją na patelni, po czym dodaj do bigosu razem z koncentratem. Przykryj i gotuj jeszcze około godzinę, od czasu do czasu mieszając i sprawdzając, czy potrawa nie przywiera.", "Spróbuj i dopraw dopiero pod koniec, bo kiełbasa, boczek i kiszona kapusta są słone. Jeśli płyn odparował, dolej odrobinę bulionu; jeśli bigos jest rzadki, odkryj garnek i odparuj do pożądanej konsystencji."]}
+      ],
+      "coverageGaps": ["Brak kalorii; obliczyć po wskazaniu standardowych produktów lub wyliczyć z etykiet użytkownika.", "Nie ma wariantu piekarnikowego ani wolnowaru."],
+      "sources": [{"title": "Bigos", "publisher": "Kwestia Smaku", "url": "https://www.kwestiasmaku.com/przepis/bigos", "accessDate": "2026-12-09", "usedFor": ["składniki na 8 porcji", "metoda początkowego obsmażania i duszenia"]}]
+    }
+  ],
+  "batchStatus": "5 rekordów roboczych. Nie integrować do aplikacji przed uzupełnieniem braków wskazanych per rekord; zdjęcia i filmy są odłożone do czasu zakończenia całej bazy."
+}

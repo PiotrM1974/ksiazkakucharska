@@ -1,0 +1,135 @@
+{
+  "batchId": "italian-02",
+  "purpose": "Druga źródłowa partia kuchni włoskiej; rekordy staged i niezatwierdzone do integracji.",
+  "cuisine": "Włoska",
+  "recipes": [
+    {
+      "id": "italian-pizza-margherita-01",
+      "title": "Pizza Margherita",
+      "category": "Dania główne",
+      "yield": {"quantity": 3, "unit": "pizze o średnicy 28 cm"}, "servings": 6,
+      "sourceTimesMinutes": {"preparation": 30, "risingHours": 2, "cookingMin": 12, "cookingMax": 15},
+      "ingredients": [
+        {"name": "Mąka Manitoba", "quantity": 200, "unit": "g"}, {"name": "Mąka pszenna typ 00", "quantity": 300, "unit": "g"},
+        {"name": "Woda w temperaturze pokojowej", "quantity": 300, "unit": "ml"}, {"name": "Sól", "quantity": 10, "unit": "g"},
+        {"name": "Świeże drożdże", "quantity": 4, "unit": "g"}, {"name": "Passata pomidorowa", "quantity": 300, "unit": "g"},
+        {"name": "Mozzarella", "quantity": 200, "unit": "g"}, {"name": "Bazylia", "quantity": null, "unit": "do smaku"},
+        {"name": "Oliwa extra virgin i semolina", "quantity": null, "unit": "do wykończenia i podsypywania"}
+      ],
+      "nutrition": {"kcalPerServingEstimate": 400, "rangeKcalPerServing": {"min": 330, "max": 500}, "basis": "Szacunek własny: pół pizzy 28 cm; zależy od ilości mozzarelli i oliwy. Źródło nie udostępniło kcal w pobranych danych."},
+      "deviceVariants": [{"device": "Piekarnik z kamieniem lub blachą", "status": "Źródłowy wariant; mocno zależy od konfiguracji piekarnika", "steps": [
+        "Wsyp obie mąki do dużej miski, pokrusz świeże drożdże i dolewaj wodę stopniowo, mieszając. Dodaj sól i wyrabiaj do połączenia, następnie przełóż na blat.",
+        "Wyrabiaj, aż ciasto będzie gładkie i sprężyste. Przykryj i pozostaw do odpoczynku, po czym podziel na trzy równe porcje. Uformuj kule i pozostaw do wyrośnięcia, aż wyraźnie zwiększą objętość.",
+        "Nagrzej kamień w górnej części piekarnika do 250°C w trybie góra–dół. Jeśli nie masz kamienia, użyj blachy; czas i przypieczenie spodu będą inne.",
+        "Rozciągnij kulę palcami od środka ku brzegom, nie wałkuj rantu. Rozprowadź cienką warstwę passaty, zostawiając wolny brzeg. Przenieś na rozgrzany kamień lub blachę.",
+        "Piecz około 6 minut, wyjmij, dodaj dobrze odsączoną mozzarellę i piecz kolejne około 6 minut, aż ser się roztopi, a brzeg i spód będą rumiane.",
+        "Dodaj świeżą bazylię i odrobinę oliwy. Pokrój po krótkim odpoczynku; pozostałe pizze przygotuj pojedynczo, pilnując temperatury kamienia."
+      ]}],
+      "coverageGaps": ["Kalorie są szacunkiem; źródło nie podawało kcal.", "Wydłużone wyrastanie i temperatura piekarnika wymagają kontroli dla lokalnej mąki oraz urządzenia.", "Brak wariantu air fryer; pieczenie w zwykłej blasze opisane w źródle ma inną dynamikę niż kamień."],
+      "sources": [{"title": "Pizza Margherita", "publisher": "GialloZafferano", "url": "https://www.giallozafferano.com/recipes/Pizza-Margherita.html", "accessDate": "2026-12-09", "usedFor": ["gramatury", "3 pizze", "czasy", "250°C i wypiek na kamieniu"]}]
+    },
+    {
+      "id": "italian-minestrone-01",
+      "title": "Minestrone warzywne",
+      "category": "Zupy",
+      "yield": {"quantity": 8, "unit": "porcji"}, "servings": 8,
+      "sourceTimesMinutes": {"preparation": 30, "cookingMin": 50, "cookingMax": 60},
+      "ingredients": [
+        {"name": "Czerwona cebula", "quantity": 80, "unit": "g"}, {"name": "Groszek", "quantity": 200, "unit": "g"},
+        {"name": "Kalafior", "quantity": 300, "unit": "g po oczyszczeniu"}, {"name": "Por", "quantity": 150, "unit": "g"},
+        {"name": "Oliwa extra virgin", "quantity": 50, "unit": "g"}, {"name": "Dynia", "quantity": 250, "unit": "g po oczyszczeniu"},
+        {"name": "Fasola borlotti ugotowana", "quantity": 200, "unit": "g"}, {"name": "Pomidory", "quantity": 350, "unit": "g"},
+        {"name": "Seler naciowy", "quantity": 60, "unit": "g"}, {"name": "Ziemniaki", "quantity": 330, "unit": "g"},
+        {"name": "Cukinia", "quantity": 200, "unit": "g orientacyjnie"}, {"name": "Marchew", "quantity": 150, "unit": "g orientacyjnie"},
+        {"name": "Woda", "quantity": null, "unit": "tyle, by przykrywać kolejne warstwy warzyw"},
+        {"name": "Liść laurowy, rozmaryn, sól i pieprz", "quantity": null, "unit": "do smaku"}
+      ],
+      "nutrition": {"kcalPerServingEstimate": 250, "rangeKcalPerServing": {"min": 180, "max": 330}, "basis": "Szacunek na miskę z warzywami i fasolą; źródło nie podaje kcal. Ilość oliwy, wody i fasoli wpływa na wartość."},
+      "deviceVariants": [{"device": "Garnek", "status": "Źródłowy wariant, skład warzyw sezonowo zmienny", "steps": [
+        "Oczyść i pokrój warzywa podobnej wielkości. Oddziel te wymagające dłuższego gotowania (dynia, ziemniaki, kalafior) od delikatnych (cukinia, groszek, pomidory). Fasolę ugotuj wcześniej, jeśli używasz suchej.",
+        "W dużym garnku rozgrzej oliwę. Dodaj drobno pokrojone marchew, seler, cebulę i por. Duś około 10 minut na małej mocy, mieszając, aż zmiękną, ale nie zbrązowieją.",
+        "Dodaj liście laurowe, rozmaryn i fasolę. Wlej wodę tak, by warzywa były przykryte niewielkim zapasem. Doprowadź do wrzenia.",
+        "Dodaj dynię oraz ziemniaki i gotuj łagodnie pod przykryciem około 25 minut, aż twardsze warzywa będą prawie miękkie.",
+        "Dodaj kalafior, cukinię, groszek i pomidory. Dolej wody w razie potrzeby, doprowadź ponownie do wrzenia i gotuj jeszcze kilka minut, aż wszystkie warzywa będą miękkie, lecz nie rozgotowane.",
+        "Usuń gałązkę rozmarynu i liście laurowe. Dopraw solą i pieprzem, odstaw na kilka minut. Konsystencję dostosuj wodą lub bulionem; podawaj z pieczywem albo tartym serem jako dodatkiem."
+      ]}],
+      "coverageGaps": ["Warzywa częściowo są sezonowe; gramatury marchewki i cukinii wymagają potwierdzenia w pełnym źródle.", "Brak wariantów urządzeń innych niż garnek.", "Kalorie są szacunkiem i nie obejmują pieczywa ani sera."],
+      "sources": [{"title": "Vegetable soup (Minestrone)", "publisher": "GialloZafferano", "url": "https://www.giallozafferano.com/recipes/Vegetable-soup.html", "accessDate": "2026-12-09", "usedFor": ["składniki", "porcje", "czasy", "kolejność dodawania warzyw"]}]
+    },
+    {
+      "id": "italian-potato-gnocchi-01",
+      "title": "Gnocchi ziemniaczane",
+      "category": "Dania mączne",
+      "yield": {"quantity": 4, "unit": "porcje"}, "servings": 4,
+      "sourceTimesMinutes": {"preparation": 20, "cookingMin": 40, "cookingMax": 45},
+      "ingredients": [
+        {"name": "Ziemniaki czerwone, mączyste", "quantity": 1000, "unit": "g"}, {"name": "Mąka pszenna", "quantity": 300, "unit": "g"},
+        {"name": "Jajko", "quantity": 1, "unit": "średnie"}, {"name": "Sól", "quantity": null, "unit": "do smaku"},
+        {"name": "Semolina", "quantity": null, "unit": "do podsypywania"}
+      ],
+      "nutrition": {"kcalPerServingEstimate": 400, "rangeKcalPerServing": {"min": 300, "max": 520}, "basis": "Szacunek dla samych klusek bez sosu; źródło nie podało kcal. Ilość wchłoniętej mąki zależy od wilgotności ziemniaków."},
+      "deviceVariants": [{"device": "Garnek i blat roboczy", "status": "Źródłowy wariant", "steps": [
+        "Umyj ziemniaki i gotuj w całości ze skórką, zalane zimną wodą, około 30–40 minut. Czas zależy od wielkości; widelec ma wchodzić łatwo do środka.",
+        "Odcedź i jeszcze gorące przeciśnij przez praskę bezpośrednio na przesianą mąkę. Gorąca para pomaga odparować wilgoć; nie wyrabiaj długo.",
+        "Dodaj lekko roztrzepane jajko i sól. Zgarnij składniki do środka i połącz delikatnie tylko do uzyskania miękkiego ciasta. Dosypuj mąkę oszczędnie, bo nadmiar utwardza gnocchi.",
+        "Podziel ciasto na kawałki i na lekko podsypanym blacie uformuj wałki o średnicy około 2 cm. Potnij na małe poduszki; opcjonalnie przeciągnij każdą po ząbkach widelca.",
+        "Wrzucaj małe partie do osolonego wrzątku. Gdy wypłyną, gotuj jeszcze krótko i wyjmuj łyżką cedzakową. Nie przepełniaj garnka, bo woda przestanie wrzeć.",
+        "Podawaj od razu z wybranym sosem. Surowe gnocchi można zamrozić najpierw pojedynczo na tacy; gotuj zamrożone bez rozmrażania, w małych partiach."
+      ]}],
+      "coverageGaps": ["Wartość kcal bez sosu jest szacunkiem.", "Źródło oferuje także wersję bez jajka z inną ilością mąki; w tej karcie ujęto tylko wersję jajeczną.", "Brak wariantów urządzeń poza garnkiem."],
+      "sources": [{"title": "Potato gnocchi", "publisher": "GialloZafferano", "url": "https://www.giallozafferano.com/recipes/Potato-gnocchi.html", "accessDate": "2026-12-09", "usedFor": ["składniki", "porcje", "czasy", "metoda i mrożenie"]}]
+    },
+    {
+      "id": "italian-arancini-01",
+      "title": "Arancini z mozzarellą",
+      "category": "Przekąski",
+      "yield": {"quantity": 18, "unit": "kul"}, "servings": 18,
+      "sourceTimesMinutes": {"preparation": 45, "coolingMin": 60, "cookingMin": 25, "fryingMin": 15, "fryingMax": 20},
+      "ingredients": [
+        {"name": "Oliwa", "quantity": 30, "unit": "ml"}, {"name": "Masło", "quantity": 15, "unit": "g"},
+        {"name": "Cebula", "quantity": 1, "unit": "szt."}, {"name": "Czosnek", "quantity": 1, "unit": "duży ząbek"},
+        {"name": "Ryż do risotto", "quantity": 350, "unit": "g"}, {"name": "Białe wino", "quantity": 150, "unit": "ml"},
+        {"name": "Gorący bulion drobiowy lub warzywny", "quantity": 1200, "unit": "ml"}, {"name": "Parmezan", "quantity": 150, "unit": "g"},
+        {"name": "Cytryna", "quantity": 1, "unit": "szt., drobno starta skórka"}, {"name": "Mozzarella", "quantity": 150, "unit": "g, 18 kawałków"},
+        {"name": "Mąka pszenna", "quantity": 150, "unit": "g"}, {"name": "Jajka", "quantity": 3, "unit": "szt. duże"},
+        {"name": "Bułka tarta", "quantity": 150, "unit": "g"}, {"name": "Olej do głębokiego smażenia", "quantity": null, "unit": "ilość odpowiednia do garnka"}
+      ],
+      "nutrition": {"kcalPerServingSource": 266, "basis": "Źródło: 266 kcal na jedną kulę; olej do głębokiego smażenia i jego wchłonięcie są zależne od techniki."},
+      "deviceVariants": [{"device": "Rondel, blacha i garnek do smażenia", "status": "Źródłowy wariant", "steps": [
+        "Rozgrzej oliwę i masło w rondlu. Dodaj drobno posiekaną cebulę z solą i duś na małym ogniu około 15 minut, aż będzie miękka i przezroczysta. Dodaj czosnek na minutę.",
+        "Wsyp ryż i mieszaj minutę, aby ziarenka pokryły się tłuszczem. Wlej wino i gotuj, aż większość odparuje. Dodawaj gorący bulion chochlami, często mieszając; kolejną porcję wlewaj, gdy poprzednia się wchłonie.",
+        "Gotuj około 20–25 minut do miękkiego, ale nie rozgotowanego ryżu. Wmieszaj parmezan, skórkę cytrynową i przyprawy. Rozłóż risotto cienko na blasze i wystudź do temperatury pokojowej, a następnie schłodź, by łatwo formować.",
+        "Podziel masę na 18 porcji. Spłaszcz porcję w dłoni, umieść w środku kawałek mozzarelli i dokładnie zamknij ryż wokół sera. Uformuj kulę bez pęknięć.",
+        "Przygotuj trzy miski: mąka, roztrzepane jajka i bułka tarta. Obtocz każdą kulę kolejno w mące, jajku i bułce tartej; schłódź ponownie, jeśli masa jest miękka.",
+        "Smaż partiami w głębokim, rozgrzanym oleju, nie przepełniając naczynia, aż panierka będzie równomiernie złota, a ser w środku się rozpuści. Odsącz na kratce; temperatura oleju wymaga sprawdzenia termometrem w pełnym źródle."
+      ]}],
+      "coverageGaps": ["Źródło podaje kcal na kulę; ilość wchłoniętego oleju różni się między partiami.", "Temperaturę oleju i dokładny czas smażenia należy potwierdzić w pełnym źródle.", "Brak zweryfikowanego wariantu air fryer."],
+      "sources": [{"title": "Arancini balls recipe", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/arancini-balls", "accessDate": "2026-12-09", "usedFor": ["składniki", "wydajność", "kcal na kulę", "metoda"]}]
+    },
+    {
+      "id": "italian-eggplant-parmigiana-01",
+      "title": "Parmigiana di melanzane",
+      "category": "Dania główne bez mięsa",
+      "yield": {"quantity": 8, "unit": "porcji"}, "servings": 8,
+      "sourceTimesMinutes": {"preparation": 40, "cookingMin": 100, "cookingMax": 110},
+      "ingredients": [
+        {"name": "Bakłażan", "quantity": 1700, "unit": "g"}, {"name": "Passata pomidorowa", "quantity": 1000, "unit": "g"},
+        {"name": "Mozzarella fior di latte", "quantity": 500, "unit": "g"}, {"name": "Parmigiano Reggiano", "quantity": 150, "unit": "g"},
+        {"name": "Cebula żółta", "quantity": 1, "unit": "szt."}, {"name": "Bazylia", "quantity": null, "unit": "do smaku"},
+        {"name": "Oliwa extra virgin", "quantity": null, "unit": "do sosu"}, {"name": "Olej arachidowy", "quantity": null, "unit": "do smażenia bakłażana"},
+        {"name": "Sól i pieprz", "quantity": null, "unit": "do smaku"}
+      ],
+      "nutrition": {"kcalPerServingEstimate": 500, "rangeKcalPerServing": {"min": 400, "max": 650}, "basis": "Szacunek własny na jedną z 8 porcji; zależy od ilości oleju wchłoniętego przez bakłażan. Źródło nie podało wartości kcal w pobranych danych."},
+      "deviceVariants": [{"device": "Garnek, patelnia i piekarnik", "status": "Źródłowy wariant", "steps": [
+        "Posiekaj cebulę i zeszklij ją w garnku na oliwie. Dodaj passatę, sól i bazylię. Dolej odrobinę wody z opakowania pomidorów i gotuj łagodnie 45–50 minut, aż sos zgęstnieje.",
+        "Pokrój bakłażany w równe plastry. Jeśli są wodniste lub gorzkie, oprósz solą i odstaw; osusz przed smażeniem. Pokrój mozzarellę i pozwól jej odcieknąć, by nadmiar płynu nie rozwodnił zapiekanki.",
+        "Smaż plastry bakłażana partiami w gorącym oleju do miękkości i lekkiego zrumienienia. Odsączaj na papierze lub kratce. Nie nakładaj zbyt wielu naraz, bo olej nadmiernie się schłodzi.",
+        "Rozprowadź niewielką ilość sosu w naczyniu żaroodpornym. Układaj warstwy bakłażana, sosu, mozzarelli i parmezanu; zakończ serem.",
+        "Piecz w piekarniku nagrzanym do 200°C około 30 minut, aż powierzchnia będzie złota i całość będzie bulgotać. Odstaw na 15–20 minut, żeby warstwy się ustabilizowały.",
+        "Podziel na 8 porcji. Przy obliczaniu kcal waż gotową porcję; ilość oleju pozostałego po smażeniu jest trudna do oszacowania."
+      ]}],
+      "coverageGaps": ["Kcal są szacunkiem; ilość oleju wchłoniętego przez plastry ma duży wpływ.", "W źródle ilość oleju jest podana jako 'do smaku'; doprecyzować gramaturę podczas walidacji.", "Brak wariantów urządzeń poza garnkiem, patelnią i piekarnikiem."],
+      "sources": [{"title": "Eggplant parmigiana", "publisher": "GialloZafferano", "url": "https://www.giallozafferano.com/recipes/Eggplant-parmigiana.html", "accessDate": "2026-12-09", "usedFor": ["składniki", "porcje", "czasy", "sposób duszenia i zapiekania"]}]
+    }
+  ]
+}

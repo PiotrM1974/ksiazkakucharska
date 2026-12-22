@@ -17,6 +17,8 @@ data class RecipeEntity(
     val cookingMinutes: Int,
     val notes: String,
     @ColumnInfo(defaultValue = "0") val isUserCreated: Boolean = false,
+    val sourceKcalPerServing: Int? = null,
+    val calorieBasis: String? = null,
 )
 
 @Entity(
@@ -204,3 +206,28 @@ data class ShoppingRecipeSelectionEntity(
     val servings: Int,
     val displayOrder: Int,
 )
+
+/** A dismissal belongs to the contributions for that recipe, never to the product globally. */
+@Entity(
+    tableName = "shopping_omissions",
+    primaryKeys = ["recipeId", "needId"],
+    foreignKeys = [ForeignKey(
+        entity = ShoppingRecipeSelectionEntity::class, parentColumns = ["recipeId"],
+        childColumns = ["recipeId"], onDelete = ForeignKey.CASCADE,
+    )],
+)
+data class ShoppingOmissionEntity(val recipeId: String, val needId: String)
+
+/** Adjustments are expressed in the base unit (grams, millilitres, etc.) before pantry deductions. */
+@Entity(
+    tableName = "shopping_adjustments",
+    indices = [Index("recipeId")],
+    foreignKeys = [ForeignKey(
+        entity = ShoppingRecipeSelectionEntity::class, parentColumns = ["recipeId"],
+        childColumns = ["recipeId"], onDelete = ForeignKey.CASCADE,
+    )],
+)
+data class ShoppingAdjustmentEntity(@PrimaryKey val needId: String, val recipeId: String, val delta: String, val unit: String)
+
+@Entity(tableName = "catalog_revision")
+data class CatalogRevisionEntity(@PrimaryKey val id: Int = 1, val digest: String)

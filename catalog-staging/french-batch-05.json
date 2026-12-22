@@ -1,0 +1,110 @@
+{
+  "batchId": "french-05",
+  "purpose": "Piąta pula francuska: klasyczne duszone mięsa w winie, dwa różne dania o innych profilach niż ratatouille, steak frites i drób po prowansalsku.",
+  "cuisine": "Francuska",
+  "recipes": [
+    {
+      "id": "french-chicken-chasseur-01",
+      "title": "Kurczak chasseuse duszony z winem, pieczarkami i tymiankiem",
+      "category": "Dania główne",
+      "yield": {
+        "quantity": 4,
+        "unit": "porcje"
+      },
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 20,
+        "cooking": 90
+      },
+      "ingredients": [
+        {
+          "name": "Oliwa",
+          "quantity": 5,
+          "unit": "ml, 1 łyżeczka"
+        },
+        {
+          "name": "Masło",
+          "quantity": 25,
+          "unit": "g"
+        },
+        {
+          "name": "Udka lub ćwiartki kurczaka",
+          "quantity": 4,
+          "unit": "szt., zważ przed gotowaniem"
+        },
+        {
+          "name": "Cebula",
+          "quantity": 1,
+          "unit": "szt., posiekana"
+        },
+        {
+          "name": "Czosnek",
+          "quantity": 2,
+          "unit": "ząbki, zgniecione"
+        },
+        {
+          "name": "Małe pieczarki",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "name": "Czerwone wino",
+          "quantity": 225,
+          "unit": "ml"
+        },
+        {
+          "name": "Koncentrat pomidorowy",
+          "quantity": 30,
+          "unit": "ml, 2 łyżki"
+        },
+        {
+          "name": "Tymianek",
+          "quantity": 2,
+          "unit": "gałązki"
+        },
+        {
+          "name": "Bulion drobiowy",
+          "quantity": 500,
+          "unit": "ml"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingSource": 439,
+        "basis": "BBC Good Food: 439 kcal na porcję z kurczakiem i sosem; puree lub chrupiące pieczywo do podania to dodatkowe kalorie."
+      },
+      "deviceVariants": [
+        {
+          "device": "Garnek żaroodporny z pokrywką",
+          "status": "Źródłowy wariant",
+          "steps": [
+            "Rozgrzej oliwę i połowę masła w dużym garnku z pokrywką. Osusz i lekko dopraw kurczaka. Rumień kawałki około 5 minut z każdej strony, aż skóra będzie złota. Przełóż na talerz.",
+            "Dodaj pozostałe masło do garnka. Wsyp cebulę i smaż około 5 minut, aż będzie miękka. Dodaj czosnek i mieszaj około minuty, nie dopuszczając do przypalenia.",
+            "Dodaj pieczarki i smaż około 2 minuty. Wlej czerwone wino, zwiększ ogień i gotuj około 5 minut, aż część płynu odparuje.",
+            "Wmieszaj koncentrat pomidorowy, dodaj tymianek i wlej bulion. Doprowadź do delikatnego wrzenia, włóż kurczaka z powrotem i przykryj.",
+            "Duś na małym ogniu około 1 godziny, obracając kawałki w połowie czasu. Sprawdź najgrubsze mięso przy kości; ma być miękkie i całkowicie ugotowane.",
+            "Wyjmij kurczaka i trzymaj w cieple. Gotuj sos bez przykrycia około 10 minut, aż wyraźnie się zredukuje i stanie się syropowy. Włóż kurczaka z powrotem do sosu i podawaj."
+          ]
+        }
+      ],
+      "coverageGaps": [
+        "Źródło podaje cztery nogi kurczaka bez masy; należy wprowadzić faktyczną wagę, bo rozmiar i udział kości znacząco wpływają na kalorie.",
+        "439 kcal nie obejmuje dodatku puree lub pieczywa.",
+        "Czas duszenia kościastego mięsa zależy od wielkości porcji; sprawdzić miękkość i gotowość przy kości.",
+        "Brak zweryfikowanego wariantu air fryer i piekarnika; slow cooker ma odrębny przepis źródłowy i inne składniki/czasy."
+      ],
+      "sources": [
+        {
+          "title": "One-pot chicken chasseur",
+          "publisher": "BBC Good Food",
+          "url": "https://www.bbcgoodfood.com/recipes/one-pot-chicken-chasseur",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "składniki",
+            "kcal/porcję",
+            "czas i technikę duszenia"
+          ]
+        }
+      ]
+    }
+  ]
+}

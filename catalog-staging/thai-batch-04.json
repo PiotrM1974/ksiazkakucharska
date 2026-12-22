@@ -1,0 +1,84 @@
+{
+  "batchId": "thai-04",
+  "purpose": "Czwarta pula tajska: pad kra pao z wieprzowiną, smażony ryż z krewetkami i ananasem oraz sałatka z zielonego mango i krewetek.",
+  "cuisine": "Tajska",
+  "recipes": [
+    {
+      "id": "thai-basil-pork-stir-fry-01",
+      "title": "Pad kra pao z wieprzowiną, fasolką i tajską bazylią",
+      "category": "Dania główne",
+      "yield": {"quantity": 4, "unit": "porcje"}, "servings": 4,
+      "sourceTimesMinutes": {"preparation": 10, "cooking": 20},
+      "ingredients": [
+        {"name": "Olej roślinny", "quantity": 30, "unit": "ml, 2 łyżki"}, {"name": "Szalotka", "quantity": 1, "unit": "duża, pokrojona"},
+        {"name": "Trawa cytrynowa", "quantity": 1, "unit": "łodyga, drobno pokrojona"}, {"name": "Czerwone chili", "quantity": 2, "unit": "szt., cienko pokrojone"},
+        {"name": "Czosnek", "quantity": 3, "unit": "ząbki, posiekane"}, {"name": "Sos sojowy", "quantity": 30, "unit": "ml, 2 łyżki"},
+        {"name": "Sos ostrygowy", "quantity": 30, "unit": "ml, 2 łyżki"}, {"name": "Sos rybny", "quantity": 7.5, "unit": "ml, ½ łyżki"},
+        {"name": "Cukier drobny", "quantity": 2, "unit": "g, ½ łyżeczki"}, {"name": "Woda", "quantity": 15, "unit": "ml, 1 łyżka do sosu"},
+        {"name": "Wieprzowina mielona", "quantity": 500, "unit": "g"}, {"name": "Fasolka szparagowa", "quantity": 200, "unit": "g, na trzy części"},
+        {"name": "Tajska bazylia", "quantity": 25, "unit": "g, liście porwane"}, {"name": "Ryż jaśminowy", "quantity": 0, "unit": "ugotowany do podania, kcal osobno"}
+      ],
+      "nutrition": {"kcalPerServingSource": 299, "basis": "BBC Good Food: 299 kcal na porcję samego stir-fry; ugotowany ryż podawany obok nie jest ujęty."},
+      "deviceVariants": [{"device": "Wok lub duża patelnia", "status": "Źródłowy wariant", "steps": [
+        "Przygotuj wszystkie składniki. Pokrój szalotkę, trawę cytrynową, chili i czosnek, a fasolkę potnij na trzyczęściowe odcinki. W małej misce wymieszaj sos sojowy, ostrygowy, rybny, cukier i łyżkę wody.",
+        "Rozgrzej olej w dużym woku na mocnym ogniu. Kiedy zacznie połyskiwać, dodaj szalotkę, trawę cytrynową, chili i czosnek. Smaż 5–6 minut, mieszając, aż zmiękną i lekko się zezłocą.",
+        "Dodaj mieloną wieprzowinę i rozdrobnij łopatką na małe kawałki. Smaż, mieszając, aż nie będzie różowych fragmentów.",
+        "Wlej przygotowany sos i dodaj fasolkę. Smaż kolejne 5–6 minut, cały czas mieszając, aż mięso będzie w pełni ugotowane, a fasolka miękka, ale nadal lekko chrupiąca.",
+        "Zdejmij wok z ognia, wmieszaj tajską bazylię, aby zwiędła od ciepła. Podawaj od razu z osobno ugotowanym ryżem jaśminowym i opcjonalnym chili."
+      ]}],
+      "coverageGaps": ["Źródłowe 299 kcal nie obejmuje ryżu jaśminowego.", "Sól źródłowa wynosi 2,6 g na porcję; sos sojowy, rybny i ostrygowy różnią się zawartością sodu między markami.", "Źródło jest wersją inspirowaną pad kra pao; tradycyjne danie może używać innego rodzaju bazylii i chili.", "Brak wariantów urządzeń innych niż wok lub patelnia."],
+      "sources": [{"title": "Thai basil pork stir-fry", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/premium/thai-basil-pork-stir-fry", "accessDate": "2026-12-09", "usedFor": ["składniki", "kcal/porcję", "czas i technikę"]}]
+    },
+    {
+      "id": "thai-prawn-pineapple-fried-rice-01",
+      "title": "Tajski smażony ryż z krewetkami, ananasem i zielonym curry",
+      "category": "Dania główne",
+      "yield": {"quantity": 4, "unit": "porcje"}, "servings": 4,
+      "sourceTimesMinutes": {"preparation": 10, "cooking": 15},
+      "ingredients": [
+        {"name": "Olej słonecznikowy", "quantity": 10, "unit": "ml, 2 łyżeczki"}, {"name": "Dymka", "quantity": 1, "unit": "pęczek, białe i zielone części osobno"},
+        {"name": "Papryka zielona", "quantity": 1, "unit": "szt., bez pestek, kostka"}, {"name": "Ananas", "quantity": 140, "unit": "g, kostka"},
+        {"name": "Pasta tajskiego zielonego curry", "quantity": 45, "unit": "ml, 3 łyżki"}, {"name": "Jasny sos sojowy", "quantity": 20, "unit": "ml, 4 łyżeczki"},
+        {"name": "Ryż basmati ugotowany", "quantity": 300, "unit": "g, około 140 g suchego"}, {"name": "Jajka", "quantity": 2, "unit": "duże, roztrzepane"},
+        {"name": "Groszek mrożony", "quantity": 140, "unit": "g"}, {"name": "Pędy bambusa", "quantity": 225, "unit": "g po odsączeniu z puszki"},
+        {"name": "Krewetki", "quantity": 250, "unit": "g, mrożone, surowe lub ugotowane"}, {"name": "Limonki", "quantity": 3, "unit": "szt., jedna do soku, reszta w ćwiartki"},
+        {"name": "Kolendra", "quantity": 10, "unit": "g, opcjonalnie"}
+      ],
+      "nutrition": {"kcalPerServingSource": 311, "basis": "BBC Good Food: 311 kcal na porcję z ryżem; 2,9 g soli na porcję."},
+      "deviceVariants": [{"device": "Wok lub patelnia nieprzywierająca", "status": "Źródłowy wariant", "stepTimersMinutes": {"2":2}, "steps": [
+        "Najpierw ugotuj ryż i całkowicie go schłodź; zimny ryż łatwiej rozdziela się na ziarenka i równomiernie smaży. Oddziel białą i zieloną część dymki.",
+        "Rozgrzej olej w woku lub dużej patelni. Dodaj białą część dymki i smaż 2 minuty, aż zmięknie. Dodaj paprykę i smaż minutę, po czym dodaj ananasa i smaż kolejną minutę.",
+        "Wmieszaj pastę zielonego curry i sos sojowy. Smaż krótko, aż pasta zacznie pachnieć.",
+        "Dodaj ugotowany ryż i smaż, rozdzielając grudki, aż całość będzie bardzo gorąca. Przesuń ryż na jedną stronę patelni i wlej roztrzepane jajka na wolną stronę. Mieszaj je osobno, aż się zetną, po czym połącz z ryżem.",
+        "Dodaj groszek, odsączone pędy bambusa i krewetki. Smaż około 2 minut, aż krewetki będą gorące; jeśli używasz surowych, smaż dłużej, aż staną się różowe i nieprzezroczyste.",
+        "Dodaj zieloną część dymki, sok z jednej limonki i opcjonalną kolendrę. Podawaj z ćwiartkami pozostałych limonek."
+      ]}],
+      "coverageGaps": ["Źródłowe 2,9 g soli na porcję jest wysokie; pasta curry i sos sojowy mają zmienne wartości sodu.", "Ryż należy ugotować wcześniej i szybko schłodzić; nie zostawiać ugotowanego ryżu długo w temperaturze pokojowej.", "Jeśli używane są surowe krewetki, wymagana jest dłuższa obróbka aż do pełnego dogotowania; źródłowe kcal bazują na założeniu porcji z krewetkami.", "Brak wariantów dla innych urządzeń niż wok/patelnia."],
+      "sources": [{"title": "Thai fried prawn & pineapple rice", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/thai-fried-prawn-pineapple-rice", "accessDate": "2026-12-09", "usedFor": ["gramatury", "kcal/porcję", "czas i metodę"]}]
+    },
+    {
+      "id": "thai-green-mango-prawn-salad-01",
+      "title": "Sałatka z zielonego mango, krewetek, mięty i orzeszków",
+      "category": "Sałatki",
+      "yield": {"quantity": 6, "unit": "małych porcji"}, "servings": 6,
+      "sourceTimesMinutes": {"preparation": 25, "cooking": 3},
+      "ingredients": [
+        {"name": "Sok z limonki", "quantity": 30, "unit": "ml, 2 łyżki"}, {"name": "Czerwone chili", "quantity": 1, "unit": "mała sztuka, bez pestek, posiekana"},
+        {"name": "Sos rybny", "quantity": 30, "unit": "ml, 2 łyżki"}, {"name": "Cukier muscovado jasny", "quantity": 15, "unit": "g, 1 łyżka"},
+        {"name": "Szalotki", "quantity": 3, "unit": "szt., cienko pokrojone"}, {"name": "Orzeszki ziemne solone", "quantity": 85, "unit": "g, prażone, posiekane"},
+        {"name": "Mango zielone", "quantity": 2, "unit": "szt., lub 3 jabłka Granny Smith"}, {"name": "Mięta", "quantity": 10, "unit": "g, 2 łyżki posiekanej"},
+        {"name": "Olej słonecznikowy", "quantity": 15, "unit": "ml, 1 łyżka do smażenia"}, {"name": "Krewetki surowe w skorupkach", "quantity": 200, "unit": "g, obrane z ogonkiem (lub 175 g obranych)"},
+        {"name": "Sałata little gem", "quantity": 2, "unit": "małe główki, liście rozdzielone"}, {"name": "Dymka", "quantity": 2, "unit": "szt., poszatkowane"}
+      ],
+      "nutrition": {"kcalPerServingSource": 176, "basis": "BBC Good Food: 176 kcal na jedną z 6 porcji, serwowanych jako część posiłku; 1,26 g soli na porcję."},
+      "deviceVariants": [{"device": "Miska i patelnia", "status": "Źródłowy wariant", "steps": [
+        "W dużej misce wymieszaj sok z limonki, chili, sos rybny i cukier, aż cukier się rozpuści. Dodaj pokrojone szalotki oraz trzy czwarte orzeszków. Przykryj i odstaw do zamarynowania na 20–25 minut, maksymalnie 4 godziny.",
+        "Obierz zielone mango i zetrzyj je grubo; jeśli używasz jabłek Granny Smith, usuń gniazda nasienne i pokrój w cienkie zapałki. Wmieszaj owoc i posiekaną miętę do marynaty.",
+        "Rozgrzej olej na patelni lub w woku. Dodaj krewetki i szybko smaż, mieszając, około 2 minut, aż będą różowe i w pełni ugotowane. Odstaw na chwilę.",
+        "Rozłóż liście sałaty na półmisku. Na środku ułóż sałatkę z mango, rozłóż krewetki dookoła i posyp resztą orzeszków oraz dymką. Podawaj od razu."
+      ]}],
+      "coverageGaps": ["Źródło nie podaje masy dwóch zielonych mango ani małych główek sałaty; zanotować masę jadalną dla dokładnych porcji.", "Źródło podaje 176 kcal jako małą porcję do wspólnego posiłku; nie jest to pełne danie obiadowe.", "Użycie jabłek zamiast zielonego mango zmienia smak i wartości odżywcze; źródłowe kcal dotyczą wariantu mango.", "Brak zweryfikowanych metod dla urządzeń innych niż patelnia/wok."],
+      "sources": [{"title": "Green mango salad with prawns", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/green-mango-salad-prawns", "accessDate": "2026-12-09", "usedFor": ["gramatury", "kcal/porcję", "czas i metodę"]}]
+    }
+  ]
+}

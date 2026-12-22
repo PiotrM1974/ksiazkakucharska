@@ -1,0 +1,190 @@
+{
+  "batchId": "indian-01",
+  "purpose": "Pierwsza źródłowa partia kuchni indyjskiej; gramatury kawałków drobiu są wartościami startowymi do edycji.",
+  "cuisine": "Indyjska",
+  "recipes": [
+    {
+      "id": "indian-chicken-tikka-masala-01",
+      "title": "Kurczak tikka masala",
+      "category": "Dania główne",
+      "yield": {"quantity": 10, "unit": "porcji"},
+      "servings": 10,
+      "sourceTimesMinutes": {"preparation": 15, "cookingMin": 50, "cookingMax": 50},
+      "ingredients": [
+        {"name": "Olej roślinny", "quantity": 60, "unit": "ml"},
+        {"name": "Masło", "quantity": 25, "unit": "g"},
+        {"name": "Cebula", "quantity": 4, "unit": "duże szt., ok. 600 g po obraniu"},
+        {"name": "Pasta tikka masala", "quantity": 90, "unit": "g, ok. 6 łyżek"},
+        {"name": "Papryka czerwona", "quantity": 2, "unit": "szt., ok. 300 g"},
+        {"name": "Pierś z kurczaka", "quantity": 8, "unit": "szt., orientacyjnie 1200 g łącznie; zważ i wpisz rzeczywistą masę"},
+        {"name": "Pomidory krojone", "quantity": 800, "unit": "g"},
+        {"name": "Koncentrat pomidorowy", "quantity": 60, "unit": "g"},
+        {"name": "Chutney z mango", "quantity": 30, "unit": "g, 2–3 łyżki"},
+        {"name": "Śmietanka 30–36%", "quantity": 150, "unit": "ml"},
+        {"name": "Jogurt naturalny", "quantity": 150, "unit": "ml"},
+        {"name": "Kolendra świeża", "quantity": null, "unit": "do podania"},
+        {"name": "Woda", "quantity": 200, "unit": "ml"}
+      ],
+      "nutrition": {"kcalPerServingSource": 345, "basis": "Wartość źródłowa BBC Good Food na porcję; receptura podaje 10 porcji. Zmienna rzeczywista masa piersi może zmienić kaloryczność; przeliczyć po wpisaniu masy."},
+      "deviceVariants": [{
+        "device": "Garnek żaroodporny z pokrywą na płycie",
+        "status": "Źródłowy wariant",
+        "steps": [
+          "Obierz i pokrój cebule. Rozgrzej olej z masłem w szerokim, ciężkim garnku z pokrywą. Dodaj cebulę i szczyptę soli; smaż spokojnie 15–20 minut, mieszając, aż będzie miękka i złota.",
+          "Dodaj pastę tikka oraz paprykę pokrojoną w kawałki. Mieszaj i smaż około 5 minut, żeby przyprawy się ogrzały. Oczyść piersi, zważ je, potnij na równe kawałki około 2,5 cm i zanotuj masę do przeliczenia porcji oraz kcal.",
+          "Dodaj kurczaka i dokładnie obtocz go w paście. Smaż 2 minuty, następnie wlej pomidory, koncentrat i 200 ml wody. Przykryj i duś łagodnie około 15 minut, mieszając od czasu do czasu.",
+          "Sprawdź największy kawałek: mięso ma być całkowicie ścięte w środku; przy termometrze kuchennym kieruj się bezpieczną temperaturą dla drobiu. W razie potrzeby duś dłużej, bo wielkość kawałków wpływa na czas.",
+          "Zdejmij pokrywę. Wmieszaj chutney, śmietankę i jogurt, po czym podgrzewaj delikatnie, bez gwałtownego wrzenia. Dopraw do smaku.",
+          "Podaj z kolendrą, ryżem basmati lub naan. Dodatki nie są wliczone w źródłową wartość kcal curry."
+        ]
+      }],
+      "coverageGaps": [
+        "Źródło podaje osiem piersi, ale nie ich masę. 1200 g to edytowalna wartość orientacyjna, nie masa potwierdzona źródłowo.",
+        "Źródło nie rozpisuje trybu dla innych urządzeń; brak potwierdzonych wariantów dla air fryera, multicookera i piekarnika.",
+        "Kcal źródłowe dotyczą porcji z receptury; wymagają ponownego wyliczenia po zmianie masy mięsa, ilości porcji lub składników."
+      ],
+      "sources": [{"title": "Chicken tikka masala", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/chicken-tikka-masala", "accessDate": "2026-12-09", "usedFor": ["składniki", "kcal/porcję", "porcje", "czasy i metoda"]}]
+    },
+    {
+      "id": "indian-saag-paneer-01",
+      "title": "Saag paneer — szpinak z serem paneer",
+      "category": "Dania główne",
+      "yield": {"quantity": 6, "unit": "porcji"},
+      "servings": 6,
+      "sourceTimesMinutes": {"preparation": 10, "cookingMin": 20, "cookingMax": 20},
+      "ingredients": [
+        {"name": "Ghee lub olej", "quantity": 30, "unit": "ml"},
+        {"name": "Kurkuma", "quantity": 2, "unit": "łyżeczki"},
+        {"name": "Chili w proszku", "quantity": 2, "unit": "łyżeczki lub mniej do smaku"},
+        {"name": "Ser paneer", "quantity": 450, "unit": "g, kostka ok. 3 cm"},
+        {"name": "Szpinak", "quantity": 500, "unit": "g, świeży lub mrożony"},
+        {"name": "Cebula", "quantity": 1, "unit": "duża, ok. 180 g"},
+        {"name": "Czosnek", "quantity": 3, "unit": "ząbki"},
+        {"name": "Imbir", "quantity": 20, "unit": "g, kawałek wielkości kciuka"},
+        {"name": "Zielona papryczka chili", "quantity": 1, "unit": "szt."},
+        {"name": "Garam masala", "quantity": 1, "unit": "łyżeczka"},
+        {"name": "Cytryna", "quantity": 0.5, "unit": "szt., sok"},
+        {"name": "Woda", "quantity": 100, "unit": "ml"}
+      ],
+      "nutrition": {"kcalPerServingSource": 326, "basis": "Wartość źródłowa BBC Good Food na porcję; przepis ma 6 porcji."},
+      "deviceVariants": [{
+        "device": "Blender i patelnia nieprzywierająca",
+        "status": "Źródłowy wariant",
+        "steps": [
+          "Pokrój paneer w kostkę około 3 cm. Rozpuść ghee, wmieszaj kurkumę i chili, dodaj ser i delikatnie obtocz. Odstaw. Mrożony szpinak podgrzej, a świeży sparz; w obu przypadkach odciśnij nadmiar wody i grubo posiekaj.",
+          "Zmiksuj cebulę, czosnek, imbir i zielone chili na drobną masę. Na dużej patelni rozgrzej przyprawione ghee i smaż paneer na średnim ogniu około 8 minut, obracając patelnię lub kostki, aż się zarumienią. Zdejmij ser na talerz.",
+          "Na tej samej patelni podsmaż masę cebulową ze szczyptą soli na mniejszym ogniu około 10 minut, aż ściemnieje i straci surowy zapach. Jeśli przywiera, dolej odrobinę wody. Dodaj garam masalę, wymieszaj i smaż jeszcze 2 minuty.",
+          "Dodaj szpinak i 100 ml wody. Mieszaj 2–3 minuty, zbierając aromaty z dna. Dopraw i sprawdź, czy szpinak jest gorący.",
+          "Włóż paneer z powrotem i podgrzewaj 2–3 minuty, aby ser był gorący w środku. Podawaj z sokiem z cytryny."
+        ]
+      }],
+      "coverageGaps": ["Źródło zawiera płytę i patelnię; inne urządzenia nie mają zweryfikowanego wariantu.", "Wartość kcal źródłowa; rodzaj paneeru i zamiana ghee na olej mogą zmienić wynik.", "Nie określono masy cebuli, imbiru ani papryczki w źródle; wartości sztukowe są orientacyjne."] ,
+      "sources": [{"title": "Saag paneer recipe", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/saag-paneer", "accessDate": "2026-12-09", "usedFor": ["składniki", "kcal/porcję", "porcje", "czasy i metoda"]}]
+    },
+    {
+      "id": "indian-chicken-biryani-pilau-01",
+      "title": "Biryani pilau z kurczakiem i groszkiem",
+      "category": "Dania główne",
+      "yield": {"quantity": 6, "unit": "porcji"},
+      "servings": 6,
+      "sourceTimesMinutes": {"preparation": 10, "cookingMin": 50, "cookingMax": 60},
+      "ingredients": [
+        {"name": "Olej roślinny", "quantity": 30, "unit": "ml"},
+        {"name": "Udka kurczaka ze skórą", "quantity": 6, "unit": "duże szt.; waż orientacyjnie 900 g łącznie, z kością"},
+        {"name": "Cebula", "quantity": 1, "unit": "duża, ok. 180 g"},
+        {"name": "Curry w proszku", "quantity": 2, "unit": "łyżki"},
+        {"name": "Ryż długoziarnisty parboiled", "quantity": 350, "unit": "g"},
+        {"name": "Bulion drobiowy lub warzywny", "quantity": 700, "unit": "ml"},
+        {"name": "Groszek mrożony", "quantity": 250, "unit": "g"}
+      ],
+      "nutrition": {"kcalPerServingSource": 445, "basis": "Wartość źródłowa BBC Good Food na porcję; 6 porcji, obejmuje składniki z receptury."},
+      "deviceVariants": [{
+        "device": "Patelnia żaroodporna z pokrywą i piekarnik",
+        "status": "Źródłowy wariant",
+        "steps": [
+          "Rozgrzej piekarnik do 200°C (180°C z termoobiegiem). Osusz udka. W szerokiej patelni żaroodpornej rozgrzej olej i połóż kurczaka skórą do dołu. Obsmażaj 8–10 minut, aż skóra będzie złota i chrupiąca; nie przesuwaj zbyt często.",
+          "Odwróć udka. Dodaj cienko pokrojoną cebulę i smaż około 5 minut, aż zmięknie. Wsyp curry i mieszaj przez minutę, aby uwolnić aromat.",
+          "Wsyp ryż i wymieszaj, by ziarna pokryły się tłuszczem oraz przyprawami. Wlej gorący bulion, doprowadź do wrzenia i sprawdź, czy ryż nie przywiera do dna.",
+          "Przykryj szczelną pokrywą i wstaw patelnię do piekarnika na około 30 minut. Zachowaj ostrożność przy gorącej rączce. Pod koniec sprawdź, czy bulion został wchłonięty, ryż miękki, a kurczak ugotowany przy kości; jeśli nie, przedłuż pieczenie i dolej trochę bulionu w razie potrzeby.",
+          "Wyjmij patelnię, wmieszaj mrożony groszek i pozostaw pod przykryciem kilka minut, aby się ogrzał. Przed podaniem sprawdź ponownie mięso przy kości."
+        ]
+      }],
+      "coverageGaps": ["Źródło podaje 6 dużych udek, bez gramatury. 900 g z kością jest wartością orientacyjną; należy pozwolić użytkownikowi wpisać faktyczną masę i rodzaj kawałka.", "Źródłowa metoda wymaga naczynia odpowiedniego do piekarnika i pokrywy; brak potwierdzonych nastaw dla multicookera i air fryera.", "Czas łączny zależy od wielkości udek, rodzaju ryżu i dopasowania pokrywy; należy sprawdzić mięso przy kości."] ,
+      "sources": [{"title": "Chicken biryani pilau", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/chicken-biryani-pilau", "accessDate": "2026-12-09", "usedFor": ["składniki", "kcal/porcję", "porcje", "czasy i metoda"]}]
+    },
+    {
+      "id": "indian-tandoori-chicken-01",
+      "title": "Kurczak tandoori z marynatą jogurtową",
+      "category": "Dania główne",
+      "yield": {"quantity": 8, "unit": "porcji"},
+      "servings": 8,
+      "sourceTimesMinutes": {"preparation": 30, "marinatingHoursMin": 1, "marinatingHoursMax": 24, "cookingMin": 15, "cookingMax": 16},
+      "ingredients": [
+        {"name": "Udka kurczaka bez skóry", "quantity": 16, "unit": "szt.; masa bardzo zmienna, zważ i wpisz, wartość orientacyjna do startu 1600 g bez kości"},
+        {"name": "Cytryny", "quantity": 2, "unit": "szt., sok"},
+        {"name": "Papryka słodka", "quantity": 4, "unit": "łyżeczki"},
+        {"name": "Czerwona cebula", "quantity": 2, "unit": "szt., drobno posiekane"},
+        {"name": "Olej roślinny", "quantity": null, "unit": "do posmarowania rusztu/mięsa"},
+        {"name": "Jogurt naturalny", "quantity": 300, "unit": "ml"},
+        {"name": "Imbir", "quantity": 30, "unit": "g, duży kawałek, starty"},
+        {"name": "Czosnek", "quantity": 4, "unit": "ząbki, rozgniecione"},
+        {"name": "Garam masala", "quantity": 0.75, "unit": "łyżeczki"},
+        {"name": "Kmin rzymski mielony", "quantity": 0.75, "unit": "łyżeczki"},
+        {"name": "Chili w proszku", "quantity": 0.5, "unit": "łyżeczki"},
+        {"name": "Kurkuma", "quantity": 0.25, "unit": "łyżeczki"}
+      ],
+      "nutrition": {"kcalPerServingSource": 221, "basis": "Wartość źródłowa BBC Good Food na porcję; przepis ma 8 porcji. Rzeczywista masa i obecność kości/skóry zmieniają kcal."},
+      "deviceVariants": [{
+        "device": "Grill piekarnikowy / opiekacz z rusztem",
+        "status": "Źródłowy wariant",
+        "stepTimersMinutes": {"2":10},
+        "steps": [
+          "Natnij każde udko w trzech miejscach, nie przecinając go całkowicie. Zważ mięso i zanotuj, czy jest bez kości; receptura podaje liczbę sztuk, ale wielkości udek mocno się różnią.",
+          "W płaskim naczyniu połącz sok z cytryny, paprykę i drobno posiekaną cebulę. Dodaj kurczaka i obróć każdy kawałek w marynacie. Odstaw na 10 minut.",
+          "Wymieszaj jogurt, starty imbir, czosnek, garam masalę, kmin, chili i kurkumę. Zalej mięso, dokładnie rozprowadź marynatę, przykryj i schłodź co najmniej godzinę; można przygotować dzień wcześniej.",
+          "Rozgrzej grill/opiekacz. Przenieś kawałki na natłuszczony ruszt nad blachą, pozwalając nadmiarowi marynaty spłynąć. Posmaruj lekko olejem.",
+          "Grilluj około 8 minut z jednej strony i 8 minut z drugiej, obserwując rumienienie. Grubsze kawałki wymagają dłuższego czasu; sprawdź najgrubszy kawałek przy kości i użyj termometru do potwierdzenia bezpiecznej temperatury drobiu.",
+          "Podawaj gorące z cytryną i dodatkiem według wyboru. Nie podawaj surowej marynaty jako sosu; jeśli ma być użyta, musi zostać osobno zagotowana."
+        ]
+      }],
+      "coverageGaps": ["Źródło nie podaje masy 16 udek ani nie określa bez kości; 1600 g bez kości to jedynie wartość startowa, konieczna edycja masy.", "Źródłowa metoda to grill/opiekacz. Ustawienia piekarnika, grilla elektrycznego i air fryera wymagają osobnego sprawdzenia dla danego urządzenia.", "Źródło podaje grillowanie 8 minut na stronę; grubość i masa mięsa mogą wydłużyć czas. Konieczna kontrola temperatury w środku."] ,
+      "sources": [{"title": "Tandoori chicken", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/tandoori-chicken", "accessDate": "2026-12-09", "usedFor": ["składniki", "kcal/porcję", "porcje", "czasy i metoda"]}]
+    },
+    {
+      "id": "indian-saag-aloo-01",
+      "title": "Saag aloo — ziemniaki ze szpinakiem",
+      "category": "Dania główne",
+      "yield": {"quantity": 4, "unit": "porcje jako dodatek"},
+      "servings": 4,
+      "sourceTimesMinutes": {"preparation": 10, "cookingMin": 15, "cookingMax": 15},
+      "ingredients": [
+        {"name": "Olej słonecznikowy", "quantity": 30, "unit": "ml"},
+        {"name": "Cebula", "quantity": 1, "unit": "szt., ok. 150 g"},
+        {"name": "Czosnek", "quantity": 2, "unit": "ząbki"},
+        {"name": "Imbir siekany", "quantity": 15, "unit": "g, ok. 1 łyżka"},
+        {"name": "Ziemniaki", "quantity": 500, "unit": "g, kostka 2 cm"},
+        {"name": "Czerwona papryczka chili", "quantity": 1, "unit": "duża szt., bez pestek"},
+        {"name": "Czarna gorczyca", "quantity": 0.5, "unit": "łyżeczki"},
+        {"name": "Kmin rzymski w ziarnach", "quantity": 0.5, "unit": "łyżeczki"},
+        {"name": "Kurkuma", "quantity": 0.5, "unit": "łyżeczki"},
+        {"name": "Sól", "quantity": 0.5, "unit": "łyżeczki lub do smaku"},
+        {"name": "Szpinak", "quantity": 250, "unit": "g, liście"},
+        {"name": "Woda", "quantity": null, "unit": "mały chlust"}
+      ],
+      "nutrition": {"kcalPerServingSource": 171, "basis": "Wartość źródłowa BBC Good Food na porcję dodatku; przepis określa 4 porcje."},
+      "deviceVariants": [{
+        "device": "Patelnia z pokrywą",
+        "status": "Źródłowy wariant",
+        "steps": [
+          "Pokrój cebulę w drobną kostkę, czosnek w plasterki, imbir posiekaj, a ziemniaki w równe kawałki około 2 cm. Usuń pestki z chili i pokrój je cienko.",
+          "Rozgrzej olej na dużej patelni. Dodaj cebulę, czosnek i imbir, smaż około 3 minuty, aż cebula zmięknie, nie przypalając czosnku.",
+          "Dodaj ziemniaki, chili, gorczycę, kmin, kurkumę i sól. Mieszaj przez około 5 minut, aby przyprawy pokryły ziemniaki i zaczęły pachnieć.",
+          "Wlej niewielki chlust wody, przykryj i duś 8–10 minut. W połowie przemieszaj i sprawdź, czy dno nie wysycha; w razie potrzeby dolej łyżkę wody.",
+          "Nakłuj największy kawałek nożem. Gdy ziemniaki są miękkie w środku, dodaj szpinak i mieszaj do zwiędnięcia. Dopraw i podawaj."
+        ]
+      }],
+      "coverageGaps": ["Źródło opisuje patelnię z pokrywą; brak przetestowanych ustawień multicookera i air fryera.", "Wartość kcal jest źródłowa dla porcji dodatku; wielkość cebuli i ilość oleju mogą wpłynąć na wynik.", "Danie może być dodatkiem albo lekkim posiłkiem; kaloryczność nie obejmuje ryżu, pieczywa ani dodatkowych protein."] ,
+      "sources": [{"title": "Saag aloo", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/sag-aloo", "accessDate": "2026-12-09", "usedFor": ["składniki", "kcal/porcję", "porcje", "czasy i metoda"]}]
+    }
+  ]
+}

@@ -1,0 +1,940 @@
+{
+  "batchId": "polish-04",
+  "purpose": "Czwarta źródłowa partia uzupełniająca kuchnię polską do 30 kandydatów; rekordy staged, jeszcze bez integracji i pełnej kontroli urządzeń.",
+  "cuisine": "Polska",
+  "recipes": [
+    {
+      "id": "polish-flaki-wolowe-01",
+      "title": "Flaki wołowe",
+      "category": "Zupy",
+      "yield": {
+        "quantity": 10,
+        "unit": "porcji orientacyjnie"
+      },
+      "servings": 10,
+      "sourceTimesMinutes": {
+        "preparation": 40,
+        "cookingMin": 210,
+        "cookingMax": 240
+      },
+      "ingredients": [
+        {
+          "name": "Wołowina na bulion",
+          "quantity": 1000,
+          "unit": "g",
+          "preparation": "szponder z kością oraz chudszy kawałek; masa kupiona"
+        },
+        {
+          "name": "Woda do bulionu",
+          "quantity": 2500,
+          "unit": "ml"
+        },
+        {
+          "name": "Flaki wołowe krojone",
+          "quantity": 1000,
+          "unit": "g",
+          "preparation": "dokładna ilość do potwierdzenia na stronie źródła / opakowaniu; wariant świeży wymaga dłuższego obgotowania"
+        },
+        {
+          "name": "Marchew",
+          "quantity": 280,
+          "unit": "g"
+        },
+        {
+          "name": "Por",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "Seler korzeniowy",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Korzeń pietruszki",
+          "quantity": 120,
+          "unit": "g"
+        },
+        {
+          "name": "Czosnek",
+          "quantity": 3,
+          "unit": "ząbki"
+        },
+        {
+          "name": "Majeranek",
+          "quantity": 3,
+          "unit": "łyżki"
+        },
+        {
+          "name": "Liść laurowy",
+          "quantity": 2,
+          "unit": "szt."
+        },
+        {
+          "name": "Ziele angielskie",
+          "quantity": 4,
+          "unit": "ziarna"
+        },
+        {
+          "name": "Imbir mielony i gałka muszkatołowa",
+          "quantity": 1,
+          "unit": "płaska łyżeczka każdego"
+        },
+        {
+          "name": "Papryka słodka i ostra",
+          "quantity": 0.5,
+          "unit": "łyżeczki każdej"
+        },
+        {
+          "name": "Masło i mąka do opcjonalnej zasmażki",
+          "quantity": 80,
+          "unit": "g masła + 70 g mąki",
+          "optional": true
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 360,
+        "rangeKcalPerServing": {
+          "min": 280,
+          "max": 470
+        },
+        "basis": "Szacunek własny na porcję 300–350 ml, zależny od ilości flaków, tłustości bulionu i opcjonalnej zasmażki; nie jest to wartość źródłowa."
+      },
+      "deviceVariants": [
+        {
+          "device": "Garnek",
+          "status": "Źródłowy wariant; czasy zależą od rodzaju flaków",
+          "stepTimersMinutes": {"2":20},
+          "steps": [
+            "Umyj wołowinę i włóż do dużego garnka z 2,5 l zimnej wody. Dodaj marchew, por, seler i pietruszkę, sól oraz pieprz. Doprowadź do wrzenia, zbierz szumowiny i gotuj bardzo łagodnie pod przykryciem około 3 godzin.",
+            "Jeśli używasz świeżych płatów flaków, dokładnie je umyj, potnij na mniejsze kawałki i obgotuj bez przykrycia przez 20 minut. Odlej wodę, pokrój w paski, ponownie zalej świeżą osoloną wodą i obgotuj; powtórz cykl według miękkości. Gotowe flaki krojone obgotuj zgodnie z etykietą, zwykle krócej.",
+            "Wyjmij z bulionu mięso i warzywa. Usuń kości, skórę i nadmiar tłuszczu; mięso podziel na małe kawałki. Marchew, pietruszkę i seler pokrój. Zachowaj klarowny bulion.",
+            "Do bulionu dodaj odcedzone flaki, posiekany czosnek, majeranek, ziele angielskie, liście laurowe, imbir, gałkę muszkatołową i obie papryki. Doprowadź do wrzenia, po czym gotuj lekko na małym ogniu do miękkości flaków.",
+            "Dodaj mięso i warzywa. Spróbuj i dopraw stopniowo solą oraz pieprzem. Opcjonalnie przygotuj zasmażkę z masła i mąki, wlej do garnka i gotuj 2–3 minuty. Podawaj bardzo gorące."
+          ]
+        }
+      ],
+      "coverageGaps": [
+        "Szacunek kalorii; źródło nie dostarczyło wiarygodnej wartości kcal.",
+        "Do potwierdzenia masa flaków i ich stan (surowe, obgotowane, mrożone) — istotnie zmieniają czas i kcal.",
+        "Brak wariantów urządzeń innych niż garnek; przepis niezweryfikowany domowo."
+      ],
+      "sources": [
+        {
+          "title": "Flaki",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/flaki",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "składniki bulionu",
+            "metoda",
+            "obgotowanie flaków",
+            "czasy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polish-ryba-po-grecku-01",
+      "title": "Ryba po grecku",
+      "category": "Dania rybne",
+      "yield": {
+        "quantity": 6,
+        "unit": "porcji"
+      },
+      "servings": 6,
+      "sourceTimesMinutes": {
+        "preparation": 40,
+        "cookingMin": 30,
+        "cookingMax": 35
+      },
+      "ingredients": [
+        {
+          "name": "Biała ryba, np. dorsz lub mintaj",
+          "quantity": 1000,
+          "unit": "g mrożonej lub 700 g świeżej",
+          "preparation": "rozmrozić, osuszyć; filet i grubość wpływają na smażenie"
+        },
+        {
+          "name": "Mąka pszenna",
+          "quantity": 80,
+          "unit": "g"
+        },
+        {
+          "name": "Marchew",
+          "quantity": 500,
+          "unit": "g"
+        },
+        {
+          "name": "Korzeń pietruszki",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "name": "Por lub cebula",
+          "quantity": 180,
+          "unit": "g"
+        },
+        {
+          "name": "Woda",
+          "quantity": 125,
+          "unit": "ml"
+        },
+        {
+          "name": "Koncentrat pomidorowy",
+          "quantity": 60,
+          "unit": "g"
+        },
+        {
+          "name": "Olej do smażenia ryby i warzyw",
+          "quantity": 90,
+          "unit": "ml orientacyjnie"
+        },
+        {
+          "name": "Ziele angielskie",
+          "quantity": 3,
+          "unit": "ziarna"
+        },
+        {
+          "name": "Liść laurowy",
+          "quantity": 2,
+          "unit": "szt."
+        },
+        {
+          "name": "Sól, pieprz, oregano i słodka papryka",
+          "quantity": null,
+          "unit": "do smaku; źródło podaje po 1 łyżeczce soli, pieprzu i oregano"
+        }
+      ],
+      "nutrition": {
+        "kcalPer100gSource": 100,
+        "kcalPerServingEstimate": 330,
+        "basis": "Źródło: 100 kcal/100 g. Porcja orientacyjna około 330 g; ilość wchłoniętego oleju i masa po odsączeniu wpływają na wynik."
+      },
+      "deviceVariants": [
+        {
+          "device": "Patelnia i garnek",
+          "status": "Źródłowy wariant",
+          "steps": [
+            "Świeży filet opłucz krótko, osusz i pokrój na porcje. Mrożoną rybę rozmroź w lodówce, usuń glazurę i dokładnie osusz. Oprósz solą, pieprzem i oregano.",
+            "Obtocz kawałki cienko w mące. Smaż partiami na rozgrzanej patelni z olejem po około 3–4 minuty z każdej strony, zależnie od grubości. Środek powinien być matowy i łatwo rozdzielać się na płatki; odłóż rybę.",
+            "Pokrój por lub cebulę i zeszklij w garnku na części oleju. Dodaj grubo startą marchew i pietruszkę, ziele angielskie, liście laurowe i słodką paprykę.",
+            "Wlej wodę, przykryj i duś na małej mocy około 20 minut, aż warzywa zmiękną. Dodaj koncentrat pomidorowy, wymieszaj i skoryguj gęstość oraz przyprawy.",
+            "Ułóż część warzyw na dnie naczynia, dodaj rybę i przykryj resztą warzyw. Podawaj na ciepło albo po schłodzeniu; rybę przechowuj w lodówce."
+          ]
+        }
+      ],
+      "coverageGaps": [
+        "Brak źródłowych wariantów piekarnika, air fryera i innych urządzeń.",
+        "Kalorie zależą od rzeczywistej ilości wchłoniętego oleju i gatunku ryby."
+      ],
+      "sources": [
+        {
+          "title": "Ryba po grecku",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/ryba-po-grecku",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "składniki",
+            "porcje",
+            "kcal/100 g",
+            "czas i metoda"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polish-krokiety-miesne-01",
+      "title": "Krokiety z mięsem",
+      "category": "Dania główne",
+      "yield": {
+        "quantity": 12,
+        "unit": "dużych krokietów"
+      },
+      "servings": 6,
+      "sourceTimesMinutes": {
+        "preparation": 120,
+        "cookingMin": 90,
+        "cookingMax": 110
+      },
+      "ingredients": [
+        {
+          "name": "Wołowina na farsz",
+          "quantity": 800,
+          "unit": "g",
+          "preparation": "goleń, zrazowa, łopatka lub kark; masa surowa"
+        },
+        {
+          "name": "Cebula",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "name": "Marchew",
+          "quantity": 250,
+          "unit": "g"
+        },
+        {
+          "name": "Korzeń pietruszki",
+          "quantity": 250,
+          "unit": "g"
+        },
+        {
+          "name": "Seler korzeniowy",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "Kajzerka",
+          "quantity": 1,
+          "unit": "szt."
+        },
+        {
+          "name": "Woda",
+          "quantity": 375,
+          "unit": "ml"
+        },
+        {
+          "name": "Jajka do farszu, naleśników i panierki",
+          "quantity": 6,
+          "unit": "szt. średnich"
+        },
+        {
+          "name": "Mąka pszenna",
+          "quantity": 340,
+          "unit": "g"
+        },
+        {
+          "name": "Mleko lub woda",
+          "quantity": 500,
+          "unit": "ml"
+        },
+        {
+          "name": "Masło lub olej do ciasta",
+          "quantity": 30,
+          "unit": "g lub ml"
+        },
+        {
+          "name": "Bułka tarta",
+          "quantity": 60,
+          "unit": "g"
+        },
+        {
+          "name": "Olej do smażenia",
+          "quantity": null,
+          "unit": "do smażenia; ilość wchłonięta zmienia kcal"
+        },
+        {
+          "name": "Liść laurowy i ziele angielskie",
+          "quantity": 2,
+          "unit": "liście i 2 ziarna"
+        }
+      ],
+      "nutrition": {
+        "kcalPer100gSource": 188,
+        "basis": "Źródło: 188 kcal/100 g; wartość na sztukę wymaga zważenia usmażonego krokieta. Kalorie zależą też od oleju do smażenia."
+      },
+      "deviceVariants": [
+        {
+          "device": "Garnek i patelnia",
+          "status": "Źródłowy wariant",
+          "stepTimersMinutes": {"3":15},
+          "steps": [
+            "Włóż wołowinę do garnka. Dodaj obrane, pokrojone warzywa, liście laurowe, ziele angielskie, pieprz i wodę. Przykryj, zagotuj, zmniejsz moc i gotuj spokojnie około 90 minut, aż mięso będzie ugotowane.",
+            "Wyjmij mięso i warzywa, odlej nadmiar bulionu. Bułkę namocz w części wywaru. Zmiel lub drobno posiekaj mięso z warzywami i odciśniętą bułką; dodaj jajko, sól i pieprz. Farsz ma dać się rozsmarować, lecz nie być mokry.",
+            "Roztrzep jajka z mlekiem lub wodą, mąką, roztopionym masłem/olejem, solą i szczyptą cukru. Odstaw ciasto na 15 minut. Smaż cienkie naleśniki na lekko natłuszczonej patelni, tylko do ścięcia i lekkiego koloru.",
+            "Nałóż porcję farszu na naleśnik, zawiń boki i ciasno zwiń w rulon. Roztrzep jajka panierkowe; krokiety obtocz kolejno w jajku i bułce tartej.",
+            "Smaż partiami na średnim ogniu na cienkiej warstwie oleju, obracając do równomiernego złocistego koloru. Odsącz na kratce lub ręczniku; sprawdź, czy środek jest gorący."
+          ]
+        }
+      ],
+      "coverageGaps": [
+        "Źródło podaje kcal/100 g, nie kcal na pojedynczy krokiet; należy zważyć gotową sztukę.",
+        "Brak wariantów urządzeń innych niż garnek i patelnia."
+      ],
+      "sources": [
+        {
+          "title": "Krokiety z mięsem",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/krokiety",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "składniki",
+            "wydajność",
+            "kcal/100 g",
+            "czasy i metoda"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polish-makowiec-zawijany-01",
+      "title": "Makowiec zawijany",
+      "category": "Ciasta i desery",
+      "yield": {
+        "quantity": 1,
+        "unit": "rolada około 50 cm"
+      },
+      "servings": 12,
+      "sourceTimesMinutes": {
+        "preparation": 120,
+        "bakingMin": 40,
+        "bakingMax": 45
+      },
+      "ingredients": [
+        {
+          "name": "Mąka pszenna",
+          "quantity": 500,
+          "unit": "g"
+        },
+        {
+          "name": "Masło",
+          "quantity": 110,
+          "unit": "g"
+        },
+        {
+          "name": "Cukier",
+          "quantity": 145,
+          "unit": "g"
+        },
+        {
+          "name": "Żółtka",
+          "quantity": 2,
+          "unit": "szt."
+        },
+        {
+          "name": "Mleko",
+          "quantity": 140,
+          "unit": "ml"
+        },
+        {
+          "name": "Drożdże",
+          "quantity": 40,
+          "unit": "g świeżych lub 12 g suchych"
+        },
+        {
+          "name": "Mak niebieski",
+          "quantity": 230,
+          "unit": "g suchy lub 160 g mielony"
+        },
+        {
+          "name": "Rodzynki, żurawina i morele suszone",
+          "quantity": 75,
+          "unit": "g łącznie"
+        },
+        {
+          "name": "Orzechy włoskie",
+          "quantity": 30,
+          "unit": "g"
+        },
+        {
+          "name": "Kandyzowana skórka pomarańczowa",
+          "quantity": 45,
+          "unit": "g"
+        },
+        {
+          "name": "Miód",
+          "quantity": 40,
+          "unit": "g"
+        },
+        {
+          "name": "Białka",
+          "quantity": 4,
+          "unit": "szt."
+        },
+        {
+          "name": "Cukier puder na lukier",
+          "quantity": 110,
+          "unit": "g",
+          "optional": true
+        }
+      ],
+      "nutrition": {
+        "kcalPer100gSource": 348,
+        "basis": "Źródło: 348 kcal/100 g. Wartość na porcję należy wyliczyć z faktycznej masy gotowej rolady i podzielonej liczby plastrów; lukier może podnieść wynik."
+      },
+      "deviceVariants": [
+        {
+          "device": "Rondelek, mikser i piekarnik",
+          "status": "Źródłowy wariant",
+          "steps": [
+            "Podgrzej mleko z masłem i cukrem na małej mocy tylko do rozpuszczenia; odstaw do 35–40°C. Połącz z drożdżami, żółtkami i przesianą mąką. Wyrabiaj 5–8 minut do gładkiego, miękkiego ciasta.",
+            "Przykryj miskę i odstaw w ciepłe miejsce bez przeciągu na co najmniej 90 minut, aż ciasto wyraźnie zwiększy objętość.",
+            "Mak zalej wodą i krótko gotuj, odcedź bardzo dokładnie i zmiel. Wymieszaj z bakaliami, orzechami, skórką, miodem, cukrem i masłem; ostudź. Białka ubij na sztywno i delikatnie wmieszaj do masy.",
+            "Rozwałkuj ciasto na prostokąt, rozprowadź masę z marginesem i zwiń ciasno w roladę. Zawiń w papier do pieczenia z niewielkim luzem na wzrost; łączenie umieść pod spodem.",
+            "Piecz przez około 40 minut w temperaturze zgodnej z pełnym źródłem i instrukcją piekarnika. Sprawdź równomierne zrumienienie oraz dopieczenie środka; odstaw do całkowitego wystudzenia przed krojeniem i lukrowaniem."
+          ]
+        }
+      ],
+      "coverageGaps": [
+        "Kcal na 100 g jest wartością źródłową; kcal porcji wymaga zważenia gotowego wypieku.",
+        "Temperatura pieczenia i sposób zabezpieczenia rolady papierem wymagają potwierdzenia w pełnym źródle.",
+        "Brak wariantów innych niż piekarnik."
+      ],
+      "sources": [
+        {
+          "title": "Makowiec zawijany",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/makowiec-zawijany",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "składniki",
+            "czas",
+            "kcal/100 g",
+            "technika ciasta i masy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polish-pierogi-kapusta-grzyby-01",
+      "title": "Pierogi z kapustą i grzybami",
+      "category": "Dania mączne",
+      "yield": {
+        "quantity": 84,
+        "unit": "szt."
+      },
+      "servings": 12,
+      "sourceTimesMinutes": {
+        "preparation": 120,
+        "soakingHours": 12,
+        "cookingMin": 6,
+        "cookingMax": 6
+      },
+      "ingredients": [
+        {
+          "name": "Mąka pszenna typ 500",
+          "quantity": 640,
+          "unit": "g"
+        },
+        {
+          "name": "Gorąca woda",
+          "quantity": 375,
+          "unit": "ml"
+        },
+        {
+          "name": "Masło",
+          "quantity": 30,
+          "unit": "g"
+        },
+        {
+          "name": "Sól",
+          "quantity": 1,
+          "unit": "łyżeczka"
+        },
+        {
+          "name": "Kapusta kiszona",
+          "quantity": 800,
+          "unit": "g po odciśnięciu"
+        },
+        {
+          "name": "Suszone grzyby",
+          "quantity": 60,
+          "unit": "g"
+        },
+        {
+          "name": "Cebula",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "name": "Olej do farszu",
+          "quantity": 105,
+          "unit": "ml, 7 łyżek"
+        },
+        {
+          "name": "Cukier",
+          "quantity": 1,
+          "unit": "łyżeczka"
+        },
+        {
+          "name": "Liść laurowy",
+          "quantity": 3,
+          "unit": "szt."
+        },
+        {
+          "name": "Ziele angielskie",
+          "quantity": 4,
+          "unit": "ziarna"
+        },
+        {
+          "name": "Pieprz",
+          "quantity": 1,
+          "unit": "płaska łyżeczka"
+        }
+      ],
+      "nutrition": {
+        "kcalPer100gSource": 166,
+        "kcalPerServingEstimate": 290,
+        "basis": "Źródło: 166 kcal/100 g. Porcja to orientacyjnie 175 g (7 sztuk); masa pierogów i dodatki do podania zmieniają wynik."
+      },
+      "deviceVariants": [
+        {
+          "device": "Garnek i patelnia",
+          "status": "Źródłowy wariant",
+          "steps": [
+            "Zalej suszone grzyby zimną wodą i mocz około 12 godzin. Odcedź, zachowaj czysty płyn, grzyby drobno posiekaj.",
+            "Podsmaż drobno posiekaną cebulę na oleju około 10 minut. Dodaj grzyby i smaż 2 minuty. Kapustę odciśnij, posiekaj i duś z liściem laurowym, zielem oraz niewielką ilością wody z grzybów do miękkości. Połącz z cebulą, dopraw i całkowicie ostudź.",
+            "Wsyp mąkę do miski, dodaj sól, masło i stopniowo gorącą wodę. Wyrabiaj ostrożnie 5–8 minut do elastycznego ciasta. Przykryj i odstaw na około 20 minut.",
+            "Wałkuj partiami cienko na lekko podsypanym blacie. Wykrawaj krążki około 7 cm, nakładaj małą porcję zimnego farszu i dokładnie zlepiaj brzegi, usuwając kieszenie powietrza.",
+            "Gotuj partiami w szerokim osolonym wrzątku. Po wypłynięciu gotuj około 2–3 minuty, łącznie około 6 minut zależnie od grubości ciasta. Wyjmij łyżką cedzakową i sprawdź jeden przekrojony pieróg."
+          ]
+        }
+      ],
+      "coverageGaps": [
+        "Źródło podaje kcal na 100 g, nie na pieroga; trzeba zważyć porcję.",
+        "Dodatki (cebula, olej, śmietana) nie są ujęte w kaloryczności bazowej.",
+        "Brak wariantów innych niż garnek i patelnia."
+      ],
+      "sources": [
+        {
+          "title": "Pierogi z kapustą i grzybami",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/pierogi-z-kapusta-i-grzybami",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "składniki",
+            "wydajność",
+            "kcal/100 g",
+            "namaczanie i metoda"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polish-grochowka-boczek-01",
+      "title": "Grochówka z boczkiem i kiełbasą",
+      "category": "Zupy",
+      "yield": {
+        "quantity": 2400,
+        "unit": "ml"
+      },
+      "servings": 8,
+      "sourceTimesMinutes": {
+        "preparation": 90,
+        "soakingHours": 12,
+        "cookingMin": 75,
+        "cookingMax": 90
+      },
+      "ingredients": [
+        {
+          "name": "Groch łuskany połówki, suchy",
+          "quantity": 300,
+          "unit": "g",
+          "preparation": "namoczyć przez noc; po namoczeniu około 600 g"
+        },
+        {
+          "name": "Woda do grochu",
+          "quantity": 750,
+          "unit": "ml"
+        },
+        {
+          "name": "Marchew",
+          "quantity": 170,
+          "unit": "g"
+        },
+        {
+          "name": "Korzeń pietruszki",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "Ziemniaki",
+          "quantity": 600,
+          "unit": "g"
+        },
+        {
+          "name": "Cebula",
+          "quantity": 220,
+          "unit": "g"
+        },
+        {
+          "name": "Czosnek",
+          "quantity": 15,
+          "unit": "g"
+        },
+        {
+          "name": "Boczek surowy podwędzany",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "name": "Kiełbasa podwędzana",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "name": "Olej lub smalec",
+          "quantity": 45,
+          "unit": "ml"
+        },
+        {
+          "name": "Woda do zupy",
+          "quantity": 1000,
+          "unit": "ml"
+        },
+        {
+          "name": "Majeranek",
+          "quantity": 1,
+          "unit": "łyżka"
+        },
+        {
+          "name": "Sól i pieprz",
+          "quantity": null,
+          "unit": "do smaku"
+        }
+      ],
+      "nutrition": {
+        "kcalPer100mlSource": 132,
+        "kcalPerServingEstimate": 396,
+        "basis": "Źródło: 132 kcal/100 ml; porcja orientacyjna 300 ml. Wyliczenie jest zgodne z wartością źródłową; składniki mięsne różnią się tłustością."
+      },
+      "deviceVariants": [
+        {
+          "device": "Garnek i patelnia",
+          "status": "Źródłowy wariant",
+          "steps": [
+            "Groch zalej dużą ilością zimnej wody i mocz około 12 godzin. Odlej wodę, przepłucz i przełóż do garnka z 750 ml świeżej wody oraz solą.",
+            "Gotuj groch pod przykryciem około 60 minut do miękkości, zbierając pianę w początkowej fazie. Czas zależy od świeżości grochu i długości namaczania.",
+            "W drugim dużym garnku gotuj pokrojoną marchew i pietruszkę w litrze wody około 15 minut. Dodaj ziemniaki w kostce i gotuj kolejne 15 minut.",
+            "Na patelni wytop pokrojony boczek. Dodaj kiełbasę, następnie cebulę i czosnek; podsmaż do miękkości i lekkiego zrumienienia. Nie dopuszczaj do przypalenia czosnku.",
+            "Połącz miękki groch z warzywami i wywarem, dodaj zawartość patelni. Dopraw majerankiem, pieprzem i stopniowo solą. Gotuj łagodnie kilka minut; w razie zbyt gęstej konsystencji dolej gorącej wody."
+          ]
+        }
+      ],
+      "coverageGaps": [
+        "Kcal źródłowe na 100 ml, kcal porcji przybliżone.",
+        "Brak wariantów urządzeń poza garnkiem i patelnią."
+      ],
+      "sources": [
+        {
+          "title": "Grochówka",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/grochowka-na-boczku-wedzonym",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "składniki",
+            "wydajność",
+            "kcal/100 ml",
+            "czasy i metoda"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polish-kapusniak-kiszona-kapusta-01",
+      "title": "Kapuśniak z kiszonej kapusty",
+      "category": "Zupy",
+      "yield": {
+        "quantity": 2900,
+        "unit": "g gotowej zupy"
+      },
+      "servings": 9,
+      "sourceTimesMinutes": {
+        "preparation": 30,
+        "cookingMin": 170,
+        "cookingMax": 200
+      },
+      "ingredients": [
+        {
+          "name": "Żeberka wieprzowe chude z kością",
+          "quantity": 1000,
+          "unit": "g",
+          "preparation": "masa z kością; usuń nadmiar tłuszczu"
+        },
+        {
+          "name": "Boczek wędzony",
+          "quantity": 200,
+          "unit": "g",
+          "preparation": "bez skóry"
+        },
+        {
+          "name": "Kapusta kiszona",
+          "quantity": 500,
+          "unit": "g",
+          "preparation": "ze sokiem; jeśli zbyt kwaśna, lekko przepłucz"
+        },
+        {
+          "name": "Ziemniaki",
+          "quantity": 500,
+          "unit": "g"
+        },
+        {
+          "name": "Marchew",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "Cebula",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Woda",
+          "quantity": 1500,
+          "unit": "ml"
+        },
+        {
+          "name": "Liść laurowy",
+          "quantity": 2,
+          "unit": "szt."
+        },
+        {
+          "name": "Ziele angielskie",
+          "quantity": 3,
+          "unit": "ziarna"
+        },
+        {
+          "name": "Kminek",
+          "quantity": 0.5,
+          "unit": "łyżeczki"
+        },
+        {
+          "name": "Sól i pieprz",
+          "quantity": null,
+          "unit": "do smaku"
+        }
+      ],
+      "nutrition": {
+        "kcalPer100mlSource": 73,
+        "kcalPerServingEstimate": 235,
+        "basis": "Źródło: 73 kcal/100 ml; porcja około 320 ml z 2,9 kg wydajności. Wartość zależy od tłustości żeberek i boczku."
+      },
+      "deviceVariants": [
+        {
+          "device": "Garnek i patelnia",
+          "status": "Źródłowy wariant",
+          "steps": [
+            "Włóż żeberka do dużego garnka z około 1,25 l zimnej wody. Dodaj liście laurowe i ziele angielskie. Przykryj, zagotuj, zmniejsz moc i gotuj spokojnie 90–120 minut, aż mięso będzie odchodzić od kości.",
+            "Wyjmij żeberka i przyprawy. Zdejmij mięso z kości i zachowaj je na koniec. Do bulionu dodaj kapustę kiszoną ze sokiem; jeśli jest wyjątkowo kwaśna lub słona, najpierw lekko ją przepłucz. Gotuj pod przykryciem około 30 minut.",
+            "Pokrój ziemniaki w kostkę i ugotuj osobno w około 250 ml wody z odrobiną soli przez około 20 minut. Zachowaj ziemniaki razem z wodą z gotowania.",
+            "Pokrój boczek w kostkę i wytapiaj na zimnej patelni około 10 minut. Dodaj posiekaną cebulę i startą marchew; smaż kolejne 10 minut, aż cebula zmięknie.",
+            "Przełóż zawartość patelni do garnka z kapustą i bulionem. Dodaj kminek i pieprz, gotuj około 10 minut. Dodaj ziemniaki wraz z wodą oraz mięso zdjęte z żeberek.",
+            "Doprowadź zupę ponownie do wrzenia, spróbuj i dopraw ostrożnie solą. Zupa powinna być gęsta; nie zagęszczaj jej, jeśli konsystencja jest odpowiednia."
+          ]
+        }
+      ],
+      "coverageGaps": [
+        "Kalorie na porcję obliczone orientacyjnie ze źródłowych 73 kcal/100 ml i masy porcji 320 ml.",
+        "Brak wariantów urządzeń innych niż garnek i patelnia."
+      ],
+      "sources": [
+        {
+          "title": "Kapuśniak",
+          "publisher": "AniaGotuje.pl",
+          "url": "https://aniagotuje.pl/przepis/kapusniak",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "składniki",
+            "wydajność",
+            "kcal/100 ml",
+            "metoda i czasy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polish-sernik-tradycyjny-01",
+      "title": "Sernik tradycyjny",
+      "category": "Ciasta i desery",
+      "yield": {
+        "quantity": 1,
+        "unit": "tortownica 26 cm"
+      },
+      "servings": 12,
+      "sourceTimesMinutes": {
+        "preparation": 35,
+        "bakingMin": 60,
+        "bakingMax": 60
+      },
+      "ingredients": [
+        {
+          "name": "Twaróg mielony",
+          "quantity": 1000,
+          "unit": "g"
+        },
+        {
+          "name": "Masło miękkie",
+          "quantity": 250,
+          "unit": "g"
+        },
+        {
+          "name": "Cukier puder",
+          "quantity": 170,
+          "unit": "g orientacyjnie 1 i 1/3 szklanki"
+        },
+        {
+          "name": "Jajka",
+          "quantity": 6,
+          "unit": "szt."
+        },
+        {
+          "name": "Cukier wanilinowy",
+          "quantity": 1,
+          "unit": "opakowanie"
+        },
+        {
+          "name": "Śmietanka 36%",
+          "quantity": 150,
+          "unit": "ml"
+        },
+        {
+          "name": "Mąka ziemniaczana",
+          "quantity": 4,
+          "unit": "łyżki"
+        },
+        {
+          "name": "Masło i bułka tarta do formy",
+          "quantity": null,
+          "unit": "cienka warstwa"
+        },
+        {
+          "name": "Cukier puder do posypania",
+          "quantity": null,
+          "unit": "opcjonalnie"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 480,
+        "rangeKcalPerServing": {
+          "min": 420,
+          "max": 560
+        },
+        "basis": "Szacunek własny z podanych składników podzielonych na 12 kawałków; źródło nie podaje kcal. Wartość zależy od tłustości sera, masła i faktycznej wielkości porcji."
+      },
+      "deviceVariants": [
+        {
+          "device": "Mikser i piekarnik",
+          "status": "Źródłowy wariant",
+          "steps": [
+            "Wyjmij składniki wcześniej, aby miały zbliżoną temperaturę. Oddziel żółtka od białek. Masło ubij na jasną, puszystą masę.",
+            "Dodawaj po jednym żółtku na przemian z cukrem pudrem, cały czas miksując. Zmniejsz obroty, dodaj mielony twaróg, cukier wanilinowy, śmietankę i mąkę ziemniaczaną; miksuj tylko do połączenia.",
+            "W osobnej czystej misce ubij białka na sztywną pianę. Delikatnie wmieszaj ją szpatułką do masy serowej, zachowując jak najwięcej powietrza.",
+            "Przygotuj tortownicę o średnicy co najmniej 26 cm: wyłóż dno papierem lub natłuść i oprósz bułką tartą. Przelej masę i wyrównaj powierzchnię.",
+            "Piecz w piekarniku nagrzanym do 170°C przez około 60 minut, aż wierzch się zarumieni, a środek będzie ścięty i lekko sprężysty.",
+            "Studź stopniowo: uchyl drzwiczki, po chwili wysuń formę, a następnie wyjmij. Nie kroj gorącego sernika; po ostudzeniu podziel na równe kawałki."
+          ]
+        }
+      ],
+      "coverageGaps": [
+        "Kalorie są szacunkiem własnym; źródło nie zawiera danych kcal.",
+        "Brak zweryfikowanych wariantów urządzeń poza piekarnikiem.",
+        "Przy wadze porcji system powinien wyliczać kcal proporcjonalnie do masy porcji."
+      ],
+      "sources": [
+        {
+          "title": "Sernik tradycyjny",
+          "publisher": "Kwestia Smaku",
+          "url": "https://www.kwestiasmaku.com/przepis/sernik-tradycyjny",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "składniki",
+            "średnica formy",
+            "temperatura i czas",
+            "metoda"
+          ]
+        }
+      ]
+    }
+  ]
+}

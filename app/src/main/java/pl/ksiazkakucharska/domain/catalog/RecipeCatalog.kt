@@ -7,16 +7,19 @@ enum class RecipeCategory(val label: String) {
     BREAKFAST("Śniadania"),
     SOUP("Zupy"),
     MAIN("Dania główne"),
+    SUPPER("Kolacje"),
     SIDE("Dodatki"),
     SALAD("Sałatki"),
     DESSERT("Desery"),
     BAKING("Wypieki"),
     SNACK("Przekąski"),
+    DRINK("Napoje"),
     PRESERVES("Przetwory"),
 }
 
 enum class Cuisine(val label: String) {
     POLISH("Polska"),
+    UKRAINIAN("Ukraińska"),
     ITALIAN("Włoska"),
     FRENCH("Francuska"),
     MEXICAN("Meksykańska"),
@@ -33,7 +36,7 @@ enum class PreparationDevice(val label: String) {
     POT("Garnek"),
     PAN("Patelnia"),
     OVEN("Piekarnik"),
-    AIR_FRYER("Frytkownica beztłuszczowa"),
+    AIR_FRYER("Airfryer"),
     MULTICOOKER("Multicooker"),
     PRESSURE_COOKER("Szybkowar"),
     STEAMER("Parowar"),
@@ -76,11 +79,48 @@ data class RecipeCatalogFilters(
     val cuisines: Set<Cuisine> = emptySet(),
     val device: PreparationDevice? = null,
     val maximumMinutes: Int? = null,
-) {
+) : java.io.Serializable {
     init {
         require(maximumMinutes == null || maximumMinutes >= 0) {
             "Maximum duration cannot be negative"
         }
+    }
+}
+
+private val polishMarks = Regex("\\p{Mn}+")
+private val space = Regex("\\s+")
+private val applianceSpelling = Regex("air[ -]+fryer")
+internal fun searchKey(text: String): String = java.text.Normalizer.normalize(
+    text.lowercase().replace('ł', 'l'), java.text.Normalizer.Form.NFD
+).replace(polishMarks, "").replace(applianceSpelling, "airfryer").trim().replace(space, " ")
+
+internal class CatalogIndex(recipes: List<Recipe>) {
+    val categories = RecipeCategory.entries.filter { option -> recipes.any { it.category == option } }
+    val cuisines = Cuisine.entries.filter { option -> recipes.any { option in it.cuisines } }
+    val devices = PreparationDevice.entries.filter { option ->
+        recipes.any { recipe -> recipe.preparationVariants.any { it.device == option } }
+    }
+    private val byId = recipes.associateBy { it.id }
+    private val summaries = recipes.map { recipe ->
+        RecipeSummary(recipe.id, recipe.category, recipe.cuisines, recipe.preparationMinutes + recipe.cookingMinutes,
+            recipe.preparationVariants.map { it.device }.toSet())
+    }
+    private val words = recipes.associate { recipe ->
+        recipe.id to searchKey(buildString {
+            append(recipe.title).append(' ').append(recipe.category.label)
+            append(' ').append(recipe.category.mealKeywords())
+            recipe.cuisines.forEach { append(' ').append(it.label) }
+            recipe.preparationVariants.forEach { append(' ').append(it.device.label) }
+            recipe.ingredients.forEach { append(' ').append(it.name) }
+            append(' ').append(recipe.description)
+        })
+    }
+
+    fun find(filters: RecipeCatalogFilters, query: String): List<Recipe> {
+        val tokens = searchKey(query).split(' ').filter(String::isNotEmpty)
+        return filterRecipes(summaries, filters).filter { row ->
+            tokens.all { it in words.getValue(row.id) }
+        }.map { byId.getValue(it.id) }
     }
 }
 
@@ -111,6 +151,9 @@ data class Recipe(
     val sources: List<RecipeSource> = emptyList(),
     val mediaSources: List<MediaSource> = emptyList(),
     val isUserCreated: Boolean = false,
+    /** Source-provided estimate used when the local ingredient table cannot fully resolve this recipe. */
+    val sourceKcalPerServing: Int? = null,
+    val calorieBasis: String? = null,
 ) {
     init {
         require(id.isNotBlank() && title.isNotBlank())
@@ -120,6 +163,35 @@ data class Recipe(
         require(preparationVariants.isNotEmpty())
     }
 }
+
+/** Present bundled recipes the same way on existing installations and on first launch.
+ * The original model and its source stay in storage. Gallery keys use the original IDs.
+ */
+internal fun Recipe.forCatalog(): Recipe {
+    if (isUserCreated) return this
+    if (id == "polish-pierogi-ruskie-01") return copy(cuisines = cuisines + Cuisine.UKRAINIAN)
+    val airCount = preparationVariants.count { it.device == PreparationDevice.AIR_FRYER }
+    if (airCount == 0) return this
+    return copy(
+        description = description.replace(" dla urządzenia EY8328E0", "").replace(" EY8328E0", ""),
+        preparationVariants = preparationVariants.map { variant ->
+            if (variant.device != PreparationDevice.AIR_FRYER) return@map variant
+            val label = variant.device.label
+            variant.copy(
+                title = if (airCount > 1 && variant.temperatureCelsius != null)
+                    "$label · ${variant.temperatureCelsius}°C" else label,
+                deviceModel = null,
+                steps = variant.steps.map { step ->
+                    step.copy(instruction = step.instruction.replace("instrukcja Tefal", "instrukcja producenta")
+                        .replace("tabeli Tefal", "tabeli producenta"))
+                },
+            )
+        },
+    )
+}
+
+internal fun Recipe.variantFor(device: PreparationDevice?) =
+    preparationVariants.firstOrNull { it.device == device } ?: preparationVariants.first()
 
 data class RecipeIngredient(
     val name: String,
@@ -142,6 +214,17 @@ enum class IngredientUnit(val label: String) {
     TEASPOON("łyżeczka"),
     TABLESPOON("łyżka"),
     PIECE("szt."),
+    CLOVE("ząbek"),
+    BREAD_SLICE("kromka"),
+    SLICE("plaster"),
+    HEAD("główka"),
+    SPRIG("gałązka"),
+    STALK("łodyga"),
+    BUNCH("pęczek"),
+    LEAF("liść"),
+    SHEET("arkusz"),
+    POD("strąk"),
+    PACK("opakowanie"),
     PINCH("szczypta"),
     TO_TASTE("do smaku"),
     CUSTOM(""),

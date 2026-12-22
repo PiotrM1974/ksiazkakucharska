@@ -1,0 +1,85 @@
+{
+  "batchId": "chinese-05",
+  "purpose": "Piąta pula chińska: makaron po pekińsku z wieprzowiną mieloną oraz dwa wegetariańskie warianty makaronu sezamowego o odmiennym sosie i warzywach.",
+  "cuisine": "Chińska",
+  "recipes": [
+    {
+      "id": "chinese-peking-style-noodles-01",
+      "title": "Makaron po pekińsku z wieprzowiną mieloną i sosem z fermentowanej fasoli",
+      "category": "Dania główne",
+      "yield": {"quantity": 6, "unit": "porcji"}, "servings": 6,
+      "sourceTimesMinutes": {"preparation": 10, "cooking": 50},
+      "ingredients": [
+        {"name": "Makaron jajeczny świeży lub suchy", "quantity": 350, "unit": "g"}, {"name": "Olej sezamowy", "quantity": 22, "unit": "ml, 1½ łyżki"},
+        {"name": "Olej arachidowy", "quantity": 22, "unit": "ml, 1½ łyżki"}, {"name": "Czosnek", "quantity": 20, "unit": "g, 1½ łyżki, drobno posiekany"},
+        {"name": "Imbir", "quantity": 15, "unit": "g, 1 łyżka, drobno posiekany"}, {"name": "Dymka", "quantity": 3, "unit": "szt., posiekana do smażenia"},
+        {"name": "Wieprzowina mielona", "quantity": 450, "unit": "g"}, {"name": "Żółta pasta z fermentowanej fasoli", "quantity": 45, "unit": "ml, 3 łyżki"},
+        {"name": "Pikantna pasta chili z fermentowanej fasoli", "quantity": 15, "unit": "ml, 1 łyżka"}, {"name": "Wino Shaoxing", "quantity": 22, "unit": "ml, 1½ łyżki"},
+        {"name": "Ciemny sos sojowy", "quantity": 30, "unit": "ml, 2 łyżki"}, {"name": "Sól", "quantity": 10, "unit": "g, 2 łyżeczki źródłowe; ograniczyć do smaku"},
+        {"name": "Pieprz czarny", "quantity": 1, "unit": "g, ½ łyżeczki"}, {"name": "Olej chili", "quantity": 10, "unit": "ml, 2 łyżeczki, opcjonalnie"},
+        {"name": "Cukier", "quantity": 8, "unit": "g, 2 łyżeczki"}, {"name": "Bulion drobiowy", "quantity": 300, "unit": "ml"},
+        {"name": "Dymka do podania", "quantity": 3, "unit": "szt., posiekana"}
+      ],
+      "nutrition": {"kcalPerServingSource": 435, "basis": "BBC Good Food: 435 kcal na jedną z 6 porcji; kcal obejmują makaron i sos. Źródłowe 3,77 g soli na porcję."},
+      "deviceVariants": [{"device": "Garnek i wok", "status": "Źródłowy wariant", "steps": [
+        "Jeśli używasz świeżego makaronu, zblanszuj go w dużym garnku wrzącej wody przez 3–5 minut. Suchy makaron przygotuj według instrukcji z opakowania, odcedź i zachowaj." ,
+        "Rozgrzej wok i dodaj olej sezamowy oraz arachidowy. Wsyp czosnek, imbir i dymkę; smaż krótko, mieszając, aż będą aromatyczne, ale nie przypalone.",
+        "Dodaj wieprzowinę mieloną. Rozbij ją łopatką na małe kawałki i smaż do chwili, gdy nie będzie różowych fragmentów, a część mięsa lekko się zrumieni.",
+        "Wymieszaj żółtą i chili pastę z fasoli z winem Shaoxing, ciemnym sosem sojowym, pieprzem, cukrem i bulionem. Wlej do woka i doprowadź do simmeru.",
+        "Dodaj makaron. Mieszaj, aż każdy kosmyk pokryje się sosem; gotuj 2–3 minuty, aby makaron się ogrzał, a płyn lekko zredukował. Dolej łyżkę gorącej wody, jeśli sos jest za gęsty.",
+        "Spróbuj przed dodaniem soli: pasty z fermentowanej fasoli i sos sojowy są słone, a źródło ma 3,77 g soli na porcję. Podaj z dymką i opcjonalnym olejem chili."
+      ]}],
+      "coverageGaps": ["Źródłowa sól jest wysoka: 3,77 g na porcję, a receptura zawiera aż 2 łyżeczki soli plus pasty fermentowane; przed wdrożeniem warto skorygować sód i ponownie obliczyć kcal.", "Kcal obejmują makaron; źródłowa marka makaronu i zasolenie past wpływają na wartości.", "Makaron świeży i suchy mają różne masy po ugotowaniu; używać bazowej masy 350 g produktu suchego/świeżego zgodnie z wariantem i ewidencjonować osobno.", "Brak zweryfikowanego air fryer lub multicookera."],
+      "sources": [{"title": "Peking-style noodles", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/peking-style-noodles", "accessDate": "2026-12-09", "usedFor": ["gramatury", "kcal/porcję", "czas i technikę woka"]}]
+    },
+    {
+      "id": "chinese-aubergine-dandan-noodles-01",
+      "title": "Syczuński makaron dan-dan z bakłażanem i pastą sezamową",
+      "category": "Dania główne",
+      "yield": {"quantity": 1, "unit": "porcja"}, "servings": 1,
+      "sourceTimesMinutes": {"preparation": 15, "cooking": 15},
+      "ingredients": [
+        {"name": "Olej sezamowy", "quantity": 10, "unit": "ml, 2 łyżeczki"}, {"name": "Bakłażan", "quantity": 1, "unit": "mały, około 250 g, kostka 1 cm"},
+        {"name": "Makaron pszenny suchy", "quantity": 80, "unit": "g, 1 gniazdo"}, {"name": "Przyprawa pięciu smaków", "quantity": 1, "unit": "g, ½ łyżeczki"},
+        {"name": "Czosnek", "quantity": 1, "unit": "mały ząbek, zgnieciony"}, {"name": "Pieprz syczuański", "quantity": 0.3, "unit": "g, szczypta"},
+        {"name": "Tahini lub chińska pasta sezamowa", "quantity": 15, "unit": "ml, 1 łyżka"}, {"name": "Sos hoisin", "quantity": 15, "unit": "ml, 1 łyżka"},
+        {"name": "Jasny sos sojowy", "quantity": 15, "unit": "ml, 1 łyżka"}, {"name": "Ocet z czarnego ryżu", "quantity": 10, "unit": "ml, 2 łyżeczki"},
+        {"name": "Olej chili chrupiący", "quantity": 5, "unit": "ml, 1–2 łyżeczki do smaku"}, {"name": "Dymka", "quantity": 2, "unit": "szt., cienkie plasterki"},
+        {"name": "Sezam prażony", "quantity": 6, "unit": "g, 2 łyżeczki"}
+      ],
+      "nutrition": {"kcalPerServingSource": 606, "basis": "BBC Good Food: 606 kcal na jedną porcję; 4 g soli na porcję według źródła."},
+      "deviceVariants": [{"device": "Wok i garnek", "status": "Źródłowy wariant", "steps": [
+        "Rozgrzej olej sezamowy w woku na mocnym ogniu. Dodaj bakłażana w kostce i smaż około 5 minut, mieszając, aż zmięknie i miejscami się zrumieni.",
+        "W międzyczasie zagotuj wodę w garnku. Ugotuj makaron o minutę krócej, niż podaje opakowanie. Odcedź i przepłucz zimną wodą, żeby zatrzymać gotowanie.",
+        "Dodaj do bakłażana pięć smaków, czosnek i szczyptę pieprzu syczuańskiego. Smaż około minuty, stale mieszając, aby przyprawy nie przywarły.",
+        "W miseczce połącz tahini, hoisin, sos sojowy, ocet i olej chili. Rozprowadź 50 ml gorącej wody, ubij na gładki sos i wlej do woka. Gotuj 1–2 minuty, aż bakłażan pokryje się błyszczącym sosem.",
+        "Dodaj makaron i dokładnie wymieszaj. Jeśli sos jest zbyt gęsty, dolej po łyżce gorącej wody. Podaj z dymką oraz sezamem."
+      ]}],
+      "coverageGaps": ["Źródłowe 4 g soli na porcję jest bardzo wysokie; głównym źródłem są sosy hoisin i sojowy oraz chrupiący olej chili.", "Jedna porcja jest mała objętościowo; zachować dokładną wagę makaronu, bakłażana i oleju przy skalowaniu.", "Źródło opisuje wariant dan-dan w stylu wegańskim z bakłażanem, a nie klasyczny mięsny sos z mieloną wieprzowiną.", "Brak zweryfikowanych metod piekarnika i air fryer."],
+      "sources": [{"title": "Aubergine & sesame dan-dan-style noodles", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/aubergine-sesame-dan-dan-style-noodles", "accessDate": "2026-12-09", "usedFor": ["gramatury", "kcal/porcję", "czas i technikę"]}]
+    },
+    {
+      "id": "chinese-sesame-tofu-noodles-01",
+      "title": "Makaron sezamowy z tofu, groszkiem cukrowym i pak choi",
+      "category": "Dania główne",
+      "yield": {"quantity": 2, "unit": "porcje"}, "servings": 2,
+      "sourceTimesMinutes": {"preparation": 2, "cooking": 8},
+      "ingredients": [
+        {"name": "Tofu twarde", "quantity": 250, "unit": "g, odsączone"}, {"name": "Sos sojowy o obniżonej zawartości soli", "quantity": 30, "unit": "ml, 2 łyżki plus opcjonalnie do podania"},
+        {"name": "Warzywa zielone, groszek cukrowy i pak choi", "quantity": 300, "unit": "g"}, {"name": "Czosnek", "quantity": 1, "unit": "ząbek, plasterki"},
+        {"name": "Imbir", "quantity": 10, "unit": "g, obrany i cienko posiekany"}, {"name": "Makaron jajeczny do woka", "quantity": 300, "unit": "g, gotowy schłodzony"},
+        {"name": "Sezam", "quantity": 9, "unit": "g, 1 łyżka"}, {"name": "Olej sezamowy", "quantity": 15, "unit": "ml, 1 łyżka plus opcjonalnie do podania"}
+      ],
+      "nutrition": {"kcalPerServingSource": 531, "basis": "BBC Good Food: 531 kcal na jedną z 2 porcji; 3,35 g soli na porcję."},
+      "deviceVariants": [{"device": "Wok", "status": "Źródłowy wariant", "stepTimersMinutes": {"2":2,"3":2}, "steps": [
+        "Pokrój tofu na 12 kawałków. Wymieszaj z 1 łyżką sosu sojowego i 1 łyżeczką oleju sezamowego; pozostaw na czas przygotowania warzyw.",
+        "Rozgrzej pozostały olej w woku. Dodaj warzywa, czosnek i imbir. Smaż 2 minuty, aż warzywa zaczną więdnąć. Wlej 2 łyżki wody i smaż jeszcze minutę.",
+        "Dodaj makaron, sezam i pozostały sos, w którym marynowało się tofu. Mieszaj i smaż 2 minuty, aż makaron będzie gorący.",
+        "Dodaj tofu, skrop pozostałym sosem sojowym, przykryj pokrywką lub blachą i zostaw na minutę, aby tofu się ogrzało.",
+        "Delikatnie wymieszaj tofu z makaronem i warzywami, by kawałki pozostały całe. Rozłóż do misek i opcjonalnie skrop odrobiną sosu sojowego oraz oleju sezamowego."
+      ]}],
+      "coverageGaps": ["Źródłowe kcal i sól bazują na konkretnym tofu, makaronie i sosie sojowym o obniżonej zawartości soli; zamiana produktu może zmienić obie wartości.", "Wartość źródłowa soli 3,35 g na porcję pozostaje wysoka; dodatkowy sos do podania doliczyć osobno.", "Źródło nie podaje dokładnej proporcji pak choi i groszku cukrowego; zachowaj łączną masę warzyw 300 g.", "Brak zweryfikowanych wariantów urządzeń innych niż wok."],
+      "sources": [{"title": "Sesame noodles with tofu", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/sesame-noodles-tofu", "accessDate": "2026-12-09", "usedFor": ["gramatury", "kcal/porcję", "czas i metodę"]}]
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "batchId": "mediterranean-batch-08",
+  "purpose": "Uzupełnienie unikalnej puli dań kuchni; zastępuje rekord zdublowany z katalogiem aplikacji.",
+  "cuisine": "Śródziemnomorska",
+  "recipes": [
+    {
+      "id": "mediterranean-potato-salad-01",
+      "title": "Sałatka ziemniaczana po śródziemnomorsku z oliwkami",
+      "category": "Sałatki i dodatki",
+      "yield": {
+        "quantity": 4,
+        "unit": "porcje"
+      },
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 10,
+        "cooking": 25
+      },
+      "ingredients": [
+        {
+          "name": "Oliwa z oliwek",
+          "quantity": 15,
+          "unit": "ml"
+        },
+        {
+          "name": "Cebula",
+          "quantity": 100,
+          "unit": "g; mała, cienko pokrojona"
+        },
+        {
+          "name": "Czosnek",
+          "quantity": 3,
+          "unit": "g; 1 ząbek"
+        },
+        {
+          "name": "Oregano",
+          "quantity": 1,
+          "unit": "g; świeże lub suszone"
+        },
+        {
+          "name": "Pomidorki koktajlowe z puszki",
+          "quantity": 200,
+          "unit": "g; połowa puszki 400 g"
+        },
+        {
+          "name": "Papryka pieczona ze słoika",
+          "quantity": 100,
+          "unit": "g po odsączeniu"
+        },
+        {
+          "name": "Młode ziemniaki",
+          "quantity": 300,
+          "unit": "g; przekroić większe na pół"
+        },
+        {
+          "name": "Czarne oliwki",
+          "quantity": 25,
+          "unit": "g po odsączeniu"
+        },
+        {
+          "name": "Bazylia",
+          "quantity": 10,
+          "unit": "g liści"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingSource": 111,
+        "basis": "BBC Good Food: 111 kcal na porcję z 4, 4 g tłuszczu i 0,2 g soli. Wartość zależy od odsączenia papryki i oliwek."
+      },
+      "deviceVariants": [
+        {
+          "device": "Garnek",
+          "status": "Wariant źródłowy",
+          "steps": [
+            "Umyj ziemniaki i zważ po odrzuceniu uszkodzonych części. Większe przekrój na równe kawałki, aby ugotowały się równocześnie.",
+            "W rondlu rozgrzej oliwę na średnim ogniu. Dodaj cienko pokrojoną cebulę i duś 5–10 minut, aż zmięknie i stanie się szklista; nie przypiekaj jej.",
+            "Dodaj przeciśnięty czosnek i oregano. Mieszaj 1 minutę, aż uwolnią aromat. Dodaj pomidory i odsączoną, pokrojoną paprykę. Dopraw umiarkowanie solą i pieprzem; gotuj łagodnie 10 minut.",
+            "W drugim garnku zagotuj wodę, posól i włóż ziemniaki. Gotuj 10–15 minut od ponownego zagotowania. Sprawdź cienkim nożem: powinien wejść łatwo, ale kawałek ma zachować kształt.",
+            "Odcedź ziemniaki dokładnie, odczekaj minutę, aby odparowały, po czym delikatnie wmieszaj je w ciepły sos pomidorowo-paprykowy.",
+            "Pokrój oliwki, porwij bazylię rękami i rozsyp na wierzchu. Podawaj na ciepło."
+          ]
+        }
+      ],
+      "coverageGaps": [
+        "Źródło wskazuje garnek; czasy dla piekarnika, multicookera i air fryera nie zostały potwierdzone.",
+        "Kalorie obejmują składniki sałatki, nie dodatkowy chleb ani zwiększoną ilość oliwy.",
+        "Masa ziemniaków jest ważona surowa; odmiana, wielkość kawałków i stopień odparowania wpływają na teksturę, nie na bazową porcję kcal."
+      ],
+      "sources": [
+        {
+          "title": "Mediterranean potato salad",
+          "publisher": "BBC Good Food",
+          "url": "https://www.bbcgoodfood.com/recipes/mediterranean-potato-salad-0",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "składniki, gramatury i cztery porcje",
+            "111 kcal na porcję",
+            "kolejność duszenia sosu i gotowania ziemniaków"
+          ]
+        }
+      ]
+    }
+  ]
+}

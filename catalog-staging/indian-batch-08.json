@@ -1,0 +1,137 @@
+{
+  "batchId": "indian-08",
+  "purpose": "Domknięcie 30 kandydatów kuchni indyjskiej: południowoindyjskie idli, pikantny kurczak 65 i pendżabskie nadziewane parathy ziemniaczane.",
+  "cuisine": "Indyjska",
+  "recipes": [
+    {
+      "id": "indian-idli-steamed-rice-cakes-01",
+      "title": "Idli — fermentowane ryżowe placuszki na parze",
+      "category": "Śniadania i pieczywo",
+      "yield": {"quantity": 30, "unit": "średnich sztuk"},
+      "servings": 30,
+      "sourceTimesMinutes": {"preparation": 45, "soakingHours": 4, "fermentationHours": 9, "cooking": 25},
+      "ingredients": [
+        {"name": "Ryż parboiled", "quantity": 180, "unit": "g, około 1 szklanki; źródło dopuszcza zastąpienie zwykłym ryżem"},
+        {"name": "Ryż zwykły krótkoziarnisty", "quantity": 180, "unit": "g, około 1 szklanki"},
+        {"name": "Urad dal, łuskany", "quantity": 120, "unit": "g"},
+        {"name": "Poha, grube płatki ryżowe", "quantity": 20, "unit": "g"},
+        {"name": "Nasiona kozieradki", "quantity": 0.5, "unit": "g, około ¼ łyżeczki"},
+        {"name": "Sól kamienna lub morska", "quantity": 5, "unit": "g, około 1 łyżeczka; dodawać przed fermentacją w ciepłym klimacie lub po niej w chłodnym"},
+        {"name": "Woda do namaczania i mielenia", "quantity": 900, "unit": "ml, orientacyjnie; dolewać stopniowo do właściwej gęstości"},
+        {"name": "Olej do foremek", "quantity": 5, "unit": "ml, do natłuszczenia"}
+      ],
+      "nutrition": {"kcalPerServingSource": 38, "basis": "Dassana's Veg Recipes: około 38 kcal na jedną średnią idli, bez chutney i sambaru; źródłowy przepis daje około 30 sztuk. Nie przeliczono kcal na cały wsad, bo wielkość foremki zmienia masę sztuki."},
+      "deviceVariants": [
+        {"device": "Młynek/blender kielichowy i garnek do gotowania na parze z foremkami idli", "status": "Wariant źródłowy", "steps": [
+          "Przebierz ryż i soczewicę, usuń zanieczyszczenia. Opłucz oba rodzaje ryżu i poha. W jednej misce namocz ryż i poha w wodzie przez 4–5 godzin; w drugiej namocz urad dal z kozieradką przez 4–5 godzin.",
+          "Odcedź soczewicę, zachowując wodę. Miel ją partiami, dolewając wodę stopniowo, aż powstanie jasna, puszysta i gładka masa. Przełóż do dużej, czystej miski.",
+          "Odcedź ryż i poha, a następnie zmiel je partiami. Masa ryżowa ma być gęsta i lekko ziarnista, nie wodnista. Jeśli blender się nagrzewa, rób przerwy.",
+          "Połącz dokładnie obie masy i wmieszaj sól zgodnie z temperaturą otoczenia. Przykryj luźno; nie zamykaj szczelnie, bo ciasto zwiększy objętość.",
+          "Pozostaw w ciepłym miejscu na 8–12 godzin, aż masa wyraźnie urośnie i pojawią się pęcherzyki. W chłodzie fermentacja może potrwać dłużej; gotowe ciasto powinno pachnieć łagodnie kwaśno.",
+          "Wlej 500–600 ml wody do dolnej części parowaru i doprowadź do lekkiego wrzenia. Lekko natłuść foremki. Delikatnie przemieszaj fermentowane ciasto i napełnij każdą komorę, pozostawiając odrobinę miejsca na wzrost.",
+          "Wstaw stojak nad parującą wodę, przykryj i gotuj na parze 12–15 minut. Nie używaj gwizdka ani ciężarka w szybkowarze. Nakłuj idli patyczkiem: powinien wyjść czysty, a powierzchnia być sprężysta.",
+          "Wyjmij stojak ostrożnie, odczekaj 2–3 minuty i podważ każdą sztukę mokrą łyżeczką. Podawaj bez dodatków albo z osobno liczonym sambar i chutney."
+        ]}
+      ],
+      "coverageGaps": [
+        "38 kcal dotyczy jednej średniej idli bez dodatków; rzeczywista masa i kalorie jednej sztuki zależą od wielkości formy.",
+        "Woda do mielenia jest podana orientacyjnie, bo jej ilość zależy od chłonności ryżu, soczewicy i mocy młynka.",
+        "Fermentacja zależy od temperatury i świeżości soczewicy; nie ma pewnej stałej liczby godzin dla każdej kuchni.",
+        "Źródło opisuje garnek/parowar i wspomina parowanie w szybkowarze bez ciężarka. Nie ma zweryfikowanego przepisu dla air fryer, piekarnika ani konkretnego modelu multicookera.",
+        "Sambar i chutney są dodatkami i nie wchodzą do 38 kcal na idli."
+      ],
+      "sources": [{"title": "Idli Recipe & Homemade Idli Batter With Tips & Tricks", "publisher": "Dassana's Veg Recipes", "url": "https://www.vegrecipesofindia.com/idli-recipe-how-to-make-soft-idlis/", "accessDate": "2026-12-09", "usedFor": ["proporcje i gramatury", "wydajność", "kcal na sztukę", "namaczanie, fermentacja i parowanie"]}]
+    },
+    {
+      "id": "indian-chicken-65-01",
+      "title": "Kurczak 65 — pikantne, chrupiące kawałki z curry leaves",
+      "category": "Przekąski i przystawki",
+      "yield": {"quantity": 6, "unit": "porcji przystawkowych"},
+      "servings": 6,
+      "sourceTimesMinutes": {"preparation": 15, "marinatingHours": 3, "cooking": 30},
+      "ingredients": [
+        {"name": "Kmin rzymski w ziarnach", "quantity": 3, "unit": "g, 1½ łyżeczki"},
+        {"name": "Udka kurczaka bez skóry i kości", "quantity": 750, "unit": "g; pokroić każde na 4 kawałki"},
+        {"name": "Jogurt grecki", "quantity": 120, "unit": "g"},
+        {"name": "Sok z limonki", "quantity": 30, "unit": "ml, 2 łyżki"},
+        {"name": "Imbir świeży", "quantity": 30, "unit": "g, starty"},
+        {"name": "Czosnek", "quantity": 30, "unit": "g, około 5 dużych ząbków startych, plus 10 g do smażenia"},
+        {"name": "Liście curry", "quantity": 10, "unit": "g, posiekane do marynaty, plus duża garść całych do smażenia"},
+        {"name": "Kolendra świeża", "quantity": 4, "unit": "g, 1 łyżka drobno posiekanej"},
+        {"name": "Deggi mirch lub łagodne chili mielone", "quantity": 9, "unit": "g, 1½ łyżki; ostrość według produktu"},
+        {"name": "Amchoor", "quantity": 2, "unit": "g, 1 łyżeczka, opcjonalnie"},
+        {"name": "Cukier", "quantity": 2, "unit": "g, ½ łyżeczki"},
+        {"name": "Olej rzepakowy", "quantity": 45, "unit": "ml, 3 łyżki do marynaty i wykończenia"},
+        {"name": "Ketchup pomidorowy", "quantity": 15, "unit": "g, 1 łyżka"},
+        {"name": "Mąka ryżowa", "quantity": 30, "unit": "g, 3 łyżki"},
+        {"name": "Sól", "quantity": 9, "unit": "g, 1½ łyżeczki do marynaty; w razie potrzeby ograniczyć"},
+        {"name": "Olej roślinny do głębokiego smażenia", "quantity": 1500, "unit": "ml, ilość do garnka; rzeczywiste wchłonięcie do pomiaru"},
+        {"name": "Zielone chili", "quantity": 3, "unit": "szt., nacięte wzdłuż"},
+        {"name": "Limonka", "quantity": 1, "unit": "szt., ćwiartki do podania"}
+      ],
+      "nutrition": {"kcalPerServingSource": 351, "basis": "BBC Good Food: 351 kcal na porcję przy podziale na 6 porcji przystawkowych; 1,8 g soli na porcję. Źródło podaje zakres 4–6 osób; wybrano 6 zgodnie z podstawą tabeli żywieniowej."},
+      "deviceVariants": [{"device": "Patelnia, lodówka, garnek do głębokiego smażenia i wok/kadai", "status": "Wariant źródłowy", "steps": [
+        "Podpraż kmin na suchej patelni na średnim ogniu, aż zacznie pachnieć. Ostudź i zmiel drobno. Odstaw proszek.",
+        "Pokrój udka na równe kawałki. W misce połącz jogurt, sok z limonki i sól; dodaj starty imbir i czosnek, posiekane liście curry i kolendrę, chili, amchoor, cukier, 15 ml oleju oraz ketchup. Wymieszaj z mięsem, przykryj i marynuj w lodówce przez 3 godziny.",
+        "Wyjmij kurczaka z lodówki na około 30 minut przed smażeniem. Dodaj mąkę ryżową i zmielony kmin, wymieszaj tak, aby cienka warstwa pokryła każdy kawałek.",
+        "Wlej olej do głębokiego, stabilnego garnka maksymalnie do ⅔ wysokości i ogrzej do 180°C. Jeśli nie masz termometru, mała kropla panierki powinna natychmiast skwierczeć. Nie zostawiaj rozgrzanego oleju bez nadzoru.",
+        "Smaż partiami, bez stłaczania kawałków, po 3–4 minuty. Obracaj delikatnie; przed podaniem sprawdź najgrubszy kawałek termometrem — środek kurczaka powinien osiągnąć co najmniej 74°C. Odsącz na kratce lub papierze. Nie wkładaj do oleju mokrego mięsa.",
+        "Rozgrzej pozostałe 30 ml oleju w woku na średnio wysokim ogniu. Dodaj nacięte chili, posiekany czosnek i całe liście curry; smaż około minuty, uważając na pryskający olej.",
+        "Dodaj usmażone kawałki kurczaka i delikatnie przemieszaj przez minutę, aby aromatyczne dodatki oblepiły powierzchnię. Zdejmij z ognia i podawaj z ćwiartkami limonki."
+      ]}],
+      "coverageGaps": [
+        "351 kcal pochodzi z porcji przystawkowej przy podziale na 6; nie przeliczać jako pełnego obiadu bez dodatków i nowej gramatury porcji.",
+        "Wartość kcal w głębokim smażeniu zależy od ilości oleju wchłoniętego przez panierkę; trzeba zmierzyć różnicę masy oleju, jeśli wymagana jest precyzyjna kaloryczność.",
+        "Źródło podaje 1,8 g soli na porcję, a sama marynata zawiera znaczną ilość soli; dopasować według soli w produktach i preferencji.",
+        "Temperatura 180°C jest źródłowa; bezpieczeństwo gotowości mięsa potwierdzić termometrem w najgrubszym kawałku. Nie ma zweryfikowanego air fryer ani piekarnika.",
+        "Ilość całego oleju do smażenia oznacza objętość w garnku, a nie spożyte składniki; bilans kcal nie może traktować całej objętości jako zjedzonej."
+      ],
+      "sources": [{"title": "Chicken 65", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/chicken-65", "accessDate": "2026-12-09", "usedFor": ["gramatury", "kcal i sól na porcję", "marynowanie i głębokie smażenie"]}]
+    },
+    {
+      "id": "indian-aloo-stuffed-paratha-01",
+      "title": "Aloo paratha — pendżabskie placki nadziewane ziemniakami",
+      "category": "Śniadania i dania mączne",
+      "yield": {"quantity": 12, "unit": "placków"},
+      "servings": 12,
+      "sourceTimesMinutes": {"preparation": 30, "cooking": 30, "restingMinutes": 15},
+      "ingredients": [
+        {"name": "Mąka chapati/atta", "quantity": 550, "unit": "g, plus niewielka ilość do podsypywania"},
+        {"name": "Olej roślinny", "quantity": 25, "unit": "ml"},
+        {"name": "Woda", "quantity": 225, "unit": "ml, do ciasta"},
+        {"name": "Sól", "quantity": 17.5, "unit": "g, około 3½ łyżeczki łącznie: ciasto, farsz i jogurt; ilość dostosować do smaku"},
+        {"name": "Ziemniaki typu Desiree", "quantity": 550, "unit": "g po obraniu i ugotowaniu, drobno starte"},
+        {"name": "Zielone chili", "quantity": 5, "unit": "szt., drobno posiekane; dostosować ostrość"},
+        {"name": "Imbir", "quantity": 15, "unit": "g, kawałek około 2,5 cm, drobno posiekany"},
+        {"name": "Kolendra świeża", "quantity": 50, "unit": "g, posiekana"},
+        {"name": "Czerwona cebula", "quantity": 150, "unit": "g, 1 średnia, drobno posiekana; masa orientacyjna, zważ faktyczną"},
+        {"name": "Nasiona ajwain", "quantity": 3, "unit": "g, 1½ łyżeczki"},
+        {"name": "Chili mielone", "quantity": 4, "unit": "g, 1½ łyżeczki"},
+        {"name": "Ghee", "quantity": 45, "unit": "g, 3 łyżki do smażenia"},
+        {"name": "Jogurt grecki", "quantity": 200, "unit": "ml, do podania"},
+        {"name": "Cukier", "quantity": 4, "unit": "g, 1 łyżeczka do jogurtu"},
+        {"name": "Kmin rzymski", "quantity": 2, "unit": "g, 1 łyżeczka rozgniecionych nasion do jogurtu"},
+        {"name": "Masło solone", "quantity": 50, "unit": "g, zimne, do podania; uwzględnione w wartości źródłowej"}
+      ],
+      "nutrition": {"kcalPerServingSource": 461, "basis": "BBC Good Food: 461 kcal na placek przy wydajności 12 porcji; wartość obejmuje wg kontekstu przepisu jogurt i masło do podania. Sól 2,07 g na porcję."},
+      "deviceVariants": [{"device": "Garnek do gotowania ziemniaków i ciężka patelnia", "status": "Wariant źródłowy", "stepTimersMinutes": {"2":15}, "steps": [
+        "Ugotuj ziemniaki w osolonej wodzie do pełnej miękkości. Odcedź, ostudź i obierz, jeśli gotowały się w skórce. Zetrzyj drobno lub rozgnieć na gładko, bez dużych grudek.",
+        "W dużej misce wymieszaj mąkę z 5 g soli, olejem i 225 ml wody. Wyrób zwarte, elastyczne ciasto; jeśli jest suche, dodaj wodę po łyżeczce. Przykryj i odstaw na 15 minut.",
+        "Wymieszaj ziemniaki z posiekanym chili, imbirem, kolendrą, cebulą, ajwainem, chili w proszku i pozostałą solą. Rozdziel farsz na 12 równych porcji. Podziel ciasto na 12 kulek.",
+        "Spłaszcz kulkę ciasta i kciukiem zrób w środku głębokie wgłębienie. Rozszerz je delikatnie palcami, nie rozrywając ścianek, włóż porcję farszu i zlep ciasto nad nadzieniem. Usuń pęknięcia, żeby farsz nie wypłynął przy wałkowaniu.",
+        "Oprósz blat mąką. Najpierw lekko spłaszcz placek dłonią, potem wałkuj delikatnie do koła o średnicy około 20 cm; obracaj go i nie dociskaj mocno, aby nadzienie pozostało równomiernie rozłożone.",
+        "Rozgrzej ciężką patelnię na średnio małym ogniu. Połóż placek i smaż bez tłuszczu 2–3 minuty, aż spód wyschnie i pojawią się brązowe plamki. Odwróć i smaż kolejne 2–3 minuty.",
+        "Posmaruj obie strony niewielką ilością ghee i dosmaż, obracając, aż będą równomiernie złociste, a warstwy lekko się napuszą. Przełóż na talerz wyłożony folią i przykryj luźno, aby nie wyschły.",
+        "Wymieszaj jogurt z cukrem, rozgniecionym kminem, szczyptą soli i odrobiną wody. Podawaj placek z jogurtem, marynatą indyjską lub porcją zimnego masła."
+      ]}],
+      "coverageGaps": [
+        "461 kcal jest wartością źródłową na jeden placek; obejmuje dodatki opisane przez źródło, w tym jogurt i masło. Jeśli dodatków się nie użyje, kaloryczność trzeba przeliczyć z gramatury faktycznie zjedzonej.",
+        "2,07 g soli na porcję jest wysokie; źródłowa ilość soli obejmuje ciasto, farsz i jogurt, a masło jest solone.",
+        "Masa cebuli i ostrość chili są zmienne; podane 150 g cebuli jest orientacyjną masą jednej sztuki i należy ją zważyć.",
+        "Źródłowa metoda używa ciężkiej patelni. Brak zweryfikowanych parametrów dla air fryer, piekarnika i multicookera; nie należy przypisywać im tych samych czasów.",
+        "Wielkość placków jest istotna dla wypieczenia ciasta w środku; utrzymać podział na 12 równych porcji i sprawdzić, czy wnętrze jest gorące."
+      ],
+      "sources": [{"title": "Stuffed paratha", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/stuffed-paratha", "accessDate": "2026-12-09", "usedFor": ["składniki i gramatury", "12 porcji", "461 kcal i sól", "farsz, lepienie i smażenie na patelni"]}]
+    }
+  ]
+}

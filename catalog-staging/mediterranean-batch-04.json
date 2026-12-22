@@ -1,0 +1,360 @@
+{
+  "batchId": "mediterranean-04",
+  "purpose": "Cztery odrębne dania śródziemnomorskie: zapiekanka rybna, faszerowana papryka, ratatouille i kurczak z sałatką quinoa.",
+  "cuisine": "Śródziemnomorska",
+  "recipes": [
+    {
+      "id": "mediterranean-fish-gratins-01",
+      "title": "Śródziemnomorskie gratin rybne z krewetkami i ziołową kruszonką",
+      "category": "Ryby i owoce morza",
+      "yield": {
+        "quantity": 6,
+        "unit": "porcji"
+      },
+      "servings": 6,
+      "sourceTimesMinutes": {
+        "preparation": 25,
+        "cooking": 55
+      },
+      "ingredients": [
+        {
+          "name": "Oliwa",
+          "quantity": 45,
+          "unit": "ml"
+        },
+        {
+          "name": "Cebula",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "Fenkuł",
+          "quantity": 250,
+          "unit": "g, bez twardej podstawy"
+        },
+        {
+          "name": "Czosnek",
+          "quantity": 9,
+          "unit": "g"
+        },
+        {
+          "name": "Białe wino",
+          "quantity": 150,
+          "unit": "ml"
+        },
+        {
+          "name": "Pomidory krojone",
+          "quantity": 800,
+          "unit": "g"
+        },
+        {
+          "name": "Koncentrat pomidorowy",
+          "quantity": 30,
+          "unit": "g"
+        },
+        {
+          "name": "Szafran",
+          "quantity": 0.2,
+          "unit": "g"
+        },
+        {
+          "name": "Mieszane filety rybne bez skóry",
+          "quantity": 900,
+          "unit": "g, dokładna waga po oczyszczeniu"
+        },
+        {
+          "name": "Krewetki surowe obrane",
+          "quantity": 350,
+          "unit": "g"
+        },
+        {
+          "name": "Parmezan",
+          "quantity": 75,
+          "unit": "g"
+        },
+        {
+          "name": "Panko",
+          "quantity": 50,
+          "unit": "g"
+        },
+        {
+          "name": "Natka pietruszki",
+          "quantity": 30,
+          "unit": "g"
+        },
+        {
+          "name": "Sok z cytryny",
+          "quantity": 15,
+          "unit": "ml"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingSource": 372,
+        "basis": "BBC Good Food: 372 kcal na porcję z 6, 46 g białka i 1,1 g soli; zielona sałata do podania nie jest wliczona."
+      },
+      "deviceVariants": [
+        {
+          "device": "Patelnia i piekarnik",
+          "status": "Wariant źródłowy",
+          "steps": [
+            "Pokrój cebulę i fenkuł cienko, a czosnek w plasterki. Rozgrzej oliwę w szerokim rondlu, dodaj warzywa oraz lekko rozgniecione nasiona kolendry i duś około 15 minut, mieszając, aż zmiękną i lekko się zezłocą.",
+            "Wlej wino. Gdy przestanie pachnieć surowym alkoholem, dodaj pomidory, koncentrat, szafran i liść laurowy. Doprowadź do lekkiego wrzenia i gotuj około 15 minut, aż sos zgęstnieje.",
+            "Rozgrzej piekarnik do 220°C (200°C termoobieg). Dodaj sok z cytryny i większość posiekanej natki. Pokrój rybę na kawałki 3–4 cm, sprawdź czy nie ma ości i osusz krewetki.",
+            "Dodaj rybę i krewetki do sosu. Mieszaj delikatnie i duś pod przykryciem 4–5 minut, aż ryba zacznie się ścinać, a krewetki zrobią się różowe. Nie rozdrabniaj kawałków.",
+            "Rozdziel gorącą mieszankę do sześciu żaroodpornych naczyń o pojemności około 350 ml. Wymieszaj parmezan, panko, resztę natki i pieprz, rozsyp po wierzchu.",
+            "Ustaw naczynia na blasze i zapiekaj około 20 minut, aż wierzch będzie złoty, a sos zacznie bulgotać przy brzegach. Podawaj ostrożnie, bo naczynia są bardzo gorące."
+          ]
+        }
+      ],
+      "coverageGaps": [
+        "Wartość kcal źródłowa obejmuje panierkę i danie; kawałki ryb o różnej zawartości tłuszczu zmieniają wynik.",
+        "Źródło nie przypisuje jednej ryby; zapisać gatunek, masę po oczyszczeniu i temperaturę w środku najgrubszego kawałka.",
+        "Piekarnik jest metodą źródłową; multicooker i air fryer nie mają potwierdzonego bezpiecznego czasu dla mieszanych owoców morza."
+      ],
+      "sources": [
+        {
+          "title": "Mediterranean fish gratins",
+          "publisher": "BBC Good Food",
+          "url": "https://www.bbcgoodfood.com/recipes/mediterranean-fish-gratins",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "składniki i proporcje na sześć naczyń",
+            "372 kcal i sól na porcję",
+            "duszenie ryby oraz końcowe zapiekanie"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mediterranean-turkey-stuffed-peppers-01",
+      "title": "Papryki faszerowane indykiem, pomidorami i mozzarellą",
+      "category": "Drób i warzywa",
+      "yield": {
+        "quantity": 2,
+        "unit": "porcje"
+      },
+      "servings": 2,
+      "sourceTimesMinutes": {
+        "preparation": 20,
+        "cooking": 30
+      },
+      "ingredients": [
+        {
+          "name": "Czerwona papryka",
+          "quantity": 440,
+          "unit": "g; 2 sztuki około 220 g każda"
+        },
+        {
+          "name": "Oliwa",
+          "quantity": 23,
+          "unit": "ml; 1½ łyżki plus odrobina"
+        },
+        {
+          "name": "Mielony filet z indyka",
+          "quantity": 240,
+          "unit": "g, zawartość tłuszczu poniżej 8%"
+        },
+        {
+          "name": "Cebula",
+          "quantity": 50,
+          "unit": "g"
+        },
+        {
+          "name": "Czosnek",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "name": "Kumin mielony",
+          "quantity": 2,
+          "unit": "g"
+        },
+        {
+          "name": "Pieczarki",
+          "quantity": 70,
+          "unit": "g"
+        },
+        {
+          "name": "Pomidory krojone",
+          "quantity": 400,
+          "unit": "g"
+        },
+        {
+          "name": "Koncentrat pomidorowy",
+          "quantity": 15,
+          "unit": "g"
+        },
+        {
+          "name": "Kostka bulionowa drobiowa",
+          "quantity": 10,
+          "unit": "g; sprawdzić sól i skład"
+        },
+        {
+          "name": "Oregano świeże",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "name": "Mozzarella",
+          "quantity": 60,
+          "unit": "g"
+        },
+        {
+          "name": "Zielone warzywa",
+          "quantity": 150,
+          "unit": "g, osobny dodatek"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingSource": 403,
+        "basis": "BBC Good Food: 403 kcal na porcję z 2; 40 g białka i 1,9 g soli. Zielone warzywa wliczone w składniki źródła."
+      },
+      "deviceVariants": [
+        {
+          "device": "Piekarnik i patelnia",
+          "status": "Wariant źródłowy",
+          "stepTimersMinutes": {"1":15},
+          "steps": [
+            "Rozgrzej piekarnik do 190°C (170°C termoobieg). Przekrój papryki wzdłuż na połówki i usuń pestki oraz błony, pozostawiając szypułki dla kształtu. Ułóż na blasze, skrop olejem i piecz 15 minut.",
+            "W tym czasie rozgrzej 15 ml oliwy na patelni. Dodaj mielonego indyka, rozbij grudki i smaż 2–3 minuty, aż zniknie surowy kolor. Przełóż na talerz.",
+            "Na patelnię wlej pozostałą oliwę. Podsmaż posiekaną cebulę i starty czosnek 2–3 minuty. Dodaj kumin i pokrojone pieczarki, smaż kolejne 2–3 minuty.",
+            "Włóż indyka z powrotem. Dodaj pomidory i koncentrat, rozkrusz kostkę bulionową i gotuj 3–4 minuty. Wmieszaj oregano, spróbuj przed dodaniem soli, bo bulion bywa słony.",
+            "Wyjmij papryki i wypełnij je farszem; nadmiar można zostawić obok na blasze. Posyp tartą mozzarellą i piecz ponownie 10–15 minut, aż ser zacznie się rumienić, a farsz będzie gorący.",
+            "Podawaj z osobno ugotowanym lub krótko blanszowanym zielonym warzywem. Sprawdź, czy indyk osiągnął bezpieczną temperaturę w środku, szczególnie w dużej papryce."
+          ]
+        }
+      ],
+      "coverageGaps": [
+        "Kcal zakłada chudy mielony filet; mięso z udźca lub wyższy udział tłuszczu zmieni energię.",
+        "Wartość soli zależy od marki kostki i pomidorów z puszki.",
+        "Metoda źródłowa wykorzystuje piekarnik; nie przeliczono osobno na air fryer ani multicooker."
+      ],
+      "sources": [
+        {
+          "title": "Mediterranean turkey-stuffed peppers",
+          "publisher": "BBC Good Food",
+          "url": "https://www.bbcgoodfood.com/recipes/mediterranean-turkey-stuffed-peppers",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "gramatury i dwa porcje",
+            "403 kcal oraz sól",
+            "pieczenie papryk, farsz i czas dopieczenia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mediterranean-griddled-chicken-quinoa-greek-salad-01",
+      "title": "Kurczak z grilla i grecka sałatka z quinoa, fetą oraz oliwkami",
+      "category": "Drób i sałatki",
+      "yield": {
+        "quantity": 4,
+        "unit": "porcje"
+      },
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 10,
+        "cooking": 10
+      },
+      "ingredients": [
+        {
+          "name": "Komosa ryżowa sucha",
+          "quantity": 225,
+          "unit": "g"
+        },
+        {
+          "name": "Masło",
+          "quantity": 25,
+          "unit": "g"
+        },
+        {
+          "name": "Chili czerwone",
+          "quantity": 10,
+          "unit": "g; 1 sztuka bez pestek"
+        },
+        {
+          "name": "Czosnek",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "name": "Polędwiczki z piersi kurczaka",
+          "quantity": 400,
+          "unit": "g; zważyć mięso surowe"
+        },
+        {
+          "name": "Oliwa extra virgin",
+          "quantity": 23,
+          "unit": "ml; 1½ łyżki"
+        },
+        {
+          "name": "Pomidory vine",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "name": "Oliwki Kalamata bez pestek",
+          "quantity": 60,
+          "unit": "g; garść źródłowa"
+        },
+        {
+          "name": "Czerwona cebula",
+          "quantity": 120,
+          "unit": "g; 1 sztuka"
+        },
+        {
+          "name": "Feta",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Mięta",
+          "quantity": 15,
+          "unit": "g"
+        },
+        {
+          "name": "Cytryna",
+          "quantity": 30,
+          "unit": "ml soku i skórka z połowy"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingSource": 473,
+        "basis": "BBC Good Food: 473 kcal na porcję, 37 g białka i 1,4 g soli. Komosa ważona na sucho; oliwki i feta dostarczają znaczną część soli."
+      },
+      "deviceVariants": [
+        {
+          "device": "Garnek i patelnia grillowa",
+          "status": "Wariant źródłowy",
+          "steps": [
+            "Ugotuj komosę według instrukcji z opakowania. Zwykle przepłukaną komosę zalej odpowiednią ilością wody, zagotuj i duś pod przykryciem do wchłonięcia płynu; odcedź, jeśli pozostała woda, i ostudź.",
+            "Rozetrzyj miękkie masło z drobno posiekanym chili i czosnkiem na pastę. Odstaw w chłodne miejsce, aby łatwo dało się podzielić na małe porcje.",
+            "Osusz kurczaka i sprawdź masę. Skrop 10 ml oliwy, dopraw pieprzem i niewielką ilością soli. Rozgrzej patelnię grillową do mocnego, równomiernego grzania.",
+            "Ułóż polędwiczki bez nakładania. Grilluj 3–4 minuty z pierwszej strony, odwróć i smaż kolejne 3–4 minuty albo do pełnego ścięcia; najgrubszy kawałek powinien osiągnąć 74°C.",
+            "Zdejmij mięso na talerz i od razu rozdziel na nim przyprawione masło, aby stopniało na gorącym kurczaku. Zachowaj soki z talerza do polania przy podaniu.",
+            "Pokrój pomidory, cienko pokrój cebulę, posiekaj miętę, a fetę pokrusz. Wymieszaj z odsączoną komosą i oliwkami.",
+            "Dodaj pozostałą oliwę, sok oraz skórkę z cytryny. Delikatnie wymieszaj, ułóż ciepłego kurczaka na wierzchu i polej sokami z talerza."
+          ]
+        }
+      ],
+      "coverageGaps": [
+        "Źródło podaje 400 g mini filetów; zmierzyć faktyczną wagę piersi i grubość, bo czas zależy od przekroju.",
+        "473 kcal obejmuje oliwę, masło, fetę i komosę; marki fety i masa oliwek zmieniają sól.",
+        "Źródłowy jest grill/patelnia grillowa; dla innych urządzeń nie ma zatwierdzonych temperatur ani czasów."
+      ],
+      "sources": [
+        {
+          "title": "Griddled chicken with quinoa Greek salad",
+          "publisher": "BBC Good Food",
+          "url": "https://www.bbcgoodfood.com/recipes/griddled-chicken-quinoa-greek-salad",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "gramatury i cztery porcje",
+            "473 kcal na porcję",
+            "szybkie grillowanie kurczaka i skład sałatki"
+          ]
+        }
+      ]
+    }
+  ]
+}

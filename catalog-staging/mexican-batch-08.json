@@ -1,0 +1,117 @@
+{
+  "batchId": "mexican-08",
+  "purpose": "Uzupełnienie meksykańskiej puli: kurczak mole z ryżem, ryż pomidorowy oraz serowe chiles rellenos w źródłowej panierce piwnej.",
+  "cuisine": "Meksykańska",
+  "recipes": [
+    {
+      "id": "mexican-chicken-mole-rice-01",
+      "title": "Kurczak mole z ancho, czekoladą, orzechami i ryżem kolendrowo-limonkowym",
+      "category": "Dania główne",
+      "yield": {"quantity": 6, "unit": "porcji"},
+      "servings": 6,
+      "sourceTimesMinutes": {"preparation": 30, "cooking": 120},
+      "ingredients": [
+        {"name": "Suszone papryczki ancho", "quantity": 2, "unit": "szt., około 20 g, bez łodyg i pestek"},
+        {"name": "Olej słonecznikowy", "quantity": 30, "unit": "ml, 2 łyżki"},
+        {"name": "Udka kurczaka z kością, bez skóry", "quantity": 1200, "unit": "g jako masa startowa dla 8 sztuk; zważ surowe, rzeczywisty udział jadalny zależy od kości"},
+        {"name": "Cebula", "quantity": 300, "unit": "g, 2 sztuki, posiekane"},
+        {"name": "Kmin rzymski mielony", "quantity": 4, "unit": "g, 2 łyżeczki"},
+        {"name": "Cynamon mielony", "quantity": 3, "unit": "g, 1½ łyżeczki"},
+        {"name": "Czosnek", "quantity": 3, "unit": "ząbki, grubo posiekane"},
+        {"name": "Rodzynki", "quantity": 50, "unit": "g"},
+        {"name": "Masło orzechowe gładkie", "quantity": 32, "unit": "g, 2 łyżki"},
+        {"name": "Pasta chipotle", "quantity": 30, "unit": "g, 2 łyżki"},
+        {"name": "Pomidory krojone z puszki", "quantity": 400, "unit": "g"},
+        {"name": "Gorzka czekolada 70%+", "quantity": 25, "unit": "g, drobno posiekana"},
+        {"name": "Czerwona cebula", "quantity": 80, "unit": "g, 1 mała, w cienkie krążki"},
+        {"name": "Limonka", "quantity": 1, "unit": "szt., sok i opcjonalne cząstki"},
+        {"name": "Śmietana kwaśna", "quantity": 150, "unit": "ml, około 150 g, opcjonalna do podania"},
+        {"name": "Ryż długoziarnisty suchy", "quantity": 600, "unit": "g"},
+        {"name": "Kolendra świeża", "quantity": 30, "unit": "g, duży pęczek, posiekany"},
+        {"name": "Limonki do ryżu", "quantity": 2, "unit": "szt., starta skórka z obu oraz sok z jednej"},
+        {"name": "Woda do sosu", "quantity": 400, "unit": "ml, plus woda po moczeniu chili według potrzeby"},
+        {"name": "Sól", "quantity": 6, "unit": "g, orientacyjnie; doprawić do smaku"}
+      ],
+      "nutrition": {"kcalPerServingSource": 690, "basis": "BBC Good Food: 690 kcal na porcję przy podziale na 6; wartość obejmuje kurczaka, mole, 600 g suchego ryżu i źródłową porcję śmietany. Źródło nie podaje masy udek; 1,2 kg brutto jest roboczą estymacją do zważenia i ponownego przeliczenia."},
+      "deviceVariants": [{"device": "Płyta i ciężki garnek", "status": "Źródłowy wariant", "stepTimersMinutes": {"1":20}, "steps": [
+        "Włóż papryczki ancho do żaroodpornej miski i zalej wrzątkiem tak, aby były przykryte. Namaczaj 20 minut. Zachowaj wodę; po zmięknięciu odetnij łodygi i usuń pestki. Jeśli nie masz ancho, źródło dopuszcza mocno przypieczoną i obraną czerwoną paprykę z dodatkiem wędzonej papryki i nieco chipotle, ale zmieni to smak i kalorie.",
+        "Rozgrzej olej w dużym garnku żaroodpornym na średnio mocnym ogniu. Osusz i dopraw udka, obsmaż z każdej strony na złoto, partiami bez przepełniania dna. Przełóż na talerz. Na tym samym tłuszczu smaż cebulę około 5 minut, aż zmięknie; dodaj kmin i cynamon, mieszaj minutę.",
+        "W blenderze zmiksuj namoczone ancho z 60 ml wody z moczenia, czosnkiem i rodzynkami na gładką pastę. Wlej ją do garnka. Dodaj masło orzechowe, chipotle, pomidory oraz 400 ml wody. Wymieszaj i włóż kurczaka z powrotem do sosu. Doprowadź do lekkiego wrzenia.",
+        "Przykryj garnek i duś na małym ogniu około 60 minut. Co 15 minut zamieszaj, sprawdzając dno, aby gęsty sos się nie przypalał. Jeśli sos za mocno gęstnieje, dolej po trochu wody z ancho lub czystej wody. Mięso powinno dać się łatwo oddzielić od kości.",
+        "Wyjmij udka na talerz. Dwoma widelcami oddziel mięso od kości i porwij na kawałki; wyrzuć kości. Włóż mięso z powrotem do sosu, dodaj czekoladę i gotuj bez pokrywki kolejne 30 minut, często mieszając, aż mole będzie gęste i lśniące. Koryguj gęstość małymi porcjami wody.",
+        "Ugotuj ryż osobno według instrukcji z opakowania. Wymieszaj gorący ryż z posiekaną kolendrą, skórką z limonki i sokiem z jednej limonki; spulchnij widelcem.",
+        "Czerwoną cebulę wymieszaj z sokiem z limonki i szczyptą soli. Odstaw na czas gotowania, aby lekko się zamarynowała. Podawaj porcję mole z ryżem, cebulą i opcjonalną kwaśną śmietaną oraz cząstką limonki."
+      ]}],
+      "coverageGaps": ["Źródłowy opis BBC błędnie nazywa mole daniem z Ameryki Południowej. Mole jest meksykańskim sosem/daniem; wpis opiera składniki i metodę na stronie przepisu, ale jej błędnej klasyfikacji geograficznej nie powiela.", "Udka są w źródle liczone na sztuki; rzeczywistą masę brutto oraz masę mięsa po oddzieleniu kości trzeba ważyć. Źródłowe kcal obejmują konkretną porcję ryżu i śmietany.", "Brak wariantu potwierdzonego dla multicookera/slow cookera lub air fryer. Duszenia sosu nie można zastąpić bez próby urządzenia."],
+      "sources": [{"title": "Chicken mole with coriander rice", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/chicken-mole-coriander-rice", "accessDate": "2026-12-09", "usedFor": ["gramatury i składniki", "kcal i sól na porcję", "metoda mole i ryżu"], "editorialNote": "Opis strony błędnie określa mole jako południowoamerykańskie; tytuł i przepis identyfikują go jako danie meksykańskie."}]
+    },
+    {
+      "id": "mexican-tomato-rice-01",
+      "title": "Meksykański ryż pomidorowy z chipotle i kolendrą",
+      "category": "Dodatki",
+      "yield": {"quantity": 6, "unit": "porcji"},
+      "servings": 6,
+      "sourceTimesMinutes": {"preparation": 10, "cooking": 30},
+      "ingredients": [
+        {"name": "Olej słonecznikowy", "quantity": 15, "unit": "ml, 1 łyżka"},
+        {"name": "Cebula", "quantity": 150, "unit": "g, 1 średnia, drobno posiekana"},
+        {"name": "Czosnek", "quantity": 2, "unit": "ząbki, drobno posiekane"},
+        {"name": "Ryż długoziarnisty suchy", "quantity": 250, "unit": "g"},
+        {"name": "Pasta chipotle", "quantity": 5, "unit": "g, 1 łyżeczka; opcjonalnie, więcej dla ostrzejszego smaku"},
+        {"name": "Koncentrat pomidorowy", "quantity": 15, "unit": "g, 1 łyżka"},
+        {"name": "Pomidory krojone z puszki", "quantity": 400, "unit": "g"},
+        {"name": "Gorący bulion drobiowy lub warzywny", "quantity": 750, "unit": "ml; bulion warzywny daje wersję wegetariańską"},
+        {"name": "Kolendra świeża", "quantity": 20, "unit": "g, mały pęczek, posiekany"},
+        {"name": "Sól", "quantity": 3, "unit": "g orientacyjnie, skorygować zależnie od bulionu"}
+      ],
+      "nutrition": {"kcalPerServingSource": 212, "basis": "BBC Good Food: 212 kcal i 0,75 g soli na porcję przy podziale na 6; źródłowo jest to dodatek, nie samodzielny posiłek."},
+      "deviceVariants": [{"device": "Płyta i rondel z pokrywką", "status": "Źródłowy wariant", "steps": [
+        "Rozgrzej olej w rondlu na średnim ogniu. Dodaj cebulę i smaż około 5 minut, mieszając, aż zacznie mięknąć, ale nie będzie mocno zrumieniona.",
+        "Dodaj czosnek i smaż minutę. Dodaj chipotle, jeśli używasz, oraz koncentrat pomidorowy. Mieszaj jeszcze minutę, aby koncentrat lekko się podsmażył i stracił surowy aromat.",
+        "Wlej pomidory z puszki i zagotuj łagodnie. Wsyp suchy ryż i mieszaj, aż wszystkie ziarenka zostaną pokryte pomidorową mieszanką. Wlej gorący bulion, dopraw ostrożnie i przemieszaj tylko raz, by ryż rozłożył się równomiernie.",
+        "Doprowadź do wrzenia. Natychmiast przykryj szczelną pokrywką i zmniejsz ogień do najniższego ustawienia, tak aby płyn tylko lekko wrzał. Gotuj 15–20 minut bez podnoszenia pokrywki, aż płyn zostanie wchłonięty, a ryż będzie miękki.",
+        "Wyłącz ogień i pozostaw pod przykryciem kilka minut. Sprawdź ziarno przy brzegu i w środku; jeśli pozostał twardy środek, dolej 1–2 łyżki gorącej wody i dogotuj 2–3 minuty. Wmieszaj kolendrę widelcem, spulchniając ryż, i podaj jako dodatek."
+      ]}],
+      "coverageGaps": ["Źródło liczy 6 porcji, mimo że opis na stronie dopuszcza podział na 4–6; 212 kcal dotyczy jednej z sześciu porcji.", "Rondel i pokrywka są jedynym zweryfikowanym wariantem; brak ustawień dla ryżowaru, multicookera i urządzeń beztłuszczowych."],
+      "sources": [{"title": "Mexican rice", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/mexican-tomato-rice", "accessDate": "2026-12-09", "usedFor": ["składniki i masy", "kcal i sól", "czas i technika gotowania ryżu"]}]
+    },
+    {
+      "id": "mexican-chiles-rellenos-beer-batter-01",
+      "title": "Chiles rellenos — poblano faszerowane serem, w cieście piwnym i sosie pomidorowym",
+      "category": "Dania główne",
+      "yield": {"quantity": 6, "unit": "porcji; 1 faszerowana papryka na porcję"},
+      "servings": 6,
+      "sourceTimesMinutes": {"preparation": 60, "cooking": 35, "restingMinutes": 10},
+      "ingredients": [
+        {"name": "Papryki poblano", "quantity": 6, "unit": "sztuk; zważyć po usunięciu szypułek i nasion"},
+        {"name": "Ser Oaxaca, mozzarella lub Monterey Jack", "quantity": 227, "unit": "g, 8 oz, pokrojony w 6 podłużnych kawałków"},
+        {"name": "Mąka pszenna", "quantity": 190, "unit": "g, 1½ szklanki do ciasta plus do obtoczenia"},
+        {"name": "Proszek do pieczenia", "quantity": 6, "unit": "g, 1½ łyżeczki"},
+        {"name": "Kmin rzymski mielony", "quantity": 2, "unit": "g, 1 łyżeczka"},
+        {"name": "Sól do ciasta", "quantity": 6, "unit": "g, 1 łyżeczka; plus szczypta po smażeniu"},
+        {"name": "Piwo jasne typu lager", "quantity": 355, "unit": "ml, 1 butelka lub puszka 12 oz"},
+        {"name": "Olej roślinny do głębokiego smażenia", "quantity": 1500, "unit": "ml, wypełnienie garnka do głębokości około 7,5 cm; wchłonięta ilość zmienna"},
+        {"name": "Dojrzałe pomidory", "quantity": 900, "unit": "g, około 2 lb, bez twardych rdzeni"},
+        {"name": "Cebula żółta", "quantity": 35, "unit": "g, ¼ średniej sztuki"},
+        {"name": "Czosnek", "quantity": 6, "unit": "ząbków"},
+        {"name": "Kolendra świeża", "quantity": 10, "unit": "g, 5 gałązek"},
+        {"name": "Serrano", "quantity": 1, "unit": "sztuka ze świeżymi pestkami; dobrać ostrość"},
+        {"name": "Cynamon mielony", "quantity": 1, "unit": "g, ½ łyżeczki"}
+      ],
+      "nutrition": {"kcalPerServingEstimate": 520, "basis": "Szacunek własny: około 520 kcal na jedną z 6 porcji, oparty na gramaturach Food Network, serze, mące, piwie, pomidorowym sosie i orientacyjnie 10 g oleju wchłoniętego na sztukę. Źródło nie wyświetla wartości odżywczych w czytelnej karcie; masa wchłoniętego oleju i użyty ser mogą zmienić wynik o ponad 100 kcal na sztukę."},
+      "deviceVariants": [{"device": "Grill/piekarnik i garnek do głębokiego smażenia", "status": "Źródłowy wariant Food Network — piwne ciasto, nie tradycyjna piankowa panierka jajeczna", "stepTimersMinutes": {"2":10}, "steps": [
+        "Ustaw ruszt przy górnym elemencie grilla/piekarnika i rozgrzej grill do wysokiej temperatury. Wyłóż blachę folią. Ułóż poblano na blasze i opiekaj około 10 minut, od czasu do czasu obracając szczypcami, aż skórka będzie mocno sczerniała ze wszystkich stron.",
+        "Przełóż gorące papryki do miski, szczelnie przykryj i pozostaw na 10 minut. Para ułatwi zdjęcie skórki. Po przestudzeniu delikatnie zetrzyj zwęgloną skórę, nie rozrywając miąższu.",
+        "Małym nożem wykonaj wzdłuż każdej papryki nacięcie tworzące kieszeń. Ostrożnie usuń pestki i błony. Oprzyj paprykę na desce, aby nie pękła. Wsuń kawałek sera do około ⅔ objętości kieszeni; jeśli ser wystaje, skróć go.",
+        "Zamknij rozcięcie długą wykałaczką lub małym drewnianym patyczkiem, który będzie wystawał poza paprykę i da się później wyjąć. W misce wymieszaj mąkę, proszek do pieczenia, kmin oraz sól. Wlej piwo i mieszaj tylko do gładkiego ciasta o konsystencji gęstej śmietany.",
+        "W ciężkim, szerokim garnku wlej olej do głębokości około 7,5 cm. Zostaw dużo wolnej przestrzeni nad olejem. Podgrzewaj do 185°C; temperaturę kontroluj termometrem do głębokiego smażenia. Nie zostawiaj rozgrzanego oleju bez nadzoru i nie dolewaj mokrych składników.",
+        "Wsyp trochę mąki na talerz. Osusz poblano, obtocz każdą w cienkiej warstwie mąki, strzep nadmiar, potem zanurz w cieście. Smaż po 2–3 sztuki, zależnie od wielkości garnka, około 4 minuty łącznie, obracając raz, aż panierka będzie równomiernie złota i chrupiąca.",
+        "Wyjmij szczypcami na blachę wyłożoną papierem. Odsącz, posyp szczyptą soli i ostrożnie usuń patyczki. Powtórz z pozostałymi paprykami. Jeśli panierka rumieni się zbyt szybko, zmniejsz ogień i wróć do 185°C przed kolejną partią.",
+        "Aby przygotować sos, zmiksuj pomidory, ćwiartkę cebuli, czosnek, kolendrę, serrano, sól i cynamon na gładko. Przelej do rondla, zagotuj, po czym zmniejsz ogień i gotuj około 10 minut, aż lekko zgęstnieje.",
+        "Na talerzu rozprowadź porcję gorącego sosu i połóż na nim jedną paprykę. Podawaj natychmiast, gdy ser jest gorący i miękki."
+      ]}],
+      "coverageGaps": ["Food Network stosuje piwne ciasto i sam opis zaznacza, że w Meksyku zwykle stosuje się puszystą panierkę jajeczną; wpis jest jawnie wariantem adaptowanym, nie klasyczną wersją.", "Źródło nie pokazuje kcal. Szacunek zakłada około 10 g oleju wchłoniętego na paprykę; trzeba zważyć olej przed i po smażeniu lub oznaczyć kalorie szerokim zakresem.", "Brak potwierdzonego air fryer: głębokie smażenie i mokre piwne ciasto nie są bezpośrednio przenoszone do koszyka. Grill oraz płyta są jedynymi źródłowymi urządzeniami."],
+      "sources": [{"title": "Chiles Rellenos", "publisher": "Food Network Kitchen", "url": "https://www.foodnetwork.com/recipes/food-network-kitchen/chiles-rellenos-recipe-2117978", "accessDate": "2026-12-09", "usedFor": ["składniki", "czas i metoda grillowania papryk", "piwne ciasto, temperatura smażenia i sos"]}]
+    }
+  ]
+}

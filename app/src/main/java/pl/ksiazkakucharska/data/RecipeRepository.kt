@@ -1,6 +1,11 @@
 package pl.ksiazkakucharska.data
 
 import androidx.room.withTransaction
+import java.security.MessageDigest
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.flow.flowOn
+import kotlinx.coroutines.withContext
+import pl.ksiazkakucharska.data.local.CatalogRevisionEntity
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.map
 import pl.ksiazkakucharska.data.local.CookbookDatabase
@@ -26,32 +31,85 @@ import pl.ksiazkakucharska.domain.catalog.RecipeIngredient
 import pl.ksiazkakucharska.domain.catalog.RecipeSource
 import pl.ksiazkakucharska.domain.catalog.RecipeStep
 
-class RecipeRepository(private val database: CookbookDatabase) {
+class RecipeRepository(internal val database: CookbookDatabase) {
     private val dao = database.recipeDao()
+    private val recipesFlow = dao.observeChanges().map { snapshotRecipes() }.flowOn(Dispatchers.IO)
 
-    fun observeRecipes(): Flow<List<Recipe>> = dao.observeRecipes().map { rows ->
-        val recipes = mutableListOf<Recipe>()
-        for (row in rows) readRecipe(row.id)?.let(recipes::add)
-        recipes
+    fun observeRecipes(): Flow<List<Recipe>> = recipesFlow
+
+    suspend fun snapshotRecipes(): List<Recipe> = database.withTransaction { readCatalog(false) }
+
+    // APK updates replace the bundled assets. On a normal launch avoid loading any JSON at all.
+    suspend fun seedBuiltIns(revision: String, load: () -> List<Recipe>) = withContext(Dispatchers.IO) {
+        require(revision.isNotBlank())
+        val marker = CatalogRevisionEntity(digest = "apk:$revision")
+        if (dao.revision() != marker.digest) synchronizeBuiltIns(load().filterNot { it.isUserCreated }, marker)
     }
 
-    suspend fun snapshotRecipes(): List<Recipe> = dao.getAllRecipeRows().mapNotNull { readRecipe(it.id) }
+    suspend fun seedBuiltIns(recipes: List<Recipe>) = withContext(Dispatchers.Default) {
+        val bundled = recipes.filterNot { it.isUserCreated }
+        if (bundled.isEmpty()) return@withContext
+        val digest = MessageDigest.getInstance("SHA-256")
+        bundled.forEach { digest.update(it.toString().toByteArray()) }
+        val revision = CatalogRevisionEntity(digest = digest.digest().joinToString("") { "%02x".format(it) })
+        synchronizeBuiltIns(bundled, revision)
+    }
 
-    suspend fun seedIfEmpty(recipes: List<Recipe>) {
+    private suspend fun synchronizeBuiltIns(bundled: List<Recipe>, revision: CatalogRevisionEntity) {
+        require(bundled.isNotEmpty())
         database.withTransaction {
-            if (dao.getAllRecipeRows().isEmpty()) {
-                recipes.forEach { writeRecipe(it) }
-            }
+            if (dao.revision() == revision.digest) return@withTransaction
+            val personal = dao.getRecipes(false).filter { it.isUserCreated }.map { it.id }.toSet()
+            writeRecipes(bundled.filterNot { it.id in personal })
+            CookbookCoordinator(this@RecipeRepository).refreshShopping()
+            dao.setRevision(revision)
         }
     }
 
-    suspend fun save(recipe: Recipe) {
-        database.withTransaction { writeRecipe(recipe) }
+    suspend fun save(recipe: Recipe) = database.withTransaction {
+        require(recipe.isUserCreated && dao.getRecipe(recipe.id)?.isUserCreated != false)
+        writeRecipes(listOf(recipe))
+        CookbookCoordinator(this@RecipeRepository).refreshShopping()
     }
 
-    suspend fun delete(recipeId: String) = dao.deleteRecipe(recipeId)
+    suspend fun delete(recipeId: String) = database.withTransaction {
+        dao.deleteRecipe(recipeId)
+        CookbookCoordinator(this@RecipeRepository).refreshShopping()
+    }
 
-    private suspend fun writeRecipe(recipe: Recipe) {
+    // Always called inside a transaction. Keep the parent row to preserve favorites and shopping plans.
+    internal suspend fun writeRecipes(recipes: List<Recipe>) {
+        if (recipes.isEmpty()) return
+        val rows = recipes.map(::toRows)
+        recipes.map { it.id }.chunked(500).forEach { ids ->
+            dao.clearCuisines(ids)
+            dao.clearIngredients(ids)
+            dao.clearSources(ids)
+            dao.clearVariants(ids)
+            dao.clearMediaSources(ids)
+        }
+        dao.putRecipes(rows.map { it.recipe })
+        dao.putCuisines(rows.flatMap { it.cuisines })
+        dao.putIngredients(rows.flatMap { it.ingredients })
+        dao.putVariants(rows.flatMap { it.variants })
+        dao.putSettings(rows.flatMap { it.settings })
+        dao.putSteps(rows.flatMap { it.steps })
+        dao.putSources(rows.flatMap { it.sources })
+        dao.putMediaSources(rows.flatMap { it.media })
+    }
+
+    private data class Rows(
+        val recipe: RecipeEntity,
+        val cuisines: List<RecipeCuisineEntity>,
+        val ingredients: List<RecipeIngredientEntity>,
+        val variants: List<PreparationVariantEntity>,
+        val settings: List<DeviceSettingEntity>,
+        val steps: List<PreparationStepEntity>,
+        val sources: List<RecipeSourceEntity>,
+        val media: List<MediaSourceEntity>,
+    )
+
+    private fun toRows(recipe: Recipe): Rows {
         val recipeRow = RecipeEntity(
             id = recipe.id,
             title = recipe.title,
@@ -62,6 +120,8 @@ class RecipeRepository(private val database: CookbookDatabase) {
             cookingMinutes = recipe.cookingMinutes,
             notes = recipe.notes,
             isUserCreated = recipe.isUserCreated,
+            sourceKcalPerServing = recipe.sourceKcalPerServing,
+            calorieBasis = recipe.calorieBasis,
         )
         val cuisines = recipe.cuisines.map { RecipeCuisineEntity(recipe.id, it.name) }
         val ingredients = recipe.ingredients.mapIndexed { index, item ->
@@ -111,89 +171,102 @@ class RecipeRepository(private val database: CookbookDatabase) {
                 variant.source?.let { add(it.toEntity("${recipe.id}-${variant.id}-source", recipe.id, variant.id)) }
             }
         }
-        val media = recipe.mediaSources.map { source ->
-            MediaSourceEntity(
-                id = source.id,
-                recipeId = recipe.id,
-                title = source.title,
-                localPath = source.localPath,
-                url = source.url,
-                publisher = source.publisher,
-                license = source.license,
-                permissionStatus = source.permissionStatus.name,
-                usageNote = source.usageNote,
-                accessDate = source.accessDate,
-            )
-        }
-        dao.replaceRecipe(recipeRow, cuisines, ingredients, variants, settings, steps, sources, media)
+        val media = recipe.mediaSources.map { it.toMediaEntity(recipe.id) }
+        return Rows(recipeRow, cuisines, ingredients, variants, settings, steps, sources, media)
     }
 
-    private suspend fun readRecipe(id: String): Recipe? {
-        val row = dao.getRecipe(id) ?: return null
-        val variants = dao.getPreparationVariants(id).mapNotNull { variant ->
-            val device = enumOrNull<PreparationDevice>(variant.device) ?: return@mapNotNull null
-            val settingRows = dao.getDeviceSettings(variant.id)
-            val stepRows = dao.getSteps(variant.id)
-            val stepList = stepRows.map { step ->
-                RecipeStep(step.stepOrder, step.instruction, step.durationMinutes, step.temperatureCelsius, step.tip)
+    private fun MediaSource.toMediaEntity(recipeId: String) = MediaSourceEntity(
+        id = id,
+        recipeId = recipeId,
+        title = title,
+        localPath = localPath,
+        url = url,
+        publisher = publisher,
+        license = license,
+        permissionStatus = permissionStatus.name,
+        usageNote = usageNote,
+        accessDate = accessDate,
+    )
+
+    internal suspend fun readCatalog(selectedOnly: Boolean): List<Recipe> {
+        val recipes = dao.getRecipes(selectedOnly)
+        if (recipes.isEmpty()) return emptyList()
+        val cuisines = dao.getCuisines(selectedOnly).groupBy { it.recipeId }
+        val ingredients = dao.getIngredients(selectedOnly).groupBy { it.recipeId }
+        val variantsByRecipe = dao.getVariants(selectedOnly).groupBy { it.recipeId }
+        val settings = dao.getSettings(selectedOnly).groupBy { it.variantId }
+        val steps = dao.getSteps(selectedOnly).groupBy { it.variantId }
+        val sources = dao.getSources(selectedOnly).groupBy { it.recipeId }
+        val mediaSources = dao.getMediaSources(selectedOnly).groupBy { it.recipeId }
+        return recipes.mapNotNull recipe@ { row ->
+            val id = row.id
+            val variants = variantsByRecipe[id].orEmpty().mapNotNull { variant ->
+                val device = enumOrNull<PreparationDevice>(variant.device) ?: return@mapNotNull null
+                val settingRows = settings[variant.id].orEmpty()
+                val stepRows = steps[variant.id].orEmpty()
+                val stepList = stepRows.map { step ->
+                    RecipeStep(step.stepOrder, step.instruction, step.durationMinutes, step.temperatureCelsius, step.tip)
+                }
+                val source = sources[id].orEmpty().firstOrNull { it.variantId == variant.id }?.toDomain()
+                PreparationVariant(
+                    id = variant.id,
+                    device = device,
+                    title = variant.title,
+                    totalMinutes = variant.totalMinutes,
+                    minimumMinutes = variant.minimumMinutes,
+                    maximumMinutes = variant.maximumMinutes,
+                    temperatureCelsius = variant.temperatureCelsius,
+                    preheatMinutes = variant.preheatMinutes,
+                    deviceModel = variant.deviceModel,
+                    verification = enumOrNull<PreparationVerification>(variant.verificationStatus)
+                        ?: PreparationVerification.UNVERIFIED,
+                    settings = settingRows.map { DeviceSetting(it.name, it.value) },
+                    steps = stepList,
+                    source = source,
+                )
             }
-            val source = dao.getSources(id).firstOrNull { it.variantId == variant.id }?.toDomain()
-            PreparationVariant(
-                id = variant.id,
-                device = device,
-                title = variant.title,
-                totalMinutes = variant.totalMinutes,
-                minimumMinutes = variant.minimumMinutes,
-                maximumMinutes = variant.maximumMinutes,
-                temperatureCelsius = variant.temperatureCelsius,
-                preheatMinutes = variant.preheatMinutes,
-                deviceModel = variant.deviceModel,
-                verification = enumOrNull<PreparationVerification>(variant.verificationStatus)
-                    ?: PreparationVerification.UNVERIFIED,
-                settings = settingRows.map { DeviceSetting(it.name, it.value) },
-                steps = stepList,
-                source = source,
-            )
+            val category = enumOrNull<RecipeCategory>(row.category) ?: return@recipe null
+            Recipe(
+                id = row.id,
+                title = row.title,
+                description = row.description,
+                category = category,
+                cuisines = cuisines[id].orEmpty().mapNotNull { enumOrNull<Cuisine>(it.cuisine) }.toSet(),
+                servings = row.servings,
+                preparationMinutes = row.preparationMinutes,
+                cookingMinutes = row.cookingMinutes,
+                ingredients = ingredients[id].orEmpty().mapNotNull { ingredient ->
+                    val unit = enumOrNull<IngredientUnit>(ingredient.unit) ?: return@mapNotNull null
+                    RecipeIngredient(
+                        name = ingredient.name,
+                        quantity = ingredient.quantity?.toBigDecimalOrNull(),
+                        unit = unit,
+                        preparation = ingredient.preparation,
+                        optional = ingredient.optional,
+                    )
+                },
+                preparationVariants = variants,
+                notes = row.notes,
+                isUserCreated = row.isUserCreated,
+                sources = sources[id].orEmpty().filter { it.variantId == null }.map { it.toDomain() },
+                mediaSources = mediaSources[id].orEmpty().mapNotNull { media ->
+                    val permission = enumOrNull<MediaUsageStatus>(media.permissionStatus) ?: return@mapNotNull null
+                    MediaSource(
+                        id = media.id,
+                        title = media.title,
+                        localPath = media.localPath,
+                        url = media.url,
+                        publisher = media.publisher,
+                        license = media.license,
+                        permissionStatus = permission,
+                        usageNote = media.usageNote,
+                        accessDate = media.accessDate,
+                    )
+                },
+                sourceKcalPerServing = row.sourceKcalPerServing,
+                calorieBasis = row.calorieBasis,
+            ).takeIf { it.ingredients.isNotEmpty() && it.preparationVariants.isNotEmpty() }
         }
-        val category = enumOrNull<RecipeCategory>(row.category) ?: return null
-        return Recipe(
-            id = row.id,
-            title = row.title,
-            description = row.description,
-            category = category,
-            cuisines = dao.getCuisines(id).mapNotNull { enumOrNull<Cuisine>(it.cuisine) }.toSet(),
-            servings = row.servings,
-            preparationMinutes = row.preparationMinutes,
-            cookingMinutes = row.cookingMinutes,
-            ingredients = dao.getIngredients(id).mapNotNull { ingredient ->
-                val unit = enumOrNull<IngredientUnit>(ingredient.unit) ?: return@mapNotNull null
-                RecipeIngredient(
-                    name = ingredient.name,
-                    quantity = ingredient.quantity?.toBigDecimalOrNull(),
-                    unit = unit,
-                    preparation = ingredient.preparation,
-                    optional = ingredient.optional,
-                )
-            },
-            preparationVariants = variants,
-            notes = row.notes,
-            isUserCreated = row.isUserCreated,
-            sources = dao.getSources(id).filter { it.variantId == null }.map { it.toDomain() },
-            mediaSources = dao.getMediaSources(id).mapNotNull { media ->
-                val permission = enumOrNull<MediaUsageStatus>(media.permissionStatus) ?: return@mapNotNull null
-                MediaSource(
-                    id = media.id,
-                    title = media.title,
-                    localPath = media.localPath,
-                    url = media.url,
-                    publisher = media.publisher,
-                    license = media.license,
-                    permissionStatus = permission,
-                    usageNote = media.usageNote,
-                    accessDate = media.accessDate,
-                )
-            },
-        ).takeIf { it.ingredients.isNotEmpty() && it.preparationVariants.isNotEmpty() }
     }
 
     private fun RecipeSource.toEntity(id: String, recipeId: String, variantId: String?) = RecipeSourceEntity(

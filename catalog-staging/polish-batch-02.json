@@ -1,0 +1,83 @@
+{
+  "batchId": "polish-02",
+  "purpose": "Druga źródłowa partia uzupełniająca kuchnię polską; dane staged, jeszcze bez integracji.",
+  "cuisine": "Polska",
+  "recipes": [
+    {
+      "id": "polish-zurek-staropolski-01",
+      "title": "Żurek staropolski z białą kiełbasą i boczkiem",
+      "category": "Zupy",
+      "yield": {"quantity": 2000, "unit": "ml orientacyjnie"},
+      "servings": 8,
+      "sourceTimesMinutes": {"preparation": 60, "cookingMin": 25, "cookingMax": 40, "status": "Czas bez gotowania bulionu od podstaw; bulion warzywny można przygotować wcześniej."},
+      "ingredients": [
+        {"name": "Bulion warzywny", "quantity": 1000, "unit": "ml"}, {"name": "Zakwas żytni", "quantity": 300, "unit": "ml", "range": {"min": 300, "max": 500}, "preparation": "wymieszać całość z mąką przed dolaniem"}, {"name": "Biała kiełbasa parzona", "quantity": 330, "unit": "g", "preparation": "około 3 sztuki; wpisać rzeczywistą masę każdej sztuki"}, {"name": "Boczek wędzony surowy", "quantity": 350, "unit": "g", "preparation": "bez skóry, kostka"}, {"name": "Chrzan tarty", "quantity": 1, "unit": "łyżka"}, {"name": "Czosnek", "quantity": 5, "unit": "g"}, {"name": "Śmietanka 30–36%", "quantity": 45, "unit": "ml", "optional": true}, {"name": "Majeranek", "quantity": 1, "unit": "łyżka"}, {"name": "Ziele angielskie", "quantity": 2, "unit": "ziarna"}, {"name": "Liść laurowy", "quantity": 1, "unit": "szt."}, {"name": "Jajko na twardo", "quantity": null, "unit": "do podania, osobno"}
+      ],
+      "nutrition": {"kcalPerServingEstimate": 380, "estimateRangeKcal": {"min": 320, "max": 430}, "basis": "Szacunek na 250 ml z gramatur bazowych; zależy szczególnie od rodzaju boczku, kiełbasy, zakwasu i dodatku śmietanki. Strona źródłowa pokazuje 251 kcal/100 ml, co uznano za niewiarygodne i nie użyto do wyliczenia."},
+      "deviceVariants": [{"device": "Garnek", "status": "Źródłowy wariant", "steps": ["Jeśli bulion nie jest gotowy, przygotuj go wcześniej i odcedź. Pokrój boczek w drobną kostkę. Pokrój białą kiełbasę w plasterki grubości do 1 cm.", "Wytapiaj boczek w garnku na małym lub średnim ogniu przez 5–10 minut, aż lekko się zarumieni. Dodaj kiełbasę i smaż jeszcze około 5 minut.", "Wlej gorący bulion. Dodaj majeranek, ziele angielskie, liść laurowy i obrany ząbek czosnku. Przykryj i gotuj łagodnie około 10 minut.", "Wymieszaj zakwas z osiadłą mąką, wlej początkowo 300 ml i dodaj chrzan. Doprowadź do krótkiego zagotowania i gotuj bez przykrycia na minimalnym ogniu około 2 minut. Spróbuj; dolej więcej zakwasu tylko jeśli chcesz kwaśniejszy, gęstszy żurek.", "Wyłącz palnik i dodaj śmietankę albo pomiń ją. Podawaj z osobno ugotowanym jajkiem na twardo, natką i pieczywem. Nie gotuj długo po dodaniu śmietanki."]}],
+      "coverageGaps": ["Wyliczona kaloryczność to szacunek; źródłowa wartość na 100 ml jest ewidentnie niespójna z typowym składem i wymaga niezależnego pomiaru.", "Masa kiełbasy i porcja jajka zmieniają kcal; jajko i pieczywo nie są wliczone.", "Brak wariantów urządzeń innych niż garnek; bulion wymaga osobnego przepisu."],
+      "sources": [{"title": "Żurek staropolski", "publisher": "AniaGotuje.pl", "url": "https://aniagotuje.pl/przepis/zurek-staropolski", "accessDate": "2026-12-09", "usedFor": ["składniki", "ilości zakwasu", "metoda", "czasy poszczególnych etapów", "wydajność"]}]
+    },
+    {
+      "id": "polish-barszcz-czerwony-01",
+      "title": "Barszcz czerwony na burakach",
+      "category": "Zupy",
+      "yield": {"quantity": 1700, "unit": "ml czystego barszczu"},
+      "servings": 7,
+      "sourceTimesMinutes": {"preparation": 30, "cookingMin": 180, "cookingMax": 180, "status": "Łączny czas zawiera 2 godziny gotowania bulionu i 1 godzinę barszczu; użycie gotowego bulionu skraca pracę."},
+      "ingredients": [
+        {"name": "Bulion warzywny lub drobiowy", "quantity": 2000, "unit": "ml", "preparation": "jeśli gotowany od podstaw, osobny etap"}, {"name": "Buraki ćwikłowe", "quantity": 1000, "unit": "g", "preparation": "obrane, przekrojone i pokrojone w grube plastry"}, {"name": "Czosnek", "quantity": 2, "unit": "ząbki"}, {"name": "Grzyby suszone", "quantity": 2, "unit": "szt."}, {"name": "Majeranek", "quantity": 1, "unit": "łyżeczka"}, {"name": "Cukier", "quantity": 1, "unit": "łyżeczka"}, {"name": "Ocet", "quantity": 15, "unit": "ml"}, {"name": "Sól i pieprz", "quantity": null, "unit": "do smaku"}
+      ],
+      "nutrition": {"kcalPer100mlSource": 25, "kcalPerServingEstimate": 61, "basis": "Źródłowe 25 kcal/100 ml, porcja obliczona jako 245 ml z 1700 ml końcowej wydajności; ziemniaki/okrasa i dodatki nie wliczone."},
+      "deviceVariants": [{"device": "Garnek", "status": "Źródłowy wariant", "steps": ["Przygotuj 2 litry klarownego bulionu warzywnego lub drobiowego. Jeśli gotujesz go od podstaw, potraktuj to jako oddzielny przepis; barszcz ma własny etap po przecedzeniu wywaru.", "Dodaj obrane i pokrojone buraki, czosnek oraz suszone grzyby do gorącego bulionu. Przykryj i doprowadź do lekkiego wrzenia.", "Zmniejsz moc palnika tak, aby barszcz tylko delikatnie mrugał. Gotuj około godziny, aż buraki będą miękkie; gwałtowne wrzenie może osłabić kolor.", "Przecedź wywar bez ugniatania buraków. Dodaj majeranek i doprowadź do smaku.", "Wyłącz palnik. Dodaj ocet i cukier stopniowo, spróbuj i dopraw solą oraz pieprzem. Nie gotuj długo po dodaniu kwasu. Podawaj czysty albo z osobno ugotowanymi ziemniakami."]}],
+      "coverageGaps": ["Wartość kcal źródłowa dotyczy czystego barszczu; wariant z bulionem drobiowym może mieć inną wartość.", "Nie ma wariantu urządzenia innego niż garnek; ziemniaki i okrasa są poza tym rekordem."],
+      "sources": [{"title": "Barszcz czerwony", "publisher": "AniaGotuje.pl", "url": "https://aniagotuje.pl/przepis/barszcz-czerwony", "accessDate": "2026-12-09", "usedFor": ["składniki", "wydajność", "kcal/100 ml", "metoda i czasy"]}]
+    },
+    {
+      "id": "polish-rosol-chicken-01",
+      "title": "Rosół z kurczaka lub kury",
+      "category": "Zupy",
+      "yield": {"quantity": 2000, "unit": "ml klarownego wywaru"},
+      "servings": 8,
+      "sourceTimesMinutes": {"preparation": 20, "cookingMin": 60, "cookingMax": 180, "status": "Kurczak około 60–90 min; kura 120–180 min. Makaron nie wliczony."},
+      "ingredients": [
+        {"name": "Cały kurczak lub kura", "quantity": 1, "unit": "szt.", "massGrams": 1500, "massStatus": "Źródło podaje około 1,5 kg; użytkownik powinien wpisać rzeczywistą masę i rodzaj ptaka."}, {"name": "Marchew", "quantity": 400, "unit": "g"}, {"name": "Korzeń pietruszki", "quantity": 100, "unit": "g"}, {"name": "Cebula", "quantity": 130, "unit": "g"}, {"name": "Por", "quantity": 100, "unit": "g"}, {"name": "Seler korzeniowy", "quantity": 150, "unit": "g"}, {"name": "Czosnek", "quantity": 2, "unit": "duże ząbki"}, {"name": "Woda", "quantity": 2000, "unit": "ml"}, {"name": "Natka pietruszki lub lubczyk", "quantity": null, "unit": "garść"}, {"name": "Liść laurowy", "quantity": 2, "unit": "szt."}, {"name": "Ziele angielskie", "quantity": 3, "unit": "ziarna"}, {"name": "Pieprz ziarnisty", "quantity": 1, "unit": "łyżeczka"}, {"name": "Sól", "quantity": 2, "unit": "łyżeczki"}
+      ],
+      "nutrition": {"kcalPer100mlSource": 39, "kcalPerServingEstimate": 98, "basis": "Źródłowe 39 kcal/100 ml; porcja 250 ml. Nie obejmuje makaronu, mięsa z talerza ani dodatkowej marchewki."},
+      "deviceVariants": [{"device": "Garnek", "status": "Źródłowy wariant", "steps": ["Opcjonalnie mocz ptaka w zimnej wodzie około 2 godzin. Usuń kuper i nadmiar tłuszczu z podbrzusza. Zagotuj 2 litry wody, włóż kurczaka i po około 2 minutach odlej mętną wodę.", "Umyj i przygotuj warzywa. Przekrój cebulę i przypiecz na suchej patelni lub nad palnikiem. Włóż warzywa, czosnek i przypieczoną cebulę do garnka.", "Dodaj liście laurowe, ziele angielskie, pieprz i świeżą zimną wodę. Przykryj, doprowadź do wrzenia, potem zmniejsz moc, by wywar tylko lekko mrugał.", "Gotuj kurczaka około 60–90 minut albo kurę około 2–3 godzin. Nie dopuszczaj do gwałtownego wrzenia; sprawdzaj miękkość mięsa. Przy cięższej kurze dolej około 500 ml wody, jeśli wywar nadmiernie odparuje.", "Wyjmij mięso i warzywa. Przecedź wywar przez sitko, spróbuj i dopraw solą. Podawaj z makaronem lub innym dodatkiem liczonym oddzielnie."]}],
+      "coverageGaps": ["Masa ptaka wpływa na ilość mięsa i tłuszczu; potrzebne pole rzeczywistej masy i odróżnienie kury od kurczaka.", "Wartość kcal dotyczy samego wywaru, nie porcji z makaronem ani mięsem.", "Brak wariantów urządzeń innych niż garnek."],
+      "sources": [{"title": "Rosół z kury", "publisher": "AniaGotuje.pl", "url": "https://aniagotuje.pl/przepis/rosol-z-kury", "accessDate": "2026-12-09", "usedFor": ["składniki i masy", "kcal/100 ml", "wydajność", "czasy kurczaka i kury", "metoda"]}]
+    },
+    {
+      "id": "polish-kopytka-01",
+      "title": "Kopytka ziemniaczane",
+      "category": "Dodatki",
+      "yield": {"quantity": 1230, "unit": "g gotowych kopytek"},
+      "servings": 4,
+      "sourceTimesMinutes": {"preparation": 40, "cookingMin": 15, "cookingMax": 20},
+      "ingredients": [
+        {"name": "Ziemniaki ugotowane", "quantity": 1000, "unit": "g", "preparation": "waga po ugotowaniu; źródło zaleca około 1400 g surowych przed obraniem"}, {"name": "Mąka pszenna tortowa", "quantity": 230, "unit": "g", "approximate": true}, {"name": "Jajko", "quantity": 1, "unit": "małe lub średnie"}, {"name": "Sól", "quantity": 1, "unit": "płaska łyżeczka"}
+      ],
+      "nutrition": {"kcalPer100gSource": 137, "kcalPerServingEstimate": 421, "basis": "Źródłowe 137 kcal/100 g i 1230 g wydajności; jedna z czterech równych porcji to około 307 g. Sos i bułka tarta nie wliczone."},
+      "deviceVariants": [{"device": "Garnek", "status": "Źródłowy wariant", "steps": ["Ugotuj ziemniaki do miękkości. Odcedź, odparuj przez minutę na małym ogniu i przeciśnij przez praskę, najlepiej jeszcze ciepłe. Odważ 1 kg gotowej masy.", "Przesiej mąkę na stolnicę. Dodaj ziemniaki, jajko i sól. Szybko zagnieć elastyczne ciasto; jeśli ziemniaki są kleiste, dodawaj mąkę stopniowo, bo jej nadmiar utwardzi kluski.", "Zagotuj duży garnek osolonej wody. Podziel ciasto na części, z każdej uformuj wałek grubości około 2 cm i pokrój na kawałki długości 1,5–2 cm.", "Wkładaj kluski partiami do wrzątku. Od razu ostrożnie zamieszaj, by nie przykleiły się do dna.", "Gdy wypłyną na powierzchnię, gotuj jeszcze około 90 sekund. Wyłów cedzakiem i odsącz. Powtarzaj z kolejnymi partiami; podawaj z sosem lub osobno wybraną okrasą."]}],
+      "coverageGaps": ["Kcal jest na 100 g; na porcję użyto orientacyjnej masy z podanej wydajności.", "Brak wariantów urządzeń innych niż garnek."],
+      "sources": [{"title": "Kopytka", "publisher": "AniaGotuje.pl", "url": "https://aniagotuje.pl/przepis/tradycyjne-kopytka-z-bulka-tarta", "accessDate": "2026-12-09", "usedFor": ["składniki", "wydajność", "kcal/100 g", "proporcje i metoda"]}]
+    },
+    {
+      "id": "polish-pork-schnitzel-01",
+      "title": "Kotlety schabowe panierowane",
+      "category": "Dania główne",
+      "yield": {"quantity": 4, "unit": "kotlety"},
+      "servings": 4,
+      "sourceTimesMinutes": {"preparation": 10, "cookingMin": 20, "cookingMax": 20},
+      "ingredients": [
+        {"name": "Schab środkowy", "quantity": 4, "unit": "plastry", "thicknessCm": 1.5, "massPerPieceGrams": null, "weightStatus": "Źródło nie podaje masy plastra; wpisać osobną masę każdego kotleta przed panierowaniem."}, {"name": "Jajka", "quantity": 2, "unit": "duże"}, {"name": "Bułka tarta", "quantity": 80, "unit": "g", "approximate": true}, {"name": "Smalec wieprzowy", "quantity": null, "unit": "do smażenia; ilość wchłonięta zmienna"}, {"name": "Sól i pieprz", "quantity": 0.5, "unit": "płaskiej łyżeczki każdego"}
+      ],
+      "nutrition": {"kcalPer100gSource": 259, "kcalPerServingEstimate": 390, "basis": "Źródłowe 259 kcal/100 g; porcja 150 g gotowego kotleta daje około 389 kcal. Wartość zmienia masa mięsa, panierka i wchłonięty smalec; dodatki wyłączone."},
+      "deviceVariants": [{"device": "Patelnia", "status": "Źródłowy wariant", "steps": ["Osusz plastry schabu. Ułóż każdy między warstwami folii lub pergaminu i rozbij tłuczkiem równomiernie do grubości około 7 mm. Zważ każdy kawałek osobno, jeśli chcesz dopasować kalorie.", "Roztrzep jajka w głębokim talerzu, bułkę tartą wsyp do drugiego. Oprósz kotlety solą i pieprzem.", "Rozgrzej patelnię z grubym dnem. Dodaj tyle smalcu, aby po roztopieniu pokrył dno. Każdy kotlet zanurz w jajku, następnie od razu cienko obtocz w bułce.", "Smaż po jednym lub dwa na raz, około 2 minut z każdej strony, do złocistej panierki. Koryguj moc: panierka nie może gwałtownie ciemnieć ani pozostawać blada.", "Po każdej partii usuń przypalone okruszki i uzupełnij tłuszcz. Sprawdź najgrubszy kotlet w środku; podawaj od razu z wybranymi dodatkami, które dolicza się osobno."]}],
+      "coverageGaps": ["Źródło podaje grubość, ale nie masę plastrów; aplikacja musi umożliwiać wpisanie wagi każdego kotleta.", "Kcal/100 g jest wartością źródłową, kcal na porcję jest szacunkiem dla 150 g gotowego kotleta.", "Brak wariantów urządzeń innych niż patelnia."],
+      "sources": [{"title": "Kotlety schabowe", "publisher": "AniaGotuje.pl", "url": "https://aniagotuje.pl/przepis/kotlety-schabowe", "accessDate": "2026-12-09", "usedFor": ["składniki", "kcal/100 g", "czas", "grubość mięsa i metoda"]}]
+    }
+  ],
+  "batchStatus": "5 rekordów roboczych ze źródłami. Kaloryczność żurku jest szacowana z gramatur, ponieważ źródłowa wartość na 100 ml jest niewiarygodna. Warianty urządzeń inne niż źródłowo opisane pozostają luką. Nie integrować do aplikacji przed kontrolą braków."
+}

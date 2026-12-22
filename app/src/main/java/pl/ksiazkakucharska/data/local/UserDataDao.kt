@@ -5,6 +5,7 @@ import androidx.room.Insert
 import androidx.room.OnConflictStrategy
 import androidx.room.Query
 import androidx.room.Transaction
+import androidx.room.Upsert
 import kotlinx.coroutines.flow.Flow
 
 @Dao
@@ -59,14 +60,32 @@ interface UserDataDao {
     @Query("DELETE FROM shopping_recipe_selections")
     suspend fun clearShoppingRecipeSelections()
 
-    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    @Transaction
+    suspend fun clearShoppingList() {
+        clearShoppingItems()
+        clearShoppingRecipeSelections()
+    }
+
+    @Upsert
     suspend fun putShoppingRecipeSelections(items: List<ShoppingRecipeSelectionEntity>)
 
-    @Transaction
-    suspend fun replaceShoppingRecipeSelections(items: List<ShoppingRecipeSelectionEntity>) {
-        clearShoppingRecipeSelections()
-        putShoppingRecipeSelections(items)
-    }
+    @Query("SELECT * FROM shopping_omissions")
+    suspend fun getOmissions(): List<ShoppingOmissionEntity>
+
+    @Insert(onConflict = OnConflictStrategy.IGNORE)
+    suspend fun putOmissions(items: List<ShoppingOmissionEntity>)
+
+    @Query("DELETE FROM shopping_omissions WHERE recipeId = :recipeId")
+    suspend fun restoreOmissions(recipeId: String)
+
+    @Query("SELECT * FROM shopping_adjustments")
+    suspend fun getAdjustments(): List<ShoppingAdjustmentEntity>
+
+    @Upsert
+    suspend fun putAdjustments(items: List<ShoppingAdjustmentEntity>)
+
+    @Query("DELETE FROM shopping_adjustments WHERE needId = :id")
+    suspend fun removeAdjustment(id: String)
 
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun putFavorites(items: List<FavoriteEntity>)

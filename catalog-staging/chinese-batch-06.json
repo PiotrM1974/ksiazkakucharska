@@ -1,0 +1,87 @@
+{
+  "batchId": "chinese-06",
+  "purpose": "Szósta pula chińska: krewetkowe grzanki z sezamem, morski okoń z pary oraz piersi kaczki z soją i sosem hoisin.",
+  "cuisine": "Chińska",
+  "recipes": [
+    {
+      "id": "chinese-sesame-prawn-toast-01",
+      "title": "Grzanki krewetkowe z sezamem",
+      "category": "Przystawki",
+      "yield": {"quantity": 12, "unit": "trójkątów z 3 kromek"}, "servings": 4,
+      "sourceTimesMinutes": {"preparation": 30, "chilling": 30, "cooking": 15},
+      "ingredients": [
+        {"name": "Krewetki surowe", "quantity": 200, "unit": "g, obrane i oczyszczone"}, {"name": "Czosnek", "quantity": 3, "unit": "g, 1 ząbek grubo posiekany"},
+        {"name": "Imbir", "quantity": 5, "unit": "g, 1 łyżeczka drobno startego"}, {"name": "Białko jaja", "quantity": 30, "unit": "g, z 1 jajka"},
+        {"name": "Cukier drobny", "quantity": 2, "unit": "g, ½ łyżeczki"}, {"name": "Jasny sos sojowy", "quantity": 5, "unit": "ml, 1 łyżeczka plus opcjonalnie do podania"},
+        {"name": "Dymka", "quantity": 30, "unit": "g, 2 sztuki bardzo drobno posiekane"}, {"name": "Białe pieczywo", "quantity": 90, "unit": "g, 3 kromki, bez skórki"},
+        {"name": "Olej sezamowy", "quantity": 5, "unit": "ml, cienka warstwa do posmarowania kromek"}, {"name": "Jajko", "quantity": 50, "unit": "g, 1 sztuka roztrzepana"},
+        {"name": "Ziarna sezamu", "quantity": 100, "unit": "g"}, {"name": "Olej arachidowy lub słonecznikowy", "quantity": 500, "unit": "ml do płytkiego smażenia; całkowite spożyte wchłonięcie do pomiaru"}
+      ],
+      "nutrition": {"kcalPerServingSource": 372, "basis": "BBC Good Food: 372 kcal na jedną z 4 porcji; przepis daje 12 trójkątów. Źródłowa porcja ma 0,7 g soli; sos do maczania nie jest wliczony."},
+      "deviceVariants": [{"device": "Robot kuchenny i patelnia do płytkiego smażenia", "status": "Wariant źródłowy", "stepTimersMinutes": {"2":30}, "steps": [
+        "Osusz krewetki bardzo dokładnie. Włóż do robota razem z czosnkiem, imbirem, białkiem, cukrem i jasnym sosem sojowym. Miksuj krótkimi pulsami, aż powstanie gęsta, kleista pasta, ale nie zupełnie wodnista.",
+        "Przełóż pastę do miski, dodaj drobno posiekaną dymkę i wymieszaj. Przykryj i schładzaj w lodówce przez 30 minut, aby masa stężała.",
+        "Odetnij skórki z chleba. Posmaruj jedną stronę każdej kromki cienką warstwą oleju sezamowego. Nałóż pastę krewetkową na drugą stronę, rozprowadź do samych krawędzi i wyrównaj grubość.",
+        "Posmaruj roztrzepanym jajkiem wierzch i boki pasty. Rozsyp sezam na talerzu i dociśnij każdą kromkę stroną z pastą do ziaren, aby równomiernie się przykleiły.",
+        "Wlej 2–3 cm oleju do szerokiej patelni i ogrzej do około 170–180°C. Smaż pojedynczo, najpierw stroną bez pasty w dół przez około 90 sekund.",
+        "Przewróć ostrożnie szczypcami i smaż stroną z krewetkami jeszcze 1–2 minuty, aż sezam będzie złoty, a masa z krewetek całkowicie nieprzezroczysta i gorąca. Jeśli wierzch zbyt szybko ciemnieje, zmniejsz ogień.",
+        "Odsącz na kratce lub ręczniku papierowym. Ostudź tylko tyle, by można było bezpiecznie kroić; podziel każdą kromkę na cztery trójkąty. Podawaj bez sosu albo z sosem sojowym liczonym osobno."
+      ]}],
+      "coverageGaps": ["372 kcal na porcję odpowiada 3 trójkątom z 12 sztuk, ale źródłowy sposób cięcia kromek i wchłonięty olej mogą zmieniać kcal.", "Do smażenia podano głębokość oleju, nie jego spożyte zużycie; energię należy obliczać po zważeniu oleju przed i po smażeniu, jeśli wymagana jest dokładność.", "Krewetki muszą być świeże lub prawidłowo rozmrożone i osuszone, aby pasta się trzymała. Dla bezpieczeństwa sprawdzić pełne dogrzanie środka.", "Brak wariantu air fryer lub piekarnika. Inny sposób ogrzewania zmieni zużycie oleju i wymaga osobnego testu."],
+      "sources": [{"title": "Sesame prawn toast", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/sesame-prawn-toast", "accessDate": "2026-12-09", "usedFor": ["gramatury", "372 kcal i sól", "pasta krewetkowa, chłodzenie, panierowanie sezamem i smażenie"]}]
+    },
+    {
+      "id": "chinese-steamed-sea-bass-01",
+      "title": "Morski okoń na parze z imbirem, soją i dymką",
+      "category": "Dania główne",
+      "yield": {"quantity": 4, "unit": "porcje"}, "servings": 4,
+      "sourceTimesMinutes": {"preparation": 20, "cooking": 20},
+      "ingredients": [
+        {"name": "Świeży imbir", "quantity": 30, "unit": "g, obrany i pocięty w cienkie zapałki"},
+        {"name": "Morski okoń", "quantity": 800, "unit": "g, 1 duża wypatroszona ryba bez łusek, albo 4 filety o łącznej masie około 800 g"},
+        {"name": "Jasny sos sojowy", "quantity": 15, "unit": "ml, 1 łyżka"}, {"name": "Ciemny sos sojowy", "quantity": 15, "unit": "ml, 1 łyżka"},
+        {"name": "Olej roślinny", "quantity": 15, "unit": "ml, 1 łyżka"}, {"name": "Cukier palmowy", "quantity": 4, "unit": "g, 1 łyżeczka"},
+        {"name": "Dymka", "quantity": 15, "unit": "g, 1 sztuka, ukośnie pokrojona"}, {"name": "Kolendra świeża", "quantity": 15, "unit": "g, około ½ małego pęczka"},
+        {"name": "Chili czerwone", "quantity": 5, "unit": "g, ½ sztuki drobno ukośnie pokrojonej"}, {"name": "Woda do parowania", "quantity": 30, "unit": "ml, 1 łyżka do pakietu foliowego i 1 łyżka do sosu"}
+      ],
+      "nutrition": {"kcalPerServingSource": 331, "basis": "BBC Good Food: 331 kcal na porcję z podziału na 4; 1,4 g soli. Źródło dopuszcza jedną całą rybę około 800 g albo cztery filety."},
+      "deviceVariants": [{"device": "Piekarnik z folią lub bambusowy parowar", "status": "Wariant źródłowy", "steps": [
+        "Rozgrzej piekarnik do 160°C z termoobiegiem lub 180°C bez termoobiegu. Osusz rybę papierem. Jeśli używasz całej ryby, sprawdź, czy wnętrze jest czyste, a skóra nacięta w najgrubszych miejscach, by ciepło przechodziło równomiernie.",
+        "Włóż połowę imbiru do jamy ryby. Ułóż rybę na dużym arkuszu folii aluminiowej. Podnieś boki, tworząc szczelny pakiet z miską, i wlej 15 ml wody; płyn będzie tworzył parę.",
+        "Zamknij folię tak, aby pozostawić trochę przestrzeni nad rybą, ale nie dopuścić do ucieczki pary. Piecz 15–20 minut zależnie od grubości. Ryba jest gotowa, gdy mięso w najgrubszym miejscu staje się nieprzezroczyste i łatwo odchodzi płatkami; sondą sprawdź 63°C.",
+        "Alternatywnie ustaw rybę w bambusowym parowarze nad delikatnie gotującą się wodą. Nie dopuszczaj, by woda dotykała ryby, i sprawdź gotowość w ten sam sposób; źródło nie podaje osobnego czasu dla parowaru.",
+        "Przenieś rybę na półmisek, zachowując soki z folii. W małym rondlu zagotuj oba sosy sojowe, olej, cukier palmowy i 15 ml wody, aż cukier się rozpuści i płyn zacznie bulgotać.",
+        "Rozłóż na rybie dymkę, chili, większość kolendry i pozostały imbir. Polej wrzącą mieszanką sojową, aby podgrzała aromaty. Na koniec dodaj pozostałą kolendrę i podaj z ryżem liczonym osobno."
+      ]}],
+      "coverageGaps": ["331 kcal i 1,4 g soli to wartość źródłowa na rybę z sosem; ryż do podania jest poza składnikami i kcal.", "Jedna ryba o masie 800 g daje zmienną ilość jadalnego mięsa; dla kaloryczności dokładnej wpisać faktyczną masę filetów jadalnych.", "Źródło podaje 15–20 minut dla piekarnika albo parowanie w bambusowym koszu, ale bez czasu dla parowaru. Czas zależy od grubości ryby.", "Nie ma wariantu air fryer ani multicookera. Sonda 63°C jest kryterium uzupełniającym bezpieczeństwa i oceny gotowości, nie ustawieniem producenta."],
+      "sources": [{"title": "Steamed sea bass", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/steamed-sea-bass", "accessDate": "2026-12-09", "usedFor": ["gramatura ryby i przypraw", "kcal i sól na porcję", "gotowanie w pakiecie foliowym lub parowarze", "gorący dressing sojowy"]}]
+    },
+    {
+      "id": "chinese-soy-roast-duck-hoisin-01",
+      "title": "Piersi kaczki w pięciu smakach z sosem hoisin i imbirem",
+      "category": "Dania główne",
+      "yield": {"quantity": 6, "unit": "porcji"}, "servings": 6,
+      "sourceTimesMinutes": {"preparation": 10, "marinatingMinutes": 30, "cooking": 30},
+      "ingredients": [
+        {"name": "Piersi kaczki bez kości ze skórą", "quantity": 1050, "unit": "g, 6 sztuk po około 175 g; zważ każdą sztukę osobno"},
+        {"name": "Sos sojowy", "quantity": 60, "unit": "ml, 4 łyżki"}, {"name": "Mieszanka pięciu smaków", "quantity": 6, "unit": "g, 1 czubata łyżeczka"},
+        {"name": "Miód jasny", "quantity": 30, "unit": "g, 2 łyżki"}, {"name": "Bulion drobiowy", "quantity": 600, "unit": "ml, dwa pojemniki po 300 g"},
+        {"name": "Sos hoisin", "quantity": 60, "unit": "g, 4 łyżki"}, {"name": "Imbir świeży", "quantity": 20, "unit": "g, 4 cienkie plasterki"},
+        {"name": "Olej sezamowy", "quantity": 5, "unit": "ml, kilka kropel"}, {"name": "Woda do brytfanny", "quantity": 1000, "unit": "ml"},
+        {"name": "Ryż gotowany", "quantity": 0, "unit": "opcjonalny dodatek wspomniany w metodzie źródłowej; nie zawiera go lista składników ani nie jest doliczony do kcal"}
+      ],
+      "nutrition": {"kcalPerServingSource": 448, "basis": "BBC Good Food: 448 kcal na porcję przy podziale na 6; 3,22 g soli na porcję. W źródłowej metodzie wspomniano ryż, ale nie ma go w liście składników; kcal traktować jako kaczkę z sosem bez dodatku ryżu do czasu weryfikacji."},
+      "deviceVariants": [{"device": "Piekarnik, kratka i rondel", "status": "Wariant źródłowy", "steps": [
+        "Ponakłuwaj skórę kaczych piersi widelcem w wielu miejscach, nie przebijając mięsa. Pozwala to wytapiać tłuszcz podczas pieczenia.",
+        "W dużej misce wymieszaj sos sojowy, pięć smaków i miód. Włóż piersi, obtocz je dokładnie, przykryj i marynuj w lodówce co najmniej 30 minut. Dłuższe marynowanie wymaga trzymania mięsa w chłodzie.",
+        "Przygotuj sos: wlej bulion do rondla, dodaj hoisin i imbir. Doprowadź do wrzenia i gotuj kilka minut, mieszając, aż powstanie gładki, lekko gęsty sos. Dodaj kilka kropel oleju sezamowego i odstaw.",
+        "Rozgrzej piekarnik do 180°C z termoobiegiem lub 200°C bez termoobiegu. Wlej 1 litr wody na dno brytfanny i ustaw kratkę nad wodą, tak by mięso jej nie dotykało. Woda ogranicza dymienie z kapiącego tłuszczu.",
+        "Wyjmij kaczki z marynaty i ułóż skórą do góry na kratce. Zachowaj pozostałą marynatę do innego dania. Piecz około 30 minut, obracając blachę w połowie, aż skóra będzie zrumieniona, a mięso osiągnie bezpieczną temperaturę w najgrubszym miejscu.",
+        "Źródło podaje 20 minut dla średniego i 30 minut dla dobrze wypieczonego mięsa; nie opieraj gotowości wyłącznie na czasie, bo masa i grubość piersi są zmienne. Użyj sondy i w razie potrzeby dopiekaj krótkimi odcinkami.",
+        "Odstaw mięso na 5–10 minut. Dodaj soki z pieczenia do sosu hoisin, jeśli są czyste i nieprzypalone. Pokrój każdą pierś w poprzek włókien; podawaj z sosem. Ryż ugotuj i policz kalorie oddzielnie."
+      ]}],
+      "coverageGaps": ["448 kcal na porcję i 3,22 g soli to wartości źródłowe dla sześciu porcji; marka sosu sojowego i hoisin wpływa na sód.", "Metoda źródłowa określa średnie lub dobrze wypieczone, ale dla bezpieczeństwa temperatura musi być sprawdzana sondą w każdej partii. Czas nie jest uniwersalny dla różnych piersi.", "W tekście metody występuje ryż, lecz nie podano ilości w składnikach; w bazie został opisany jako opcjonalny dodatek poza obecną kalorycznością.", "Brak wariantu air fryer lub multicookera. Piekarnikowy sposób opiera się na kratce nad wodą i nie może być automatycznie przeniesiony na inne urządzenia."],
+      "sources": [{"title": "Soy roast duck with hoisin gravy", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/soy-roast-duck-hoisin-gravy", "accessDate": "2026-12-09", "usedFor": ["gramatury", "448 kcal i sól", "marynowanie i sos hoisin", "pieczenie piersi na kratce"]}]
+    }
+  ]
+}

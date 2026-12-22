@@ -1,0 +1,83 @@
+{
+  "batchId": "polish-03",
+  "purpose": "Trzecia źródłowa partia uzupełniająca kuchnię polską; dane staged, jeszcze bez integracji.",
+  "cuisine": "Polska",
+  "recipes": [
+    {
+      "id": "polish-fasolka-po-bretonsku-01",
+      "title": "Fasolka po bretońsku",
+      "category": "Dania główne",
+      "yield": {"quantity": 3700, "unit": "g gotowego dania"},
+      "servings": 9,
+      "sourceTimesMinutes": {"preparation": 30, "soakingHours": 10, "cookingMin": 120, "cookingMax": 150},
+      "ingredients": [
+        {"name": "Sucha biała fasola Jaś", "quantity": 500, "unit": "g", "preparation": "namoczona do 10 godzin; po namoczeniu wypłukać"}, {"name": "Woda do gotowania fasoli", "quantity": 1000, "unit": "ml"}, {"name": "Boczek wędzony surowy", "quantity": 300, "unit": "g", "preparation": "bez skóry"}, {"name": "Kiełbasa", "quantity": 400, "unit": "g"}, {"name": "Cebula", "quantity": 160, "unit": "g"}, {"name": "Czosnek", "quantity": 25, "unit": "g"}, {"name": "Pomidory", "quantity": 1500, "unit": "g", "optionalAlternative": "2–3 puszki po 400 g lub passata"}, {"name": "Koncentrat pomidorowy", "quantity": 35, "unit": "g", "range": {"min": 30, "max": 40}}, {"name": "Ziele angielskie", "quantity": 3, "unit": "ziarna"}, {"name": "Liść laurowy", "quantity": 3, "unit": "szt."}, {"name": "Majeranek", "quantity": 1, "unit": "łyżka"}, {"name": "Sól", "quantity": 2, "unit": "płaskie łyżeczki"}, {"name": "Pieprz i papryka wędzona", "quantity": 1, "unit": "płaska łyżeczka każdego"}
+      ],
+      "nutrition": {"kcalPer100gSource": 100, "kcalPerServingEstimate": 411, "basis": "Źródłowe 100 kcal/100 g i 3,7 kg wydajności; porcja robocza 411 g (3,7 kg / 9)."},
+      "deviceVariants": [{"device": "Garnek i patelnia", "status": "Źródłowy wariant", "steps": ["Przebierz suchą fasolę i zalej zimną wodą z dużym zapasem, bo mocno napęcznieje. Namaczaj około 10 godzin; w ciepłe dni trzymaj ją w lodówce.", "Odlej wodę, przepłucz fasolę i przełóż do garnka. Zalej 1 litrem świeżej wody, dodaj liście laurowe i ziele angielskie. Gotuj pod przykryciem na małym ogniu 60–90 minut do miękkości; pod koniec dodaj część soli. Zachowaj wodę z gotowania.", "Na zimną patelnię włóż pokrojony w kostkę boczek i wytapiaj stopniowo, aż się zarumieni. Dodaj pokrojoną kiełbasę i obsmaż.", "Dodaj drobno posiekaną cebulę i czosnek, smaż około 10 minut. Przełóż zawartość patelni do garnka z fasolą i jej wywarem.", "Dodaj pomidory i koncentrat. Wymieszaj i gotuj bez przykrycia około 10 minut, następnie dopraw majerankiem, pieprzem, papryką i resztą soli.", "Duś do uzyskania gęstej konsystencji, mieszając co pewien czas. Sprawdź miękkość fasoli i poziom płynu; jeśli potrawa za bardzo gęstnieje, dolej odrobinę gorącej wody."]}],
+      "coverageGaps": ["Kcal źródłowe podano na 100 g; wartość porcji zależy od faktycznej masy porcji.", "Nie ma wariantów urządzeń innych niż garnek/patelnia."],
+      "sources": [{"title": "Fasolka po bretońsku", "publisher": "AniaGotuje.pl", "url": "https://aniagotuje.pl/przepis/fasolka-po-bretonsku", "accessDate": "2026-12-09", "usedFor": ["składniki", "wydajność", "kcal/100 g", "czas i metoda"]}]
+    },
+    {
+      "id": "polish-ogorkowa-turkey-01",
+      "title": "Zupa ogórkowa na rosole z indyka",
+      "category": "Zupy",
+      "yield": {"quantity": 2000, "unit": "ml"},
+      "servings": 9,
+      "sourceTimesMinutes": {"preparation": 30, "cookingMin": 120, "cookingMax": 120},
+      "ingredients": [
+        {"name": "Szyja i skrzydło indyka", "quantity": 700, "unit": "g", "preparation": "porcja rosołowa"}, {"name": "Seler korzeniowy", "quantity": 0.5, "unit": "średniego korzenia", "massGrams": null}, {"name": "Korzeń pietruszki", "quantity": 1, "unit": "średni", "massGrams": null}, {"name": "Marchew", "quantity": 1, "unit": "duża", "massGrams": null}, {"name": "Por lub cebula", "quantity": 1, "unit": "kawałek pora lub średnia cebula"}, {"name": "Woda do rosołu", "quantity": 1250, "unit": "ml"}, {"name": "Liść laurowy", "quantity": 1, "unit": "szt."}, {"name": "Ziele angielskie", "quantity": 3, "unit": "ziarna"}, {"name": "Pieprz ziarnisty", "quantity": 1, "unit": "łyżeczka"}, {"name": "Sól", "quantity": 1, "unit": "łyżeczka"}, {"name": "Ogórki kiszone", "quantity": 450, "unit": "g"}, {"name": "Ziemniaki", "quantity": 300, "unit": "g"}, {"name": "Śmietanka 30%", "quantity": 100, "unit": "g"}
+      ],
+      "nutrition": {"kcalPer100mlSource": 46, "kcalPerServingEstimate": 102, "basis": "Źródłowe 46 kcal/100 ml; porcja robocza 222 ml z 2 l końcowej wydajności. Mięso z wywaru pozostaje w porcji, jak opisano w metodzie."},
+      "deviceVariants": [{"device": "Garnek", "status": "Źródłowy wariant", "steps": ["Umyj warzywa i mięso, włóż porcję indyka do garnka. Dodaj pokrojone warzywa korzeniowe, por albo przypieczoną połówkę cebuli, liść laurowy, ziele angielskie, pieprz i sól. Zalej 1,25 l wody.", "Przykryj, doprowadź do wrzenia, potem gotuj bardzo łagodnie około 90 minut. Wyjmij mięso i warzywa; zachowaj marchew oraz mięso zdjęte z szyi i skrzydła, resztę odłóż.", "Zetrzyj ogórki na grubych oczkach; duże ogórki obierz. Obierz i pokrój ziemniaki w kostkę, trzymaj w wodzie do chwili gotowania.", "Włóż ziemniaki do rosołu bez wody z miski i gotuj około 10 minut. Dodaj starte ogórki i gotuj kolejne 10 minut na małym ogniu.", "Dodaj pokrojoną marchew i obrane mięso. Wlej śmietankę, wymieszaj i gotuj jeszcze około 2 minut na minimalnej mocy. Spróbuj przed dosoleniem, bo kiszone ogórki i bulion mogą być słone.", "Podawaj gorąco z koperkiem lub natką. Jeśli wybierzesz ryż albo makaron zamiast ziemniaków, ugotuj je osobno i dodaj na końcu."]}],
+      "coverageGaps": ["Wartości warzyw podane częściowo na sztuki; można doprecyzować gramatury przy zakupach.", "Brak wariantów urządzeń innych niż garnek."],
+      "sources": [{"title": "Zupa ogórkowa", "publisher": "AniaGotuje.pl", "url": "https://aniagotuje.pl/przepis/zupa-ogorkowa-na-rosole", "accessDate": "2026-12-09", "usedFor": ["składniki", "wydajność", "kcal/100 ml", "metoda i czasy"]}]
+    },
+    {
+      "id": "polish-pyzy-potato-01",
+      "title": "Pyzy ziemniaczane",
+      "category": "Dodatki",
+      "yield": {"quantity": 25, "unit": "szt. orientacyjnie"},
+      "servings": 5,
+      "sourceTimesMinutes": {"preparation": 60, "cookingMin": 10, "cookingMax": 15},
+      "ingredients": [
+        {"name": "Ziemniaki mączyste", "quantity": 2000, "unit": "g", "preparation": "po obraniu około 1,5 kg; 1/3 gotować, 2/3 zetrzeć na surowo"}, {"name": "Skrobia ziemniaczana", "quantity": 2, "unit": "łyżki"}, {"name": "Sól", "quantity": null, "unit": "do gotowania i do smaku"}
+      ],
+      "nutrition": {"kcalPer100gSource": 136, "kcalPerServingEstimate": 408, "basis": "Źródłowe 136 kcal/100 g; szacunkowa porcja około 300 g (5 równych porcji z masy około 1,5 kg). Okrasa i sos nie wliczone."},
+      "deviceVariants": [{"device": "Garnek", "status": "Źródłowy wariant", "steps": ["Użyj dojrzałych ziemniaków, nie młodych. Obierz i odważ około 1,5 kg. Jedną trzecią ugotuj w osolonej wodzie do miękkości i odcedź dokładnie.", "Pozostałe surowe ziemniaki zetrzyj drobno. Porcjami przełóż do czystej gazy lub bawełnianej ściereczki i mocno odciśnij płyn nad miską.", "Zmiel albo przeciśnij przez praskę jeszcze ciepłe ziemniaki gotowane. Połącz z masą surową i skrobią. Odlej wodę z miski po odciskaniu, zbierz osiadłą skrobię i również dodaj do ciasta. Dopraw i wymieszaj.", "Zwilżonymi dłońmi formuj małe kulki wielkości orzecha włoskiego. Utrzymuj masę przykrytą, aby nie wysychała.", "Wkładaj pyzy partiami do osolonego wrzątku. Po wypłynięciu gotuj maksymalnie około 3 minut; wyłów jedną i sprawdź środek. Odsącz i podawaj z osobnym sosem lub okrasą."]}],
+      "coverageGaps": ["Źródło podaje kcal na 100 g, ale nie masę gotowej porcji; kcal/porcję jest szacunkiem.", "Brak mięsnego nadzienia w tym wariancie; pyzy z mięsem stanowią osobny przepis.", "Brak wariantów urządzeń innych niż garnek."],
+      "sources": [{"title": "Jak zrobić pyzy ziemniaczane", "publisher": "AniaGotuje.pl", "url": "https://aniagotuje.pl/przepis/jak-zrobic-pyzy-ziemniaczane", "accessDate": "2026-12-09", "usedFor": ["składniki", "wydajność", "kcal/100 g", "metoda"]}]
+    },
+    {
+      "id": "polish-kluski-leniwe-01",
+      "title": "Kluski leniwe z sosem waniliowym",
+      "category": "Dania główne na słodko",
+      "yield": {"quantity": 50, "unit": "szt."},
+      "servings": 4,
+      "sourceTimesMinutes": {"preparation": 30, "cookingMin": 10, "cookingMax": 10},
+      "ingredients": [
+        {"name": "Twaróg półtłusty w kostce", "quantity": 500, "unit": "g"}, {"name": "Jajka", "quantity": 2, "unit": "średnie"}, {"name": "Mąka pszenna", "quantity": 100, "unit": "g"}, {"name": "Masło do klusek", "quantity": 30, "unit": "g"}, {"name": "Sól", "quantity": 0.5, "unit": "płaskiej łyżeczki"}, {"name": "Śmietanka 30% do sosu", "quantity": 80, "unit": "ml"}, {"name": "Masło do sosu", "quantity": 30, "unit": "g"}, {"name": "Cukier waniliowy", "quantity": 2, "unit": "łyżki"}
+      ],
+      "nutrition": {"kcalPer100gSource": 186, "kcalPerServingEstimate": 465, "basis": "Źródło podaje 186 kcal/100 g dla samych klusek; szacowana porcja około 250 g to 465 kcal. Sos ma dodatkowe około 500 kcal na cały przepis, około 125 kcal na jedną z 4 porcji."},
+      "deviceVariants": [{"device": "Garnek", "status": "Źródłowy wariant", "steps": ["Przepuść twaróg przez praskę lub maszynkę. Dodaj miękkie albo roztopione i ostudzone masło oraz żółtka; białka odłóż do osobnej, czystej miski.", "Wymieszaj masę serową z mąką i solą. Nie przekraczaj 100–130 g mąki, bo kluski mogą wyjść twarde.", "Ubij białka na miękką, sztywną pianę i delikatnie wmieszaj ją szpatułką. Masa pozostanie klejąca; nie dosypuj automatycznie kolejnej mąki.", "Oprósz blat i dłonie mąką. Podziel masę, roluj wałki około 3 cm średnicy i krój ukośne kluski o zbliżonej wielkości.", "Gotuj partiami w osolonej wodzie, która tylko lekko mruga. Po wypłynięciu gotuj nie dłużej niż minutę i dobrze odsącz.", "Na sos podgrzej śmietankę z masłem i cukrem waniliowym, mieszając do zagotowania. Wyłącz i polej kluski. Kalorie sosu są osobnym składnikiem porcji."]}],
+      "coverageGaps": ["Źródłowe 186 kcal/100 g nie obejmuje sosu; aplikacja powinna doliczyć go tylko po wybraniu dodatku.", "Masa porcji jest robocza i zależy od liczby klusek na talerzu.", "Brak wariantów urządzeń innych niż garnek."],
+      "sources": [{"title": "Kluski leniwe", "publisher": "AniaGotuje.pl", "url": "https://aniagotuje.pl/przepis/kluski-leniwe", "accessDate": "2026-12-09", "usedFor": ["składniki", "wydajność", "kcal/100 g", "metoda klusek i sosu"]}]
+    },
+    {
+      "id": "polish-racuchy-apple-01",
+      "title": "Racuchy z jabłkami bez drożdży",
+      "category": "Śniadania i podwieczorek",
+      "yield": {"quantity": 16, "unit": "dużych racuchów"},
+      "servings": 4,
+      "sourceTimesMinutes": {"preparation": 10, "cookingMin": 20, "cookingMax": 20},
+      "ingredients": [
+        {"name": "Jajka", "quantity": 2, "unit": "średnie"}, {"name": "Mleko", "quantity": 250, "unit": "ml", "preparation": "lekko ciepłe"}, {"name": "Jabłka", "quantity": 400, "unit": "g", "preparation": "waga jadalna, starte"}, {"name": "Mąka pszenna", "quantity": 250, "unit": "g"}, {"name": "Soda oczyszczona", "quantity": 0.5, "unit": "płaskiej łyżeczki"}, {"name": "Proszek do pieczenia", "quantity": 0.5, "unit": "płaskiej łyżeczki"}, {"name": "Olej do smażenia", "quantity": 60, "unit": "ml", "preparation": "około 4 łyżki, część może pozostać na patelni"}, {"name": "Cukier puder", "quantity": null, "unit": "opcjonalnie do oprószenia", "optional": true}
+      ],
+      "nutrition": {"kcalPer100gSource": 186, "kcalPerServingEstimate": 500, "estimateRangeKcal": {"min": 450, "max": 580}, "basis": "Źródło podaje 186 kcal/100 g i nie wlicza cukru pudru. Porcja robocza to 4 racuchy; wchłonięty olej różni się zależnie od patelni i mocy."},
+      "deviceVariants": [{"device": "Patelnia", "status": "Źródłowy wariant", "steps": ["Wbij jajka do miski, dolej lekko ciepłe mleko i roztrzep widelcem albo krótko mikserem.", "Przesiej mąkę z proszkiem do pieczenia i sodą. Wsyp do płynów i wymieszaj na gładkie ciasto. Odstaw na chwilę.", "Obierz jabłka, usuń gniazda i zetrzyj na grubych oczkach. Dodaj do ciasta i wymieszaj łyżką.", "Rozgrzej dużą patelnię i dodaj łyżkę oleju. Nakładaj po dwie łyżki ciasta na jeden racuch; smaż do czterech naraz na średniej mocy.", "Smaż około 1,5–2 minuty z każdej strony, aż racuchy będą rumiane i środek się zetnie. Przed kolejnymi partiami dodawaj po łyżce oleju. Opcjonalnie oprósz cukrem pudrem."]}],
+      "coverageGaps": ["Źródłowe kcal/100 g bez cukru pudru; kcal na 4 sztuki jest szacunkiem zależnym od rozmiaru i oleju.", "Brak wariantów urządzeń innych niż patelnia."],
+      "sources": [{"title": "Racuchy z jabłkami", "publisher": "AniaGotuje.pl", "url": "https://aniagotuje.pl/przepis/racuchy-z-jablkami", "accessDate": "2026-12-09", "usedFor": ["składniki", "wydajność", "kcal/100 g", "czas i metoda"]}]
+    }
+  ],
+  "batchStatus": "5 polskich kandydatów ze źródłami, kaloriami i krokami. To staging, bez integracji; warianty urządzeń inne niż źródłowo opisane wymagają oddzielnego opracowania."
+}

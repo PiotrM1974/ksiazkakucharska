@@ -1,0 +1,103 @@
+{
+  "batchId": "mexican-05",
+  "purpose": "Uzupełnienie kuchni meksykańskiej o tinga tacos, proste wołowe pozole oraz tamales z kurczakiem i chipotle.",
+  "cuisine": "Meksykańska",
+  "recipes": [
+    {
+      "id": "mexican-chicken-tinga-tacos-01",
+      "title": "Tacos z kurczakiem tinga, chipotle i queso fresco",
+      "category": "Dania główne",
+      "yield": {"quantity": 12, "unit": "tacos"}, "servings": 4,
+      "sourceTimesMinutes": {"preparation": 15, "cooking": 60},
+      "ingredients": [
+        {"name": "Pierś kurczaka bez skóry i kości", "quantity": 650, "unit": "g, źródło określa masę; zważyć produkt po oczyszczeniu"},
+        {"name": "Pomidory śliwkowe", "quantity": 300, "unit": "g, przekrojone na pół"}, {"name": "Cebula", "quantity": 150, "unit": "g, 1 średnia, przekrojona na pół, masa orientacyjna"},
+        {"name": "Czosnek", "quantity": 9, "unit": "g, 3 ząbki rozgniecione"}, {"name": "Olej roślinny", "quantity": 45, "unit": "ml, 3 łyżki"},
+        {"name": "Papryczki chipotle w adobo", "quantity": 30, "unit": "g, 2–3 sztuki, posiekane; dostosować ostrość"}, {"name": "Oregano suszone", "quantity": 0.5, "unit": "g, ½ łyżeczki"},
+        {"name": "Woda do gotowania", "quantity": 500, "unit": "ml"}, {"name": "Sól", "quantity": 5, "unit": "g, około 1 łyżeczka do gotowania kurczaka"},
+        {"name": "Tortille kukurydziane", "quantity": 12, "unit": "szt., średnica około 12 cm"}, {"name": "Queso fresco lub feta", "quantity": 200, "unit": "g, pokruszony ser"},
+        {"name": "Czerwona cebula marynowana", "quantity": 100, "unit": "g, gotowa, do podania; ilość do zważenia"},
+        {"name": "Kolendra świeża", "quantity": 10, "unit": "g, mała garść liści"}, {"name": "Limonka", "quantity": 4, "unit": "szt., pokrojone w ćwiartki"}
+      ],
+      "nutrition": {"kcalPerServingSource": 594, "basis": "BBC Good Food: 594 kcal na porcję; 4 porcje, po 3 tacos. Źródłowa porcja zawiera tortille, 200 g sera, piklowaną cebulę, kolendrę i limonkę; sól 1,8 g."},
+      "deviceVariants": [{"device": "Rondelek, patelnia i blender", "status": "Wariant źródłowy", "stepTimersMinutes": {"5":15}, "steps": [
+        "Włóż pierś kurczaka do średniego rondla. Dodaj pomidory, jedną połowę cebuli i czosnek, wsyp sól i wlej 500 ml wody. Doprowadź do wrzenia, a następnie zmniejsz ogień do spokojnego simmeru.",
+        "Przykryj i gotuj 15–20 minut, aż kurczak będzie całkowicie ugotowany. Przy większych piersiach sprawdź najgrubszy punkt termometrem — celuj w co najmniej 74°C. Zdejmij garnek z ognia i pozostaw mięso na kilka minut w płynie.",
+        "Pokrój drugą połowę cebuli w cienkie piórka. Rozgrzej olej na dużej patelni na średnio małym ogniu i smaż cebulę około 5 minut, aż zmięknie i stanie się przezroczysta.",
+        "Wyjmij kurczaka z rondla, zachowując płyn. Rozdziel mięso na włókna dwoma widelcami. Przełóż ugotowane pomidory, pierwszą połowę cebuli i czosnek do blendera; dodaj chipotle i miksuj na gładko.",
+        "Wlej sos na patelnię z cebulą. Dodaj 150 ml zachowanego bulionu oraz oregano. Przykryj i duś 15 minut na małym ogniu, by sos zgęstniał i przestał pachnieć surowym pomidorem.",
+        "Dodaj rozdrobnionego kurczaka, wymieszaj i podgrzewaj 1–2 minuty. Jeśli sos jest zbyt gęsty, dolej po łyżce zachowanego bulionu; farsz ma być soczysty, ale nie powinien moczyć tortilli.",
+        "Podgrzej tortille na suchej patelni po kilkanaście sekund z każdej strony. Na każdą nałóż porcję tinga, pokruszony ser i marynowaną cebulę. Posyp kolendrą i podaj z limonką."
+      ]}],
+      "coverageGaps": ["594 kcal na porcję obejmuje 3 tacos, ale dodatki, marka tortilli i ilość piklowanej cebuli mogą zmienić wynik.", "Sos adobo i feta/queso fresco mocno różnią się zawartością soli; źródłowe 1,8 g może nie odpowiadać każdej marce.", "Źródło podaje około 650 g piersi jako 3 sztuki; rzeczywistą masę po oczyszczeniu trzeba wpisywać, a kcal aktualizować według wagi.", "Nie ma źródłowych wariantów dla air fryer, piekarnika ani multicookera; kurczak jest gotowany w płynie, więc sama zmiana czasu/temperatury nie jest zweryfikowana."],
+      "sources": [{"title": "Chicken tinga tacos", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/chicken-tinga-tacos", "accessDate": "2026-12-09", "usedFor": ["składniki", "kcal i sól na porcję", "gotowanie kurczaka i redukcja sosu", "liczba tortilli"]}]
+    },
+    {
+      "id": "mexican-beef-pozole-01",
+      "title": "Wołowe pozole — zupa z kukurydzą hominy",
+      "category": "Zupy",
+      "yield": {"quantity": 10, "unit": "kubków po około 240 ml"}, "servings": 10,
+      "sourceTimesMinutes": {"preparation": 15, "cooking": 35},
+      "ingredients": [
+        {"name": "Chuda wołowina", "quantity": 907, "unit": "g, mięso na gulasz w kostce; źródło podaje 2 lb"},
+        {"name": "Oliwa", "quantity": 15, "unit": "ml, 1 łyżka"}, {"name": "Cebula", "quantity": 180, "unit": "g, duża, posiekana; masa orientacyjna"},
+        {"name": "Czosnek", "quantity": 3, "unit": "g, 1 duży ząbek posiekany"}, {"name": "Sól", "quantity": 1.5, "unit": "g, ¼ łyżeczki do początku; dosolić ostrożnie"},
+        {"name": "Pieprz czarny", "quantity": 0.3, "unit": "g, ⅛ łyżeczki"}, {"name": "Kolendra świeża", "quantity": 4, "unit": "g, około ¼ szklanki posiekanych liści"},
+        {"name": "Kumin mielony", "quantity": 6, "unit": "g, 1 łyżka"}, {"name": "Pomidory duszone z puszki", "quantity": 425, "unit": "g, puszka 15 oz"},
+        {"name": "Koncentrat pomidorowy", "quantity": 57, "unit": "g, około 2 oz"}, {"name": "Kukurydza hominy z puszki", "quantity": 822, "unit": "g po odsączeniu, 1 lb 13 oz; masa do potwierdzenia po odsączeniu"},
+        {"name": "Woda", "quantity": 1500, "unit": "ml orientacyjnie, do przykrycia mięsa i korekty gęstości"},
+        {"name": "Cebula i awokado", "quantity": 0, "unit": "opcjonalnie, siekane do podania; kcal nieujęte"}
+      ],
+      "nutrition": {"kcalPerServingSource": 253, "basis": "Texas Health and Human Services, przepis opracowany przez NHLBI: 253 kcal na porcję o objętości 1 kubka, 10 porcji. 425 mg sodu na kubek; źródło podaje chudą wołowinę i hominy."},
+      "deviceVariants": [{"device": "Garnek z grubym dnem", "status": "Wariant źródłowy", "steps": [
+        "Rozgrzej oliwę w dużym garnku na średnio wysokim ogniu. Osusz wołowinę ręcznikiem papierowym i obsmaż partiami z kilku stron, aby się zrumieniła zamiast puścić dużo wody. Wyjmij mięso na talerz.",
+        "Dodaj cebulę i czosnek do tego samego garnka. Smaż 2–3 minuty, zeskrobując łopatką przyrumienione resztki. Dodaj sól, pieprz, kolendrę i kumin.",
+        "Włóż wołowinę z powrotem. Wlej tyle wody, aby przykryła mięso. Doprowadź do wrzenia, zmniejsz ogień, przykryj i gotuj łagodnie do miękkości. Źródło podaje całkowity czas 35 minut, ale chudszy mięsień i rozmiar kostek mogą wymagać dłuższego duszenia; sprawdzaj widelcem co 10–15 minut.",
+        "Dodaj pomidory i koncentrat pomidorowy. Wymieszaj i gotuj jeszcze około 20 minut, aż smak się połączy. Jeśli płyn zbyt mocno odparował, dolewaj wrzątek po 100 ml.",
+        "Odsącz hominy, opłucz je pod bieżącą wodą i dodaj do garnka. Gotuj około 15 minut na małym ogniu, mieszając regularnie, aby ziarna nie przywarły.",
+        "Sprawdź, czy wołowina jest miękka i łatwo rozpada się pod naciskiem widelca. Dopraw do smaku, pamiętając, że sól nie była doliczana w dużej ilości. Podawaj porcję około 240 ml; opcjonalną cebulę i awokado licz osobno."
+      ]}],
+      "coverageGaps": ["253 kcal odnosi się do 1 kubka, nie do dużej miski; podawane dodatki zwiększą energię i sód.", "Całkowite 35 minut w nagłówku źródła jest krótsze niż krok duszenia do miękkości plus dalsze gotowanie; czas wołowiny trzeba ustalić po miękkości, a nie sztywno po zegarze.", "Źródło nie precyzuje, czy masa puszki hominy jest po odsączeniu; w przepisie należy ważyć część stałą i sprawdzić etykietę pod kątem kcal.", "Źródłowy wariant jest gotowany w garnku. Brak zweryfikowanego ciśnienia i czasu dla szybkowaru, multicookera lub air fryer."],
+      "sources": [{"title": "Mexican Pozole", "publisher": "Texas Health and Human Services (recipe credit: NHLBI)", "url": "https://www.hhs.texas.gov/services/food/recipes/mexican-pozole", "accessDate": "2026-12-09", "usedFor": ["składniki i yield 10 kubków", "253 kcal i makroskładniki", "bazowa technika duszenia i dodania hominy"]}]
+    },
+    {
+      "id": "mexican-chicken-tamales-chipotle-01",
+      "title": "Tamales z kurczakiem, chipotle i ciastem masa",
+      "category": "Dania główne i przekąski",
+      "yield": {"quantity": 12, "unit": "porcji źródłowych"}, "servings": 12,
+      "sourceTimesMinutes": {"preparation": 170, "cooking": 40, "soakingMinutes": 30},
+      "ingredients": [
+        {"name": "Udka kurczaka bez skóry i kości", "quantity": 454, "unit": "g, 1 lb; źródło dopuszcza udka indyka"},
+        {"name": "Cebula biała", "quantity": 75, "unit": "g, ½ średniej, podzielonej na dwa kawałki"},
+        {"name": "Czosnek", "quantity": 3, "unit": "g, 1 cały ząbek do gotowania plus 2 ząbki posiekane"},
+        {"name": "Łuski kukurydziane do tamales", "quantity": 450, "unit": "g, całe opakowanie; do użycia dobrać odpowiednią liczbę całych łusek"},
+        {"name": "Olej kukurydziany lub neutralny", "quantity": 310, "unit": "ml, 1 łyżka do farszu i 1¼ szklanki do ciasta; dokładną objętość zmierzyć"},
+        {"name": "Pomidory śliwkowe", "quantity": 360, "unit": "g, 3 sztuki bez pestek, masa orientacyjna"},
+        {"name": "Chipotle w adobo", "quantity": 30, "unit": "g, 2 sztuki posiekane plus 15 ml sosu adobo"},
+        {"name": "Oregano meksykańskie", "quantity": 0.5, "unit": "g, ½ łyżeczki"}, {"name": "Pieprz czarny", "quantity": 1, "unit": "g, ½ łyżeczki"},
+        {"name": "Bulion drobiowy niesolony", "quantity": 850, "unit": "ml, maksymalnie około 3½ szklanki, w częściach; ilość dopasować do świeżej masy"},
+        {"name": "Sól koszerna", "quantity": 11, "unit": "g, 2¼ łyżeczki w przepisie źródłowym; ilość do dostosowania"},
+        {"name": "Masa harina", "quantity": 360, "unit": "g, około 3 szklanek; źródło alternatywnie dopuszcza 907 g świeżej masy kukurydzianej"},
+        {"name": "Proszek do pieczenia", "quantity": 6, "unit": "g, 1½ łyżeczki"},
+        {"name": "Salsa", "quantity": 0, "unit": "do podania, osobna ilość i kalorie"}, {"name": "Crema lub kwaśna śmietana", "quantity": 0, "unit": "opcjonalnie do podania"},
+        {"name": "Awokado", "quantity": 0, "unit": "opcjonalnie do podania, zważ faktycznie zjedzoną porcję"}
+      ],
+      "nutrition": {"kcalPerServingSource": 565, "basis": "Tennessee Department of Health portal, przepis opracowany przez EatingWell: 565 kcal na porcję, 12 porcji; 30 g tłuszczu, 61 g węglowodanów i 753 mg sodu. Wartość obejmuje olej dodany do masy, ale nie wymienione opcjonalne dodatki do podania."},
+      "deviceVariants": [{"device": "Garnek, mikser planetarny i parowar", "status": "Wariant źródłowy", "stepTimersMinutes": {"2":30,"4":5}, "steps": [
+        "Włóż kurczaka do średniego rondla razem z jednym kawałkiem cebuli i całym ząbkiem czosnku. Zalej zimną wodą, doprowadź do wrzenia, zmniejsz ogień i gotuj pod przykryciem około 12 minut, aż sonda w najgrubszym miejscu wskaże 74°C. Wyjmij mięso na czystą deskę i ostudź.",
+        "W międzyczasie zalej suche łuski bardzo ciepłą wodą w dużej misce. Przyciśnij talerzem lub ciężarkiem, aby wszystkie były zanurzone; mocz 30 minut, aż staną się giętkie. Odsącz i osusz przed składaniem.",
+        "Posiekaj pozostały kawałek cebuli. Rozgrzej 15 ml oleju w rondlu. Smaż cebulę 2–3 minuty, dodaj dwa posiekane ząbki czosnku i smaż kolejne 30 sekund. Dodaj posiekane pomidory; gotuj 3–5 minut, aż odparują i utworzą gęstą masę.",
+        "Rozdrobnij ugotowanego kurczaka. Dodaj go do pomidorów wraz z chipotle, adobo, oregano, pieprzem i 120 ml bulionu. Wsyp 1 g soli, doprowadź do wrzenia, a następnie przykryj i gotuj na małym ogniu 5 minut. Odstaw farsz.",
+        "Jeśli używasz świeżej masy, zagnieć ją z 120 ml bulionu. Jeśli używasz masa harina, wsyp mąkę do miski i stopniowo wmieszaj 540 ml bulionu, aż powstanie wilgotne, miękkie ciasto. Zatrzymaj dolewanie, gdy masa daje się rozsmarować i nie spływa z łopatki.",
+        "Wlej pozostałe około 300 ml oleju do misy miksera z końcówką mieszającą. Przy pracującym mikserze dodawaj ciasto po łyżce, początkowo na niskich obrotach. Gdy składniki się połączą, zwiększ do średnich obrotów.",
+        "Dodaj proszek do pieczenia i pozostałą sól. Ubijaj na wysokich obrotach przez około 10 minut, zeskrobując masę ze ścianek. Masa ma być gładka i puszysta; jeśli jest zbyt sztywna, dodawaj bulion po 15 ml.",
+        "Wybierz całe, szerokie łuski bez dziur. Rozsmaruj około ½ szklanki masy, dopasowując ilość do rozmiaru łuski. Zostaw około 7,5 cm wolnej przestrzeni przy węższym końcu i 5 cm przy szerszym brzegu.",
+        "Ułóż około 1 łyżkę farszu wzdłuż środka masy. Zbliż boki łuski i dociśnij delikatnie, aby masa zamknęła farsz. Zawiń łuskę w rulon i podwiń dolny koniec. Jeśli farsz wycieka, zmniejsz kolejną porcję nadzienia.",
+        "Wlej do dużego garnka około 2,5 cm wody i ustaw kosz do parowania tak, aby woda go nie dotykała. Wyłóż dno kilkoma łuskami, zagotuj wodę, a następnie ustaw tamales pionowo otwartym końcem do góry. Przykryj i paruj 35–40 minut, uzupełniając wodę wrzątkiem, jeśli opadnie.",
+        "Wyjmij szczypcami jedną sztukę i sprawdź, czy ciasto łatwo odchodzi od łuski. Jeśli się klei, paruj kolejne 5–10 minut. Odstaw tamales na 15 minut, aby masa się ustabilizowała. Podawaj z salsą, crema i awokado, których kalorie policz osobno."
+      ]}],
+      "coverageGaps": ["565 kcal na porcję zawiera około 310 ml oleju w całym cieście; źródło nie podaje, ile oleju przypada na jedną porcję ani jak duże są porcje, więc trzymać się podstawy 12 porcji.", "Sód źródłowy wynosi 753 mg na porcję; adobo, bulion i sól w masie mają różne stężenia zależnie od marki.", "Źródło daje alternatywę między świeżą masą i masa harina; w bazie opisano mąkę masa harina, a konsystencję oraz płyn należy regulować etapami.", "Kalorie nie obejmują salsy, crema ani awokado, które źródło sugeruje do podania.", "Źródło określa 12 porcji, lecz nie liczbę sztuk tamales; masa farszu i wielkość łusek wpływają na liczbę końcową. Należy ważyć kulki ciasta i porcje farszu w próbie domowej.", "Źródło opisuje parowar; piekarnik i grill wspominane w innych źródłach nie dotyczą dokładnie tej receptury i nie zostały tu dopisane jako warianty."],
+      "sources": [{"title": "Chicken Tamales", "publisher": "Tennessee Department of Health (recipe source: EatingWell)", "url": "https://www.tn.gov/wfhtn/resources/recipes/entrees/chicken-tamales.html", "accessDate": "2026-12-09", "usedFor": ["składniki i masy", "12 porcji", "565 kcal i sód", "farsz z kurczaka, masa, składanie i parowanie"]}]
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "batchId": "thai-batch-09",
+  "purpose": "Uzupełnienie unikalnej puli dań kuchni; zastępuje rekord zdublowany z katalogiem aplikacji.",
+  "cuisine": "Tajska",
+  "recipes": [
+    {
+      "id": "thai-lemongrass-bbq-chicken-01",
+      "title": "Tajski kurczak z grilla z trawą cytrynową",
+      "category": "Drób",
+      "yield": {
+        "quantity": 4,
+        "unit": "porcje"
+      },
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 30,
+        "cooking": 60,
+        "marinating": 480,
+        "resting": 10
+      },
+      "ingredients": [
+        {
+          "name": "Kurczak cały, oczyszczony",
+          "quantity": 1500,
+          "unit": "g; masa surowa, przed rozcięciem"
+        },
+        {
+          "name": "Trawa cytrynowa",
+          "quantity": 45,
+          "unit": "g; 3 łodygi, 2 rozgniecione do marynaty, 1 do spięcia"
+        },
+        {
+          "name": "Pieprz czarny w ziarnach",
+          "quantity": 2,
+          "unit": "g"
+        },
+        {
+          "name": "Czosnek",
+          "quantity": 24,
+          "unit": "g; około 8 ząbków"
+        },
+        {
+          "name": "Łodygi kolendry",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "name": "Sok z limonki",
+          "quantity": 30,
+          "unit": "ml"
+        },
+        {
+          "name": "Sos rybny",
+          "quantity": 45,
+          "unit": "ml"
+        },
+        {
+          "name": "Cukier brązowy",
+          "quantity": 24,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingSource": 441,
+        "basis": "BBC Good Food: 441 kcal na porcję z 4; zawartość soli 2,6 g/porcję. Kalorie odnoszą się do źródłowej porcji z kurczaka; faktyczna ilość zjedzonej skóry zmienia wynik."
+      },
+      "deviceVariants": [
+        {
+          "device": "Grill z pokrywą, pośrednie żarzenie",
+          "status": "Wariant źródłowy",
+          "stepTimersMinutes": {"7":10},
+          "steps": [
+            "Rozetnij kurczaka wzdłuż mostka lub od strony grzbietu i rozłóż płasko. Osusz skórę. Umyj ręce i deskę po kontakcie z surowym drobiem.",
+            "Utrzyj pieprz w moździerzu. Dodaj czosnek, łodygi kolendry i posiekaną trawę cytrynową; rozetrzyj na gruboziarnistą pastę. Wmieszaj sok z limonki, sos rybny i cukier do rozpuszczenia.",
+            "Przełóż kurczaka do naczynia, wetrzyj marynatę pod skrzydełka i po obu stronach tuszki. Przykryj i marynuj w lodówce minimum 4 godziny, najlepiej noc. Wyjmij na godzinę przed grillowaniem.",
+            "Przygotuj grill z pokrywą do pieczenia pośredniego: żar umieść z jednej strony, a pod kurczakiem ustaw tackę ociekową. Zostaw wolną strefę pod mięsem. Wbij ukośnie metalowy szpikulec przez nogę i pierś; zastąp go łodygą trawy cytrynowej.",
+            "Ułóż kurczaka kością do dołu w strefie pośredniej, nogami w stronę żaru. Zamknij pokrywę i utrzymuj stały przepływ powietrza. Piecz około 50–60 minut; sprawdź termometrem najgrubszą część uda, omijając kość.",
+            "Gdy środek uda osiągnie około 70°C, przełóż mięso skórą w dół nad żar na krótko, aby zrumienić skórę. Kontroluj płomienie i zdejmij, gdy najgrubsze części osiągną bezpieczne 75°C.",
+            "Odstaw na 10 minut. Usuń trawę cytrynową, podziel na cztery porcje i podawaj. Nie polewaj gotowego mięsa marynatą, która miała kontakt z surowym kurczakiem."
+          ]
+        }
+      ],
+      "coverageGaps": [
+        "To całe rozcięte kurczę, a nie curry ani szaszłyki; metoda źródłowa jest przeznaczona na grill z pokrywą.",
+        "Piekarnik, air fryer i konkretne modele Tefal nie mają zweryfikowanego czasu dla tuszki 1,5 kg.",
+        "Źródło podaje 70°C jako punkt kontroli przed dopieczeniem skóry; instrukcja końcowa wymaga 75°C w najgrubszej części. Wartość kcal zależy od porcji skóry."
+      ],
+      "sources": [
+        {
+          "title": "Barbecued Thai chicken",
+          "publisher": "BBC Good Food",
+          "url": "https://www.bbcgoodfood.com/recipes/lemongrass-skewered-barbecue-thai-chicken",
+          "accessDate": "2026-12-09",
+          "usedFor": [
+            "marynata i gramatury",
+            "441 kcal oraz 2,6 g soli na porcję",
+            "grill pośredni, czasy i technika rozcięcia kurczaka"
+          ]
+        }
+      ]
+    }
+  ]
+}

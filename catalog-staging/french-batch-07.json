@@ -1,0 +1,71 @@
+{
+  "batchId": "french-07",
+  "purpose": "Siódma pula francuska: alpejska zapiekanka ziemniaczana i pracochłonne, warstwowe pieczywo śniadaniowe.",
+  "cuisine": "Francuska",
+  "recipes": [
+    {
+      "id": "french-tartiflette-01",
+      "title": "Tartiflette z ziemniakami, boczkiem i serem Reblochon",
+      "category": "Dania główne",
+      "yield": {"quantity": 4, "unit": "porcje"},
+      "servings": 4,
+      "sourceTimesMinutes": {"preparation": 40, "cooking": 12},
+      "ingredients": [
+        {"name": "Ziemniaki", "quantity": 750, "unit": "g, obrane i grubo pokrojone"},
+        {"name": "Cebula", "quantity": 1, "unit": "szt., drobno posiekana"},
+        {"name": "Masło", "quantity": 25, "unit": "g, 1 łyżka"},
+        {"name": "Oliwa", "quantity": 5, "unit": "ml, mała strużka"},
+        {"name": "Boczek wędzony", "quantity": 6, "unit": "plastrów, posiekanych"},
+        {"name": "Reblochon lub Pont-l'Évêque", "quantity": 250, "unit": "g, pokrojony ze skórką"},
+        {"name": "Śmietanka 18%", "quantity": 142, "unit": "ml, małe opakowanie"}
+      ],
+      "nutrition": {"kcalPerServingSource": 483, "basis": "BBC Good Food: 483 kcal na porcję dla 4 porcji; sałatka podawana obok nie jest ujęta."},
+      "deviceVariants": [
+        {"device": "Garnek, patelnia i piekarnik", "status": "Źródłowy wariant", "steps": [
+          "Rozgrzej piekarnik do 220°C (200°C termoobieg). Obierz ziemniaki i pokrój w grube plastry o podobnej grubości, aby gotowały się równomiernie.",
+          "Włóż plastry do garnka z osoloną wodą. Doprowadź do wrzenia i gotuj 8–10 minut, aż będą prawie miękkie, ale nadal utrzymają kształt. Odcedź dokładnie i pozostaw na chwilę, by odparowała wilgoć.",
+          "Drobno posiekaj cebulę. Rozgrzej masło z małą strużką oliwy na patelni i smaż cebulę około 5 minut, aż zmięknie. Potnij boczek nożyczkami na kawałki, dodaj na patelnię i smaż kolejne 5 minut, aż składniki lekko się zrumienią.",
+          "Pokrój Reblochon w kostkę, zachowując skórkę. Natłuść masłem naczynie żaroodporne o pojemności około 1,5 litra. Ułóż połowę ziemniaków, a na nich połowę cebuli, boczku i sera. Dopraw delikatnie pieprzem i niewielką ilością soli.",
+          "Powtórz warstwy z resztą ziemniaków, cebuli, boczku i sera. Równomiernie polej śmietanką.",
+          "Piecz 10–12 minut, aż ser zacznie bulgotać i będzie złoty na wierzchu. Odstaw na 5 minut, by warstwy ustabilizowały się, i podaj z sałatą."
+        ]}
+      ],
+      "coverageGaps": ["Źródłowe 483 kcal nie uwzględnia sałatki. Dokładna wartość zależy od wybranej odmiany sera i jego skórki.", "Do kontroli czasu ziemniaki warto ważyć po obraniu; czas wstępnego gotowania zależy od grubości plastrów.", "Zawartość soli w boczku i serze jest zmienna; źródłowo 1,89 g soli na porcję.", "Brak zweryfikowanego air fryer lub multicookera; ustawień piekarnika nie przenosić automatycznie."],
+      "sources": [{"title": "Tartiflette", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/mary-cadogans-tartiflette", "accessDate": "2026-12-09", "usedFor": ["gramatury", "kcal/porcję", "czas i technikę"]}]
+    },
+    {
+      "id": "french-croissants-01",
+      "title": "Maślane francuskie croissanty z ciasta laminowanego",
+      "category": "Śniadania i pieczywo",
+      "yield": {"quantity": 14, "unit": "rogalików"},
+      "servings": 14,
+      "sourceTimesMinutes": {"preparation": 75, "cooking": 18, "chillingAndRisingHours": 24},
+      "ingredients": [
+        {"name": "Mąka pszenna chlebowa", "quantity": 500, "unit": "g, plus do podsypania"},
+        {"name": "Sól", "quantity": 9, "unit": "g, 1½ łyżeczki"},
+        {"name": "Cukier", "quantity": 50, "unit": "g"},
+        {"name": "Drożdże instant", "quantity": 14, "unit": "g, 2 saszetki po 7 g"},
+        {"name": "Woda zimna", "quantity": 300, "unit": "ml"},
+        {"name": "Masło", "quantity": 300, "unit": "g, miękkie, do laminowania"},
+        {"name": "Olej", "quantity": 5, "unit": "ml, do natłuszczenia miski"},
+        {"name": "Jajko", "quantity": 1, "unit": "szt., roztrzepane do glazury"}
+      ],
+      "nutrition": {"kcalPerServingSource": 310, "basis": "BBC Good Food: 310 kcal na croissanta przy wydajności 14 sztuk."},
+      "deviceVariants": [
+        {"device": "Mikser lub ręczne wyrabianie i piekarnik", "status": "Źródłowy wariant", "steps": [
+          "Wsyp mąkę, sól i cukier do miski. Wlej zimną wodę do dzbanka, dodaj drożdże i wymieszaj. Zrób wgłębienie w mące, wlej płyn i mieszaj do połączenia.",
+          "Wyłóż ciasto na blat i wyrabiaj około 10 minut, aż będzie gładkie i sprężyste. Uformuj kulę, włóż do lekko natłuszczonej miski, przykryj i schładzaj w lodówce co najmniej 2 godziny.",
+          "Włóż masło między dwa arkusze papieru do pieczenia. Uderzaj wałkiem i rozwałkuj na prostokąt około 20 × 15 cm. Zawiń masło w papier i schłodź, by było zwarte, ale nadal plastyczne.",
+          "Na podsypanym blacie rozwałkuj schłodzone ciasto w prostokąt około 40 × 20 cm. Umieść płat masła na środku tak, aby zajmował środkową jedną trzecią. Złóż jedną stronę ciasta na masło, potem drugą, aby krawędzie spotkały się na środku.",
+          "Złóż całość ponownie na pół, tak by środkowe łączenie znalazło się wewnątrz. Zawiń i schładzaj 30 minut. Powtórz rozwałkowanie, składanie i chłodzenie jeszcze dwa razy, bez dodawania masła; następnie schładzaj ciasto przez noc.",
+          "Następnego dnia rozwałkuj ciasto na prostokąt około 60 × 30 cm i wyrównaj brzegi. Przetnij wzdłuż na dwa pasy, a każdy pas pokrój na 6–7 trójkątów o dwóch równych bokach.",
+          "Rozciągnij lekko podstawę każdego trójkąta, aby ją poszerzyć. Zaczynając od podstawy, delikatnie zwijaj ku wierzchołkowi, nie zgniatając warstw. Końcówkę podwiń pod spód i lekko zagnij końce rogalika do środka.",
+          "Ułóż croissanty na blachach wyłożonych papierem z dużymi odstępami. Przykryj lekko natłuszczoną folią i pozostaw do wyrośnięcia około 2 godziny lub do podwojenia objętości.",
+          "Rozgrzej piekarnik do 200°C (180°C termoobieg). Posmaruj rogaliki roztrzepanym jajkiem z małą szczyptą soli. Piecz 15–18 minut, aż wyrosną i będą równomiernie złote. Studź na kratce."
+        ]}
+      ],
+      "coverageGaps": ["Źródło podaje 310 kcal na sztukę przy 14 rogalikach; faktyczna liczba i wielkość wyciętych trójkątów zmienia kcal na sztukę.", "Proces obejmuje wielokrotne wałkowanie i nocne chłodzenie; temperatura masła i ciasta musi być podobna, aby masło nie wyciekało ani się nie kruszyło.", "Źródło podaje 12–14 sztuk; przepis w tym rekordzie przyjmuje 14 do obliczenia kcal.", "Urządzeniem źródłowym jest piekarnik; nie ma zweryfikowanego wariantu air fryer."],
+      "sources": [{"title": "How to make croissants", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/croissants", "accessDate": "2026-12-09", "usedFor": ["gramatury", "kcal/sztukę", "czasy i technikę laminowania"]}]
+    }
+  ]
+}

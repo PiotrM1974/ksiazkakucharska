@@ -1,0 +1,135 @@
+{
+  "batchId": "thai-06",
+  "purpose": "Szósta pula tajska: sałatka wołowa, pad kee mao, zupa z dyni, ryba na parze i zupa z kurczaka z batatem; bez powielania istniejących curry, tom kha i tom yum.",
+  "cuisine": "Tajska",
+  "recipes": [
+    {
+      "id": "thai-beef-salad-grape-01",
+      "title": "Tajska sałatka wołowa z kiełkami i winogronami",
+      "category": "Sałatki i dania lekkie",
+      "yield": {"quantity": 2, "unit": "porcje"}, "servings": 2,
+      "sourceTimesMinutes": {"preparation": 15, "cooking": 5, "resting": 5},
+      "ingredients": [
+        {"name": "Stek rump wołowy, oczyszczony z tłuszczu", "quantity": 300, "unit": "g; odnotować faktyczną masę i grubość"}, {"name": "Olej arachidowy", "quantity": 10, "unit": "ml; 2 łyżeczki, po 1 łyżeczce do mięsa i dressingu"},
+        {"name": "Sok z limonki", "quantity": 30, "unit": "ml; 1 limonka"}, {"name": "Czerwona papryczka chili", "quantity": 10, "unit": "g; 1 sztuka bez pestek, w plasterkach"},
+        {"name": "Jasny cukier trzcinowy", "quantity": 12, "unit": "g; 1 łyżka"}, {"name": "Mieszanka młodych liści", "quantity": 85, "unit": "g; 1 opakowanie"},
+        {"name": "Kiełki fasoli mung", "quantity": 140, "unit": "g"}, {"name": "Czerwone winogrona", "quantity": 140, "unit": "g; przekrojone na pół"},
+        {"name": "Ryż gotowany na parze", "quantity": 0, "unit": "opcjonalny dodatek; źródłowa wartość kcal go nie obejmuje"}
+      ],
+      "nutrition": {"kcalPerServingSource": 317, "basis": "BBC Good Food: 317 kcal na porcję z dwóch; 36 g białka i 0,25 g soli. Ryż jest opcjonalny i nieujęty."},
+      "deviceVariants": [{"device": "Patelnia mocno rozgrzana", "status": "Wariant źródłowy", "steps": [
+        "Wyjmij stek z lodówki wcześniej, by nie był lodowaty w środku. Osusz i zważ mięso. Natrzyj 1 łyżeczką oleju, dopraw pieprzem; sól uwzględnij oszczędnie, bo dressing zawiera intensywne składniki.",
+        "Rozgrzej ciężką patelnię, aż będzie bardzo gorąca. Smaż stek około 2–2½ minuty z każdej strony dla źródłowego stopnia medium rare; przy grubszym kawałku czas się zmieni. Odłóż na talerz, przykryj luźno folią i pozostaw na 5 minut.",
+        "Wymieszaj sok z limonki, chili, cukier i pozostałą łyżeczkę oleju. Mieszaj, aż cukier się rozpuści.",
+        "Rozdziel liście sałat, kiełki i połówki winogron do dwóch misek. Cienko pokrój odpoczęty stek w poprzek włókien; soki z talerza dodaj do dressingu.",
+        "Wymieszaj mięso i dressing z sałatą tuż przed podaniem. Ryż podaj oddzielnie i dolicz jego kalorie na podstawie użytej masy."
+      ]}],
+      "coverageGaps": ["To wariant źródłowy z winogronami, który może odbiegać od popularnych tajskich sałatek z ziołami i sosem rybnym; nazwa ma pozostać opisowa, bez deklarowania klasycznej receptury regionalnej.", "317 kcal nie obejmuje opcjonalnego ryżu. Masa i grubość steku sterują czasem, więc wagi nie wolno wyprowadzać z liczby steków.", "Źródło proponuje medium rare; dokładny stopień wysmażenia i kontrolę temperatury należy dopasować do aktualnych zasad bezpieczeństwa żywności oraz indywidualnych preferencji.", "Brak zweryfikowanych wariantów urządzeń innych niż patelnia."],
+      "sources": [{"title": "Easy Thai beef salad", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/518629/thai-beef-salad", "accessDate": "2026-12-09", "usedFor": ["składniki i masy", "317 kcal na porcję", "krótkie smażenie, odpoczynek i łączenie sałatki"]}]
+    },
+    {
+      "id": "thai-pad-kee-mao-beef-01",
+      "title": "Pad kee mao — tajskie szerokie makarony ryżowe z wołowiną i bazylią",
+      "category": "Dania główne i makarony",
+      "yield": {"quantity": 2, "unit": "porcje"}, "servings": 2,
+      "sourceTimesMinutes": {"preparation": 10, "cooking": 10},
+      "ingredients": [
+        {"name": "Szeroki makaron ryżowy", "quantity": 200, "unit": "g; suchy lub świeży zgodnie z instrukcją opakowania"}, {"name": "Olej neutralny", "quantity": 30, "unit": "ml; 2 łyżki"},
+        {"name": "Czosnek", "quantity": 9, "unit": "g; 3 ząbki drobno posiekane"}, {"name": "Chili bird’s-eye", "quantity": 15, "unit": "g; 3 sztuki drobno posiekane, ostrość do wyboru"},
+        {"name": "Stek z polędwicy wołowej", "quantity": 225, "unit": "g; cienkie paski, rzeczywista masa do wpisania"}, {"name": "Brokuł pędowy", "quantity": 100, "unit": "g; łodygi w kawałkach 3–4 cm"},
+        {"name": "Bazylia tajska", "quantity": 20, "unit": "g; duża garść liści"}, {"name": "Jasny sos sojowy", "quantity": 52, "unit": "ml; 3½ łyżki"},
+        {"name": "Sos ostrygowy", "quantity": 52, "unit": "ml; 3½ łyżki"}, {"name": "Sos rybny", "quantity": 5, "unit": "ml; 1 łyżeczka"}, {"name": "Cukier", "quantity": 12, "unit": "g; 1 łyżka"}
+      ],
+      "nutrition": {"kcalPerServingSource": 757, "basis": "BBC Good Food: 757 kcal na porcję z dwóch; 7,62 g soli na porcję. Ta wartość soli jest bardzo wysoka i pochodzi głównie z sosów."},
+      "deviceVariants": [{"device": "Wok lub duża patelnia o szerokim dnie", "status": "Wariant źródłowy", "steps": [
+        "Przygotuj makaron ściśle według opakowania. Użyj krótkiego namaczania lub gotowania wskazanego przez producenta, odcedź dokładnie i rozdziel nitki, by nie zlepiły się w woku.",
+        "W małej misce wymieszaj sos sojowy, sos ostrygowy, sos rybny i cukier. Odstaw. Pokrój czosnek, chili, brokuł i wołowinę; liście bazylii oddziel od łodyżek.",
+        "Rozgrzej wok na dużym ogniu. Wlej olej, dodaj czosnek i chili, mieszaj około 20 sekund, tylko do uwolnienia aromatu i pierwszego zrumienienia czosnku.",
+        "Dodaj wołowinę w luźnej warstwie. Smaż około 1 minuty, przesuwając kawałki, aż zewnętrzna powierzchnia się zetnie. Nie przepełniaj woka; przy małym palniku smaż mięso w osobnych partiach.",
+        "Dodaj brokuł pędowy i smaż około 1 minuty, aż będzie jasnozielony i lekko zmięknie, ale zachowa chrupkość.",
+        "Wrzuć makaron, wlej przygotowany sos i intensywnie podrzucaj lub mieszaj przez 1–2 minuty, aż sos równomiernie pokryje składniki, makaron będzie gorący, a wołowina gotowa.",
+        "Wyłącz grzanie, wmieszaj tajską bazylię tylko do zwiędnięcia i podawaj od razu. Sprawdź najgrubszy pasek mięsa; unikaj długiego smażenia, by nie wysuszyć wołowiny."
+      ]}],
+      "coverageGaps": ["Źródłowe 7,62 g soli na porcję jest skrajnie wysokie; przed wdrożeniem warto opracować zmniejszoną wersję sosów i osobno przeliczyć kcal oraz sól.", "757 kcal na porcję pochodzi z BBC Good Food; rozmiar i rodzaj makaronu (suchy/świeży) oraz marka sosów mogą zmienić wynik.", "Brak sprawdzonych wariantów air fryer, piekarnika i multicookera; metoda wymaga szybkiego, mocnego mieszania w woku.", "Czas 1 minuta dla wołowiny zakłada cienkie paski i bardzo gorący wok, nie kostki ani stek o nieznanej grubości."],
+      "sources": [{"title": "Drunken noodles (pad kee mao)", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/drunken-noodles-pad-kee-mao", "accessDate": "2026-12-09", "usedFor": ["składniki i 2 porcje", "757 kcal oraz 7,62 g soli na porcję", "szybkie smażenie w woku"]}]
+    },
+    {
+      "id": "thai-pumpkin-soup-01",
+      "title": "Tajska zupa dyniowa z czerwonym curry i mlekiem kokosowym",
+      "category": "Zupy i dania wegetariańskie",
+      "yield": {"quantity": 6, "unit": "porcji"}, "servings": 6,
+      "sourceTimesMinutes": {"preparation": 25, "cooking": 40},
+      "ingredients": [
+        {"name": "Dynia lub twardy squash", "quantity": 1500, "unit": "g po obraniu i usunięciu pestek; pokrojona w kostkę"}, {"name": "Olej słonecznikowy", "quantity": 20, "unit": "ml; 4 łyżeczki, połowa do pieczenia"},
+        {"name": "Cebula", "quantity": 150, "unit": "g; 1 sztuka, pokrojona"}, {"name": "Imbir", "quantity": 15, "unit": "g; 1 łyżka startego"},
+        {"name": "Trawa cytrynowa", "quantity": 20, "unit": "g; 1 łodyga, lekko rozgnieciona"}, {"name": "Czerwona pasta curry tajska", "quantity": 45, "unit": "g; 3–4 łyżki według ostrości"},
+        {"name": "Mleko kokosowe", "quantity": 400, "unit": "ml; 1 puszka"}, {"name": "Bulion warzywny", "quantity": 850, "unit": "ml"},
+        {"name": "Sok z limonki", "quantity": 20, "unit": "ml; do smaku"}, {"name": "Cukier", "quantity": 0, "unit": "opcjonalnie, mała ilość do korekty smaku; źródło nie podaje masy"},
+        {"name": "Chili czerwone", "quantity": 10, "unit": "g; 1 sztuka, opcjonalnie do podania"}
+      ],
+      "nutrition": {"kcalPerServingSource": 192, "basis": "BBC Good Food: 192 kcal na porcję przy podziale na 6; 0,94 g soli na porcję. Źródłowe kcal obejmują mleko kokosowe i użyte tłuszcze."},
+      "deviceVariants": [{"device": "Piekarnik i garnek z blenderem ręcznym", "status": "Wariant źródłowy", "steps": [
+        "Rozgrzej piekarnik do 200°C (termoobieg 180°C). Obierz dynię, usuń nasiona i włóknisty środek, zważ miąższ, a następnie pokrój w podobnej wielkości kawałki.",
+        "Wymieszaj dynię z połową oleju, solą i pieprzem na blasze. Rozłóż w jednej warstwie i piecz około 30 minut, obracając w połowie, aż będzie miękka i na krawędziach złocista.",
+        "W garnku podgrzej resztę oleju na średnio małym ogniu. Dodaj cebulę, imbir i lekko rozgniecioną trawę cytrynową. Duś 8–10 minut, mieszając, aż cebula zmięknie bez przypalenia.",
+        "Dodaj czerwoną pastę curry i smaż przez minutę, stale mieszając. Przełóż upieczoną dynię, wlej bulion i większość mleka kokosowego, zachowując około 45 ml do dekoracji. Doprowadź do łagodnego wrzenia i gotuj 5 minut.",
+        "Wyjmij trawę cytrynową. Zdejmij garnek z ognia i miksuj blenderem ręcznym, osłaniając powierzchnię, aż zupa będzie gładka. Jeśli używasz blendera kielichowego, miksuj w małych partiach i nie wlewaj gorącego płynu ponad limit.",
+        "Przelej zupę z powrotem do garnka i delikatnie podgrzej. Skoryguj smak solą, pieprzem, sokiem z limonki i ewentualnie odrobiną cukru. Podawaj z resztą mleka kokosowego i chili."
+      ]}],
+      "coverageGaps": ["192 kcal na porcję zależy od rodzaju mleka kokosowego i konkretnej pasty curry; etykieta użytego produktu może różnić się od kalkulacji źródła.", "Wersja wymaga piekarnika i blendera; źródło nie podaje sprawdzonego trybu multicookera ani air fryer. Dla air fryer brak potwierdzenia partii i czasu dla 1,5 kg dyni.", "Kostki dyni o innej wielkości mogą potrzebować dłuższego pieczenia; gotowość oceniać po miękkości, nie tylko minutniku.", "Pasty curry często zawierają krewetki lub rybę; wariant wegetariański wymaga sprawdzenia etykiety pasty i bulionu."],
+      "sources": [{"title": "Thai pumpkin soup", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/thai-pumpkin-soup", "accessDate": "2026-12-09", "usedFor": ["gramatury i 6 porcji", "192 kcal i sól", "pieczenie dyni, gotowanie aromatów i miksowanie"]}]
+    },
+    {
+      "id": "thai-steamed-trout-pak-choi-01",
+      "title": "Pstrąg na parze po tajsku z pak choi, imbirem i limonką",
+      "category": "Dania rybne i na parze",
+      "yield": {"quantity": 2, "unit": "porcje"}, "servings": 2,
+      "sourceTimesMinutes": {"preparation": 15, "cooking": 15},
+      "ingredients": [
+        {"name": "Filety pstrąga", "quantity": 280, "unit": "g; 2 filety po około 140 g, ważyć faktycznie"}, {"name": "Imbir świeży", "quantity": 15, "unit": "g; kawałek obrany i posiekany"},
+        {"name": "Czosnek", "quantity": 3, "unit": "g; 1 mały ząbek, posiekany"}, {"name": "Czerwone chili", "quantity": 10, "unit": "g; 1 mała sztuka, bez pestek i drobno pokrojona"},
+        {"name": "Limonka", "quantity": 45, "unit": "g; skórka i sok z 1 sztuki"}, {"name": "Baby pak choi", "quantity": 600, "unit": "g; 3 główki, każda przekrojona wzdłuż na ćwiartki"},
+        {"name": "Sos sojowy", "quantity": 30, "unit": "ml; 2 łyżki, źródłowo zwykły sos sojowy"}, {"name": "Ryż jaśminowy", "quantity": 0, "unit": "opcjonalny dodatek do podania, kcal nieujęte"}
+      ],
+      "nutrition": {"kcalPerServingSource": 199, "basis": "BBC Good Food: 199 kcal na porcję z dwóch; 3,25 g soli na porcję. Ryż sugerowany do podania jest poza kcal."},
+      "deviceVariants": [{"device": "Parowar lub garnek z wkładką i szczelną folią do pakietu", "status": "Wariant źródłowy", "steps": [
+        "Pokrój imbir, czosnek i chili. Zetrzyj skórkę z limonki, potem wyciśnij sok. Pak choi opłucz dokładnie między liśćmi i przekrój każdą główkę wzdłuż na cztery części.",
+        "Ułóż filety obok siebie na dużym kwadracie folii aluminiowej. Rozsyp na rybie imbir, czosnek, chili i skórkę. Polej sokiem z limonki.",
+        "Ułóż pak choi wokół i częściowo na rybie. Polej warzywa sosem sojowym, rozdzielając go, by nie spłynął cały w jedno miejsce.",
+        "Zawiń brzegi folii w luźny pakiet, zostawiając wolną przestrzeń nad rybą, aby para mogła krążyć. Nie zaciskaj folii na składnikach.",
+        "Doprowadź wodę w parowarze lub szerokim garnku do spokojnego wrzenia. Ustaw pakiet na wkładce ponad wodą, przykryj i paruj około 15 minut. Nie dopuść do wygotowania wody.",
+        "Ostrożnie otwórz pakiet, kierując parę od twarzy. Ryba jest gotowa, gdy mięso matowieje i rozdziela się na płatki. Podawaj z pak choi i sokiem z pakietu; ryż jaśminowy licz oddzielnie."
+      ]}],
+      "coverageGaps": ["199 kcal nie uwzględnia ryżu. Źródłowa sól wynosi 3,25 g na porcję, głównie z sosu sojowego; zmniejszenie sosu zmienia energię i sól.", "Masa trzech pak choi nie była podana w źródle; 600 g jest orientacyjne, dlatego lepiej pozwolić użytkownikowi wpisać faktyczną wagę.", "Wariant źródłowy dopuszcza parowar lub prowizoryczną wkładkę. Brak zweryfikowanych ustawień piekarnika, multicookera i air fryer.", "Czas 15 minut zależy od grubości filetów i pakietu. Ryby nie układać ciasno, a pakiet otwierać ostrożnie z powodu pary."],
+      "sources": [{"title": "Thai-style steamed fish", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/thai-style-steamed-fish", "accessDate": "2026-12-09", "usedFor": ["składniki i masy ryby", "199 kcal oraz 3,25 g soli na porcję", "pakiet foliowy i parowanie 15 minut"]}]
+    },
+    {
+      "id": "thai-chicken-sweet-potato-soup-01",
+      "title": "Tajska kremowa zupa z kurczakiem, batatem i limonką",
+      "category": "Zupy i dania główne",
+      "yield": {"quantity": 4, "unit": "porcje źródłowe"}, "servings": 4,
+      "sourceTimesMinutes": {"preparation": 5, "cooking": 30},
+      "ingredients": [
+        {"name": "Olej oliwkowy lub rzepakowy", "quantity": 5, "unit": "ml; 1 łyżeczka"}, {"name": "Czosnek", "quantity": 6, "unit": "g; 2 ząbki, posiekane"},
+        {"name": "Czerwone chili", "quantity": 10, "unit": "g; 1 sztuka bez pestek, posiekana"}, {"name": "Imbir", "quantity": 15, "unit": "g; kawałek około 2 cm, posiekany"},
+        {"name": "Trawa cytrynowa", "quantity": 20, "unit": "g; 1 łodyga, rozgnieciona"}, {"name": "Kolendra świeża", "quantity": 25, "unit": "g; 1 opakowanie, łodygi i liście oddzielone"},
+        {"name": "Czerwona pasta curry tajska", "quantity": 30, "unit": "g; 2 łyżki"}, {"name": "Bulion drobiowy", "quantity": 750, "unit": "ml; przygotowany z 2 kostek, sól zależy od marki"},
+        {"name": "Mleko kokosowe", "quantity": 160, "unit": "ml; mała puszka"}, {"name": "Bataty", "quantity": 500, "unit": "g po obraniu, gruba kostka"},
+        {"name": "Piersi z kurczaka bez skóry", "quantity": 300, "unit": "g; źródło podaje 2 sztuki, zważyć każdą osobno"}, {"name": "Sok z limonki", "quantity": 20, "unit": "ml; sok z 1 limonki"},
+        {"name": "Cukier", "quantity": 4, "unit": "g; 1 łyżeczka"}, {"name": "Sos rybny", "quantity": 2.5, "unit": "ml; ½ łyżeczki"},
+        {"name": "Chrupiący chleb", "quantity": 0, "unit": "opcjonalny dodatek, poza źródłowymi kcal"}
+      ],
+      "nutrition": {"kcalPerServingSource": 360, "basis": "BBC Good Food: 360 kcal na porcję przy podziale na 4 porcje przystawkowe; 2,1 g soli na porcję. Chleb jest opcjonalnym dodatkiem i nie został doliczony."},
+      "deviceVariants": [{"device": "Duży garnek, blender kielichowy lub ręczny", "status": "Wariant źródłowy", "steps": [
+        "Podgrzej olej w dużym garnku na średnim ogniu. Dodaj czosnek, chili, imbir, rozgniecioną trawę cytrynową i łodygi kolendry. Dodaj pastę curry i smaż 2–3 minuty, mieszając, aż uwolnią się aromaty.",
+        "Wlej bulion i mleko kokosowe. Dodaj obrane bataty pokrojone w równą kostkę. Zagotuj, zmniejsz ogień i gotuj około 15 minut, aż batat zmięknie pod widelcem.",
+        "Wyłów i wyrzuć trawę cytrynową. Zdejmij garnek z ognia. Miksuj ostrożnie na gładko blenderem ręcznym albo porcjami w kielichowym. Nie napełniaj kielicha gorącą zupą powyżej jego bezpiecznej linii.",
+        "Przelej zupę do garnka i podgrzej na małym ogniu. Pokrój piersi na równe cienkie paski, wpisując ich faktyczną masę, a następnie dodaj je do łagodnie gotującej się zupy.",
+        "Gotuj delikatnie 5–10 minut, aż najgrubszy pasek kurczaka będzie całkowicie ugotowany; sprawdź temperaturę w środku najgrubszego kawałka. Nie doprowadzaj do gwałtownego wrzenia.",
+        "Wmieszaj sok z limonki, cukier i sos rybny. Dopraw do smaku z uwzględnieniem soli z kostek bulionowych. Rozlej do czterech misek i posyp liśćmi kolendry."
+      ]}],
+      "coverageGaps": ["Źródło podaje porcje przystawkowe. Jeśli aplikacja pokaże danie jako główny posiłek dla dwóch osób, porcję i kcal trzeba przeliczyć x2.", "Źródło nie podaje gramatury dwóch piersi kurczaka; 300 g to wartość orientacyjna, faktyczna masa każdej sztuki musi być regulowana.", "2,1 g soli/porcję zależy od kostek bulionowych i pasty curry. Sprawdzić etykiety; pasta curry może zawierać składniki rybne/krewetkowe.", "Wariant źródłowy wymaga blendera. Brak potwierdzonego multicookera i air fryer; mieszanie blenderem gorącej zupy wymaga ochrony przed rozpryskiem."],
+      "sources": [{"title": "Thai chicken and sweet potato soup", "publisher": "BBC Good Food", "url": "https://www.bbcgoodfood.com/recipes/thai-chicken-and-sweet-potato-soup", "accessDate": "2026-12-09", "usedFor": ["składniki i gramatury", "360 kcal na porcję i podstawa czterech porcji", "gotowanie batata, miksowanie i dogotowanie kurczaka"]}]
+    }
+  ]
+}
