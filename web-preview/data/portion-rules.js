@@ -345,7 +345,7 @@ const portionRules = {
   },
   "pl50-18": {
     "Rozetrzyj drożdże z 40 g mąki, cukrem i 125 ml letniego mleka. Przykryj i odstaw na 20 minut, aż rozczyn się spieni.": "Rozetrzyj drożdże z {40} g mąki, cukrem i {125} ml letniego mleka. Przykryj i odstaw na 20 minut, aż rozczyn się spieni.",
-    "Dodaj resztę mleka, mąki, jajka, masło i sól. Wyrób gładkie ciasto. Przykryj i odstaw w ciepłe miejsce na 60 minut do podwojenia objętości.": "Dodaj pozostałe {125} ml mleka i {460} g mąki, jajka, masło i sól. Wyrób gładkie ciasto. Przykryj i odstaw w ciepłe miejsce na 60 minut do podwojenia objętości.",
+    "Dodaj resztę mleka, mąki, jajka, masło i sól. Wyrób gładkie ciasto. Przykryj i odstaw w ciepłe miejsce na 60 minut do podwojenia objętości.": "Wlej pozostałe {125} ml mleka. Dodaj {460} g mąki, jajka, masło i sól. Wyrób gładkie ciasto. Przykryj i odstaw w ciepłe miejsce na 60 minut do podwojenia objętości.",
     "Podziel ciasto na 12 bułeczek i odstaw pod przykryciem na 15 minut. Ułóż je luźno na sicie parowaru.": "Podziel ciasto na {12|bułeczkę|bułeczki|bułeczek} i odstaw pod przykryciem na 15 minut. Ułóż je luźno na sicie parowaru."
   },
   "pl50-34": {
