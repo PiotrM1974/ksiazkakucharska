@@ -6,6 +6,12 @@ Natywna, polskojęzyczna aplikacja Android dla tabletu Samsung Galaxy Tab A9/A9+
 
 Od wersji 0.3.0 tablet sprawdza aktualizacje przez Wi-Fi raz dziennie. Android dobiera porę. Aplikacja czeka z automatycznym zastosowaniem zmian na co najmniej dwie minuty bezczynności na stronie głównej. W ustawieniach można sprawdzić zmiany od razu, wyłączyć automat i zezwolić na instalowanie aktualizacji. Android może poprosić o potwierdzenie. Gotowanie i dane domowe pozostają lokalne.
 
+### Ochrona danych domowych
+
+Od wersji 0.3.2 odświeżanie katalogu pomija identyfikatory własnych przepisów i pozostawia istniejącą listę zakupów bez przeliczania. Przed zatwierdzeniem transakcji porównuje własne przepisy, ulubione, spiżarnię, pozycje i plan zakupów, pominięcia i korekty z ich stanem sprzed zmiany. Różnica powoduje wycofanie zapisu. Dalsze przeliczanie zakupów po zmianach wprowadzonych przez użytkownika pozostaje aktywne.
+
+Nowe wersje zachowują identyfikator pakietu, certyfikat, bazę Room i ustawienia. Zmiana schematu wymaga migracji i testu zachowania danych. Nie odinstalowujemy aplikacji ani nie czyścimy jej danych przy błędzie aktualizacji. GitHub nie zawiera kopii danych domowych.
+
 ### Publikacja na tablet
 
 Każdą zmianę dostarczamy przez `tools/Publish.ps1 -Note "Opis zmiany"` w PowerShell 7.3+ na komputerze z kluczem aplikacji. Najpierw przeglądamy zakres w Git, synchronizujemy źródła katalogu z Androidem i podglądem oraz sprawdzamy prawa do materiałów. Nowe pliki źródłowe poza katalogami obsługiwanymi przez skrypt dodajemy do osobnego lokalnego commitu przed publikacją. Repozytorium jest publiczne. Prywatne dane, raporty urządzenia i klucze pozostają poza nim.

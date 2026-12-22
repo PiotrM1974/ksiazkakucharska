@@ -27,7 +27,9 @@ test("Room • powtórna aktualizacja katalogu zachowuje jeden wpis na danie, ul
     const old = all.filter(r => !r.id.startsWith("pl50-"));
     const applyCatalog = list => {
       db.exec("BEGIN");
+      const personal = new Set(db.prepare("SELECT id FROM recipes WHERE isUserCreated = 1").all().map(row => row.id));
       for (const { id, title } of list) {
+        if (personal.has(id)) continue;
         const row = [id, title, "", "MAIN", 4, 25, 10, "", 0, null, null];
         try { insert.run(...row); } catch (error) {
           if (!error.message.includes("UNIQUE constraint failed: recipes.id")) throw error;
@@ -41,9 +43,23 @@ test("Room • powtórna aktualizacja katalogu zachowuje jeden wpis na danie, ul
     db.prepare("INSERT INTO favorites VALUES (?, 1)").run(id);
     db.prepare("INSERT INTO shopping_recipe_selections VALUES (?, 4, 0)").run(id);
     insert.run("user-local", old[0].title, "", "MAIN", 1, 0, 0, "", 1, null, null);
+    db.exec("INSERT INTO preparation_variants VALUES ('v-own','user-local','POT','Garnek',10,NULL,NULL,NULL,NULL,NULL,'UNVERIFIED')");
+    db.exec("INSERT INTO preparation_steps VALUES ('v-own',1,'Gotuj',10,NULL,NULL)");
+    db.exec("INSERT INTO pantry_items VALUES ('p','Mak','mak','50','GRAM',123)");
+    db.exec("INSERT INTO shopping_items VALUES ('m1','Sól','sol','2','GRAM',1,1,1,'Ręcznie',0)");
+    db.exec("INSERT INTO shopping_items VALUES ('plan:MASS:mak','Mak','mak','65','GRAM',1,0,1,'Plan',1)");
+    db.prepare("INSERT INTO shopping_omissions VALUES (?, 'plan:MASS:sol')").run(id);
+    db.prepare("INSERT INTO shopping_adjustments VALUES ('plan:MASS:mak', ?, '5', 'GRAM')").run(id);
+    const snapshot = () => [
+      ...["favorites", "shopping_recipe_selections", "shopping_items", "shopping_omissions", "shopping_adjustments",
+        "pantry_items", "preparation_variants", "preparation_steps"].map(t => db.prepare("SELECT * FROM " + t).all()),
+      db.prepare("SELECT * FROM recipes WHERE isUserCreated = 1").all()
+    ];
+    const saved = snapshot();
     assert.equal(all.length - old.length, 50);
     for (let pass = 0; pass < 2; pass++) {
-      applyCatalog(all);
+      applyCatalog([...all, {id:"user-local", title:"Kolizja z katalogiem"}]);
+      assert.deepEqual(snapshot(), saved);
       assert.equal(db.prepare("SELECT COUNT(*) AS n FROM recipes").get().n, all.length + 1);
       assert.equal(db.prepare("SELECT COUNT(DISTINCT title) AS n FROM recipes WHERE isUserCreated = 0").get().n, all.length);
       assert.equal(db.prepare("SELECT id FROM recipes WHERE isUserCreated = 1").get().id, "user-local");
@@ -51,6 +67,16 @@ test("Room • powtórna aktualizacja katalogu zachowuje jeden wpis na danie, ul
       assert.equal(db.prepare("SELECT recipeId FROM shopping_recipe_selections").get().recipeId, id);
     }
   } finally { db.close(); }
+});
+
+test("Synchronizacja nie przelicza zakupów i sprawdza dane przed zatwierdzeniem", () => {
+  const repository = readFileSync("app/src/main/java/pl/ksiazkakucharska/data/RecipeRepository.kt","utf8");
+  const sync = repository.slice(repository.indexOf("private suspend fun synchronizeBuiltIns"),repository.indexOf("suspend fun save("));
+  assert.doesNotMatch(sync, /refreshShopping|clearShopping|deleteRecipe/);
+  assert.match(sync, /database\.withTransaction[\s\S]*backupSnapshot\(\)[\s\S]*writeRecipes\(bundled\.filterNot[\s\S]*check\(before == userData\.backupSnapshot\(\)\)/);
+  assert.match(sync, /check\(ownRecipes ==/);
+  const database = readFileSync("app/src/main/java/pl/ksiazkakucharska/data/local/CookbookDatabase.kt", "utf8");
+  assert.doesNotMatch(database, /fallbackToDestructiveMigration|deleteDatabase/);
 });
 
 test("Room v4→5 retains recipes, favorites and shopping, rolls back a late failure and cascades only on removal", () => {

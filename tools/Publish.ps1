@@ -22,15 +22,19 @@ try {
     $oldCode = 0
     if (Test-Path updates/stable.json) {
         $raw = (Get-Content updates/stable.json -Raw | ConvertFrom-Json).payload
-        $oldCode = ([Text.Encoding]::UTF8.GetString([Convert]::FromBase64String($raw)) | ConvertFrom-Json).code
+        $previous = [Text.Encoding]::UTF8.GetString([Convert]::FromBase64String($raw)) | ConvertFrom-Json
+        $oldCode = $previous.code
     }
     if (!$version -or $code -lt $oldCode) { throw 'Sprawdź wersję.' }
     $app = $code -gt $oldCode
     $paths = @('app/src','app/schemas','app/build.gradle.kts','web-preview','tools','README.md','.gitattributes',
         'build.gradle.kts','gradle','gradle.properties','settings.gradle.kts',':(glob)catalog-staging/*.json')
     if (!$app) {
-        $changes = git status --porcelain --untracked-files=all -- app/src/main app/build.gradle.kts gradle build.gradle.kts settings.gradle.kts gradle.properties
-        if ($changes | Where-Object { $_ -notmatch '^.. app/src/main/(assets/|resources/portion-rules\.json$)' }) {
+        # Compare with the last shipped APK, including changes already committed on main.
+        $inputs = @('app/src/main','app/build.gradle.kts','gradle','build.gradle.kts','settings.gradle.kts','gradle.properties')
+        $changes = @(git diff --name-only --no-renames $previous.app.ref -- @inputs)
+        $changes += @(git ls-files --others --exclude-standard -- @inputs)
+        if ($changes | Where-Object { $_ -notmatch '^app/src/main/(assets/|resources/portion-rules\.json$)' }) {
             throw 'Dla zmian aplikacji zwiększ versionCode i versionName.'
         }
     }
@@ -55,10 +59,13 @@ try {
     git add -u -- catalog-staging
     git add -- @paths updates/android.json updates/android.pack updates/content.json
     $staged = git diff --cached --name-only
-    if (!$staged -or ($staged | Where-Object { $_ -match '(?i)(\.keystore|\.jks|\.pem|\.key|\.env|local\.properties|credentials|\.apk$)' })) {
+    if ($staged | Where-Object { $_ -match '(?i)(\.keystore|\.jks|\.pem|\.key|\.env|local\.properties|credentials|\.apk$)' }) {
         throw 'Sprawdź zakres zmian przed publikacją.'
     }
-    git commit -q -m "$version – $Note"
+    if ($staged) { git commit -q -m "$version – $Note" }
+    elseif (!$app -and (Get-FileHash updates/content.json).Hash -eq $previous.content) {
+        throw 'Brak zmian aplikacji i katalogu do wydania.'
+    }
     $ref = git rev-parse HEAD
     & $Python tools/channel.py manifest $ref $code $version ([DateTimeOffset]::UtcNow.ToUnixTimeSeconds()) $Note
     & $java '-Dfile.encoding=UTF-8' tools/SignChannel.java $KeyStore $KeyAlias

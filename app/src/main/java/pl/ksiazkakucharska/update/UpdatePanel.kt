@@ -77,6 +77,7 @@ internal fun UpdatePanel() {
             Text("Instalacja aplikacji · " + formatter.format(java.util.Date(installed)) +
                 if (catalogDate > installed) "\nAktualizacja przepisów · " + formatter.format(java.util.Date(catalogDate)) else "",
                 style = MaterialTheme.typography.bodyMedium)
+            Text("Twoje przepisy, zakupy i spiżarnia pozostają na tym urządzeniu.", style = MaterialTheme.typography.bodyMedium)
             Text("GitHub · " + REPO,style=MaterialTheme.typography.bodySmall)
         }
     }

@@ -59,10 +59,20 @@ class RecipeRepository(internal val database: CookbookDatabase) {
         require(bundled.isNotEmpty())
         database.withTransaction {
             if (dao.revision() == revision.digest) return@withTransaction
-            val personal = dao.getRecipes(false).filter { it.isUserCreated }.map { it.id }.toSet()
+            // Catalog changes must never recalculate an existing shopping list or overwrite a
+            // personal recipe. Compare inside the same transaction so a mismatch rolls back.
+            val userData = UserDataRepository(database)
+            val before = userData.backupSnapshot()
+            val personal = dao.getRecipes(false).filter { it.isUserCreated }.associateBy { it.id }
+            val ownRecipes = if (personal.isEmpty()) emptyMap() else
+                readCatalog(false).filter { it.isUserCreated }.associateBy { it.id }
             writeRecipes(bundled.filterNot { it.id in personal })
-            CookbookCoordinator(this@RecipeRepository).refreshShopping()
             dao.setRevision(revision)
+            check(before == userData.backupSnapshot())
+            check(personal == dao.getRecipes(false).filter { it.isUserCreated }.associateBy { it.id })
+            if (personal.isNotEmpty()) {
+                check(ownRecipes == readCatalog(false).filter { it.isUserCreated }.associateBy { it.id })
+            }
         }
     }
 
