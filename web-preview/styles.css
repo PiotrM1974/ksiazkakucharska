@@ -321,9 +321,19 @@ body:has(#photo-idea[open]){overflow:hidden}
 #timer-setup,#timer-reminder,#timer-confirm,#timer-finished{border:none;border-radius:20px;padding:24px;color:var(--ink);max-width:min(420px,94vw)}
 #timer-setup::backdrop,#timer-reminder::backdrop,#timer-confirm::backdrop,#timer-finished::backdrop{background:#102522aa}
 #timer-setup{width:min(440px,94vw);max-height:92dvh}
-#timer-form{display:grid;gap:16px}
-#timer-form>div{display:flex;gap:8px;flex-wrap:wrap}
-#timer-form>div:empty{display:none}
+#timer-setup[open]{display:flex;flex-direction:column;overflow:hidden}
+#timer-form{display:flex;flex-direction:column;min-height:0;gap:12px}
+#timer-fields{display:grid;gap:12px;min-height:0;overflow:auto;overscroll-behavior:contain}
+#timer-form .timer-actions{flex-shrink:0}
+.device-temperature{display:block;color:var(--pine);margin-top:10px}
+@media (max-height:480px){
+  #timer-setup[open]{padding:12px 16px;max-height:96dvh}
+  #timer-setup h3{margin:0 0 6px;font-size:20px}
+  #timer-form,#timer-fields{gap:6px}
+  #timer-setup #timer-stages button{flex-basis:42%}
+}
+#timer-fields>div,#timer-form .timer-actions{display:flex;gap:8px;flex-wrap:wrap}
+#timer-fields>div:empty{display:none}
 #timer-form button{flex:1;padding-inline:12px}
 #timer-stages button{flex-basis:100%}
 #timer-stages [aria-pressed=true]{background:var(--pine);color:white}

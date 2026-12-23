@@ -26,6 +26,7 @@ data class ServingMacros(
     val carbs: Double,
     val missing: Int,
     val sourceProtein: Boolean,
+    val missingNames: List<String> = emptyList(),
 ) {
     val energy: Int get() = (4 * (protein + carbs) + 9 * fat).roundToInt()
 }
@@ -49,7 +50,7 @@ fun Recipe.macrosPerServing(
     val scale = servingCount.toDouble() / servings
     val totals = DoubleArray(3)
     var counted = 0
-    var missing = 0
+    val missing = mutableListOf<String>()
     val adjustments = if (isUserCreated) null else MacroTable.adjustments.optJSONObject(id)
     ingredients.forEachIndexed { index, item ->
         if (item.optional) return@forEachIndexed
@@ -83,7 +84,7 @@ fun Recipe.macrosPerServing(
             else -> null
         }
         if (food == null || mass == null || !mass.isFinite()) {
-            if (raw > 0 || weight != null) missing++
+            if (raw > 0 || weight != null || (isUserCreated && unit != IngredientUnit.TO_TASTE)) missing += item.name
             return@forEachIndexed
         }
         counted++
@@ -92,8 +93,14 @@ fun Recipe.macrosPerServing(
     if (counted == 0) return null
     val source = if (weights.values.any { it.isFinite() && it > 0 }) null else sourceProteinPerServing()
     return ServingMacros(source ?: (totals[0] / servingCount), totals[1] / servingCount,
-        totals[2] / servingCount, missing, source != null)
+        totals[2] / servingCount, missing.size, source != null, missing)
 }
 
 fun Recipe.proteinPerServing(): Double? =
     macrosPerServing()?.protein?.takeIf { it > 0 && !needsNutritionReview() }
+
+/** Only fall back to complete macros. Frying oil in the pan is not the amount consumed. */
+internal fun Recipe.weightedEnergy(macros: ServingMacros?): Int? =
+    macros?.takeIf { it.missing == 0 && !it.sourceProtein &&
+        (!isUserCreated || ingredients.none { item -> !item.optional && item.preparation == "do głębokiego smażenia" })
+    }?.energy

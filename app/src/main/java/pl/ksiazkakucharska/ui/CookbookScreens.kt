@@ -73,6 +73,7 @@ import kotlinx.coroutines.withContext
 import kotlin.math.roundToInt
 import pl.ksiazkakucharska.domain.nutrition.proteinPerServing
 import pl.ksiazkakucharska.domain.nutrition.macrosPerServing
+import pl.ksiazkakucharska.domain.nutrition.weightedEnergy
 import pl.ksiazkakucharska.domain.nutrition.ServingMacros
 import pl.ksiazkakucharska.domain.catalog.DailyGoal
 import pl.ksiazkakucharska.domain.catalog.EnergyFilter
@@ -354,7 +355,7 @@ private fun RecipeCard(recipe: Recipe, favorite: Boolean, showProtein: Boolean, 
             Text(recipe.title, style = MaterialTheme.typography.titleLarge, fontFamily = FontFamily.Serif, fontWeight = FontWeight.Bold)
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                 Glyph(Mark.Clock, Modifier.size(16.dp))
-                Text("${recipe.preparationMinutes + recipe.cookingMinutes} min", style = MaterialTheme.typography.bodyMedium)
+                Text(recipe.timeLabel(), style = MaterialTheme.typography.bodyMedium)
                 Text("· " + recipe.preparationVariants.map { it.device.label }.distinct().joinToString(), style = MaterialTheme.typography.bodyMedium,
                     maxLines = 1, overflow = TextOverflow.Ellipsis, color = MaterialTheme.colorScheme.onSurfaceVariant)
             }
@@ -413,6 +414,12 @@ internal fun yolkHint(name: String, scaled: BigDecimal?): String =
         else -> ""
     }
 
+internal fun Recipe.timeLabel(): String {
+    val total = preparationMinutes + cookingMinutes
+    val batch = preparationVariants.any { v -> v.settings.any { it.name == "Kolejna partia" } }
+    return if (batch) "$total min · 1 partia" else "$total min"
+}
+
 internal fun Recipe.methodLabel(v: PreparationVariant): String =
     if (id != "bonus-airfryer-lemon-drizzle-cake") v.title
     else if (v.temperatureCelsius == 150) "Airfryer · 150°C · 2 partie po 35 min"
@@ -451,6 +458,8 @@ internal fun RecipeDetailsScreen(
         }
         Text(recipe.title, style = MaterialTheme.typography.headlineMedium, fontFamily = FontFamily.Serif, fontWeight = FontWeight.Bold)
         Text(if (recipe.id == "pl50-42") "Około 190 min łącznie · pieczenie 2 × 25 min · studzenie budyniu 60 min · chłodzenie ciasta 30 min"
+            else if (selectedVariant?.settings?.any { it.name == "Kolejna partia" } == true)
+                "${recipe.preparationMinutes} min przygotowania · ${recipe.cookTime(selectedVariant)} na partię"
             else "${recipe.preparationMinutes} min przygotowania · ${recipe.cookTime(selectedVariant)} gotowania", style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.primary)
         val calorieRecipe = recipe.copy(
             servings = servingCount,
@@ -466,13 +475,14 @@ internal fun RecipeDetailsScreen(
         val calorieEstimate = estimateCalories(calorieRecipe)
         val hasManualWeight = ingredientWeights.values.any { it.replace(',', '.').toBigDecimalOrNull()?.let { value -> value > BigDecimal.ZERO } == true }
         val sourceKcalFallback = recipe.sourceKcalPerServing.takeIf { !hasManualWeight }
-        val displayedKcalPerServing = calorieEstimate.kcalPerServing ?: sourceKcalFallback
         val macros = remember(recipe, servingCount, ingredientWeights) {
             val weights = ingredientWeights.mapNotNull { (index, value) ->
                 value.replace(',', '.').toDoubleOrNull()?.takeIf { it.isFinite() && it > 0 }?.let { index to it }
             }.toMap()
             recipe.macrosPerServing(servingCount, weights)
         }
+        val manualEnergy = if (hasManualWeight) recipe.weightedEnergy(macros) else null
+        val displayedKcalPerServing = calorieEstimate.kcalPerServing ?: manualEnergy ?: sourceKcalFallback
         val hasPieceWeight = recipe.ingredients.mapIndexed { index, ingredient ->
             ingredient.unit == IngredientUnit.PIECE && ingredientWeights[index]?.replace(',', '.')?.toBigDecimalOrNull()?.let { it > BigDecimal.ZERO } == true
         }.any { it }
@@ -482,6 +492,16 @@ internal fun RecipeDetailsScreen(
             style = MaterialTheme.typography.titleMedium,
             color = MaterialTheme.colorScheme.primary,
         )
+        if (hasManualWeight && calorieEstimate.kcalPerServing == null) {
+            val explanation = when {
+                manualEnergy != null -> "Szacunek z makroskładników po zmianie masy."
+                recipe.ingredients.any { it.preparation == "do głębokiego smażenia" } ->
+                    "Ilość oleju wchłoniętego podczas smażenia jest nieznana."
+                else -> (macros?.let { "Suma częściowa na porcję ≈ ${it.energy} kcal. " } ?: "") + "Brak danych do obliczeń dla " +
+                    (macros?.missingNames ?: calorieEstimate.omittedIngredients).distinct().joinToString()
+            }
+            Text(explanation, style = MaterialTheme.typography.bodySmall)
+        }
         if (macros != null) MacroPanel(macros, displayedKcalPerServing)
         else Text("Brak danych do obliczenia makroskładników.", style = MaterialTheme.typography.bodySmall)
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
@@ -510,8 +530,12 @@ internal fun RecipeDetailsScreen(
                     Text(recipe.methodLabel(variant), style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold)
                     variant.deviceModel?.let { Text("Urządzenie: $it", style = MaterialTheme.typography.bodyLarge) }
                     Text("Weryfikacja: ${variant.verification.label}", style = MaterialTheme.typography.bodyLarge, color = MaterialTheme.colorScheme.primary)
-                    variant.temperatureCelsius?.let { Text("Temperatura: $it°C", style = MaterialTheme.typography.bodyLarge) }
-                    Text("Czas: ${recipe.cookTime(variant)}", style = MaterialTheme.typography.bodyLarge)
+                    if (variant.settings.none { it.name == "Etapy pieczenia" }) {
+                        variant.temperatureCelsius?.let { Text("Ustaw $it°C", style = MaterialTheme.typography.bodyLarge) }
+                    }
+                    val batch = variant.settings.any { it.name == "Kolejna partia" }
+                    val timeLabel = if (batch) "Czas jednej partii" else "Czas"
+                    Text("$timeLabel · ${recipe.cookTime(variant)}", style = MaterialTheme.typography.bodyLarge)
                     Text("Czas podano dla wariantu i gramatury opisanej w przepisie. Przy innej masie lub grubości sprawdź stopień wypieczenia i dostosuj czas do wskazówek urządzenia.", style = MaterialTheme.typography.bodySmall)
                     variant.settings.forEach { Text("${it.name}: ${it.value}", style = MaterialTheme.typography.bodyMedium) }
                     if (variant.device == PreparationDevice.AIR_FRYER) {
@@ -547,7 +571,10 @@ internal fun RecipeDetailsScreen(
         if (ready.isNotEmpty()) TextButton({ ready = arrayListOf() }) { Text("Odznacz składniki") }
         TextButton({ weighing = !weighing }) { Text(if (weighing) "Ukryj masy składników" else "Dostosuj masy do obliczenia kalorii") }
         if (weighing) {
-            Text("Dla produktów na sztuki wpisz masę jednej sztuki. Dla innych podaj łączną masę w gramach.")
+            Text("Dla produktów na sztuki podaj masę jadalnej części jednej sztuki. Dla pozostałych podaj łączną masę jadalną w gramach, bez kości i opakowania.")
+            if (recipe.ingredients.any { it.preparation?.contains("smażenia") == true }) {
+                Text("Dla oleju do smażenia wpisz tylko ilość wchłoniętą przez potrawę.")
+            }
             recipe.ingredients.forEachIndexed { index, ingredient ->
                 OutlinedTextField(
                     value = ingredientWeights[index].orEmpty(),
@@ -603,6 +630,8 @@ internal fun RecipeDetailsScreen(
             }
             Text(
                 when {
+                    manualEnergy != null && !calorieEstimate.isComplete ->
+                        "Szacunek dla podanych mas. Przyjęto 4 kcal na gram białka i węglowodanów oraz 9 kcal na gram tłuszczu."
                     calorieEstimate.isComplete -> "Orientacyjna wartość obliczona ze składników. Źródło danych referencyjnych: USDA FoodData Central."
                     displayedKcalPerServing == null && energyPer100g(recipe.calorieBasis) != null -> recipe.calorieBasis.orEmpty()
                     sourceKcalFallback != null -> "Orientacyjna wartość źródłowa${recipe.calorieBasis?.let { ": $it" }.orEmpty()}"
@@ -789,7 +818,7 @@ private fun MatchCard(recipe: Recipe, result: RecipeMatch, onOpen: (Recipe) -> U
                 AssetPhoto(recipe.photo(), recipe.title, Modifier.size(82.dp).clip(RoundedCornerShape(14.dp)), 256)
                 Column(Modifier.weight(1f)) {
                     Text(recipe.title, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
-                    Text("${recipe.preparationMinutes + recipe.cookingMinutes} min · ${recipe.preparationVariants.map { it.device.label }.distinct().joinToString()}", style = MaterialTheme.typography.bodyMedium)
+                    Text("${recipe.timeLabel()} · ${recipe.preparationVariants.map { it.device.label }.distinct().joinToString()}", style = MaterialTheme.typography.bodyMedium)
                     Text(remember(recipe) { calorieLabel(recipe) }, style = MaterialTheme.typography.bodyMedium)
                 }
             }

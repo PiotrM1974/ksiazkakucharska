@@ -8,7 +8,49 @@ import pl.ksiazkakucharska.data.demo.parseStagedRecipes
 import pl.ksiazkakucharska.domain.nutrition.proteinPerServing
 import pl.ksiazkakucharska.domain.nutrition.macrosPerServing
 
+import pl.ksiazkakucharska.domain.nutrition.weightedEnergy
+import pl.ksiazkakucharska.ui.timerOptions
+import pl.ksiazkakucharska.ui.halfwayAction
+import pl.ksiazkakucharska.ui.timeLabel
+
 class NutritionFiltersTest {
+    @Test fun changingWeightsUsesCompleteMacrosAndReportsUnknownIngredients() {
+        val catalog = demoRecipes + parseStagedRecipes(File("src/main/assets/staged-recipes.json").readText())
+        for (r in catalog) {
+            assertNotNull(r.id, r.weightedEnergy(r.macrosPerServing(weights = mapOf(0 to 100.0))))
+            if (r.id.startsWith("pla20-")) {
+                val grams = r.ingredients.indices.associateWith { 10.0 }
+                assertNotNull(r.id, r.weightedEnergy(r.macrosPerServing(weights = grams)))
+            }
+        }
+        val duck = catalog.single { it.id == "pla20-04" }
+        assertEquals(385, duck.weightedEnergy(duck.macrosPerServing(weights = mapOf(0 to 175.0))))
+        assertEquals(385, duck.weightedEnergy(duck.macrosPerServing(4, mapOf(0 to 350.0))))
+        assertEquals(735, duck.macrosPerServing()!!.energy)
+        val edited = duck.copy(isUserCreated = true,
+            ingredients = duck.ingredients + RecipeIngredient("Mieszanka własna", 1.toBigDecimal(), IngredientUnit.GRAM))
+        val partial = edited.macrosPerServing(weights = mapOf(0 to 175.0))
+        assertNull(edited.weightedEnergy(partial))
+        assertEquals(listOf("Mieszanka własna"), partial!!.missingNames)
+    }
+
+    @Test fun airFryerSchedulesAndTimersFollowTheInstructions() {
+        val catalog = parseStagedRecipes(File("src/main/assets/staged-recipes.json").readText()).associateBy { it.id }
+        fun dish(n: String) = catalog.getValue("pla20-$n").forCatalog()
+        fun variant(n: String) = dish(n).preparationVariants.single()
+        for ((n, second) in mapOf("03" to "180°C", "04" to "160°C", "19" to "150°C")) {
+            val text = variant(n).settings.single { it.name == "Etapy pieczenia" }.value
+            assertTrue(text.substringAfter("→").contains(second))
+        }
+        for (n in listOf("10","12","13","15","17","18")) assertTrue(dish(n).timeLabel().endsWith("1 partia"))
+        val options = timerOptions(variant("14").steps.last().instruction)
+        assertEquals(listOf(10..14,1..1),options.map { it.range })
+        assertEquals("Dopiecz", options.last().action)
+        assertEquals("Smaż każdą stronę",timerOptions("Smaż po około 1 minucie z każdej strony.").single().action)
+        assertEquals("Odstaw",timerOptions(variant("17").steps.last().instruction).single().action)
+        assertTrue(halfwayAction(variant("11").steps.last().instruction)!!.contains("przemieszaj cebulę"))
+    }
+
     @Test fun thresholdsUseUnroundedProteinAndSeparateGramsFromEnergyShare() {
         assertTrue(ProteinFilter.HIGH.matches(20.0, 400))
         assertFalse(ProteinFilter.HIGH.matches(19.99, 400))

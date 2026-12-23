@@ -123,11 +123,13 @@
   <dialog id="timer-setup" aria-labelledby="timer-title">
     <h3 id="timer-title">Ustaw minutnik</h3>
     <form id="timer-form">
+      <section id="timer-fields">
       <div id="timer-stages"></div>
       <div id="timer-presets"></div>
       <label id="timer-length"><span>Minuty</span> <input id="timer-minutes" type="number" min="1" max="1440" step="1" required></label>
       <label id="timer-half"><input type="checkbox" id="half-check"> <span></span></label>
-      <div><button type="button" class="secondary-button" id="timer-cancel">Anuluj</button>
+      </section>
+      <div class="timer-actions"><button type="button" class="secondary-button" id="timer-cancel">Anuluj</button>
       <button class="primary-button">Uruchom</button></div>
     </form>
   </dialog>

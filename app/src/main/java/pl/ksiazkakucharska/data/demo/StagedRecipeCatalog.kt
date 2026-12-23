@@ -73,6 +73,8 @@ private fun JSONObject.toRecipe(): Recipe {
         }
         val settings = buildList {
             variant.stringOrNull("program")?.let { add(DeviceSetting("Program", it)) }
+            variant.stringOrNull("heatingSchedule")?.let { add(DeviceSetting("Etapy pieczenia", it)) }
+            variant.stringOrNull("extraBatchTime")?.let { add(DeviceSetting("Kolejna partia", it)) }
             variant.optJSONObject("batchMassGrams")?.let { mass ->
                 val low = mass.numberOrNull("min")?.stripTrailingZeros()?.toPlainString()
                 val high = mass.numberOrNull("max")?.stripTrailingZeros()?.toPlainString()

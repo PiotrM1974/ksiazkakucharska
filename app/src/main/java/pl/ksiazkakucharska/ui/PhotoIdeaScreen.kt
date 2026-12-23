@@ -235,7 +235,7 @@ internal fun PhotoIdeaScreen(
                             AssetPhoto(recipe.photo(), recipe.title, Modifier.size(72.dp).clip(RoundedCornerShape(14.dp)), 256)
                             Column(Modifier.weight(1f)) {
                                 Text(recipe.title, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
-                                Text("${recipe.preparationMinutes + recipe.cookingMinutes} min", color = MaterialTheme.colorScheme.primary)
+                                Text(recipe.timeLabel(), color = MaterialTheme.colorScheme.primary)
                                 if (idea.matched.isNotEmpty()) Text(idea.matched.joinToString(), style = MaterialTheme.typography.bodyMedium)
                             }
                             Glyph(Mark.Next)

@@ -49,7 +49,7 @@ internal data class TimerOption(val action: String, val range: IntRange, val inS
     val shortcuts get() = listOf(range.first, (range.first + range.last + 1) / 2, range.last).distinct()
 }
 
-private const val minutesUnit = """min(?:ut(?:a|y|ę|ach)?)?(?!\p{L})"""
+private const val minutesUnit = """min(?:ut(?:a|y|ę|ach)?|ucie)?(?!\p{L})"""
 private val timePattern = Regex(
     """(?<![.,–—-])\b(\d{1,4}(?:[.,]5)?)(?:\s*[-–—]\s*(\d{1,4}(?:[.,]5)?))?\s*""" +
         """(?:$minutesUnit|godz(?:in(?:a|y|ę|ach)?)?(?!\p{L})(?:\s+(?:i\s+)?(\d{1,2})\s*$minutesUnit)?)""",
@@ -120,6 +120,7 @@ private fun timerAction(before: String, after: String): String = when {
         "miesz" in before || after.startsWith("zamieszaj") -> "Mieszaj co"
         else -> "Sprawdzaj co"
     }
+    after.startsWith("z każdej strony") && "smaż" in before -> "Smaż każdą stronę"
     before.endsWith("po około") || before.endsWith(" po") || before == "po" -> when {
         after.startsWith("dodaj") -> "Dodaj po"
         "obrac" in before || after.startsWith("obróć") || after.startsWith("odwróć") -> "Obróć po"
@@ -130,7 +131,6 @@ private fun timerAction(before: String, after: String): String = when {
     "odwróć" in before || "przewróć" in before || after.startsWith("z drugiej") -> "Druga strona"
     "ręcznie" in before -> "Wyrabiaj ręcznie"
     "mikserem" in before && "wyrabiaj" in before -> "Wyrabiaj mikserem"
-    after.startsWith("z każdej strony") && "smaż" in before -> "Smaż każdą stronę"
     "schłodzić i pozostawić" in before -> "Schłódź"
     "zwiększ ponownie" in before && "dopiec" in after -> "Dopiecz"
     "program bake" in before || "do piekarnika" in before -> "Piecz"
@@ -149,6 +149,7 @@ internal fun halfwayAction(text: String, nextInstruction: String? = null): Strin
         else -> return null
     }
     return when {
+        "obróć" in instruction && "przemieszaj cebulę" in instruction -> "Obróć kiełbasy i przemieszaj cebulę"
         "potrzą" in instruction && "garnkiem" in instruction -> "Potrząśnij garnkiem"
         "potrzą" in instruction && "kosz" in instruction -> "Potrząśnij koszem"
         "potrzą" in instruction -> "Potrząśnij"

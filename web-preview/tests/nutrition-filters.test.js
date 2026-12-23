@@ -103,3 +103,34 @@ test('Polska • 20 nowych dań łączy filtr Airfryera z kategorią i pełnym m
     assert.ok(r.kcalPerServing > 0 && r.servings > 0, r.title);
   }
 });
+
+test('Ręczne masy • wartość na porcję pozostaje dostępna, także po wyczyszczeniu pól', () => {
+  env.fmt=String;
+  vm.runInContext(slice('function sourceEnergy(', 'function qtyText('),env);
+  for (const recipe of catalog) {
+    const manual=env.detailEnergy(recipe,1,{0:100});
+    assert.ok(Number.isFinite(manual.perServing),recipe.id);
+    if (recipe.id.startsWith('pla20-')) {
+      const weights=Object.fromEntries(recipe.ingredients.map((item,i)=>[i,10]));
+      const m=env.estimateMacros(recipe,1,weights);
+      assert.equal(env.detailEnergy(recipe,1,weights).perServing,Math.round(4*(m.protein+m.carbs)+9*m.fat),recipe.id);
+    }
+  }
+  const duck=catalog.find(x=>x.id==='pla20-04');
+  for(const weights of [{0:175},{0:175,1:150,2:2,3:3,4:1}]) {
+    assert.equal(env.detailEnergy(duck,1,weights).perServing,385);
+  }
+  assert.equal(env.detailEnergy(duck,1,{0:''}).perServing,735);
+  assert.equal(env.detailEnergy(duck,2,{0:350}).perServing,385);
+  const own={...duck,isUserCreated:true,ingredients:[...duck.ingredients,{name:'Mieszanka własna',quantity:1,unit:'g'}]};
+  const partial=env.detailEnergy(own,1,{0:175});
+  assert.equal(partial.perServing,null);
+  assert.match(partial.note,/Mieszanka własna/);
+});
+test('Airfryer • etapy i czas kolejnej partii są dostępne po imporcie',()=>{
+  const variant = n=>catalog.find(r=>r.id==='pla20-'+n).preparationVariants[0];
+  for(const [n,t] of [['03','160°C przez 30 min → 180°C przez 10–15 min'],['04','200°C przez 8 min → 160°C przez 10–15 min'],['19','Spód 160°C przez 3 min → masa 150°C przez 12 min']]){
+    assert.equal(variant(n).settings.find(x=>x.name==='Etapy pieczenia').value,t);
+  }
+  for(const n of [10,12,13,15,17,18]) assert.match(variant(n).settings.find(x=>x.name==='Kolejna partia').value,/min/);
+});

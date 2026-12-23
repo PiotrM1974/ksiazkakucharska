@@ -131,3 +131,16 @@ test('Mini serniczki • więcej porcji wymaga więcej foremek tej samej wielko�
     assert.match(portionText(r.id, first, n, r.servings), /150 ml, po jednej na porcję/);
   }
 });
+
+test('Airfryer • czynności, przypomnienia i różne opisy kadrów w galerii', () => {
+  const step = (id,i) => android.find(r=>r.id==='pla20-'+id).variants[0].steps[i-1];
+  assert.deepEqual(clock.options(step(14,3)).map(o=>[o.action,o.min,o.max]),[['Piecz',10,14],['Dopiecz',1,1]]);
+  assert.equal(clock.options('Smaż po około 1 minucie z każdej strony.')[0].action,'Smaż każdą stronę');
+  assert.equal(clock.options(step(17,4))[0].action,'Odstaw');
+  assert.match(clock.halfway(step(11,3)),/Obróć.*przemieszaj cebulę/);
+  assert.match(step(18,4),/cukier puder.*sokiem z cytryny.*lukrem/);
+  for(const s of steps.filter(x=>x.recipeId.startsWith('pla20-'))){
+    const labels=files.filter(x=>x.recipeId===s.recipeId&&x.stepIndex===s.stepIndex).map(x=>x.label);
+    assert.equal(new Set(labels).size,s.gallery.length,s.key);
+  }
+});

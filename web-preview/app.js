@@ -114,6 +114,10 @@ function forCatalog(recipe) {
     } : v)
   };
 }
+function timeLabel(recipe) {
+  const batch = recipe.preparationVariants.some(v=>v.settings?.some(x=>x.name==='Kolejna partia'));
+  return totalMinutes(recipe)+' min'+(batch?' · 1 partia':'');
+}
 function yolkHint(item,scale) {
   if (Math.abs((Number(item.quantity)*scale)%1-0.5)>=1e-6 || !Number(item.quantity)) return '';
   if (/żółtk/i.test(item.name)) return ' Roztrzep ostatnie żółtko i odmierz połowę.';
@@ -178,7 +182,7 @@ function renderFeature() {
   $('#feature').innerHTML = `<img class="feature-photo" src="${recipePhoto(r)}" alt="" fetchpriority="high">
     <div class="feature-copy"><div class="feature-label">${icon('Star')} Polecamy</div>
     <h1>${escapeHTML(r.title)}</h1>
-    <div class="feature-meta">${icon('Clock')} ${totalMinutes(r)} min ${icon('People')} Porcje: ${r.servings}</div>
+    <div class="feature-meta">${icon('Clock')} ${timeLabel(r)} ${icon('People')} Porcje: ${r.servings}</div>
     <button class="primary-button" data-recipe="${escapeHTML(r.id)}">Zobacz przepis ${icon('Next')}</button></div>`;
   $('#feature-dots').innerHTML = picks.map((_,i) => `<i class="${i===slide?'current':''}"></i>`).join('');
 }
@@ -346,7 +350,7 @@ function recipeCard(recipe, showProtein) {
       <span class="recipe-art">${photo ? `<img src="${photo}" alt="" loading="lazy">` : escapeHTML(initial)}</span>
       <span class="recipe-card-copy"><span class="recipe-meta">${escapeHTML(cuisines)} · ${escapeHTML(recipe.category)}</span>
       <strong>${escapeHTML(recipe.title)}</strong>
-      <span class="recipe-mini-stats"><span>${icon('Clock')}${totalMinutes(recipe)} min</span><span>${icon('Fire')}${kcal}</span>${protein}</span></span>
+      <span class="recipe-mini-stats"><span>${icon('Clock')}${timeLabel(recipe)}</span><span>${icon('Fire')}${kcal}</span>${protein}</span></span>
     </button>
     <button class="favorite-button ${favorites.has(recipe.id) ? 'active' : ''}" data-favorite="${escapeHTML(recipe.id)}" aria-label="${favorites.has(recipe.id) ? 'Usuń z' : 'Dodaj do'} ulubionych" aria-pressed="${favorites.has(recipe.id)}">${icon('Heart')}</button>
   </article>`;
@@ -367,10 +371,9 @@ function renderDetail(recipe) {
   if (!recipe.preparationVariants.some(v => v.id === selectedVariantId)) selectedVariantId = recipe.preparationVariants[0]?.id;
   const variant = selectedVariant(recipe);
   const scale = (servings || recipe.servings) / recipe.servings;
-  const kcalTotal = estimateLiveCalories(recipe, scale);
-  const hasManualWeight = Object.values(ingredientWeights).some(value => Number(value) > 0);
-  const sourceKcalFallback = kcalTotal == null && !hasManualWeight ? recipe.sourceKcalPerServing : null;
-  const displayedKcalTotal = kcalTotal ?? (sourceKcalFallback == null ? null : sourceKcalFallback * (servings || recipe.servings));
+  const energy = detailEnergy(recipe,scale,ingredientWeights);
+  const stages = variant?.settings?.some(x=>x.name==='Etapy pieczenia');
+  const batch = variant?.settings?.some(x=>x.name==='Kolejna partia');
   const verification = variant?.verification ?? 'Niezweryfikowane';
   const weightTimeNote = timeNote(recipe, variant);
   const cake = recipe.id === 'bonus-airfryer-lemon-drizzle-cake';
@@ -402,11 +405,11 @@ function renderDetail(recipe) {
     <div class="detail-title-row"><h3 class="detail-title">${escapeHTML(recipe.title)}</h3><button class="detail-fav ${favorites.has(recipe.id) ? 'active' : ''}" data-favorite="${escapeHTML(recipe.id)}" aria-label="${favorites.has(recipe.id) ? 'Usuń z' : 'Dodaj do'} ulubionych">${icon('Heart')}</button></div>
     <section class="detail-section recipe-controls"><div class="variant-row"><label class="control-field"><span>URZĄDZENIE / SPOSÓB</span><select class="variant-select" id="variant-select" aria-label="Wybierz urządzenie">${recipe.preparationVariants.map(v => `<option value="${escapeHTML(v.id)}" ${v.id === variant?.id ? 'selected' : ''}>${escapeHTML(variantLabel(v,recipe))}</option>`).join('')}</select></label><label class="control-field"><span>LICZBA OSÓB</span><input class="variant-select servings-select" id="servings-select" aria-label="Liczba osób" type="number" min="1" max="99" step="1" value="${servings || recipe.servings}"></label></div>
     <div class="detail-actions"><button class="primary-button" data-action="cook">${icon('Pot')} Zacznij gotować</button><button class="secondary-button" data-action="add-shopping">${icon('Cart')} Dodaj do zakupów</button></div>
-    <div class="verification">${escapeHTML(verification)}${variant?.deviceModel ? ` · ${escapeHTML(variant.deviceModel)}` : ''}${variant?.temperatureCelsius ? ` · ${variant.temperatureCelsius}°C` : ''}</div>${variant?.settings?.length ? `<div class="setting-list">${variant.settings.map(s => `<span>${escapeHTML(s.name)}: <b>${escapeHTML(s.value)}</b></span>`).join('')}</div>` : ''}<p class="weight-note" id="weight-time-note">${escapeHTML(weightTimeNote)}</p></section>
+    <div class="verification">${escapeHTML(verification)}${variant?.deviceModel ? ` · ${escapeHTML(variant.deviceModel)}` : ''}</div>${variant?.temperatureCelsius && !stages ? `<strong class="device-temperature">Ustaw ${Number(variant.temperatureCelsius)}°C</strong>` : ''}${variant?.settings?.length ? `<div class="setting-list">${variant.settings.map(s => `<span>${escapeHTML(s.name)}: <b>${escapeHTML(s.value)}</b></span>`).join('')}</div>` : ''}<p class="weight-note" id="weight-time-note">${escapeHTML(weightTimeNote)}</p></section>
     ${recipe.id==='pl50-42' ? '<p class="weight-note">Około 190 min łącznie · pieczenie 2 × 25 min · studzenie budyniu 60 min · chłodzenie ciasta 30 min</p>' : ''}
-    <div class="stat-strip"><div class="stat"><strong>${servings || recipe.servings}</strong><span>OSOBY</span></div><div class="stat"><strong>${recipe.id==='pl50-42'?140:recipe.preparationMinutes} min</strong><span>${recipe.id==='pl50-42'?'POZA PIECZENIEM':'PRZYGOT.'}</span></div><div class="stat"><strong>${recipe.id==='pl50-42'?'2 × 25':cookDuration} min</strong><span>${recipe.id==='pl50-42'?'PIECZENIE':'GOTOWANIE*'}</span></div><div class="stat"><strong>${baseDuration} min</strong><span>BAZOWO</span></div></div>
-    <div class="calorie-note"><strong>${displayedKcalTotal == null ? sourceEnergy(recipe) || 'Wpisz masę brakujących składników, aby oszacować kcal' : `≈ ${fmt(Math.round(displayedKcalTotal/(servings||recipe.servings)))} kcal / osobę · ${fmt(Math.round(displayedKcalTotal))} kcal łącznie`}</strong><small>${displayedKcalTotal == null && sourceEnergy(recipe) ? escapeHTML(recipe.calorieBasis) : sourceKcalFallback != null ? `Orientacyjna wartość na podstawie źródła: ${escapeHTML(recipe.calorieBasis || 'zapisana w katalogu')}` : 'Szacunek z typowych wartości i mas składników; zmienia się po wpisaniu aktualnej masy'}</small><div id="macro-panel">${macroPanel(recipe, scale, ingredientWeights, displayedKcalTotal == null ? null : Math.round(displayedKcalTotal/(servings||recipe.servings)))}</div></div>
-    <section class="detail-section"><h4>Składniki <small class="serving-caption">· liczba porcji ${servings || recipe.servings}</small></h4><p class="weight-note">Zaznacz przygotowane produkty. Zakupy uwzględniają zapasy ze spiżarni, niezależnie od zaznaczeń.</p><label class="toggle-weight"><input type="checkbox" id="toggle-weights" ${showWeights ? "checked" : ""}>Chcę wpisać dokładne masy</label><p class="weight-note">Dla składnika na sztuki wpisz masę jadalnej części jednej sztuki, bez kości i opakowania. Dla pozostałych podaj łączną masę jadalną w gramach.</p><ul class="ingredient-list">${ingredients}</ul></section>
+    <div class="stat-strip"><div class="stat"><strong>${servings || recipe.servings}</strong><span>OSOBY</span></div><div class="stat"><strong>${recipe.id==='pl50-42'?140:recipe.preparationMinutes} min</strong><span>${recipe.id==='pl50-42'?'POZA PIECZENIEM':'PRZYGOT.'}</span></div><div class="stat"><strong>${recipe.id==='pl50-42'?'2 × 25':cookDuration} min</strong><span>${recipe.id==='pl50-42'?'PIECZENIE':batch?'NA PARTIĘ':'GOTOWANIE*'}</span></div><div class="stat"><strong>${baseDuration} min</strong><span>${batch?'Z 1 PARTIĄ':'BAZOWO'}</span></div></div>
+    <div class="calorie-note"><strong>${escapeHTML(energy.label)}</strong><small>${escapeHTML(energy.note)}</small><div id="macro-panel">${macroPanel(recipe, scale, ingredientWeights, energy.perServing)}</div></div>
+    <section class="detail-section"><h4>Składniki <small class="serving-caption">· liczba porcji ${servings || recipe.servings}</small></h4><p class="weight-note">Zaznacz przygotowane produkty. Zakupy uwzględniają zapasy ze spiżarni, niezależnie od zaznaczeń.</p><label class="toggle-weight"><input type="checkbox" id="toggle-weights" ${showWeights ? "checked" : ""}>Chcę wpisać dokładne masy</label><p class="weight-note">Dla składnika na sztuki wpisz masę jadalnej części jednej sztuki, bez kości i opakowania. Dla pozostałych podaj łączną masę jadalną w gramach.${recipe.ingredients.some(x=>x.preparation?.includes('smażenia'))?' Dla oleju do smażenia podaj tylko ilość wchłoniętą przez potrawę.':''}</p><ul class="ingredient-list">${ingredients}</ul></section>
     <section class="detail-section"><h4>Przygotowanie</h4><ol class="step-list">${steps}</ol></section>
     <details class="recipe-more"><summary>Uwagi i źródła</summary>
     <p class="detail-description">${escapeHTML(recipe.description)}</p>${photoNote && /pogląd|dodatk|nie ilustruje/i.test(photoNote) ? `<p class="weight-note">${escapeHTML(photoNote)}</p>` : ''}${photoAttribution ? `<p class="weight-note">Autor / licencja: ${photoAttribution}${photoSourceHtml ? ` · ${photoSourceHtml}` : ''}</p>` : ''}
@@ -429,7 +432,7 @@ function sourceProteinPerServing(recipe) {
 function needsNutritionReview(recipe) {
   return /przeliczenia przed użyciem|przeliczyć z masy odsączonej/.test(recipe.calorieBasis);
 }
-function estimateMacros(recipe, scale = 1, weights = {}) {
+function estimateMacros(recipe, scale = 1, weights = {}, missingNames = []) {
   const {foods, aliases, measures, edible, adjustments} = window.CATALOG_RULES.macros;
   const sum = [0,0,0];
   let counted = 0, missing = 0;
@@ -463,7 +466,10 @@ function estimateMacros(recipe, scale = 1, weights = {}) {
       else if (units[unit] != null || (!unit && !recipe.isUserCreated && units['szt.'] != null)) mass = qty * (units[unit || 'szt.']);
     }
     if (!food || mass == null || !Number.isFinite(mass)) {
-      if (raw > 0 || weighed) missing++;
+      if (raw > 0 || weighed || (recipe.isUserCreated && unit !== 'do smaku')) {
+        missing++;
+        missingNames.push(item.name);
+      }
       continue;
     }
     counted++;
@@ -492,6 +498,34 @@ function macroPanel(recipe, scale, weights, kcal) {
   const stat = (name,grams) => '<div>'+name+'<b>'+(Math.round(grams*10)/10).toFixed(1).replace('.',',')+' g</b></div>';
   return '<h4>Makroskładniki na porcję</h4><div class="macro-values">'+stat('Białko',m.protein)+stat('Tłuszcz',m.fat)+
     stat('Węglowodany',m.carbs)+'</div><small>'+note+'</small>';
+}
+function detailEnergy(recipe, scale, weights) {
+  const count = Math.round(recipe.servings * scale);
+  let total = estimateLiveCalories(recipe, scale, weights);
+  let note = 'Szacunek z typowych wartości i mas składników.';
+  const manual = Object.values(weights).some(x => Number.isFinite(Number(x)) && Number(x)>0);
+  if (total == null && manual) {
+    const missing = [];
+    const m = estimateMacros(recipe, scale, weights, missing);
+    if (recipe.isUserCreated && recipe.ingredients.some(x => !x.optional && x.preparation === 'do głębokiego smażenia')) {
+      note = 'Ilość oleju wchłoniętego podczas smażenia jest nieznana.';
+    } else if (m && !m.missing) {
+      total = Math.round(4 * (m.protein + m.carbs) + 9 * m.fat) * count;
+      note = 'Szacunek z makroskładników po zmianie masy.';
+    } else {
+      const partial = m ? `Suma częściowa na porcję ≈ ${Math.round(4*(m.protein+m.carbs)+9*m.fat)} kcal. ` : '';
+      note = missing.length ? partial + 'Brak danych do obliczeń dla ' + [...new Set(missing)].join(', ') : 'Brak danych o składnikach.';
+    }
+  } else if (total == null && recipe.sourceKcalPerServing != null) {
+    total = recipe.sourceKcalPerServing * count;
+    note = recipe.calorieBasis || 'Wartość orientacyjna z katalogu.';
+  } else if (total == null) {
+    note = recipe.calorieBasis || 'Brak kompletnych danych o składnikach.';
+  }
+  const perServing = total == null ? null : Math.round(total/count);
+  const label = total == null ? sourceEnergy(recipe) || 'Brak danych do oszacowania kalorii' :
+    `≈ ${fmt(perServing)} kcal / osobę · ${fmt(Math.round(total))} kcal łącznie`;
+  return {label, note, perServing};
 }
 function withCatalogCalories(recipe) {
   const live = estimateLiveCalories(recipe, 1, {});
@@ -595,7 +629,7 @@ function renderMatches() {
       return `<button type="button" class="match-card" data-recipe="${escapeHTML(recipe.id)}">
         ${photo ? `<img loading="lazy" src="${photo}" alt="">` : ''}
         <span><strong>${escapeHTML(recipe.title)}</strong>
-          <small>${totalMinutes(recipe)} min${kcal != null ? ' · ≈ '+fmt(kcal)+' kcal / porcję' : ''}</small>
+          <small>${timeLabel(recipe)}${kcal != null ? ' · ≈ '+fmt(kcal)+' kcal / porcję' : ''}</small>
           ${available.length ? `<span class="stock-ok">Masz (${available.length}/${count}): ${escapeHTML(available.join(', '))}</span>` : ''}
           ${checks.length ? `<span>Sprawdź: ${escapeHTML(checks.join(', '))}</span>` : ''}
           ${missing.length ? `<span>Brakuje: ${escapeHTML(missing.join(', '))}</span>` : ''}
@@ -1046,18 +1080,10 @@ $('#detail-panel').addEventListener('input', event => {
 function updateCalorieNote() {
   const recipe=currentRecipe(); if(!recipe) return;
   const scale=(servings||recipe.servings)/recipe.servings;
-  const total=estimateLiveCalories(recipe,scale);
-  const strong=$('.calorie-note strong');
-  const hasManualWeight=Object.values(ingredientWeights).some(value=>Number(value)>0);
-  const sourceFallback=total==null&&!hasManualWeight&&recipe.sourceKcalPerServing!=null?recipe.sourceKcalPerServing*(servings||recipe.servings):null;
-  const shown=total??sourceFallback;
-  if(strong) strong.textContent=shown==null?sourceEnergy(recipe)||'Wpisz masę brakujących składników, aby oszacować kcal':`≈ ${fmt(Math.round(shown/(servings||recipe.servings)))} kcal / osobę · ${fmt(Math.round(shown))} kcal łącznie`;
-  const calorieBasis=$('.calorie-note small');
-  if(calorieBasis && shown==null && sourceEnergy(recipe)) calorieBasis.textContent=recipe.calorieBasis;
-  else if(calorieBasis&&sourceFallback!=null) calorieBasis.textContent=`Orientacyjna wartość na podstawie źródła: ${recipe.calorieBasis||'zapisana w katalogu'}`;
-  else if(calorieBasis) calorieBasis.textContent='Szacunek z typowych wartości i mas składników; zmienia się po wpisaniu aktualnej masy';
-  const macros=$('#macro-panel');
-  if (macros) macros.innerHTML=macroPanel(recipe,scale,ingredientWeights,shown==null ? null : Math.round(shown/(servings||recipe.servings)));
+  const energy=detailEnergy(recipe,scale,ingredientWeights);
+  $('.calorie-note strong').textContent=energy.label;
+  $('.calorie-note small').textContent=energy.note;
+  $('#macro-panel').innerHTML=macroPanel(recipe,scale,ingredientWeights,energy.perServing);
   const note=$('#weight-time-note');
   if (note) note.textContent = timeNote(recipe, selectedVariant(recipe));
 }
@@ -1160,6 +1186,8 @@ function normalizeStagedRecipe(source) {
       const time = variant.timeMinutes;
       const settings = [];
       if (variant.program) settings.push({name:'Program',value:String(variant.program)});
+      if (variant.heatingSchedule) settings.push({name:'Etapy pieczenia',value:String(variant.heatingSchedule)});
+      if (variant.extraBatchTime) settings.push({name:'Kolejna partia',value:String(variant.extraBatchTime)});
       if (variant.batchMassGrams) settings.push({name:'Masa partii',value:`${variant.batchMassGrams.min ?? ''}–${variant.batchMassGrams.max ?? ''} g`});
       return {id:`${source.id}-${index+1}-${variant.id ?? 'method'}`, device:variant.device ?? 'Garnek', title:variant.program ?? variant.device ?? 'Przygotowanie', totalMinutes:times[index], minimumMinutes:time?.min ?? null, maximumMinutes:time?.max ?? null, temperatureCelsius:variant.temperatureCelsius ?? null, deviceModel:variant.deviceModel ?? null, verification:variant.verification ?? variant.status ?? 'Niezweryfikowane', settings, steps:(variant.steps ?? []).map((instruction,stepIndex) => ({order:stepIndex+1,instruction:String(instruction),durationMinutes:variant.stepTimersMinutes?.[stepIndex+1] ?? null,temperatureCelsius:null,tip:null})), source:null};
     }),

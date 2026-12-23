@@ -31,6 +31,7 @@ class KitchenClock {
     const sentence = (next ?? '').trim().toLowerCase().split('.')[0];
     const hint = /w połowie/i.test(text) ? text.toLowerCase() :
       /^(w połowie|potrząśnij|odwróć|obróć)/.test(sentence) && sentence.includes('w połowie') ? sentence : '';
+    if (hint.includes('obróć') && hint.includes('przemieszaj cebulę')) return 'Obróć kiełbasy i przemieszaj cebulę';
     if (hint.includes('potrzą')) return hint.includes('garnkiem') ? 'Potrząśnij garnkiem' :
       hint.includes('kosz') ? 'Potrząśnij koszem' : 'Potrząśnij';
     if (hint.includes('w połowie sprawdź')) return 'Sprawdź potrawę';
@@ -44,7 +45,7 @@ class KitchenClock {
   options(text, duration) {
     const options = [];
     let end = 0;
-    const pattern = /(?<![.,–—-])\b(\d{1,4}(?:[.,]5)?)(?:\s*[-–—]\s*(\d{1,4}(?:[.,]5)?))?\s*(?:min(?:ut(?:a|y|ę|ach)?)?(?!\p{L})|godz(?:in(?:a|y|ę|ach)?)?(?!\p{L})(?:\s+(?:i\s+)?(\d{1,2})\s*min(?:ut(?:a|y|ę|ach)?)?(?!\p{L}))?)/giu;
+    const pattern = /(?<![.,–—-])\b(\d{1,4}(?:[.,]5)?)(?:\s*[-–—]\s*(\d{1,4}(?:[.,]5)?))?\s*(?:min(?:ut(?:a|y|ę|ach)?|ucie)?(?!\p{L})|godz(?:in(?:a|y|ę|ach)?)?(?!\p{L})(?:\s+(?:i\s+)?(\d{1,2})\s*min(?:ut(?:a|y|ę|ach)?|ucie)?(?!\p{L}))?)/giu;
     for (const m of text.toLowerCase().matchAll(pattern)) {
       const before = text.slice(end,m.index).trim().toLowerCase();
       end = m.index + m[0].length;
@@ -89,13 +90,13 @@ class KitchenClock {
     if (before.endsWith('na ostatnie')) return 'Ostatnie';
     if (before.endsWith(' co')) return /kontrolując|sprawdzaj/.test(before) ? 'Sprawdzaj co' :
       before.includes('obrac') ? 'Obracaj co' : before.includes('miesz') || after.startsWith('zamieszaj') ? 'Mieszaj co' : 'Sprawdzaj co';
+    if (after.startsWith('z każdej strony') && before.includes('smaż')) return 'Smaż każdą stronę';
     if (/(^| )po( około)?$/.test(before)) return after.startsWith('dodaj') ? 'Dodaj po' :
       before.includes('obrac') || /^(obróć|odwróć)/.test(after) ? 'Obróć po' : before.includes('dopiekaj') ? 'Dopiecz' : 'Sprawdź po';
     if (before.includes('jeśli mrożone')) return 'Piecz mrożone';
     if (/odwróć|przewróć/.test(before) || after.startsWith('z drugiej')) return 'Druga strona';
     if (before.includes('ręcznie')) return 'Wyrabiaj ręcznie';
     if (before.includes('mikserem') && before.includes('wyrabiaj')) return 'Wyrabiaj mikserem';
-    if (after.startsWith('z każdej strony') && before.includes('smaż')) return 'Smaż każdą stronę';
     if (before.includes('schłodzić i pozostawić')) return 'Schłódź';
     if (before.includes('zwiększ ponownie') && after.includes('dopiec')) return 'Dopiecz';
     if (/program bake|do piekarnika/.test(before)) return 'Piecz';

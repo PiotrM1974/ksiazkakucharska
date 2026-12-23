@@ -49558,6 +49558,7 @@
           "id": "air-fryer",
           "device": "Air fryer",
           "program": "Air Fry",
+          "heatingSchedule": "160°C przez 30 min → 180°C przez 10–15 min",
           "temperatureCelsius": 160,
           "timeMinutes": {
             "min": 40,
@@ -49657,6 +49658,7 @@
           "id": "air-fryer",
           "device": "Air fryer",
           "program": "Air Fry",
+          "heatingSchedule": "200°C przez 8 min → 160°C przez 10–15 min",
           "temperatureCelsius": 200,
           "timeMinutes": {
             "min": 18,
@@ -50105,7 +50107,7 @@
           },
           "steps": [
             "Pokrój oscypek na kawałki grubości około 1,5 cm. Przygotuj po jednym cienkim plastrze wędzonego boczku na każdy kawałek sera.",
-            "Owiń każdy kawałek sera boczkiem i podwiń końcówkę pod spód. Ułóż w jednej warstwie w płytkiej foremce do Airfryera.",
+            "Owiń każdy kawałek sera boczkiem i podwiń końcówkę pod spód. Ułóż w jednej warstwie w koszu Airfryera, łączeniem do dołu.",
             "Piecz w 200°C przez 6–8 minut, aż boczek będzie chrupiący, a ser miękki. Ostrożnie wyjmij i podaj z konfiturą żurawinową."
           ],
           "stepTimersMinutes": {
@@ -50272,6 +50274,7 @@
           "id": "air-fryer",
           "device": "Air fryer",
           "program": "Air Fry",
+          "extraBatchTime": "12–15 min",
           "temperatureCelsius": 195,
           "timeMinutes": {
             "min": 12,
@@ -50474,6 +50477,7 @@
           "id": "air-fryer",
           "device": "Air fryer",
           "program": "Air Fry",
+          "extraBatchTime": "15–20 min",
           "temperatureCelsius": 200,
           "timeMinutes": {
             "min": 15,
@@ -50575,6 +50579,7 @@
           "id": "air-fryer",
           "device": "Air fryer",
           "program": "Air Fry",
+          "extraBatchTime": "12–15 min",
           "temperatureCelsius": 190,
           "timeMinutes": {
             "min": 12,
@@ -50802,6 +50807,7 @@
           "id": "air-fryer",
           "device": "Air fryer",
           "program": "Air Fry",
+          "extraBatchTime": "12 min",
           "temperatureCelsius": 180,
           "timeMinutes": {
             "min": 12,
@@ -50816,7 +50822,7 @@
           "steps": [
             "Rozetrzyj mąkę z zimnym masłem i cukrem pudrem. Zagnieć z żółtkiem i śmietaną. Zawiń i schłodź przez 20 minut. Usuń pestki z wiśni, odsącz owoce i wymieszaj z cukrem oraz skrobią.",
             "Rozwałkuj ciasto na 3 mm i wytnij krążki średnicy 8 cm. Na połowie krążków ułóż po łyżeczce wiśni. Przykryj pozostałymi, dociśnij brzegi widelcem, natnij wierzch i posmaruj roztrzepanym jajkiem.",
-            "Układaj ciastka partiami w jednej warstwie na nieprzywierającej wkładce do Airfryera. Zostaw odstępy. Piecz w 180°C przez 12 minut na partię, aż ciasto będzie złote i dopieczone.",
+            "Przy tej grubości i średnicy wyjdą około 2 ciastka na porcję. Układaj ciastka partiami w jednej warstwie na nieprzywierającej wkładce do Airfryera. Zostaw odstępy. Piecz w 180°C przez 12 minut na partię, aż ciasto będzie złote i dopieczone.",
             "Przełóż na kratkę i odstaw na 10 minut. Przed podaniem sprawdź, czy nadzienie nie jest zbyt gorące."
           ]
         }
@@ -51025,6 +51031,7 @@
           "id": "air-fryer",
           "device": "Air fryer",
           "program": "Air Fry",
+          "extraBatchTime": "10–12 min pieczenia i 5 min w koszu",
           "temperatureCelsius": 150,
           "timeMinutes": {
             "min": 10,
@@ -51040,7 +51047,7 @@
             "Utrzyj miękkie masło z cukrem. Dodaj jajko i ekstrakt waniliowy. Osobno połącz mąkę, płatki, cynamon, proszek do pieczenia i sól. Wymieszaj z masą maślaną i rodzynkami.",
             "Schłodź masę przez 15 minut. Nabieraj ją po łyżce, formuj małe kulki i spłaszczaj do grubości około 1 cm.",
             "Układaj ciastka na nieprzywierającej wkładce do Airfryera z odstępem około 3 cm. Piecz partiami w 150°C przez 10–12 minut na partię, aż brzegi będą złote.",
-            "Zostaw w koszu 5 minut, potem przełóż na kratkę do całkowitego wystudzenia."
+            "Odstaw ciastka w koszu na 5 minut, potem przełóż na kratkę do całkowitego wystudzenia."
           ]
         }
       ],
@@ -51140,6 +51147,7 @@
           "id": "air-fryer",
           "device": "Air fryer",
           "program": "Air Fry",
+          "extraBatchTime": "7–8 min",
           "temperatureCelsius": 160,
           "timeMinutes": {
             "min": 7,
@@ -51155,7 +51163,7 @@
             "Podgrzej masło, cukier i miód do rozpuszczenia. Zdejmij i ostudź 10 minut.",
             "Wymieszaj mąkę, imbir, cynamon i sodę. Wlej przestudzoną mieszaninę oraz mleko, zagnieć. Schłodź ciasto 30 minut.",
             "Rozwałkuj ciasto na 4 mm i wytnij pierniczki. Układaj partiami w jednej warstwie na nieprzywierającej wkładce do Airfryera. Piecz w 160°C przez 7–8 minut na partię, aż brzegi lekko się zarumienią.",
-            "Ostudź na kratce; po wystudzeniu przechowuj szczelnie zamknięte."
+            "Ostudź pierniczki na kratce. Utrzyj cukier puder z sokiem z cytryny, dolewając sok po kilka kropli. Udekoruj zimne pierniczki lukrem. Gdy lukier zastygnie, zamknij je w szczelnym pudełku."
           ]
         }
       ],
@@ -51250,6 +51258,7 @@
           "id": "air-fryer",
           "device": "Air fryer",
           "program": "Air Fry",
+          "heatingSchedule": "Spód 160°C przez 3 min → masa 150°C przez 12 min",
           "temperatureCelsius": 160,
           "timeMinutes": {
             "min": 15,

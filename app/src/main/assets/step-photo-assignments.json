@@ -3900,6 +3900,21 @@
     "usage": "Dwa obejrzane kadry pokazują doprawione surowe kawałki kurczaka, następnie rumienienie udek i innych części w ciężkim garnku. Nie pokazują osuszania, odkładania na talerz ani późniejszego smażenia cebuli z kminem i cynamonem; status częściowy. Odrzucono kadr z cebulą, marchewką i selerem jako niezgodny składowo."
   },
   {
+    "recipeId": "pla20-11",
+    "stepIndex": 0,
+    "deviceKind": "AIR_FRYER",
+    "variantId": null,
+    "path": "steps/julias-album-peeled-quarter-apples.jpg",
+    "label": "Pokrojone jabłko bez gniazd nasiennych",
+    "canvaMediaId": null,
+    "dimensions": null,
+    "source": "https://juliasalbum.com/apple-tarte-tatin-or-caramel-apple-tart-with-strawberries/",
+    "author": "Julia / Julia’s Album",
+    "license": "Zdjęcie strony; zastosowanie osobiste",
+    "sha256": "0A267C6D36963B0CDC30F02D38836E3649E80B6B6CE7863533A6D827073985D8",
+    "usage": "Pierwszy kadr pokazuje nastawę piekarnika, drugi obejrzany kadr pokazuje obrane jabłka pokrojone na ćwiartki i bez gniazd nasiennych. Nie widać samego obierania i krojenia; zdjęcie z pokrewnego przepisu. Status częściowy."
+  },
+  {
     "recipeId": "italian-saffron-risotto-01",
     "stepIndex": 3,
     "deviceKind": "POT",
@@ -22410,6 +22425,21 @@
     "usage": "Warstwa buraków z sosem"
   },
   {
+    "recipeId": "pla20-04",
+    "stepIndex": 2,
+    "deviceKind": "AIR_FRYER",
+    "variantId": null,
+    "path": "steps/pl80-61-1.jpg",
+    "label": "Śliwki przekrojone na pół i ułożone miąższem do góry",
+    "canvaMediaId": null,
+    "dimensions": "608x860",
+    "source": "https://aniagotuje.pl/przepis/kompot-ze-sliwek",
+    "author": "AniaGotuje.pl",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "51EA64EA902277A618569032B829C7EBE2A610A1E3160173DAB995742B55FD03",
+    "usage": "Śliwki przekrojone na pół"
+  },
+  {
     "recipeId": "pl80-61",
     "stepIndex": 1,
     "deviceKind": "OVEN",
@@ -23675,14 +23705,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-01-1.jpg",
-    "label": "Skrzydełka kurczaka z miodem i musztardą · Wymieszaj miód z musztardą",
+    "label": "Mieszanie miodu z musztardą",
     "canvaMediaId": null,
     "dimensions": "1100x786",
     "source": "https://delicerecipes.com/air-fryer-honey-mustard-chicken-wings/",
     "author": "delicerecipes.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "A62C5DF27783BBD32F14B765BD5D2BFDF8DD994D4AC30B293AF48C06361D4915",
-    "usage": "Skrzydełka kurczaka z miodem i musztardą · Wymieszaj miód z musztardą"
+    "usage": "Mieszanie miodu z musztardą"
   },
   {
     "recipeId": "pla20-03",
@@ -23690,14 +23720,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-03-1.jpg",
-    "label": "Żeberka wieprzowe z majerankiem, czosnkiem i kminkiem · Podziel żeberka na porcje po 2–3 kości i dokładnie osusz",
+    "label": "Smarowanie surowych żeberek",
     "canvaMediaId": null,
     "dimensions": "1100x1100",
     "source": "https://www.windingcreekranch.org/air-fryer-spare-ribs/",
     "author": "windingcreekranch.org",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "2B6E261C6690F40BCBB6DA46017E3373AF5766C273DA9218ADD1DB43AC174C86",
-    "usage": "Żeberka wieprzowe z majerankiem, czosnkiem i kminkiem · Podziel żeberka na porcje po 2–3 kości i dokładnie osusz"
+    "usage": "Smarowanie surowych żeberek"
   },
   {
     "recipeId": "pla20-04",
@@ -23705,14 +23735,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-04-1.jpg",
-    "label": "Pierś kaczki z majerankiem i śliwkami · Osusz pierś i natnij skórę w kratkę, nie przecinając mięsa",
+    "label": "Nacięta w kratkę skóra kaczki",
     "canvaMediaId": null,
-    "dimensions": "1013x1100",
-    "source": "https://www.upstateramblings.com/air-fryer-duck-breast/",
-    "author": "upstateramblings.com",
+    "dimensions": "683x1024",
+    "source": "https://thetopmeal.com/juicy-air-fryer-duck-breast-crispy-skin/",
+    "author": "thetopmeal.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
-    "sha256": "6EFDB95CA3DE60C8634625021A65272190A1C0180499F516A50F38030849AF07",
-    "usage": "Pierś kaczki z majerankiem i śliwkami · Osusz pierś i natnij skórę w kratkę, nie przecinając mięsa"
+    "sha256": "3E9513D8803C063CDEF6BFD1586FB4589DFD5B3AF9E890E68CE844AA1F2F5F8B",
+    "usage": "Nacięta w kratkę skóra kaczki"
   },
   {
     "recipeId": "pla20-07",
@@ -23720,14 +23750,29 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-07-1.jpg",
-    "label": "Kotleciki z łososia z koperkiem · Posiekaj łososia drobno nożem",
+    "label": "Jajko i składniki kotlecików w misce",
     "canvaMediaId": null,
     "dimensions": "700x892",
     "source": "https://www.sustainablecooks.com/air-fryer-salmon-patties/",
     "author": "sustainablecooks.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "F90C61A1F6BB007EAF7309686B5E5166E19E2EF1DF74A39F6F19D6966E92B1D0",
-    "usage": "Kotleciki z łososia z koperkiem · Posiekaj łososia drobno nożem"
+    "usage": "Jajko i składniki kotlecików w misce"
+  },
+  {
+    "recipeId": "pla20-08",
+    "stepIndex": 1,
+    "deviceKind": "AIR_FRYER",
+    "variantId": null,
+    "path": "steps/pla20-08-2.jpg",
+    "label": "Owijanie sera cienkim plastrem boczku",
+    "canvaMediaId": null,
+    "dimensions": "540x680",
+    "source": "https://www.theglutenfreeblogger.com/gluten-free-halloumi-and-bacon-bites/",
+    "author": "theglutenfreeblogger.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "94080A5C44A9D213E3186C8EBAE071C92956DDEFE5896443F4CED1B7A4B9F922",
+    "usage": "Owijanie sera cienkim plastrem boczku"
   },
   {
     "recipeId": "pla20-09",
@@ -23735,14 +23780,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-09-3a.jpg",
-    "label": "Śliwki z camembertem zawinięte w boczek · Piecz w 190°C przez 10–12 minut, aż boczek się zarumieni, a ser zmięknie",
+    "label": "Owoce w boczku w koszu po pieczeniu",
     "canvaMediaId": null,
     "dimensions": "733x1100",
     "source": "https://airfryingfoodie.com/air-fryer-bacon-wrapped-dates/",
     "author": "airfryingfoodie.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "0556D02F0B037B2810EAE5AB0909A104188A8ACFF8B6A4C3E186148521252A23",
-    "usage": "Śliwki z camembertem zawinięte w boczek · Piecz w 190°C przez 10–12 minut, aż boczek się zarumieni, a ser zmięknie"
+    "usage": "Owoce w boczku w koszu po pieczeniu"
   },
   {
     "recipeId": "pla20-10",
@@ -23750,14 +23795,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-10-2.jpg",
-    "label": "Pieczone plastry kapusty z czosnkiem i koperkiem · Wymieszaj oliwę z czosnkiem, wędzoną papryką, solą i pieprzem",
+    "label": "Oliwa z przyprawami i pędzelek",
     "canvaMediaId": null,
     "dimensions": "700x467",
     "source": "https://www.simplyairfryer.com/air-fryer-cabbage-steaks/",
     "author": "simplyairfryer.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "88C7A674C086B7F2CE5D7F85B2EC991F03270CC7973D5AAF32414E3A1A94EFBD",
-    "usage": "Pieczone plastry kapusty z czosnkiem i koperkiem · Wymieszaj oliwę z czosnkiem, wędzoną papryką, solą i pieprzem"
+    "usage": "Oliwa z przyprawami i pędzelek"
   },
   {
     "recipeId": "pla20-10",
@@ -23765,14 +23810,44 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-10-3a.jpg",
-    "label": "Pieczone plastry kapusty z czosnkiem i koperkiem · Piecz w 195°C przez 12–15 minut",
+    "label": "Obracanie plastrów szczypcami",
     "canvaMediaId": null,
     "dimensions": "700x467",
     "source": "https://www.simplyairfryer.com/air-fryer-cabbage-steaks/",
     "author": "simplyairfryer.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "95688B67ADCAEC069C85B0BC76F0D11D44B0280551DF54D40D90519BEB93EA13",
-    "usage": "Pieczone plastry kapusty z czosnkiem i koperkiem · Piecz w 195°C przez 12–15 minut"
+    "usage": "Obracanie plastrów szczypcami"
+  },
+  {
+    "recipeId": "pla20-11",
+    "stepIndex": 1,
+    "deviceKind": "AIR_FRYER",
+    "variantId": null,
+    "path": "steps/pla20-11-1.jpg",
+    "label": "Przygotowana warstwa cebuli",
+    "canvaMediaId": null,
+    "dimensions": "830x1100",
+    "source": "https://aniagotuje.pl/przepis/biala-kielbasa-pieczona",
+    "author": "AniaGotuje.pl",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "3D2E60AA76C742AC509A6CC708C5678776617CF445E0EA0F10CED6010CD73D4A",
+    "usage": "Cebula pokrojona w piórka"
+  },
+  {
+    "recipeId": "pla20-11",
+    "stepIndex": 2,
+    "deviceKind": "AIR_FRYER",
+    "variantId": null,
+    "path": "steps/pla20-11-2.jpg",
+    "label": "Kiełbasa rumieniąca się na cebuli",
+    "canvaMediaId": null,
+    "dimensions": "791x1100",
+    "source": "https://aniagotuje.pl/przepis/biala-kielbasa-pieczona",
+    "author": "AniaGotuje.pl",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "D0552CAFC1C12E7E832EEA81DCE08BDE03F42EE63272DDED1CB5458239E2D3ED",
+    "usage": "Kiełbasa rumieniąca się na cebuli"
   },
   {
     "recipeId": "pla20-12",
@@ -23780,14 +23855,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-12-1.jpg",
-    "label": "Frytki z kalarepy z tymiankiem · Odetnij liście i twarde końce kalarepy",
+    "label": "Obieranie kalarepy nożykiem",
     "canvaMediaId": null,
-    "dimensions": "1100x880",
+    "dimensions": "580x390",
     "source": "https://www.joskitchenlarder.com/how-to-cook-kohlrabi/",
     "author": "joskitchenlarder.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
-    "sha256": "CD5D4202C2BDB82A95B06B5DC60CC5535D5AC863E1E0B5E6613E2CFBA5712FE7",
-    "usage": "Frytki z kalarepy z tymiankiem · Odetnij liście i twarde końce kalarepy"
+    "sha256": "C0DEE62B71CD6199793937CE8B325169BF037ED6FA42D4FF439E53463A8245CC",
+    "usage": "Obieranie kalarepy nożykiem"
   },
   {
     "recipeId": "pla20-12",
@@ -23795,14 +23870,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-12-2.jpg",
-    "label": "Frytki z kalarepy z tymiankiem · Wymieszaj kalarepę z oliwą, tymiankiem, solą i pieprzem",
+    "label": "Słupki kalarepy z przyprawami",
     "canvaMediaId": null,
     "dimensions": "733x1100",
     "source": "https://thetopmeal.com/air-fryer-kohlrabi/",
     "author": "thetopmeal.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "24C4779FE393E2973C699BAFDB8297A4D1600D68B9E44362735FF372388C31BD",
-    "usage": "Frytki z kalarepy z tymiankiem · Wymieszaj kalarepę z oliwą, tymiankiem, solą i pieprzem"
+    "usage": "Słupki kalarepy z przyprawami"
   },
   {
     "recipeId": "pla20-13",
@@ -23810,14 +23885,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-13-1.jpg",
-    "label": "Pęczki fasolki szparagowej owinięte boczkiem · Umyj fasolkę i odetnij końcówki",
+    "label": "Zielone strąki po umyciu",
     "canvaMediaId": null,
     "dimensions": "1100x733",
     "source": "https://www.simplyairfryer.com/air-fryer-bacon-wrapped-green-beans/",
     "author": "simplyairfryer.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "BF0BCD13660FAC794B6F3CE5BC2665815169D6E3873C0C38A07CF752877B002D",
-    "usage": "Pęczki fasolki szparagowej owinięte boczkiem · Umyj fasolkę i odetnij końcówki"
+    "usage": "Zielone strąki po umyciu"
   },
   {
     "recipeId": "pla20-13",
@@ -23825,14 +23900,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-13-3a.jpg",
-    "label": "Pęczki fasolki szparagowej owinięte boczkiem · Ułóż pęczki łączeniem do dołu w jednej warstwie",
+    "label": "Surowe pęczki rozłożone w koszu",
     "canvaMediaId": null,
     "dimensions": "1100x733",
     "source": "https://www.simplyairfryer.com/air-fryer-bacon-wrapped-green-beans/",
     "author": "simplyairfryer.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "99478DB36E638BD1CC12513060520605ED9D49EF705FD7E6AE9134EAA370F536",
-    "usage": "Pęczki fasolki szparagowej owinięte boczkiem · Ułóż pęczki łączeniem do dołu w jednej warstwie"
+    "usage": "Surowe pęczki rozłożone w koszu"
   },
   {
     "recipeId": "pla20-14",
@@ -23840,14 +23915,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-14-2.jpg",
-    "label": "Jajka zapiekane w bułkach · Wyłóż zagłębienia cienkimi plasterkami szynki",
+    "label": "Wykładanie zagłębień szynką",
     "canvaMediaId": null,
     "dimensions": "683x1024",
     "source": "https://amycaseycooks.com/ham-and-egg-sandwich/",
     "author": "amycaseycooks.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "CD95595AF39CBB8B7FA78559BF22D1B05B07FF9E1337A5561EBDD3F2DD6F5E3A",
-    "usage": "Jajka zapiekane w bułkach · Wyłóż zagłębienia cienkimi plasterkami szynki"
+    "usage": "Wykładanie zagłębień szynką"
   },
   {
     "recipeId": "pla20-15",
@@ -23855,14 +23930,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-15-1.jpg",
-    "label": "Kruche ciasteczka z nadzieniem wiśniowym · Rozetrzyj mąkę z zimnym masłem i cukrem pudrem",
+    "label": "Mąka z zimnym masłem i żółtkiem",
     "canvaMediaId": null,
     "dimensions": "1000x1100",
     "source": "https://aniagotuje.pl/przepis/kruche-ciasteczka",
     "author": "AniaGotuje.pl",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "D700779F4A6959D52E5FB43B9BC7CC2A1413DF3CF2C17FB548561F1E9D3DDD28",
-    "usage": "Kruche ciasteczka z nadzieniem wiśniowym · Rozetrzyj mąkę z zimnym masłem i cukrem pudrem"
+    "usage": "Mąka z zimnym masłem i żółtkiem"
   },
   {
     "recipeId": "pla20-15",
@@ -23870,14 +23945,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-15-2.jpg",
-    "label": "Kruche ciasteczka z nadzieniem wiśniowym · Rozwałkuj ciasto na 3 mm i wytnij krążki średnicy 8 cm",
+    "label": "Wycinanie krążków ciasta",
     "canvaMediaId": null,
     "dimensions": "900x600",
     "source": "https://www.familyfreshmeals.com/air-fryer-cherry-hand-pies/",
     "author": "familyfreshmeals.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "FBD42AC34DC4B515B26DCE2DAD90E61EFAD310FF375F3D9E81C189830610B36B",
-    "usage": "Kruche ciasteczka z nadzieniem wiśniowym · Rozwałkuj ciasto na 3 mm i wytnij krążki średnicy 8 cm"
+    "usage": "Wycinanie krążków ciasta"
   },
   {
     "recipeId": "pla20-15",
@@ -23885,29 +23960,29 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-15-3.jpg",
-    "label": "Kruche ciasteczka z nadzieniem wiśniowym · Układaj ciastka partiami w jednej warstwie na nieprzywierającej wkładce do Airfryera",
+    "label": "Nacięte ciasteczka rozłożone w koszu",
     "canvaMediaId": null,
     "dimensions": "900x600",
     "source": "https://www.familyfreshmeals.com/air-fryer-cherry-hand-pies/",
     "author": "familyfreshmeals.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "D45048395E21266DC6887BF5341EC5F0293BAC9A412C9D2F7A93435225350FF6",
-    "usage": "Kruche ciasteczka z nadzieniem wiśniowym · Układaj ciastka partiami w jednej warstwie na nieprzywierającej wkładce do Airfryera"
+    "usage": "Nacięte ciasteczka rozłożone w koszu"
   },
   {
     "recipeId": "pla20-16",
     "stepIndex": 0,
     "deviceKind": "AIR_FRYER",
     "variantId": null,
-    "path": "steps/pla20-16-1.jpg",
-    "label": "Jabłka faszerowane bakaliami · Umyj jabłka",
+    "path": "steps/pla20-16-1a.jpg",
+    "label": "Wydrążanie jabłka od góry",
     "canvaMediaId": null,
     "dimensions": "825x1100",
     "source": "https://www.upstateramblings.com/air-fryer-baked-apples/",
     "author": "upstateramblings.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
-    "sha256": "EDE0D054D0BCD5705BA656E1204CAB314E6B5177263127303F8BEDC31FEAA83A",
-    "usage": "Jabłka faszerowane bakaliami · Umyj jabłka"
+    "sha256": "DF8F8C2074E5D846EC845C67BE526F464D6D47F2A9B49E3DEBC61B754FD68DFC",
+    "usage": "Wydrążanie jabłka od góry"
   },
   {
     "recipeId": "pla20-16",
@@ -23915,14 +23990,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-16-2.jpg",
-    "label": "Jabłka faszerowane bakaliami · Posiekaj orzechy, wymieszaj z płatkami, rodzynkami, miodem i cynamonem",
+    "label": "Bakalie i cynamon na nadzienie",
     "canvaMediaId": null,
     "dimensions": "884x1100",
     "source": "https://aniagotuje.pl/przepis/pieczone-jablka",
     "author": "AniaGotuje.pl",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "804D5D51B0B2911381431688A44E0708F5F71397055D1CC979DE36FCE73731DC",
-    "usage": "Jabłka faszerowane bakaliami · Posiekaj orzechy, wymieszaj z płatkami, rodzynkami, miodem i cynamonem"
+    "usage": "Bakalie i cynamon na nadzienie"
   },
   {
     "recipeId": "pla20-17",
@@ -23930,14 +24005,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-17-1.jpg",
-    "label": "Ciasteczka owsiane z rodzynkami · Utrzyj miękkie masło z cukrem",
+    "label": "Masło utarte z cukrem",
     "canvaMediaId": null,
     "dimensions": "733x1100",
     "source": "https://airfryingfoodie.com/air-fryer-oatmeal-raisin-cookies/",
     "author": "airfryingfoodie.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "6CC2B27E62CFEB790D961851EE14CCBEBB47B6B60CEBFA7CE1FCA79723A56F0D",
-    "usage": "Ciasteczka owsiane z rodzynkami · Utrzyj miękkie masło z cukrem"
+    "usage": "Masło utarte z cukrem"
   },
   {
     "recipeId": "pla20-17",
@@ -23945,14 +24020,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-17-4a.jpg",
-    "label": "Ciasteczka owsiane z rodzynkami · Zostaw w koszu 5 minut, potem przełóż na kratkę do całkowitego wystudzenia",
+    "label": "Przekładanie ciastek łopatką",
     "canvaMediaId": null,
     "dimensions": "683x1024",
     "source": "https://airfryingfoodie.com/air-fryer-oatmeal-raisin-cookies/",
     "author": "airfryingfoodie.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "849CFBBD0BEB82D81785118EADC77A81903CD23F51BDCDF136EAC5B5E0F4D25D",
-    "usage": "Ciasteczka owsiane z rodzynkami · Zostaw w koszu 5 minut, potem przełóż na kratkę do całkowitego wystudzenia"
+    "usage": "Przekładanie ciastek łopatką"
   },
   {
     "recipeId": "pla20-18",
@@ -23960,14 +24035,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-18-1.jpg",
-    "label": "Pierniczki korzenne · Podgrzej masło, cukier i miód do rozpuszczenia",
+    "label": "Masło, cukier i miód w rondelku",
     "canvaMediaId": null,
     "dimensions": "825x1100",
     "source": "https://aniagotuje.pl/przepis/pierniczki-swiateczne",
     "author": "AniaGotuje.pl",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "7C23BEC78986FF349866E66F4A7F12E10D343E927105EC0FDB9248475023CA64",
-    "usage": "Pierniczki korzenne · Podgrzej masło, cukier i miód do rozpuszczenia"
+    "usage": "Masło, cukier i miód w rondelku"
   },
   {
     "recipeId": "pla20-18",
@@ -23975,14 +24050,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-18-2.jpg",
-    "label": "Pierniczki korzenne · Wymieszaj mąkę, imbir, cynamon i sodę",
+    "label": "Mąka wymieszana z przyprawami",
     "canvaMediaId": null,
     "dimensions": "733x1100",
     "source": "https://airfryingfoodie.com/air-fryer-gingerbread-cookies/",
     "author": "airfryingfoodie.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "D67382C6A9F7092F47CA3DD4D82366E67C08858260F6740DA114EA705FD0BF96",
-    "usage": "Pierniczki korzenne · Wymieszaj mąkę, imbir, cynamon i sodę"
+    "usage": "Mąka wymieszana z przyprawami"
   },
   {
     "recipeId": "pla20-18",
@@ -23990,14 +24065,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-18-3.jpg",
-    "label": "Pierniczki korzenne · Rozwałkuj ciasto na 4 mm i wytnij pierniczki",
+    "label": "Wycinanie kształtów z ciasta",
     "canvaMediaId": null,
     "dimensions": "733x1100",
     "source": "https://airfryingfoodie.com/air-fryer-gingerbread-cookies/",
     "author": "airfryingfoodie.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "6F23452495D559259D056444D63EBB22C64C640E9867EB5B1243F030BAE609F3",
-    "usage": "Pierniczki korzenne · Rozwałkuj ciasto na 4 mm i wytnij pierniczki"
+    "usage": "Wycinanie kształtów z ciasta"
   },
   {
     "recipeId": "pla20-18",
@@ -24005,14 +24080,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-18-4a.jpg",
-    "label": "Pierniczki korzenne · Ostudź na kratce; po wystudzeniu przechowuj szczelnie zamknięte",
+    "label": "Pierniczki na kratce do wystudzenia",
     "canvaMediaId": null,
     "dimensions": "825x1100",
     "source": "https://aniagotuje.pl/przepis/pierniczki-swiateczne",
     "author": "AniaGotuje.pl",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "DB904D158164C8A7256EA3897EDD9915276D4CD825701043D6392D18D4EA9DAF",
-    "usage": "Pierniczki korzenne · Ostudź na kratce; po wystudzeniu przechowuj szczelnie zamknięte"
+    "usage": "Pierniczki na kratce do wystudzenia"
   },
   {
     "recipeId": "pla20-19",
@@ -24020,14 +24095,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-19-1.jpg",
-    "label": "Mini serniczki z sosem malinowym · Przygotuj małe żaroodporne foremki o pojemności około 150 ml, po jednej na porcję",
+    "label": "Pokruszone herbatniki w naczyniu",
     "canvaMediaId": null,
-    "dimensions": "1024x1024",
+    "dimensions": "890x810",
     "source": "https://thestushkitchen.com/mini-lemon-cheesecakes-in-the-air-fryer-serves-2/",
     "author": "thestushkitchen.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
-    "sha256": "9EB37C82C7E24A6D96283D9EF32F9554001AF09D8ACB49B15877B7C76CE706D2",
-    "usage": "Mini serniczki z sosem malinowym · Przygotuj małe żaroodporne foremki o pojemności około 150 ml, po jednej na porcję"
+    "sha256": "F9AB8EC525861E2A43B8062ED0EF57CEAAAC3837ECF869484528AA6AE8E367E1",
+    "usage": "Pokruszone herbatniki w naczyniu"
   },
   {
     "recipeId": "pla20-19",
@@ -24035,14 +24110,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-19-2.jpg",
-    "label": "Mini serniczki z sosem malinowym · Wymieszaj twaróg z cukrem i skrobią, dodaj jajko oraz śmietanę i krótko połącz",
+    "label": "Twaróg i jajko w misce",
     "canvaMediaId": null,
     "dimensions": "886x1100",
     "source": "https://aniagotuje.pl/przepis/sernik-z-malinami",
     "author": "AniaGotuje.pl",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "967502560584E227501733F97827D1C61F45408CF7301D79F4433FFBC9F0265A",
-    "usage": "Mini serniczki z sosem malinowym · Wymieszaj twaróg z cukrem i skrobią, dodaj jajko oraz śmietanę i krótko połącz"
+    "usage": "Twaróg i jajko w misce"
   },
   {
     "recipeId": "pla20-19",
@@ -24050,29 +24125,29 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-19-5a.jpg",
-    "label": "Mini serniczki z sosem malinowym · Podgrzewaj maliny z cukrem do sosu w rondelku przez 3–4 minuty",
+    "label": "Rozgniecione maliny z cukrem",
     "canvaMediaId": null,
     "dimensions": "875x1100",
     "source": "https://aniagotuje.pl/przepis/mini-serniczki",
     "author": "AniaGotuje.pl",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "F8012610B943BE61422EEE22EC55A47816C380CA3C816231FF5855B3E3C73C09",
-    "usage": "Mini serniczki z sosem malinowym · Podgrzewaj maliny z cukrem do sosu w rondelku przez 3–4 minuty"
+    "usage": "Rozgniecione maliny z cukrem"
   },
   {
     "recipeId": "pla20-20",
-    "stepIndex": 0,
+    "stepIndex": 2,
     "deviceKind": "AIR_FRYER",
     "variantId": null,
-    "path": "steps/pla20-20-1.jpg",
-    "label": "Śliwki pod maślaną kruszonką · Umyj śliwki, usuń pestki i pokrój miąższ w ćwiartki",
+    "path": "steps/pla20-20-1a.jpg",
+    "label": "Śliwki w naczyniu przed pierwszym pieczeniem",
     "canvaMediaId": null,
-    "dimensions": "640x428",
-    "source": "https://spoonmeslender.com/air-fryer-plum-crumble/",
-    "author": "spoonmeslender.com",
+    "dimensions": "712x1100",
+    "source": "https://aniagotuje.pl/przepis/sliwki-pod-kruszonka",
+    "author": "AniaGotuje.pl",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
-    "sha256": "FCC37138070A9F7FD80C34DAB7D21C9AEA04E0048B2209BB069B872CEE7F5312",
-    "usage": "Śliwki pod maślaną kruszonką · Umyj śliwki, usuń pestki i pokrój miąższ w ćwiartki"
+    "sha256": "504E53326EFC4B4A17BDC3A799E1A3B4D37B572385964429D4441FEF2DD0A9FE",
+    "usage": "Śliwki w naczyniu przed pierwszym pieczeniem"
   },
   {
     "recipeId": "pla20-20",
@@ -24080,14 +24155,59 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-20-2.jpg",
-    "label": "Śliwki pod maślaną kruszonką · Rozetrzyj palcami mąkę, płatki, zimne masło, cukier brązowy, resztę cynamonu i sól na kruszonkę",
+    "label": "Zimne masło z suchymi składnikami",
     "canvaMediaId": null,
     "dimensions": "640x428",
     "source": "https://spoonmeslender.com/air-fryer-plum-crumble/",
     "author": "spoonmeslender.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "EC5B57DFAC492FC2E5582E7B7A86127015D2DE582551E07FA4A206DE8A906408",
-    "usage": "Śliwki pod maślaną kruszonką · Rozetrzyj palcami mąkę, płatki, zimne masło, cukier brązowy, resztę cynamonu i sól na kruszonkę"
+    "usage": "Zimne masło z suchymi składnikami"
+  },
+  {
+    "recipeId": "pla20-05",
+    "stepIndex": 3,
+    "deviceKind": "AIR_FRYER",
+    "variantId": null,
+    "path": "steps/pla20-05-4a.jpg",
+    "label": "Jasny sos chrzanowy na łyżce",
+    "canvaMediaId": null,
+    "dimensions": "1200x1800",
+    "source": "https://thefoodcharlatan.com/horseradish-sauce-recipe/",
+    "author": "thefoodcharlatan.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "C1E710130A32881F1E46B4555FD08AAE2BBCA91B16C0E33916F80BC2FEBA1FDC",
+    "usage": "Jasny sos chrzanowy na łyżce"
+  },
+  {
+    "recipeId": "pla20-08",
+    "stepIndex": 2,
+    "deviceKind": "AIR_FRYER",
+    "variantId": null,
+    "path": "steps/pla20-08-3a.jpg",
+    "label": "Rumiany boczek po upieczeniu w koszu",
+    "canvaMediaId": null,
+    "dimensions": "540x680",
+    "source": "https://www.theglutenfreeblogger.com/gluten-free-halloumi-and-bacon-bites/",
+    "author": "theglutenfreeblogger.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "E3D62A2FEBC7EDF04EEF00C65C9247941EDF992C1E30E365186521529678A876",
+    "usage": "Rumiany boczek po upieczeniu w koszu"
+  },
+  {
+    "recipeId": "pla20-01",
+    "stepIndex": 3,
+    "deviceKind": "AIR_FRYER",
+    "variantId": null,
+    "path": "steps/pla20-01-4a.jpg",
+    "label": "Kontrola temperatury skrzydełek. Termometr na zdjęciu ma skalę Fahrenheita.",
+    "canvaMediaId": null,
+    "dimensions": "1200x800",
+    "source": "https://airfryerdinners.com/chicken-wings/",
+    "author": "airfryerdinners.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "56AC08EA18A6AA4E691A2476AE870837BB1C946B3A58384764F4412C0F44AE27",
+    "usage": "Kontrola temperatury skrzydełek. Termometr na zdjęciu ma skalę Fahrenheita."
   },
   {
     "recipeId": "american-chicken-gumbo-01",
@@ -33651,6 +33771,21 @@
     "variantId": null,
     "path": "steps/plZu-step-50.jpg",
     "label": "Boczek i biała kiełbasa przed krojeniem",
+    "canvaMediaId": null,
+    "dimensions": null,
+    "source": "https://aniagotuje.pl/przepis/zurek-staropolski",
+    "author": "AniaGotuje.pl (wydawca)",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "0D8FE2C1DC41F86C3F88AFCF2C18584C777F685A7413985F79593E1430BEC486",
+    "usage": "Boczek i biała kiełbasa przed krojeniem"
+  },
+  {
+    "recipeId": "pla20-11",
+    "stepIndex": 1,
+    "deviceKind": "AIR_FRYER",
+    "variantId": null,
+    "path": "steps/plZu-step-50.jpg",
+    "label": "Biała kiełbasa przed ułożeniem na warzywach i owocach",
     "canvaMediaId": null,
     "dimensions": null,
     "source": "https://aniagotuje.pl/przepis/zurek-staropolski",
@@ -47765,14 +47900,29 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-01-1a.jpg",
-    "label": "Skrzydełka kurczaka z miodem i musztardą · Wymieszaj miód z musztardą",
+    "label": "Polewanie skrzydełek marynatą",
     "canvaMediaId": null,
     "dimensions": "1100x698",
     "source": "https://delicerecipes.com/air-fryer-honey-mustard-chicken-wings/",
     "author": "delicerecipes.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "180827A432A11C4362654738C909C170B9C2052D3DEC7FF427E56D8F01D544B9",
-    "usage": "Skrzydełka kurczaka z miodem i musztardą · Wymieszaj miód z musztardą"
+    "usage": "Polewanie skrzydełek marynatą"
+  },
+  {
+    "recipeId": "pla20-01",
+    "stepIndex": 3,
+    "deviceKind": "AIR_FRYER",
+    "variantId": null,
+    "path": "steps/pla20-01-4.jpg",
+    "label": "Gotowe skrzydełka z glazurą",
+    "canvaMediaId": null,
+    "dimensions": "500x500",
+    "source": "https://delicerecipes.com/air-fryer-honey-mustard-chicken-wings/",
+    "author": "delicerecipes.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "E9C41762A50D6253B52940D18FB9278AED4441C22AB12D99894367AB741CA4CC",
+    "usage": "Gotowe skrzydełka z glazurą"
   },
   {
     "recipeId": "pla20-03",
@@ -47780,14 +47930,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-03-1a.jpg",
-    "label": "Żeberka wieprzowe z majerankiem, czosnkiem i kminkiem · Podziel żeberka na porcje po 2–3 kości i dokładnie osusz",
+    "label": "Żeberka po natarciu przyprawami",
     "canvaMediaId": null,
     "dimensions": "1100x1100",
     "source": "https://www.windingcreekranch.org/air-fryer-spare-ribs/",
     "author": "windingcreekranch.org",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "D6F51E209162BA939D908A172C3A32F62A050555E5C04182168FF42F5CFEE57D",
-    "usage": "Żeberka wieprzowe z majerankiem, czosnkiem i kminkiem · Podziel żeberka na porcje po 2–3 kości i dokładnie osusz"
+    "usage": "Żeberka po natarciu przyprawami"
   },
   {
     "recipeId": "pla20-04",
@@ -47795,14 +47945,44 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-04-1a.jpg",
-    "label": "Pierś kaczki z majerankiem i śliwkami · Osusz pierś i natnij skórę w kratkę, nie przecinając mięsa",
+    "label": "Pierś natarta przyprawami od strony mięsa",
     "canvaMediaId": null,
     "dimensions": "826x1100",
     "source": "https://www.upstateramblings.com/air-fryer-duck-breast/",
     "author": "upstateramblings.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "AEB0EB378C236CAFFD6ED09D28D97D3B194A915728D490C27BA89EC9D45A1BF4",
-    "usage": "Pierś kaczki z majerankiem i śliwkami · Osusz pierś i natnij skórę w kratkę, nie przecinając mięsa"
+    "usage": "Pierś natarta przyprawami od strony mięsa"
+  },
+  {
+    "recipeId": "pla20-04",
+    "stepIndex": 2,
+    "deviceKind": "AIR_FRYER",
+    "variantId": null,
+    "path": "steps/pla20-04-3.jpg",
+    "label": "Zrumieniona skóra piersi w koszu",
+    "canvaMediaId": null,
+    "dimensions": "826x1100",
+    "source": "https://www.upstateramblings.com/air-fryer-duck-breast/",
+    "author": "upstateramblings.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "2ABD1E4AE845AAD53B27E6C3965C70C849C0AC0C657769EC445054A4D8E934F5",
+    "usage": "Zrumieniona skóra piersi w koszu"
+  },
+  {
+    "recipeId": "pla20-05",
+    "stepIndex": 3,
+    "deviceKind": "AIR_FRYER",
+    "variantId": null,
+    "path": "steps/pla20-05-4.jpg",
+    "label": "Upieczona polędwiczka pokrojona po odpoczynku",
+    "canvaMediaId": null,
+    "dimensions": "500x500",
+    "source": "https://amandascookin.com/air-fryer-pork-tenderloin/",
+    "author": "amandascookin.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "B4933D1C2E962E651551A83A7D12F9B6F35017C1969856C4744F075B32C2064F",
+    "usage": "Upieczona polędwiczka pokrojona po odpoczynku"
   },
   {
     "recipeId": "pla20-07",
@@ -47810,14 +47990,29 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-07-1a.jpg",
-    "label": "Kotleciki z łososia z koperkiem · Posiekaj łososia drobno nożem",
+    "label": "Drobno posiekany łosoś z ziołami przed formowaniem",
     "canvaMediaId": null,
-    "dimensions": "700x853",
-    "source": "https://www.sustainablecooks.com/air-fryer-salmon-patties/",
-    "author": "sustainablecooks.com",
+    "dimensions": "300x300",
+    "source": "https://terrifiedamateur.wordpress.com/2022/04/09/big-chop-big-flavor/",
+    "author": "terrifiedamateur.wordpress.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
-    "sha256": "479E82D16750B41F2BC89F47ECF0831D607816703DCA891B9023C7D9EC1E7609",
-    "usage": "Kotleciki z łososia z koperkiem · Posiekaj łososia drobno nożem"
+    "sha256": "2DAEFE563F01FF0A55B4CD8F7E117C3AD21EF20AAA6ADC82960163C319812F82",
+    "usage": "Drobno posiekany łosoś z ziołami przed formowaniem"
+  },
+  {
+    "recipeId": "pla20-08",
+    "stepIndex": 2,
+    "deviceKind": "AIR_FRYER",
+    "variantId": null,
+    "path": "steps/pla20-08-3.jpg",
+    "label": "Ser w boczku z żurawiną na talerzu",
+    "canvaMediaId": null,
+    "dimensions": "1100x619",
+    "source": "https://www.duda.pl/przepisy/oscypek-z-zurawina-i-plastrami-boczku-z-air-fryera,przepis-864",
+    "author": "Duda (autor fotografii niepodany)",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "B94010B5D637DC981BD5DB153896D2471E19BEF0ADB7CD5A6B3A4B8244ED6CD8",
+    "usage": "Ser w boczku z żurawiną na talerzu"
   },
   {
     "recipeId": "pla20-09",
@@ -47825,14 +48020,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-09-3.jpg",
-    "label": "Śliwki z camembertem zawinięte w boczek · gotowa potrawa",
+    "label": "Zrumienione śliwki w boczku na talerzu",
     "canvaMediaId": null,
     "dimensions": "825x1100",
     "source": "https://www.tefal.pl/przepisy/detail/index/source/PRO/id/896518",
     "author": "Tefal (autor fotografii niepodany)",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "E41EB38B81F70C6D62B0C0AEDEAD0242D08F05A5C67E9DBCEB24732B81BF4E62",
-    "usage": "Śliwki z camembertem zawinięte w boczek · gotowa potrawa"
+    "usage": "Zrumienione śliwki w boczku na talerzu"
   },
   {
     "recipeId": "pla20-10",
@@ -47840,14 +48035,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-10-2a.jpg",
-    "label": "Pieczone plastry kapusty z czosnkiem i koperkiem · Wymieszaj oliwę z czosnkiem, wędzoną papryką, solą i pieprzem",
+    "label": "Smarowanie plastrów kapusty",
     "canvaMediaId": null,
     "dimensions": "700x467",
     "source": "https://www.simplyairfryer.com/air-fryer-cabbage-steaks/",
     "author": "simplyairfryer.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "83A0AE82AAB9397D2A9AF92CA5934685AC1937CD1E2373DFC34443F55C2AFA0B",
-    "usage": "Pieczone plastry kapusty z czosnkiem i koperkiem · Wymieszaj oliwę z czosnkiem, wędzoną papryką, solą i pieprzem"
+    "usage": "Smarowanie plastrów kapusty"
   },
   {
     "recipeId": "pla20-10",
@@ -47855,14 +48050,44 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-10-3b.jpg",
-    "label": "Pieczone plastry kapusty z czosnkiem i koperkiem · Piecz w 195°C przez 12–15 minut",
+    "label": "Rumiane brzegi kapusty w koszu",
     "canvaMediaId": null,
     "dimensions": "700x1050",
     "source": "https://www.simplyairfryer.com/air-fryer-cabbage-steaks/",
     "author": "simplyairfryer.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "C1CF7FAF0EA3E43BF4B1F98AF98DDAE7DB1D06933379AC92C18BAE9FF23903BA",
-    "usage": "Pieczone plastry kapusty z czosnkiem i koperkiem · Piecz w 195°C przez 12–15 minut"
+    "usage": "Rumiane brzegi kapusty w koszu"
+  },
+  {
+    "recipeId": "pla20-11",
+    "stepIndex": 0,
+    "deviceKind": "AIR_FRYER",
+    "variantId": null,
+    "path": "steps/pla20-11-1.jpg",
+    "label": "Cebula pokrojona w piórka",
+    "canvaMediaId": null,
+    "dimensions": "830x1100",
+    "source": "https://aniagotuje.pl/przepis/biala-kielbasa-pieczona",
+    "author": "AniaGotuje.pl",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "3D2E60AA76C742AC509A6CC708C5678776617CF445E0EA0F10CED6010CD73D4A",
+    "usage": "Cebula pokrojona w piórka"
+  },
+  {
+    "recipeId": "pla20-11",
+    "stepIndex": 2,
+    "deviceKind": "AIR_FRYER",
+    "variantId": null,
+    "path": "steps/pla20-11-3.jpg",
+    "label": "Upieczona biała kiełbasa z cebulą",
+    "canvaMediaId": null,
+    "dimensions": "733x1100",
+    "source": "https://aniagotuje.pl/przepis/biala-kielbasa-pieczona",
+    "author": "AniaGotuje.pl",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "B062FBA66782666702A20BA279CE4BFB553E7D649D0EC38D8377957A0A224088",
+    "usage": "Upieczona biała kiełbasa z cebulą"
   },
   {
     "recipeId": "pla20-12",
@@ -47870,14 +48095,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-12-1a.jpg",
-    "label": "Frytki z kalarepy z tymiankiem · Odetnij liście i twarde końce kalarepy",
+    "label": "Kalarepa pokrojona w równe słupki",
     "canvaMediaId": null,
     "dimensions": "733x1100",
     "source": "https://thetopmeal.com/air-fryer-kohlrabi/",
     "author": "thetopmeal.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "4CFD3E9C437F3C337D49D41BDBB3A37CCA1B52DB71727F26BCA08C74F01A1310",
-    "usage": "Frytki z kalarepy z tymiankiem · Odetnij liście i twarde końce kalarepy"
+    "usage": "Kalarepa pokrojona w równe słupki"
   },
   {
     "recipeId": "pla20-12",
@@ -47885,14 +48110,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-12-2a.jpg",
-    "label": "Frytki z kalarepy z tymiankiem · Wymieszaj kalarepę z oliwą, tymiankiem, solą i pieprzem",
+    "label": "Luźna warstwa kalarepy w koszu",
     "canvaMediaId": null,
     "dimensions": "733x1100",
     "source": "https://thetopmeal.com/air-fryer-kohlrabi/",
     "author": "thetopmeal.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "0901DEA662F1FC2F12AAE37FE74F4FDEBBD42737A9D12256717832C2460BFFB9",
-    "usage": "Frytki z kalarepy z tymiankiem · Wymieszaj kalarepę z oliwą, tymiankiem, solą i pieprzem"
+    "usage": "Luźna warstwa kalarepy w koszu"
   },
   {
     "recipeId": "pla20-13",
@@ -47900,14 +48125,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-13-1a.jpg",
-    "label": "Pęczki fasolki szparagowej owinięte boczkiem · Umyj fasolkę i odetnij końcówki",
+    "label": "Odcinanie końcówek fasolki",
     "canvaMediaId": null,
     "dimensions": "1100x733",
     "source": "https://www.simplyairfryer.com/air-fryer-bacon-wrapped-green-beans/",
     "author": "simplyairfryer.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "4F64C5FDE2593B02D076A345C867C22C96ED2511AD86214E4D7446DFB00AE4A3",
-    "usage": "Pęczki fasolki szparagowej owinięte boczkiem · Umyj fasolkę i odetnij końcówki"
+    "usage": "Odcinanie końcówek fasolki"
   },
   {
     "recipeId": "pla20-13",
@@ -47915,14 +48140,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-13-3b.jpg",
-    "label": "Pęczki fasolki szparagowej owinięte boczkiem · Ułóż pęczki łączeniem do dołu w jednej warstwie",
+    "label": "Zrumieniony boczek po upieczeniu",
     "canvaMediaId": null,
     "dimensions": "1100x733",
     "source": "https://www.simplyairfryer.com/air-fryer-bacon-wrapped-green-beans/",
     "author": "simplyairfryer.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "63F946503C8887B9A93CBE10CD6799DC71A3C35C2BEC880E44607F516E6178CF",
-    "usage": "Pęczki fasolki szparagowej owinięte boczkiem · Ułóż pęczki łączeniem do dołu w jednej warstwie"
+    "usage": "Zrumieniony boczek po upieczeniu"
   },
   {
     "recipeId": "pla20-14",
@@ -47930,14 +48155,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-14-2a.jpg",
-    "label": "Jajka zapiekane w bułkach · Wyłóż zagłębienia cienkimi plasterkami szynki",
+    "label": "Surowe jajka wbite do zagłębień",
     "canvaMediaId": null,
     "dimensions": "683x1024",
     "source": "https://amycaseycooks.com/ham-and-egg-sandwich/",
     "author": "amycaseycooks.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "81DEA2EC3BA832B7DA16AAF41C6B989D7B70FD8F7F15DFEB6143D60E3D39B9C3",
-    "usage": "Jajka zapiekane w bułkach · Wyłóż zagłębienia cienkimi plasterkami szynki"
+    "usage": "Surowe jajka wbite do zagłębień"
   },
   {
     "recipeId": "pla20-15",
@@ -47945,14 +48170,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-15-1a.jpg",
-    "label": "Kruche ciasteczka z nadzieniem wiśniowym · Rozetrzyj mąkę z zimnym masłem i cukrem pudrem",
+    "label": "Zagniecione ciasto gotowe do schłodzenia",
     "canvaMediaId": null,
     "dimensions": "824x1100",
     "source": "https://aniagotuje.pl/przepis/kruche-ciasteczka",
     "author": "AniaGotuje.pl",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "8AEF39C16B442C6B27ECEAAAB135CF65A597AB9246449A66F72D446D959B867B",
-    "usage": "Kruche ciasteczka z nadzieniem wiśniowym · Rozetrzyj mąkę z zimnym masłem i cukrem pudrem"
+    "usage": "Zagniecione ciasto gotowe do schłodzenia"
   },
   {
     "recipeId": "pla20-15",
@@ -47960,14 +48185,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-15-2a.jpg",
-    "label": "Kruche ciasteczka z nadzieniem wiśniowym · Rozwałkuj ciasto na 3 mm i wytnij krążki średnicy 8 cm",
+    "label": "Nakładanie wiśni na połowę krążków",
     "canvaMediaId": null,
     "dimensions": "900x600",
     "source": "https://www.familyfreshmeals.com/air-fryer-cherry-hand-pies/",
     "author": "familyfreshmeals.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "BD7C4877EE066B127ED933C15AAA7EC25017A3B13E328076BB97DA2A2E576E67",
-    "usage": "Kruche ciasteczka z nadzieniem wiśniowym · Rozwałkuj ciasto na 3 mm i wytnij krążki średnicy 8 cm"
+    "usage": "Nakładanie wiśni na połowę krążków"
   },
   {
     "recipeId": "pla20-15",
@@ -47975,29 +48200,29 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-15-3a.jpg",
-    "label": "Kruche ciasteczka z nadzieniem wiśniowym · Układaj ciastka partiami w jednej warstwie na nieprzywierającej wkładce do Airfryera",
+    "label": "Złote ciasteczka po upieczeniu",
     "canvaMediaId": null,
     "dimensions": "900x600",
     "source": "https://www.familyfreshmeals.com/air-fryer-cherry-hand-pies/",
     "author": "familyfreshmeals.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "379E4A6C591FBCFDED126BA7527AA0B412AB6708D3BC8706E830866ED0F2669F",
-    "usage": "Kruche ciasteczka z nadzieniem wiśniowym · Układaj ciastka partiami w jednej warstwie na nieprzywierającej wkładce do Airfryera"
+    "usage": "Złote ciasteczka po upieczeniu"
   },
   {
     "recipeId": "pla20-16",
     "stepIndex": 0,
     "deviceKind": "AIR_FRYER",
     "variantId": null,
-    "path": "steps/pla20-16-1a.jpg",
-    "label": "Jabłka faszerowane bakaliami · Umyj jabłka",
+    "path": "steps/pla20-16-1.jpg",
+    "label": "Gotowe zagłębienie na farsz",
     "canvaMediaId": null,
     "dimensions": "825x1100",
     "source": "https://www.upstateramblings.com/air-fryer-baked-apples/",
     "author": "upstateramblings.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
-    "sha256": "DF8F8C2074E5D846EC845C67BE526F464D6D47F2A9B49E3DEBC61B754FD68DFC",
-    "usage": "Jabłka faszerowane bakaliami · Umyj jabłka"
+    "sha256": "EDE0D054D0BCD5705BA656E1204CAB314E6B5177263127303F8BEDC31FEAA83A",
+    "usage": "Gotowe zagłębienie na farsz"
   },
   {
     "recipeId": "pla20-16",
@@ -48005,14 +48230,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-16-2a.jpg",
-    "label": "Jabłka faszerowane bakaliami · Posiekaj orzechy, wymieszaj z płatkami, rodzynkami, miodem i cynamonem",
+    "label": "Napełnione jabłko z kawałkiem masła",
     "canvaMediaId": null,
     "dimensions": "825x1100",
     "source": "https://www.upstateramblings.com/air-fryer-baked-apples/",
     "author": "upstateramblings.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "538A98D30BBF70575F5DF5D7FE10F4FAB128D8D60346A92AFF982F90D20BB55A",
-    "usage": "Jabłka faszerowane bakaliami · Posiekaj orzechy, wymieszaj z płatkami, rodzynkami, miodem i cynamonem"
+    "usage": "Napełnione jabłko z kawałkiem masła"
   },
   {
     "recipeId": "pla20-17",
@@ -48020,14 +48245,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-17-1a.jpg",
-    "label": "Ciasteczka owsiane z rodzynkami · Utrzyj miękkie masło z cukrem",
+    "label": "Masa owsiana z rodzynkami",
     "canvaMediaId": null,
     "dimensions": "733x1100",
     "source": "https://airfryingfoodie.com/air-fryer-oatmeal-raisin-cookies/",
     "author": "airfryingfoodie.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "0FF5AC22522EEC387F598047BB084D50465AEAA6B451B045D1BBC19BFAAA6CEC",
-    "usage": "Ciasteczka owsiane z rodzynkami · Utrzyj miękkie masło z cukrem"
+    "usage": "Masa owsiana z rodzynkami"
   },
   {
     "recipeId": "pla20-17",
@@ -48035,14 +48260,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-17-4.jpg",
-    "label": "Ciasteczka owsiane z rodzynkami · gotowa potrawa",
+    "label": "Wystudzone ciastka owsiane z rodzynkami",
     "canvaMediaId": null,
     "dimensions": "1100x733",
     "source": "https://www.anediblemosaic.com/air-fryer-oatmeal-cookies/",
     "author": "anediblemosaic.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "94BCF30ABFDA304829C5E63D75F18DE50B58D04AC0D7E461F1A6113CD9C329DA",
-    "usage": "Ciasteczka owsiane z rodzynkami · gotowa potrawa"
+    "usage": "Wystudzone ciastka owsiane z rodzynkami"
   },
   {
     "recipeId": "pla20-18",
@@ -48050,14 +48275,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-18-1a.jpg",
-    "label": "Pierniczki korzenne · Podgrzej masło, cukier i miód do rozpuszczenia",
+    "label": "Płynna mieszanina po podgrzaniu",
     "canvaMediaId": null,
     "dimensions": "825x1100",
     "source": "https://aniagotuje.pl/przepis/pierniczki-swiateczne",
     "author": "AniaGotuje.pl",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "E8C0BDB62BA93F36B8E1D884A2DA0B4BCCD722E465A196EEEA83568C80758F19",
-    "usage": "Pierniczki korzenne · Podgrzej masło, cukier i miód do rozpuszczenia"
+    "usage": "Płynna mieszanina po podgrzaniu"
   },
   {
     "recipeId": "pla20-18",
@@ -48065,14 +48290,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-18-2a.jpg",
-    "label": "Pierniczki korzenne · Wymieszaj mąkę, imbir, cynamon i sodę",
+    "label": "Połączone ciasto piernikowe",
     "canvaMediaId": null,
     "dimensions": "733x1100",
     "source": "https://airfryingfoodie.com/air-fryer-gingerbread-cookies/",
     "author": "airfryingfoodie.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "166814F10734FDBC1945C4402C2087F8E665A33A8D193DB1F4E447AEE087E245",
-    "usage": "Pierniczki korzenne · Wymieszaj mąkę, imbir, cynamon i sodę"
+    "usage": "Połączone ciasto piernikowe"
   },
   {
     "recipeId": "pla20-18",
@@ -48080,14 +48305,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-18-3a.jpg",
-    "label": "Pierniczki korzenne · Rozwałkuj ciasto na 4 mm i wytnij pierniczki",
+    "label": "Surowe pierniczki w odstępach",
     "canvaMediaId": null,
     "dimensions": "733x1100",
     "source": "https://airfryingfoodie.com/air-fryer-gingerbread-cookies/",
     "author": "airfryingfoodie.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "3F45ABB5D80036AAAC581EE2BBE10BA3DC7444D1BC7898319CC971F6F4DE866C",
-    "usage": "Pierniczki korzenne · Rozwałkuj ciasto na 4 mm i wytnij pierniczki"
+    "usage": "Surowe pierniczki w odstępach"
   },
   {
     "recipeId": "pla20-18",
@@ -48095,14 +48320,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-18-4.jpg",
-    "label": "Pierniczki korzenne · gotowa potrawa",
+    "label": "Wystudzone pierniczki udekorowane białym lukrem",
     "canvaMediaId": null,
     "dimensions": "440x230",
     "source": "https://www.bbcgoodfood.com/recipes/air-fryer-gingerbread",
     "author": "BBC Good Food",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "3DB5256A5ABC162E72D43EBE3577A79E79EDCFE9BE0920104DB806880A436F67",
-    "usage": "Pierniczki korzenne · gotowa potrawa"
+    "usage": "Wystudzone pierniczki udekorowane białym lukrem"
   },
   {
     "recipeId": "pla20-19",
@@ -48110,14 +48335,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-19-1a.jpg",
-    "label": "Mini serniczki z sosem malinowym · Przygotuj małe żaroodporne foremki o pojemności około 150 ml, po jednej na porcję",
+    "label": "Spody dociśnięte do dna foremek",
     "canvaMediaId": null,
-    "dimensions": "1024x706",
+    "dimensions": "460x545",
     "source": "https://thestushkitchen.com/mini-lemon-cheesecakes-in-the-air-fryer-serves-2/",
     "author": "thestushkitchen.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
-    "sha256": "4D2DFFA26CAA58AB283922E86D9063EFFD8DE9D7BD592F69EA3B7F742367E889",
-    "usage": "Mini serniczki z sosem malinowym · Przygotuj małe żaroodporne foremki o pojemności około 150 ml, po jednej na porcję"
+    "sha256": "E5DC7A3FF7FCF2252662D8909E669F99E3150E00856F4DFA40B13B10B6F7A87F",
+    "usage": "Spody dociśnięte do dna foremek"
   },
   {
     "recipeId": "pla20-19",
@@ -48125,14 +48350,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-19-2a.jpg",
-    "label": "Mini serniczki z sosem malinowym · Wymieszaj twaróg z cukrem i skrobią, dodaj jajko oraz śmietanę i krótko połącz",
+    "label": "Gładka masa serowa po wymieszaniu",
     "canvaMediaId": null,
     "dimensions": "825x1100",
     "source": "https://aniagotuje.pl/przepis/sernik-z-malinami",
     "author": "AniaGotuje.pl",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "7FFD5FCAE7A5ACCAC44465AAAD65074F331CF8D7FB8B7C47CB921C1F9C5BD79C",
-    "usage": "Mini serniczki z sosem malinowym · Wymieszaj twaróg z cukrem i skrobią, dodaj jajko oraz śmietanę i krótko połącz"
+    "usage": "Gładka masa serowa po wymieszaniu"
   },
   {
     "recipeId": "pla20-19",
@@ -48140,29 +48365,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-19-5.jpg",
-    "label": "Mini serniczki z sosem malinowym · gotowa potrawa",
+    "label": "Mini serniczki z sosem i owocami",
     "canvaMediaId": null,
     "dimensions": "733x1100",
     "source": "https://aniagotuje.pl/przepis/mini-serniczki",
     "author": "AniaGotuje.pl",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "248D805B198295991DF55CFD61918D512FE2E2FFDAD3505BA15F13165B4EC1E5",
-    "usage": "Mini serniczki z sosem malinowym · gotowa potrawa"
-  },
-  {
-    "recipeId": "pla20-20",
-    "stepIndex": 0,
-    "deviceKind": "AIR_FRYER",
-    "variantId": null,
-    "path": "steps/pla20-20-1a.jpg",
-    "label": "Śliwki pod maślaną kruszonką · Umyj śliwki, usuń pestki i pokrój miąższ w ćwiartki",
-    "canvaMediaId": null,
-    "dimensions": "712x1100",
-    "source": "https://aniagotuje.pl/przepis/sliwki-pod-kruszonka",
-    "author": "AniaGotuje.pl",
-    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
-    "sha256": "504E53326EFC4B4A17BDC3A799E1A3B4D37B572385964429D4441FEF2DD0A9FE",
-    "usage": "Śliwki pod maślaną kruszonką · Umyj śliwki, usuń pestki i pokrój miąższ w ćwiartki"
+    "usage": "Mini serniczki z sosem i owocami"
   },
   {
     "recipeId": "pla20-20",
@@ -48170,14 +48380,44 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-20-2a.jpg",
-    "label": "Śliwki pod maślaną kruszonką · Rozetrzyj palcami mąkę, płatki, zimne masło, cukier brązowy, resztę cynamonu i sól na kruszonkę",
+    "label": "Grudki gotowej kruszonki",
     "canvaMediaId": null,
     "dimensions": "640x428",
     "source": "https://spoonmeslender.com/air-fryer-plum-crumble/",
     "author": "spoonmeslender.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "872A6A7654116DB1DEF1A5125AE7B0C3B07BBF57CDFF800EBF133D54D7C35AAA",
-    "usage": "Śliwki pod maślaną kruszonką · Rozetrzyj palcami mąkę, płatki, zimne masło, cukier brązowy, resztę cynamonu i sól na kruszonkę"
+    "usage": "Grudki gotowej kruszonki"
+  },
+  {
+    "recipeId": "pla20-20",
+    "stepIndex": 2,
+    "deviceKind": "AIR_FRYER",
+    "variantId": null,
+    "path": "steps/pla20-20-3.jpg",
+    "label": "Owoce przykryte warstwą kruszonki",
+    "canvaMediaId": null,
+    "dimensions": "640x428",
+    "source": "https://spoonmeslender.com/air-fryer-plum-crumble/",
+    "author": "spoonmeslender.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "56D84FCAE691B3F4541E45885867F1B00ADAC0B98EF3EE0F137A720F60F48E38",
+    "usage": "Owoce przykryte warstwą kruszonki"
+  },
+  {
+    "recipeId": "pla20-08",
+    "stepIndex": 1,
+    "deviceKind": "AIR_FRYER",
+    "variantId": null,
+    "path": "steps/pla20-08-2a.jpg",
+    "label": "Zawinięte porcje przed pieczeniem w koszu",
+    "canvaMediaId": null,
+    "dimensions": "540x680",
+    "source": "https://www.theglutenfreeblogger.com/gluten-free-halloumi-and-bacon-bites/",
+    "author": "theglutenfreeblogger.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "D6AED3038BE6175FF8E2AEA45BD82B1CC95BE6FA5BC4BF7581AE5DCEF56FC467",
+    "usage": "Zawinięte porcje przed pieczeniem w koszu"
   },
   {
     "recipeId": "mediterranean-all-in-one-fish-supper-01",
@@ -57390,6 +57630,21 @@
     "usage": "Karpatka z kremem budyniowym pokrojona na porcje"
   },
   {
+    "recipeId": "pla20-04",
+    "stepIndex": 0,
+    "deviceKind": "AIR_FRYER",
+    "variantId": null,
+    "path": "steps/pl80-19-2.jpg",
+    "label": "Połówki śliwek bez pestek",
+    "canvaMediaId": null,
+    "dimensions": "670x860",
+    "source": "https://aniagotuje.pl/przepis/placki-ze-sliwkami",
+    "author": "AniaGotuje.pl",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "A8D7C183A431E3D54094F5A0B314E61097530038E1196EEB45FBB6968694B075",
+    "usage": "Pokrojone śliwki"
+  },
+  {
     "recipeId": "pl80-26",
     "stepIndex": 3,
     "deviceKind": "POT",
@@ -57530,14 +57785,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-10-2b.jpg",
-    "label": "Pieczone plastry kapusty z czosnkiem i koperkiem · Wymieszaj oliwę z czosnkiem, wędzoną papryką, solą i pieprzem",
+    "label": "Kapusta ułożona w koszu",
     "canvaMediaId": null,
     "dimensions": "700x467",
     "source": "https://www.simplyairfryer.com/air-fryer-cabbage-steaks/",
     "author": "simplyairfryer.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "AC4579685ED6402FAB8B1B05EFDC2DB07FA65F4BD0485491203FF938C6D9031F",
-    "usage": "Pieczone plastry kapusty z czosnkiem i koperkiem · Wymieszaj oliwę z czosnkiem, wędzoną papryką, solą i pieprzem"
+    "usage": "Kapusta ułożona w koszu"
   },
   {
     "recipeId": "pla20-10",
@@ -57545,14 +57800,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-10-3.jpg",
-    "label": "Pieczone plastry kapusty z czosnkiem i koperkiem · gotowa potrawa",
+    "label": "Pieczona kapusta na talerzu",
     "canvaMediaId": null,
     "dimensions": "1100x733",
     "source": "https://www.simplyairfryer.com/air-fryer-cabbage-steaks/",
     "author": "simplyairfryer.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "6C41C63F1F94AD64726FDD558D3F7E018CEC0EC926BEF39C13EDE7E10FFF65F9",
-    "usage": "Pieczone plastry kapusty z czosnkiem i koperkiem · gotowa potrawa"
+    "usage": "Pieczona kapusta na talerzu"
   },
   {
     "recipeId": "pla20-13",
@@ -57560,14 +57815,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-13-3.jpg",
-    "label": "Pęczki fasolki szparagowej owinięte boczkiem · gotowa potrawa",
+    "label": "Gotowe pęczki fasolki na talerzu",
     "canvaMediaId": null,
     "dimensions": "733x1100",
     "source": "https://www.simplyairfryer.com/air-fryer-bacon-wrapped-green-beans/",
     "author": "simplyairfryer.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "7AFB0E33B7739F591226EFF8D5302E92417300DD6D02EE88042D208EC600F503",
-    "usage": "Pęczki fasolki szparagowej owinięte boczkiem · gotowa potrawa"
+    "usage": "Gotowe pęczki fasolki na talerzu"
   },
   {
     "recipeId": "pla20-15",
@@ -57575,14 +57830,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-15-2b.jpg",
-    "label": "Kruche ciasteczka z nadzieniem wiśniowym · Rozwałkuj ciasto na 3 mm i wytnij krążki średnicy 8 cm",
+    "label": "Przykrywanie nadzienia drugim krążkiem",
     "canvaMediaId": null,
     "dimensions": "900x600",
     "source": "https://www.familyfreshmeals.com/air-fryer-cherry-hand-pies/",
     "author": "familyfreshmeals.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "AB46EE54B65EE1EC1D7DCF19B13DDFCEF9E1B6BB502502C39C0D71E7A68CDB28",
-    "usage": "Kruche ciasteczka z nadzieniem wiśniowym · Rozwałkuj ciasto na 3 mm i wytnij krążki średnicy 8 cm"
+    "usage": "Przykrywanie nadzienia drugim krążkiem"
   },
   {
     "recipeId": "pla20-18",
@@ -57590,14 +57845,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-18-3b.jpg",
-    "label": "Pierniczki korzenne · Rozwałkuj ciasto na 4 mm i wytnij pierniczki",
+    "label": "Złote pierniczki po upieczeniu",
     "canvaMediaId": null,
     "dimensions": "733x1100",
     "source": "https://airfryingfoodie.com/air-fryer-gingerbread-cookies/",
     "author": "airfryingfoodie.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "4C0DA1E4BBCB93763FAA92DB64460B1277C1143AD107492A75BAE6FAF8E33F6D",
-    "usage": "Pierniczki korzenne · Rozwałkuj ciasto na 4 mm i wytnij pierniczki"
+    "usage": "Złote pierniczki po upieczeniu"
   },
   {
     "recipeId": "mexican-guacamole-01",
@@ -78335,14 +78590,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-01-2.jpg",
-    "label": "Skrzydełka kurczaka z miodem i musztardą · Ułóż skrzydełka w jednej warstwie w koszu",
+    "label": "Surowe skrzydełka rozłożone w koszu",
     "canvaMediaId": null,
     "dimensions": "1100x721",
     "source": "https://delicerecipes.com/air-fryer-honey-mustard-chicken-wings/",
     "author": "delicerecipes.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "9BD8026393F02B2223990DCC3C56194B19AC9D88B69B8F1A0F02E683798FE888",
-    "usage": "Skrzydełka kurczaka z miodem i musztardą · Ułóż skrzydełka w jednej warstwie w koszu"
+    "usage": "Surowe skrzydełka rozłożone w koszu"
   },
   {
     "recipeId": "pla20-01",
@@ -78350,29 +78605,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-01-3.jpg",
-    "label": "Skrzydełka kurczaka z miodem i musztardą · Posmaruj skrzydełka odłożoną glazurą, używając czystego pędzelka",
+    "label": "Skrzydełka z rumianą glazurą",
     "canvaMediaId": null,
     "dimensions": "1100x650",
     "source": "https://delicerecipes.com/air-fryer-honey-mustard-chicken-wings/",
     "author": "delicerecipes.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "C6DBC9A9C074B3FB11B9EE276FF5C3E4045D782735B554321FB2D8C403F3B12F",
-    "usage": "Skrzydełka kurczaka z miodem i musztardą · Posmaruj skrzydełka odłożoną glazurą, używając czystego pędzelka"
-  },
-  {
-    "recipeId": "pla20-01",
-    "stepIndex": 3,
-    "deviceKind": "AIR_FRYER",
-    "variantId": null,
-    "path": "steps/pla20-01-4.jpg",
-    "label": "Skrzydełka kurczaka z miodem i musztardą · gotowa potrawa",
-    "canvaMediaId": null,
-    "dimensions": "500x500",
-    "source": "https://delicerecipes.com/air-fryer-honey-mustard-chicken-wings/",
-    "author": "delicerecipes.com",
-    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
-    "sha256": "E9C41762A50D6253B52940D18FB9278AED4441C22AB12D99894367AB741CA4CC",
-    "usage": "Skrzydełka kurczaka z miodem i musztardą · gotowa potrawa"
+    "usage": "Skrzydełka z rumianą glazurą"
   },
   {
     "recipeId": "pla20-02",
@@ -78380,14 +78620,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-02-1.jpg",
-    "label": "Filety z pstrąga z koperkiem i cytryną · Osusz filety",
+    "label": "Doprawiony filet z pstrąga",
     "canvaMediaId": null,
     "dimensions": "733x1100",
     "source": "https://www.foodbanjo.com/air-fryer-rainbow-trout/",
     "author": "foodbanjo.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "DD220053033C042E377AFBD37763D2485374739DB09F77D741C68DA053ACB2CE",
-    "usage": "Filety z pstrąga z koperkiem i cytryną · Osusz filety"
+    "usage": "Doprawiony filet z pstrąga"
   },
   {
     "recipeId": "pla20-02",
@@ -78395,14 +78635,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-02-2.jpg",
-    "label": "Filety z pstrąga z koperkiem i cytryną · Ułóż filety skórą w dół w koszu, a na nich połóż plasterki cytryny",
+    "label": "Plasterki cytryny na filecie w koszu",
     "canvaMediaId": null,
     "dimensions": "733x1100",
     "source": "https://www.foodbanjo.com/air-fryer-rainbow-trout/",
     "author": "foodbanjo.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "4387D9DF4C750C216F8121F5AFEAFCAC64D700B7321A22F2C88B6F18ED0986DE",
-    "usage": "Filety z pstrąga z koperkiem i cytryną · Ułóż filety skórą w dół w koszu, a na nich połóż plasterki cytryny"
+    "usage": "Plasterki cytryny na filecie w koszu"
   },
   {
     "recipeId": "pla20-02",
@@ -78410,14 +78650,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-02-3.jpg",
-    "label": "Filety z pstrąga z koperkiem i cytryną · gotowa potrawa",
+    "label": "Filety z pstrąga z koperkiem i cytryną na talerzu",
     "canvaMediaId": null,
     "dimensions": "733x1100",
     "source": "https://www.foodbanjo.com/air-fryer-rainbow-trout/",
     "author": "foodbanjo.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "48839A512D06B911D849BC22AEFBD748CFE4373A7C6F522FC1DB6050468CA30C",
-    "usage": "Filety z pstrąga z koperkiem i cytryną · gotowa potrawa"
+    "usage": "Filety z pstrąga z koperkiem i cytryną na talerzu"
   },
   {
     "recipeId": "pla20-03",
@@ -78425,14 +78665,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-03-2.jpg",
-    "label": "Żeberka wieprzowe z majerankiem, czosnkiem i kminkiem · Ułóż żeberka w koszu bez ścisku",
+    "label": "Porcje żeberek rozłożone w koszu",
     "canvaMediaId": null,
     "dimensions": "1100x1100",
     "source": "https://www.windingcreekranch.org/air-fryer-spare-ribs/",
     "author": "windingcreekranch.org",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "92669DBC34E00A300CDFD366F537BC5896B4EDA10D62CA89B0B8E2B006A2831A",
-    "usage": "Żeberka wieprzowe z majerankiem, czosnkiem i kminkiem · Ułóż żeberka w koszu bez ścisku"
+    "usage": "Porcje żeberek rozłożone w koszu"
   },
   {
     "recipeId": "pla20-03",
@@ -78440,14 +78680,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-03-3.jpg",
-    "label": "Żeberka wieprzowe z majerankiem, czosnkiem i kminkiem · Zwiększ temperaturę do 180°C i piecz kolejne 10–15 minut, obracając raz, aż powierzchnia się zrumieni",
+    "label": "Zrumieniona powierzchnia żeberek",
     "canvaMediaId": null,
     "dimensions": "1100x1100",
     "source": "https://www.windingcreekranch.org/air-fryer-spare-ribs/",
     "author": "windingcreekranch.org",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "B465DABCAFAF3990BC9F0E9EC48C0E9FA7ED44A81CEF20EC043F1DDEFE5AA173",
-    "usage": "Żeberka wieprzowe z majerankiem, czosnkiem i kminkiem · Zwiększ temperaturę do 180°C i piecz kolejne 10–15 minut, obracając raz, aż powierzchnia się zrumieni"
+    "usage": "Zrumieniona powierzchnia żeberek"
   },
   {
     "recipeId": "pla20-03",
@@ -78455,14 +78695,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-03-4.jpg",
-    "label": "Żeberka wieprzowe z majerankiem, czosnkiem i kminkiem · gotowa potrawa",
+    "label": "Żeberka wieprzowe z majerankiem, czosnkiem i kminkiem na talerzu",
     "canvaMediaId": null,
     "dimensions": "1100x1100",
     "source": "https://www.windingcreekranch.org/air-fryer-spare-ribs/",
     "author": "windingcreekranch.org",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "19FA9BCFB1151CFDB0B097B4911235127B4EE69CB6D7FCA74B47D0A52A9B57DD",
-    "usage": "Żeberka wieprzowe z majerankiem, czosnkiem i kminkiem · gotowa potrawa"
+    "usage": "Żeberka wieprzowe z majerankiem, czosnkiem i kminkiem na talerzu"
   },
   {
     "recipeId": "pla20-04",
@@ -78470,29 +78710,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-04-2.jpg",
-    "label": "Pierś kaczki z majerankiem i śliwkami · Ułóż pierś skórą do góry w koszu Airfryera",
+    "label": "Pierś kaczki ułożona skórą do góry",
     "canvaMediaId": null,
     "dimensions": "826x1100",
     "source": "https://www.upstateramblings.com/air-fryer-duck-breast/",
     "author": "upstateramblings.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "4500655594CAFE42A1EF363D902308C952B55A3D3E4302C6150E5D0231466677",
-    "usage": "Pierś kaczki z majerankiem i śliwkami · Ułóż pierś skórą do góry w koszu Airfryera"
-  },
-  {
-    "recipeId": "pla20-04",
-    "stepIndex": 2,
-    "deviceKind": "AIR_FRYER",
-    "variantId": null,
-    "path": "steps/pla20-04-3.jpg",
-    "label": "Pierś kaczki z majerankiem i śliwkami · Zmniejsz temperaturę do 160°C",
-    "canvaMediaId": null,
-    "dimensions": "826x1100",
-    "source": "https://www.upstateramblings.com/air-fryer-duck-breast/",
-    "author": "upstateramblings.com",
-    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
-    "sha256": "2ABD1E4AE845AAD53B27E6C3965C70C849C0AC0C657769EC445054A4D8E934F5",
-    "usage": "Pierś kaczki z majerankiem i śliwkami · Zmniejsz temperaturę do 160°C"
+    "usage": "Pierś kaczki ułożona skórą do góry"
   },
   {
     "recipeId": "pla20-04",
@@ -78500,14 +78725,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-04-4.jpg",
-    "label": "Pierś kaczki z majerankiem i śliwkami · gotowa potrawa",
+    "label": "Pierś kaczki z majerankiem i śliwkami na talerzu",
     "canvaMediaId": null,
     "dimensions": "1100x733",
     "source": "https://lovefoodnotcooking.com/recipes/air-fryer-duck-breast/",
     "author": "Love Food Not Cooking",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "BD8CA0D18F2B0330040FF23D17BB7F89FC6F1DD62417A221899296738BF2D4A1",
-    "usage": "Pierś kaczki z majerankiem i śliwkami · gotowa potrawa"
+    "usage": "Pierś kaczki z majerankiem i śliwkami na talerzu"
   },
   {
     "recipeId": "pla20-05",
@@ -78515,14 +78740,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-05-1.jpg",
-    "label": "Polędwiczka wieprzowa z sosem chrzanowym · Oczyść polędwiczkę z błon",
+    "label": "Polędwiczka i przyprawy przed nacieraniem",
     "canvaMediaId": null,
     "dimensions": "1100x733",
     "source": "https://thestayathomechef.com/air-fryer-pork-tenderloin/",
     "author": "The Stay at Home Chef",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "62E5AB1989A6A49EBC1BCC1B40968DFBE0591CB5E4148B7BC0786F1D01290F33",
-    "usage": "Polędwiczka wieprzowa z sosem chrzanowym · Oczyść polędwiczkę z błon"
+    "usage": "Polędwiczka i przyprawy przed nacieraniem"
   },
   {
     "recipeId": "pla20-05",
@@ -78530,14 +78755,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-05-2.jpg",
-    "label": "Polędwiczka wieprzowa z sosem chrzanowym · Ułóż polędwiczkę w koszu i piecz w 190°C przez 18 minut",
+    "label": "Polędwiczka podczas pieczenia w koszu",
     "canvaMediaId": null,
     "dimensions": "733x1100",
     "source": "https://thestayathomechef.com/air-fryer-pork-tenderloin/",
     "author": "The Stay at Home Chef",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "DAF075C153C292D91C1B7CB82C61CB88F88E65239F35C6A164F72D27DDD81591",
-    "usage": "Polędwiczka wieprzowa z sosem chrzanowym · Ułóż polędwiczkę w koszu i piecz w 190°C przez 18 minut"
+    "usage": "Polędwiczka podczas pieczenia w koszu"
   },
   {
     "recipeId": "pla20-05",
@@ -78545,29 +78770,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-05-3.jpg",
-    "label": "Polędwiczka wieprzowa z sosem chrzanowym · Wbij termometr w najgrubszą część mięsa",
+    "label": "Termometr wbity w najgrubszą część polędwiczki. Przykład pomiaru na mięsie w boczku.",
     "canvaMediaId": null,
-    "dimensions": "733x1100",
-    "source": "https://thestayathomechef.com/air-fryer-pork-tenderloin/",
-    "author": "The Stay at Home Chef",
+    "dimensions": "1200x900",
+    "source": "https://www.budgetbytes.com/bacon-wrapped-air-fryer-pork-tenderloin/",
+    "author": "budgetbytes.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
-    "sha256": "F4E596C9A571A3AF5C92C96D7725D076086A93EE599002DD8494A9F9B2AAAB00",
-    "usage": "Polędwiczka wieprzowa z sosem chrzanowym · Wbij termometr w najgrubszą część mięsa"
-  },
-  {
-    "recipeId": "pla20-05",
-    "stepIndex": 3,
-    "deviceKind": "AIR_FRYER",
-    "variantId": null,
-    "path": "steps/pla20-05-4.jpg",
-    "label": "Polędwiczka wieprzowa z sosem chrzanowym · gotowa potrawa",
-    "canvaMediaId": null,
-    "dimensions": "500x500",
-    "source": "https://amandascookin.com/air-fryer-pork-tenderloin/",
-    "author": "amandascookin.com",
-    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
-    "sha256": "B4933D1C2E962E651551A83A7D12F9B6F35017C1969856C4744F075B32C2064F",
-    "usage": "Polędwiczka wieprzowa z sosem chrzanowym · gotowa potrawa"
+    "sha256": "E5176B7FE46B34A2E9964E15C2B6F55A542C5A8ECF0DE33D499DE0DC384ACFCC",
+    "usage": "Termometr wbity w najgrubszą część polędwiczki. Przykład pomiaru na mięsie w boczku."
   },
   {
     "recipeId": "pla20-06",
@@ -78575,14 +78785,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-06-1.jpg",
-    "label": "Udziec z indyka z czosnkiem i ziołami · Osusz udziec",
+    "label": "Udźce indyka natarte przyprawami",
     "canvaMediaId": null,
     "dimensions": "1100x825",
     "source": "https://savaskitchen.com/air-fryer-turkey-thighs/",
     "author": "savaskitchen.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "9B087CD5689CFF5C11F46CE7F73428A075C22AD0404FAA498C84779D4B7030CD",
-    "usage": "Udziec z indyka z czosnkiem i ziołami · Osusz udziec"
+    "usage": "Udźce indyka natarte przyprawami"
   },
   {
     "recipeId": "pla20-06",
@@ -78590,14 +78800,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-06-2.jpg",
-    "label": "Udziec z indyka z czosnkiem i ziołami · Ułóż skórą do góry w koszu i piecz w 180°C przez 35 minut",
+    "label": "Udźce ułożone skórą do góry",
     "canvaMediaId": null,
     "dimensions": "1100x825",
     "source": "https://savaskitchen.com/air-fryer-turkey-thighs/",
     "author": "savaskitchen.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "3533A1566DD54E5E6AA4F123DE8DBC978A7E0CAE1315FFC20579CDD10DCB8E2C",
-    "usage": "Udziec z indyka z czosnkiem i ziołami · Ułóż skórą do góry w koszu i piecz w 180°C przez 35 minut"
+    "usage": "Udźce ułożone skórą do góry"
   },
   {
     "recipeId": "pla20-06",
@@ -78605,14 +78815,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-06-3.jpg",
-    "label": "Udziec z indyka z czosnkiem i ziołami · Sprawdź temperaturę w najgrubszym miejscu, z dala od kości",
+    "label": "Upieczony udziec przed sprawdzeniem temperatury",
     "canvaMediaId": null,
     "dimensions": "1100x825",
     "source": "https://savaskitchen.com/air-fryer-turkey-thighs/",
     "author": "savaskitchen.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "CEBB1DD5C5B853AF82C28841F0558E0241FF05DCCAAAAB8C30E45A64513AB07D",
-    "usage": "Udziec z indyka z czosnkiem i ziołami · Sprawdź temperaturę w najgrubszym miejscu, z dala od kości"
+    "usage": "Upieczony udziec przed sprawdzeniem temperatury"
   },
   {
     "recipeId": "pla20-06",
@@ -78620,14 +78830,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-06-4.jpg",
-    "label": "Udziec z indyka z czosnkiem i ziołami · gotowa potrawa",
+    "label": "Udziec z indyka z czosnkiem i ziołami na talerzu",
     "canvaMediaId": null,
     "dimensions": "880x1100",
     "source": "https://savaskitchen.com/air-fryer-turkey-thighs/",
     "author": "savaskitchen.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "468277FBE0B00CE112C80FD0C2A358D8DB39EE7116B033F18105004697FD8F9B",
-    "usage": "Udziec z indyka z czosnkiem i ziołami · gotowa potrawa"
+    "usage": "Udziec z indyka z czosnkiem i ziołami na talerzu"
   },
   {
     "recipeId": "pla20-07",
@@ -78635,14 +78845,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-07-2.jpg",
-    "label": "Kotleciki z łososia z koperkiem · Schłodź kotleciki 15 minut, aby stężały",
+    "label": "Kotleciki rozłożone na tacy do schłodzenia",
     "canvaMediaId": null,
     "dimensions": "700x877",
     "source": "https://www.sustainablecooks.com/air-fryer-salmon-patties/",
     "author": "sustainablecooks.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "55961E83F4581EE01A9F6CD18228579D545E533C18205383CE397AAC4D62344D",
-    "usage": "Kotleciki z łososia z koperkiem · Schłodź kotleciki 15 minut, aby stężały"
+    "usage": "Kotleciki rozłożone na tacy do schłodzenia"
   },
   {
     "recipeId": "pla20-07",
@@ -78650,14 +78860,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-07-3.jpg",
-    "label": "Kotleciki z łososia z koperkiem · Ułóż w jednej warstwie w koszu",
+    "label": "Kotleciki z łososia w jednej warstwie w koszu",
     "canvaMediaId": null,
     "dimensions": "700x959",
     "source": "https://www.sustainablecooks.com/air-fryer-salmon-patties/",
     "author": "sustainablecooks.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "F67C4D802F2821BF9C9BB1F398B486DE948DE9533E4A7324AD06476E6FC6463F",
-    "usage": "Kotleciki z łososia z koperkiem · Ułóż w jednej warstwie w koszu"
+    "usage": "Kotleciki z łososia w jednej warstwie w koszu"
   },
   {
     "recipeId": "pla20-07",
@@ -78665,14 +78875,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-07-4.jpg",
-    "label": "Kotleciki z łososia z koperkiem · gotowa potrawa",
+    "label": "Kotleciki z łososia z koperkiem na talerzu",
     "canvaMediaId": null,
     "dimensions": "700x1050",
     "source": "https://www.sustainablecooks.com/air-fryer-salmon-patties/",
     "author": "sustainablecooks.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "3F3AD154734FFA49B7A3ADB28CBA5B475A302076C9E1D1D7FFF42EE68A0F00C4",
-    "usage": "Kotleciki z łososia z koperkiem · gotowa potrawa"
+    "usage": "Kotleciki z łososia z koperkiem na talerzu"
   },
   {
     "recipeId": "pla20-08",
@@ -78680,44 +78890,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-08-1.jpg",
-    "label": "Oscypek w boczku z żurawiną · Pokrój oscypek na kawałki grubości około 1,5 cm",
+    "label": "Krojenie sera na równe kawałki",
     "canvaMediaId": null,
-    "dimensions": "1100x778",
+    "dimensions": "540x680",
     "source": "https://www.theglutenfreeblogger.com/gluten-free-halloumi-and-bacon-bites/",
     "author": "theglutenfreeblogger.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
-    "sha256": "3A314CF32AA54CA0BE0D28D7B778F706105E4206D6B8C4C94695D4583587ADD7",
-    "usage": "Oscypek w boczku z żurawiną · Pokrój oscypek na kawałki grubości około 1,5 cm"
-  },
-  {
-    "recipeId": "pla20-08",
-    "stepIndex": 1,
-    "deviceKind": "AIR_FRYER",
-    "variantId": null,
-    "path": "steps/pla20-08-2.jpg",
-    "label": "Oscypek w boczku z żurawiną · Owiń każdy kawałek sera boczkiem i podwiń końcówkę pod spód",
-    "canvaMediaId": null,
-    "dimensions": "1100x778",
-    "source": "https://www.theglutenfreeblogger.com/gluten-free-halloumi-and-bacon-bites/",
-    "author": "theglutenfreeblogger.com",
-    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
-    "sha256": "69D51D20EED0F387C220181E6EEEF3A18DF76EA896F0FEE637F2E41C993A93F9",
-    "usage": "Oscypek w boczku z żurawiną · Owiń każdy kawałek sera boczkiem i podwiń końcówkę pod spód"
-  },
-  {
-    "recipeId": "pla20-08",
-    "stepIndex": 2,
-    "deviceKind": "AIR_FRYER",
-    "variantId": null,
-    "path": "steps/pla20-08-3.jpg",
-    "label": "Oscypek w boczku z żurawiną · gotowa potrawa",
-    "canvaMediaId": null,
-    "dimensions": "1100x619",
-    "source": "https://www.duda.pl/przepisy/oscypek-z-zurawina-i-plastrami-boczku-z-air-fryera,przepis-864",
-    "author": "Duda (autor fotografii niepodany)",
-    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
-    "sha256": "B94010B5D637DC981BD5DB153896D2471E19BEF0ADB7CD5A6B3A4B8244ED6CD8",
-    "usage": "Oscypek w boczku z żurawiną · gotowa potrawa"
+    "sha256": "91BE97935F16C21150CE797A76E405B15873452F928B68BAAA9130C51B3D0522",
+    "usage": "Krojenie sera na równe kawałki"
   },
   {
     "recipeId": "pla20-09",
@@ -78725,14 +78905,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-09-1.jpg",
-    "label": "Śliwki z camembertem zawinięte w boczek · Pokrój camembert na tyle małych kawałków, ile masz śliwek",
+    "label": "Suszone śliwki i cienkie plastry boczku",
     "canvaMediaId": null,
     "dimensions": "800x533",
     "source": "https://www.aniamaluje.com/2018/01/sliwki-w-boczku-prosta-przekaska-i.html",
     "author": "aniamaluje.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "6093EE4249EA659609BB9640760DC52846C1968963156E0FF837226E24CB3D20",
-    "usage": "Śliwki z camembertem zawinięte w boczek · Pokrój camembert na tyle małych kawałków, ile masz śliwek"
+    "usage": "Suszone śliwki i cienkie plastry boczku"
   },
   {
     "recipeId": "pla20-09",
@@ -78740,14 +78920,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-09-2.jpg",
-    "label": "Śliwki z camembertem zawinięte w boczek · Natnij każdą śliwkę i wsuń do środka kawałek sera",
+    "label": "Śliwki owinięte boczkiem i spięte wykałaczkami",
     "canvaMediaId": null,
     "dimensions": "800x679",
     "source": "https://www.aniamaluje.com/2018/01/sliwki-w-boczku-prosta-przekaska-i.html",
     "author": "aniamaluje.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "72DF9DC3A96E2AD94D70AA9759E7D8E5CBE632CD8FD96CE30A79032D2CDCC8A2",
-    "usage": "Śliwki z camembertem zawinięte w boczek · Natnij każdą śliwkę i wsuń do środka kawałek sera"
+    "usage": "Śliwki owinięte boczkiem i spięte wykałaczkami"
   },
   {
     "recipeId": "pla20-10",
@@ -78755,59 +78935,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-10-1.jpg",
-    "label": "Pieczone plastry kapusty z czosnkiem i koperkiem · Odetnij końcówkę głąba, ale zostaw jego środek, żeby plastry trzymały się razem",
+    "label": "Krojenie kapusty w grube plastry",
     "canvaMediaId": null,
     "dimensions": "700x467",
     "source": "https://www.simplyairfryer.com/air-fryer-cabbage-steaks/",
     "author": "simplyairfryer.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "4D91DF0B089F0ED24BF3E23EC87FD10B3647B5B87D64FF6819DE305EACAE6831",
-    "usage": "Pieczone plastry kapusty z czosnkiem i koperkiem · Odetnij końcówkę głąba, ale zostaw jego środek, żeby plastry trzymały się razem"
-  },
-  {
-    "recipeId": "pla20-11",
-    "stepIndex": 0,
-    "deviceKind": "AIR_FRYER",
-    "variantId": null,
-    "path": "steps/pla20-11-1.jpg",
-    "label": "Biała kiełbasa z cebulą, jabłkiem i majerankiem · Cebulę pokrój w grube piórka",
-    "canvaMediaId": null,
-    "dimensions": "830x1100",
-    "source": "https://aniagotuje.pl/przepis/biala-kielbasa-pieczona",
-    "author": "AniaGotuje.pl",
-    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
-    "sha256": "3D2E60AA76C742AC509A6CC708C5678776617CF445E0EA0F10CED6010CD73D4A",
-    "usage": "Biała kiełbasa z cebulą, jabłkiem i majerankiem · Cebulę pokrój w grube piórka"
-  },
-  {
-    "recipeId": "pla20-11",
-    "stepIndex": 1,
-    "deviceKind": "AIR_FRYER",
-    "variantId": null,
-    "path": "steps/pla20-11-2.jpg",
-    "label": "Biała kiełbasa z cebulą, jabłkiem i majerankiem · Wymieszaj cebulę i jabłko z olejem, majerankiem i pieprzem",
-    "canvaMediaId": null,
-    "dimensions": "791x1100",
-    "source": "https://aniagotuje.pl/przepis/biala-kielbasa-pieczona",
-    "author": "AniaGotuje.pl",
-    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
-    "sha256": "D0552CAFC1C12E7E832EEA81DCE08BDE03F42EE63272DDED1CB5458239E2D3ED",
-    "usage": "Biała kiełbasa z cebulą, jabłkiem i majerankiem · Wymieszaj cebulę i jabłko z olejem, majerankiem i pieprzem"
-  },
-  {
-    "recipeId": "pla20-11",
-    "stepIndex": 2,
-    "deviceKind": "AIR_FRYER",
-    "variantId": null,
-    "path": "steps/pla20-11-3.jpg",
-    "label": "Biała kiełbasa z cebulą, jabłkiem i majerankiem · gotowa potrawa",
-    "canvaMediaId": null,
-    "dimensions": "733x1100",
-    "source": "https://aniagotuje.pl/przepis/biala-kielbasa-pieczona",
-    "author": "AniaGotuje.pl",
-    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
-    "sha256": "B062FBA66782666702A20BA279CE4BFB553E7D649D0EC38D8377957A0A224088",
-    "usage": "Biała kiełbasa z cebulą, jabłkiem i majerankiem · gotowa potrawa"
+    "usage": "Krojenie kapusty w grube plastry"
   },
   {
     "recipeId": "pla20-12",
@@ -78815,14 +78950,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-12-3.jpg",
-    "label": "Frytki z kalarepy z tymiankiem · gotowa potrawa",
+    "label": "Frytki z kalarepy z tymiankiem na talerzu",
     "canvaMediaId": null,
     "dimensions": "733x1100",
     "source": "https://thetopmeal.com/air-fryer-kohlrabi/",
     "author": "thetopmeal.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "07AE83D26BE811EB35FDA10E20176073F2D40DFDC97B2DC4FDEEF7322D4E548A",
-    "usage": "Frytki z kalarepy z tymiankiem · gotowa potrawa"
+    "usage": "Frytki z kalarepy z tymiankiem na talerzu"
   },
   {
     "recipeId": "pla20-13",
@@ -78830,14 +78965,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-13-2.jpg",
-    "label": "Pęczki fasolki szparagowej owinięte boczkiem · Owiń każdy pęczek cienkim plastrem boczku",
+    "label": "Owijanie pęczka fasolki plasterkiem boczku",
     "canvaMediaId": null,
     "dimensions": "1100x733",
     "source": "https://www.simplyairfryer.com/air-fryer-bacon-wrapped-green-beans/",
     "author": "simplyairfryer.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "42D7C39503C8C58283CF14B74AA570A6BBBBCBB6188FE575E3B4DC87164FC9D8",
-    "usage": "Pęczki fasolki szparagowej owinięte boczkiem · Owiń każdy pęczek cienkim plastrem boczku"
+    "usage": "Owijanie pęczka fasolki plasterkiem boczku"
   },
   {
     "recipeId": "pla20-14",
@@ -78845,14 +78980,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-14-1.jpg",
-    "label": "Jajka zapiekane w bułkach · Przekrój kajzerki poziomo na pół",
+    "label": "Pieczywo z wydrążonym środkiem i pełnym dnem",
     "canvaMediaId": null,
     "dimensions": "683x1024",
     "source": "https://amycaseycooks.com/ham-and-egg-sandwich/",
     "author": "amycaseycooks.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "6380C9215F694C0DD6BC94A52156531BD5967E3A5B275C11B34C750F785AE03C",
-    "usage": "Jajka zapiekane w bułkach · Przekrój kajzerki poziomo na pół"
+    "usage": "Pieczywo z wydrążonym środkiem i pełnym dnem"
   },
   {
     "recipeId": "pla20-14",
@@ -78860,14 +78995,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-14-3.jpg",
-    "label": "Jajka zapiekane w bułkach · gotowa potrawa",
+    "label": "Jajka zapiekane w bułkach na talerzu",
     "canvaMediaId": null,
     "dimensions": "1100x769",
     "source": "https://www.doradcasmaku.pl/przepis-zapiekane-jajko-w-bulce-320127",
     "author": "Pyszota",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "C8B282A3ED17A9802813A84496C133E0B79AEEE3D89061BACB979E16D2141109",
-    "usage": "Jajka zapiekane w bułkach · gotowa potrawa"
+    "usage": "Jajka zapiekane w bułkach na talerzu"
   },
   {
     "recipeId": "pla20-15",
@@ -78875,14 +79010,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-15-4.jpg",
-    "label": "Kruche ciasteczka z nadzieniem wiśniowym · gotowa potrawa",
+    "label": "Kruche ciasteczka z nadzieniem wiśniowym na talerzu",
     "canvaMediaId": null,
     "dimensions": "900x600",
     "source": "https://www.familyfreshmeals.com/air-fryer-cherry-hand-pies/",
     "author": "familyfreshmeals.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "D8282A0596377AF8E2190A54D8C83EF90FB879538EF3682562CAB09C448735FE",
-    "usage": "Kruche ciasteczka z nadzieniem wiśniowym · gotowa potrawa"
+    "usage": "Kruche ciasteczka z nadzieniem wiśniowym na talerzu"
   },
   {
     "recipeId": "pla20-16",
@@ -78890,14 +79025,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-16-3.jpg",
-    "label": "Jabłka faszerowane bakaliami · Ustaw jabłka pionowo w koszu Airfryera",
+    "label": "Miękkie jabłka w koszu po upieczeniu",
     "canvaMediaId": null,
     "dimensions": "825x1100",
     "source": "https://www.upstateramblings.com/air-fryer-baked-apples/",
     "author": "upstateramblings.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "C529FE210230267A3B692971DB5FA22E788B3742D68EF17C2BCF81028E5F2A7D",
-    "usage": "Jabłka faszerowane bakaliami · Ustaw jabłka pionowo w koszu Airfryera"
+    "usage": "Miękkie jabłka w koszu po upieczeniu"
   },
   {
     "recipeId": "pla20-16",
@@ -78905,14 +79040,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-16-4.jpg",
-    "label": "Jabłka faszerowane bakaliami · gotowa potrawa",
+    "label": "Jabłka faszerowane bakaliami na talerzu",
     "canvaMediaId": null,
     "dimensions": "826x1100",
     "source": "https://www.upstateramblings.com/air-fryer-baked-apples/",
     "author": "upstateramblings.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "3847A1FCB2A14786A2307C197AD62301A6587F5628CA28190693B313583ADCDE",
-    "usage": "Jabłka faszerowane bakaliami · gotowa potrawa"
+    "usage": "Jabłka faszerowane bakaliami na talerzu"
   },
   {
     "recipeId": "pla20-17",
@@ -78920,14 +79055,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-17-2.jpg",
-    "label": "Ciasteczka owsiane z rodzynkami · Schłodź masę przez 15 minut",
+    "label": "Spłaszczone porcje masy na wkładce",
     "canvaMediaId": null,
     "dimensions": "733x1100",
     "source": "https://airfryingfoodie.com/air-fryer-oatmeal-raisin-cookies/",
     "author": "airfryingfoodie.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "1DC566CB070284F7AE8152644F1C66A2F4DE7DFF7F1099BADF95A0FE5535A028",
-    "usage": "Ciasteczka owsiane z rodzynkami · Schłodź masę przez 15 minut"
+    "usage": "Spłaszczone porcje masy na wkładce"
   },
   {
     "recipeId": "pla20-17",
@@ -78935,14 +79070,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-17-3.jpg",
-    "label": "Ciasteczka owsiane z rodzynkami · Układaj ciastka na nieprzywierającej wkładce do Airfryera z odstępem około 3 cm",
+    "label": "Ciastka owsiane z rumianymi brzegami",
     "canvaMediaId": null,
     "dimensions": "733x1100",
     "source": "https://airfryingfoodie.com/air-fryer-oatmeal-raisin-cookies/",
     "author": "airfryingfoodie.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "6EDF0B63F538B9E335554A660780202DD1250EA186808238F4FAC13225B8BDDC",
-    "usage": "Ciasteczka owsiane z rodzynkami · Układaj ciastka na nieprzywierającej wkładce do Airfryera z odstępem około 3 cm"
+    "usage": "Ciastka owsiane z rumianymi brzegami"
   },
   {
     "recipeId": "pla20-19",
@@ -78950,14 +79085,14 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-19-3.jpg",
-    "label": "Mini serniczki z sosem malinowym · Zmniejsz temperaturę do 150°C",
+    "label": "Foremki z masą serową w koszu airfryera",
     "canvaMediaId": null,
-    "dimensions": "1024x622",
+    "dimensions": "1024x460",
     "source": "https://thestushkitchen.com/mini-lemon-cheesecakes-in-the-air-fryer-serves-2/",
     "author": "thestushkitchen.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
-    "sha256": "F361185DFF9895FFA3D9E6AA37E0EBEE11FEC779C15A6E2A5F9BD13CA36BBE3E",
-    "usage": "Mini serniczki z sosem malinowym · Zmniejsz temperaturę do 150°C"
+    "sha256": "70561FA50502C269AE21D94F316E50B4E5189160540C0AEACA094C05BE24BB27",
+    "usage": "Foremki z masą serową w koszu airfryera"
   },
   {
     "recipeId": "pla20-19",
@@ -78965,29 +79100,29 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-19-4.jpg",
-    "label": "Mini serniczki z sosem malinowym · Wyjmij foremki i odstaw na 20 minut do przestudzenia",
+    "label": "Serniczek w foremce po wyjęciu z kosza",
     "canvaMediaId": null,
-    "dimensions": "1024x631",
+    "dimensions": "430x631",
     "source": "https://thestushkitchen.com/mini-lemon-cheesecakes-in-the-air-fryer-serves-2/",
     "author": "thestushkitchen.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
-    "sha256": "AA0EE6431DFC1BB887F905D09FCE1431EDD583353C5E87326C0EB1EEF652D782",
-    "usage": "Mini serniczki z sosem malinowym · Wyjmij foremki i odstaw na 20 minut do przestudzenia"
+    "sha256": "AAF466CA1257006BF9DC2C375D7B9D1C5EBF4BC467F84EB836442497D5C8C2C8",
+    "usage": "Serniczek w foremce po wyjęciu z kosza"
   },
   {
     "recipeId": "pla20-20",
-    "stepIndex": 2,
+    "stepIndex": 0,
     "deviceKind": "AIR_FRYER",
     "variantId": null,
-    "path": "steps/pla20-20-3.jpg",
-    "label": "Śliwki pod maślaną kruszonką · Piecz same śliwki w 175°C przez 8 minut",
+    "path": "steps/pla20-20-1.jpg",
+    "label": "Pokrojone śliwki z cukrem i cynamonem",
     "canvaMediaId": null,
     "dimensions": "640x428",
     "source": "https://spoonmeslender.com/air-fryer-plum-crumble/",
     "author": "spoonmeslender.com",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
-    "sha256": "56D84FCAE691B3F4541E45885867F1B00ADAC0B98EF3EE0F137A720F60F48E38",
-    "usage": "Śliwki pod maślaną kruszonką · Piecz same śliwki w 175°C przez 8 minut"
+    "sha256": "FCC37138070A9F7FD80C34DAB7D21C9AEA04E0048B2209BB069B872CEE7F5312",
+    "usage": "Pokrojone śliwki z cukrem i cynamonem"
   },
   {
     "recipeId": "pla20-20",
@@ -78995,13 +79130,13 @@
     "deviceKind": "AIR_FRYER",
     "variantId": null,
     "path": "steps/pla20-20-4.jpg",
-    "label": "Śliwki pod maślaną kruszonką · gotowa potrawa",
+    "label": "Śliwki pod maślaną kruszonką na talerzu",
     "canvaMediaId": null,
     "dimensions": "759x1100",
     "source": "https://aniagotuje.pl/przepis/sliwki-pod-kruszonka",
     "author": "AniaGotuje.pl",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "66710BB8159D31B4FD8A7A3CD6E634E8F4952362AF77EFB6C83BB286E22F8B87",
-    "usage": "Śliwki pod maślaną kruszonką · gotowa potrawa"
+    "usage": "Śliwki pod maślaną kruszonką na talerzu"
   }
 ]

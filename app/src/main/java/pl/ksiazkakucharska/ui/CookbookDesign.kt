@@ -155,7 +155,7 @@ internal fun Feature(recipes: List<Recipe>, onOpen: (Recipe) -> Unit) {
         if (horizontal) Row(Modifier.fillMaxWidth().padding(horizontal = 20.dp, vertical = 5.dp),
             verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                Text("Polecamy   ·   ${dish.preparationMinutes + dish.cookingMinutes} min   ·   Porcje: ${dish.servings}",
+                Text("Polecamy   ·   ${dish.timeLabel()}   ·   Porcje: ${dish.servings}",
                     color = MaterialTheme.colorScheme.tertiaryContainer, fontWeight = FontWeight.Bold)
                 Text(dish.title, fontSize = 26.sp, lineHeight = 30.sp, fontWeight = FontWeight.Bold, color = Color.White,
                     fontFamily = FontFamily.Serif, maxLines = 2, overflow = TextOverflow.Ellipsis)
@@ -180,7 +180,7 @@ internal fun Feature(recipes: List<Recipe>, onOpen: (Recipe) -> Unit) {
                 fontFamily = FontFamily.Serif, fontWeight = FontWeight.Bold, color = Color.White)
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 Glyph(Mark.Clock, Modifier.size(18.dp), Color.White)
-                Text("${dish.preparationMinutes + dish.cookingMinutes} min", color = Color.White)
+                Text("${dish.timeLabel()}", color = Color.White)
                 Spacer(Modifier.width(6.dp))
                 Glyph(Mark.People, Modifier.size(18.dp), Color.White)
                 Text("Porcje: ${dish.servings}", color = Color.White)
