@@ -8,6 +8,7 @@ import pl.ksiazkakucharska.data.demo.demoRecipes
 import pl.ksiazkakucharska.data.demo.parseStagedRecipes
 import pl.ksiazkakucharska.domain.nutrition.estimateCalories
 import pl.ksiazkakucharska.ui.timerOptions
+import pl.ksiazkakucharska.ui.portionText
 
 class PolishMealsTest {
     private val catalog by lazy {
@@ -71,6 +72,42 @@ class PolishMealsTest {
 
     @Test fun coolingTimerUsesTheLastAction() {
         assertEquals("Schłódź", timerOptions("Dociśnij i schłódź 120 minut.").single().action)
+    }
+
+    private fun instruction(number: Int, step: Int, portions: Int? = null): String {
+        val recipe = catalog.single { it.id == "pl80-" + number.toString().padStart(2, '0') }
+        val text = recipe.preparationVariants.single().steps[step - 1].instruction
+        return portionText(recipe.id, text, portions ?: recipe.servings, recipe.servings)
+    }
+
+    @Test fun changingPortionsKeepsEggFractionsSeparateAndPanSizesFixed() {
+        assertTrue(instruction(39, 1, 3).contains("(1 szt.)"))
+        assertTrue(instruction(39, 2, 3).contains("(1 szt.)"))
+        assertTrue(instruction(61, 2, 2).contains("0,5 szt."))
+        assertTrue(instruction(78, 2, 6).contains("2,5 szt."))
+        assertTrue(instruction(78, 3, 6).contains("2,5 szt."))
+        assertTrue(instruction(22, 2, 2).contains("6 pulpetów"))
+        assertTrue(instruction(43, 3, 2).contains("4 kotlety"))
+        for (portions in listOf(1, 2, 6, 24, 99)) {
+            assertEquals(instruction(72, 1), instruction(72, 1, portions))
+            assertEquals(instruction(23, 3), instruction(23, 3, portions))
+        }
+    }
+
+    @Test fun timersDistinguishBakingAndCoolingFromEarlierActions() {
+        fun options(number: Int, step: Int) = timerOptions(instruction(number, step))
+        assertEquals(listOf("Piecz", "Dopiecz"), options(2, 3).map { it.action })
+        assertEquals(listOf("Smaż", "Obsmaż"), options(26, 2).map { it.action })
+        assertEquals("Chłodź", options(42, 5).single().action)
+        assertEquals(360..360, options(42, 5).single().range)
+        assertEquals("Piecz", options(64, 3).single().action)
+        assertEquals(60..70, options(64, 3).single().range)
+        for ((n, step) in listOf(49 to 1, 69 to 4, 76 to 1)) {
+            assertTrue(options(n, step).any { it.range == 60..60 })
+        }
+        for ((n, step) in listOf(12 to 2, 14 to 2, 28 to 2, 33 to 4, 38 to 1, 46 to 1)) {
+            assertTrue(options(n, step).any { it.range == 1..1 && !it.inSeconds })
+        }
     }
 
     @Test fun illustrationsFollowTheParsedDeviceOfEachStep() {

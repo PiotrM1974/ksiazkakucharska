@@ -135,9 +135,9 @@
           "steps": [
             "Wymieszaj aktywny zakwas z letnią wodą i mąką, tylko do połączenia. Przykryj miskę i odstaw na 30 minut.",
             "Dodaj sól i wyrabiaj 5 minut. Przykryj, pozostaw na 3 godziny w temperaturze pokojowej, składając ciasto co 45 minut. Uformuj bochenek i włóż do koszyka na 8–12 godzin do lodówki.",
-            "Przełóż chleb do nagrzanego garnka żeliwnego. Piecz 30 minut pod przykryciem w 240°C, potem 30 minut bez pokrywki w 220°C. Ostudź na kratce."
+            "Nagrzej piekarnik z garnkiem żeliwnym do 240°C. Przełóż chleb do gorącego garnka. Piecz pod pokrywką 30 minut. Zdejmij ją, zmniejsz temperaturę do 220°C i dopiecz 30 minut. Ostudź na kratce."
           ],
-          "temperatureCelsius": 240
+          "program": "Pod przykryciem 240°C, potem bez pokrywki 220°C"
         }
       ],
       "sources": [
@@ -869,7 +869,7 @@
           "steps": [
             "Umyj pomidory i pokrój w kostkę. Roztrzep jajka z solą i pieprzem.",
             "Roztop masło na patelni, dodaj pomidory i smaż 3–4 minuty, aż zmiękną, ale zachowają kształt.",
-            "Wlej jajka i mieszaj łopatką na małym ogniu 2–3 minuty do kremowej konsystencji. Posyp szczypiorkiem."
+            "Wlej jajka i mieszaj łopatką na małym ogniu 2–3 minuty, aż masa się zetnie i nie będzie płynnych miejsc. Posyp szczypiorkiem i podawaj od razu."
           ]
         }
       ],
@@ -881,6 +881,15 @@
           "accessDate": "2026-12-23",
           "usedFor": [
             "Technika przygotowania i dobór składników."
+          ]
+        },
+        {
+          "publisher": "FoodSafety.gov",
+          "title": "Safe Minimum Internal Temperature Chart",
+          "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+          "accessDate": "2026-12-23",
+          "usedFor": [
+            "Ocena stopnia ugotowania."
           ]
         }
       ]
@@ -898,7 +907,8 @@
         {
           "name": "Mleko",
           "quantity": 600,
-          "unit": "ml"
+          "unit": "ml",
+          "preparation": "3,2% tłuszczu"
         },
         {
           "name": "Jajko",
@@ -922,8 +932,8 @@
         }
       ],
       "nutrition": {
-        "kcalPerServingEstimate": 260,
-        "basis": "Szacunek na podstawie ilości składników i liczby porcji.",
+        "kcalPerServingEstimate": 325,
+        "basis": "Szacunek dla mleka 3,2% (61 kcal na 100 ml) i jajka o masie jadalnej 50 g.",
         "status": "Wartość orientacyjna na porcję."
       },
       "variants": [
@@ -936,11 +946,12 @@
           },
           "verification": "Wersja do próby w domu. Czas zależy od sprzętu i wielkości porcji.",
           "stepTimersMinutes": {
+            "2": 1,
             "3": 4
           },
           "steps": [
             "Roztrzep jajko z mąką i szczyptą soli na gładkie, gęste ciasto bez grudek.",
-            "Zagotuj mleko w garnku. Wlewaj ciasto cienkim strumieniem, robiąc małe kluski. Nie mieszaj przez minutę.",
+            "Zagotuj mleko w garnku. Wlewaj ciasto cienkim strumieniem, robiąc małe kluski. Gotuj bez mieszania przez 1 minutę.",
             "Gotuj 3–4 minuty, aż kluski wypłyną i się zetną. Dodaj cukier waniliowy i podawaj ciepłe."
           ]
         }
@@ -1108,12 +1119,13 @@
           },
           "verification": "Wersja do próby w domu. Czas zależy od sprzętu i wielkości porcji.",
           "stepTimersMinutes": {
+            "2": 1,
             "3": 6
           },
           "steps": [
             "Umyj paprykę, usuń gniazdo nasienne i pokrój w grube krążki, po jednym na jajko. Osusz i posiekaj szczypiorek.",
-            "Rozgrzej oliwę na patelni. Ułóż krążki papryki i smaż minutę. Wbij po jajku w środek każdego.",
-            "Przykryj patelnię i smaż 5–6 minut na małym ogniu, aż białko się zetnie. Dopraw solą, pieprzem i szczypiorkiem."
+            "Rozgrzej oliwę na patelni. Ułóż krążki papryki i smaż przez 1 minutę. Wbij po jajku w środek każdego.",
+            "Przykryj patelnię i smaż na małym ogniu przez 5–6 minut. W razie potrzeby smaż dłużej, aż białko i żółtko całkowicie się zetną. Dopraw solą, pieprzem i szczypiorkiem."
           ]
         }
       ],
@@ -1125,6 +1137,15 @@
           "accessDate": "2026-12-23",
           "usedFor": [
             "Technika przygotowania i dobór składników."
+          ]
+        },
+        {
+          "publisher": "FoodSafety.gov",
+          "title": "Safe Minimum Internal Temperature Chart",
+          "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+          "accessDate": "2026-12-23",
+          "usedFor": [
+            "Ocena stopnia ugotowania."
           ]
         }
       ]
@@ -1818,9 +1839,9 @@
           },
           "steps": [
             "Posiekaj łososia bardzo drobno nożem lub zmiel. Cebulę pokrój w kostkę, koperek posiekaj. Do ryby dodaj jajko, bułkę tartą, połowę koperku, sól i pieprz. Wymieszaj.",
-            "Uformuj 12 małych pulpetów zwilżonymi dłońmi. Jeśli masa jest zbyt luźna, domieszaj skrobię ziemniaczaną.",
+            "Jeśli masa jest zbyt luźna, domieszaj skrobię ziemniaczaną. Zwilż dłonie i uformuj 12 pulpetów jednakowej wielkości.",
             "W garnku rozgrzej olej i zeszklij cebulę przez 5 minut. Wlej passatę, zagotuj, po czym zmniejsz ogień.",
-            "Włóż pulpety do sosu, przykryj i gotuj na małym ogniu 15 minut, obracając ostrożnie w połowie czasu. Sprawdź, czy środek osiągnął 63°C. Posyp resztą koperku."
+            "Włóż pulpety do sosu. Gotuj pod przykryciem na małym ogniu około 15 minut. W połowie obróć. Sprawdź termometrem, czy środek największego pulpeta utrzymuje co najmniej 71°C przez 17 sekund. Posyp resztą koperku."
           ]
         }
       ],
@@ -1840,7 +1861,16 @@
           "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
           "accessDate": "2026-12-23",
           "usedFor": [
-            "Temperatura w środku potrawy."
+            "Ocena stopnia ugotowania."
+          ]
+        },
+        {
+          "publisher": "FDA",
+          "title": "FDA Food Code § 3-401.11",
+          "url": "https://www.fda.gov/media/194741/download#page=91",
+          "accessDate": "2026-12-23",
+          "usedFor": [
+            "Bezpieczna obróbka cieplna rozdrobnionych ryb i farszów."
           ]
         }
       ]
@@ -1852,7 +1882,7 @@
       "servings": 4,
       "sourceTimesMinutes": {
         "preparation": 60,
-        "cooking": 210
+        "cooking": 160
       },
       "ingredients": [
         {
@@ -1906,22 +1936,22 @@
           "id": "oven",
           "device": "Piekarnik",
           "program": "Góra i dół",
-          "temperatureCelsius": 160,
+          "temperatureCelsius": 180,
           "timeMinutes": {
-            "min": 210,
-            "max": 210
+            "min": 160,
+            "max": 160
           },
           "verification": "Wersja do próby w domu. Czas zależy od sprzętu i wielkości porcji.",
           "stepTimersMinutes": {
             "1": 20,
-            "3": 120,
+            "3": 165,
             "4": 15
           },
           "steps": [
-            "Usuń z kaczki podroby i nadmiar tłuszczu, osusz. Natrzyj z zewnątrz i wewnątrz solą, pieprzem, majerankiem oraz przeciśniętym czosnkiem. Odstaw na 20 minut.",
-            "Jabłka pokrój w ćwiartki i wymieszaj z żurawiną. Napełnij nimi kaczkę luźno, a otwór zepnij wykałaczkami lub zwiąż. Ułóż piersią do góry w brytfannie i dolej wodę.",
-            "Piecz pod przykryciem w 160°C przez 120 minut. Polej wytopionym sosem, piecz odkrytą jeszcze 90 minut, polewając co 25–30 minut.",
-            "Zmierz temperaturę w udzie i środku nadzienia. Obie powinny wynosić co najmniej 74°C. W razie potrzeby dopiecz. Odstaw na 15 minut, podziel na porcje i podaj z jabłkami."
+            "Usuń z kaczki podroby i nadmiar tłuszczu. Osusz i natrzyj solą, pieprzem, majerankiem i czosnkiem. Odstaw do lodówki na 20 minut. Nagrzej piekarnik do 180°C.",
+            "Ułóż kaczkę bez nadzienia piersią do góry w brytfannie i dolej wodę. Jabłka pokrój w ćwiartki i wymieszaj z żurawiną w osobnym naczyniu żaroodpornym.",
+            "Piecz kaczkę w 180°C. Dla ptaka o masie 2,2 kg przewiduj 145–165 minut. Przy innej masie zacznij pomiary po około godzinie na kilogram. Owoce zapiekaj osobno w 180°C przez ostatnie 25 minut.",
+            "Zmierz temperaturę z dala od kości w najgrubszej części piersi, w głębi uda i przy skrzydle. W każdym miejscu musi być co najmniej 74°C. W razie potrzeby dopiecz. Odstaw na 15 minut i podaj z owocami."
           ]
         }
       ],
@@ -1941,7 +1971,16 @@
           "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
           "accessDate": "2026-12-23",
           "usedFor": [
-            "Temperatura w środku potrawy."
+            "Ocena stopnia ugotowania."
+          ]
+        },
+        {
+          "publisher": "FoodSafety.gov",
+          "title": "Meat and Poultry Roasting Charts",
+          "url": "https://www.foodsafety.gov/food-safety-charts/meat-poultry-charts",
+          "accessDate": "2026-12-23",
+          "usedFor": [
+            "Pieczenie całej kaczki bez nadzienia."
           ]
         }
       ]
@@ -2233,7 +2272,7 @@
           },
           "steps": [
             "Pokrój wołowinę w kostkę około 2 cm. Cebulę posiekaj, paprykę pokrój w paski, ziemniaki obierz i pokrój w większą kostkę.",
-            "W dużym garnku rozgrzej olej, zeszklij cebulę przez 5 minut. Dodaj mięso i obsmażaj 5 minut, mieszając. Wsyp słodką paprykę i kminek, krótko wymieszaj.",
+            "Rozgrzej olej w dużym garnku. Smaż cebulę przez 5 minut, aż się zeszkli. Dodaj mięso i obsmaż przez 5 minut, mieszając. Wsyp słodką paprykę i kminek, krótko wymieszaj.",
             "Dodaj pomidory oraz bulion. Przykryj i duś na małym ogniu 90 minut, mieszając od czasu do czasu.",
             "Dodaj ziemniaki i paprykę, gotuj pod przykryciem jeszcze około 20 minut, aż zmiękną. Dopraw solą i podaj gorące."
           ]
@@ -2414,12 +2453,13 @@
           },
           "verification": "Wersja do próby w domu. Czas zależy od sprzętu i wielkości porcji.",
           "stepTimersMinutes": {
+            "2": 1,
             "3": 70,
             "4": 15
           },
           "steps": [
             "Osusz schab. Wymieszaj przeciśnięty czosnek z majerankiem, solą, pieprzem i olejem. Natrzyj mięso ze wszystkich stron.",
-            "Rozgrzej patelnię i obsmaż schab po około 1 minucie z każdej strony, także na końcach, łącznie około 5 minut.",
+            "Rozgrzej patelnię. Obsmaż schab przez 1 minutę z każdej strony, również na końcach, łącznie około 5 minut.",
             "Włóż schab do rękawa do pieczenia, dolej wodę i zamknij zgodnie z instrukcją na opakowaniu. Ułóż w brytfannie. Piecz w 180°C około 70 minut. Ostrożnie otwórz rękaw, uważając na parę.",
             "Gdy środek osiągnie co najmniej 63°C, wyjmij schab i odstaw na 10–15 minut przed krojeniem. Pokrój w poprzek włókien na plastry i polej sosem z pieczenia."
           ]
@@ -2441,7 +2481,7 @@
           "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
           "accessDate": "2026-12-23",
           "usedFor": [
-            "Temperatura w środku potrawy."
+            "Ocena stopnia ugotowania."
           ]
         }
       ]
@@ -2652,7 +2692,7 @@
           "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
           "accessDate": "2026-12-23",
           "usedFor": [
-            "Temperatura w środku potrawy."
+            "Ocena stopnia ugotowania."
           ]
         }
       ]
@@ -2730,7 +2770,7 @@
           "steps": [
             "Ugotuj 400 g ziemniaków w mundurkach, ostudź, obierz i przeciśnij. Pozostałe 800 g obierz i zetrzyj drobno. Odciśnij nadmiar soku, zachowując osiadłą skrobię.",
             "Podsmaż połowę posiekanej cebuli na oleju przez 4 minuty. Wymieszaj z mięsem, solą i pieprzem. Połącz ziemniaki surowe i gotowane, skrobię z dna oraz mąkę ziemniaczaną.",
-            "Podziel masę na 8 porcji. Każdą rozpłaszcz, nałóż porcję farszu i szczelnie uformuj podłużną kluskę. Gotuj partiami w lekko osolonym wrzątku 12–15 minut od wypłynięcia. Sprawdź, czy farsz osiągnął 71°C.",
+            "Podziel masę na 8 porcji. Każdą rozpłaszcz, nałóż porcję farszu i szczelnie uformuj podłużną kluskę. Gotuj partiami w lekko osolonym wrzątku 12–15 minut od wypłynięcia. Sprawdź, czy farsz osiągnął 74°C.",
             "Boczek pokrój w kostkę i wytapiaj na patelni około 8 minut. Dodaj resztę cebuli i smaż 4 minuty. Odcedź kartacze i polej gorącą okrasą."
           ]
         }
@@ -2751,7 +2791,16 @@
           "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
           "accessDate": "2026-12-23",
           "usedFor": [
-            "Temperatura w środku potrawy."
+            "Ocena stopnia ugotowania."
+          ]
+        },
+        {
+          "publisher": "FDA",
+          "title": "FDA Food Code § 3-401.11",
+          "url": "https://www.fda.gov/media/194741/download#page=91",
+          "accessDate": "2026-12-23",
+          "usedFor": [
+            "Bezpieczna obróbka cieplna rozdrobnionych ryb i farszów."
           ]
         }
       ]
@@ -2902,13 +2951,14 @@
           "verification": "Wersja do próby w domu. Czas zależy od sprzętu i wielkości porcji.",
           "stepTimersMinutes": {
             "1": 30,
-            "3": 5
+            "3": 5,
+            "4": 1
           },
           "steps": [
             "Sprawdź rybę pod kątem ości i osusz. Natrzyj solą i pieprzem, skrop sokiem z cytryny. Odstaw na 30 minut w chłodne miejsce.",
             "Dokładnie osusz kawałki papierowym ręcznikiem. Wymieszaj mąkę z bułką tartą i obtocz w mieszance rybę tuż przed smażeniem.",
             "Rozgrzej masło klarowane na średnim ogniu. Smaż dzwonka około 5 minut z pierwszej strony, odwróć i smaż kolejne 4–5 minut, zależnie od grubości. Środek powinien osiągnąć 63°C.",
-            "Przełóż rybę na talerz wyłożony papierem na minutę, po czym podawaj z cytryną i ziemniakami."
+            "Odstaw rybę na talerzu wyłożonym papierem na 1 minutę, aby odsączyć tłuszcz. Podawaj z cytryną i ziemniakami."
           ]
         }
       ],
@@ -2928,7 +2978,7 @@
           "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
           "accessDate": "2026-12-23",
           "usedFor": [
-            "Temperatura w środku potrawy."
+            "Ocena stopnia ugotowania."
           ]
         }
       ]
@@ -3118,7 +3168,7 @@
           "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
           "accessDate": "2026-12-23",
           "usedFor": [
-            "Temperatura w środku potrawy."
+            "Ocena stopnia ugotowania."
           ]
         }
       ]
@@ -3222,7 +3272,7 @@
           "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
           "accessDate": "2026-12-23",
           "usedFor": [
-            "Temperatura w środku potrawy."
+            "Ocena stopnia ugotowania."
           ]
         }
       ]
@@ -3322,7 +3372,7 @@
           "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
           "accessDate": "2026-12-23",
           "usedFor": [
-            "Temperatura w środku potrawy."
+            "Ocena stopnia ugotowania."
           ]
         }
       ]
@@ -3408,7 +3458,7 @@
             "4": 3
           },
           "steps": [
-            "Wymieszaj mąkę, mleko, wodę, jajka i szczyptę soli na gładkie ciasto. Odstaw na 10 minut. Usmaż cienkie naleśniki na lekko natłuszczonej patelni, po około 1 minucie z każdej strony.",
+            "Wymieszaj mąkę, mleko, wodę, jajka i szczyptę soli na gładkie ciasto. Odstaw na 10 minut. Na lekko natłuszczonej patelni smaż cienkie naleśniki około 1 minutę z każdej strony.",
             "Drobno posiekaj cebulę i smaż na łyżce oleju 4 minuty. Dodaj odciśniętą, posiekaną kapustę i duś 8 minut.",
             "Zmiel lub drobno posiekaj ugotowane mięso. Wymieszaj je z kapustą i cebulą, dopraw solą oraz pieprzem. Rozłóż farsz na naleśnikach i złóż na pół i jeszcze raz na pół.",
             "Podsmaż naleśniki na pozostałym oleju po 2–3 minuty z każdej strony, aż będą rumiane i gorące. Podawaj od razu."
@@ -3445,7 +3495,8 @@
         {
           "name": "Jajka",
           "quantity": 4,
-          "unit": "szt."
+          "unit": "szt.",
+          "preparation": "połowa do nadzienia, połowa do masy mięsnej"
         },
         {
           "name": "Cebula",
@@ -3510,9 +3561,9 @@
             "4": 55
           },
           "steps": [
-            "Ugotuj 3 jajka na twardo przez 9 minut od zagotowania, ostudź i obierz. Cebulę drobno posiekaj, czosnek przeciśnij.",
-            "Smaż cebulę na oleju 5 minut, dodaj czosnek na ostatnią minutę. Wymieszaj mięso z surowym jajkiem, bułką tartą, chrzanem, majerankiem, solą, pieprzem i cebulą.",
-            "Połowę masy ułóż w natłuszczonej keksówce. Wzdłuż środka ułóż ugotowane jajka i przykryj resztą mięsa, szczelnie wypełniając przestrzenie.",
+            "Ugotuj 2 jajka do nadzienia na twardo przez 9 minut od zagotowania. Ostudź i obierz. Cebulę posiekaj, czosnek przeciśnij.",
+            "Smaż cebulę na oleju 5 minut, pod koniec dodaj czosnek. Roztrzep 2 jajka do masy. Wymieszaj z mięsem, bułką tartą, chrzanem, majerankiem, solą, pieprzem i cebulą.",
+            "Połowę masy ułóż w natłuszczonej keksówce. Wzdłuż środka ułóż ugotowane jajka, w razie potrzeby pokrojone. Przykryj resztą mięsa, szczelnie wypełniając przestrzenie.",
             "Piecz w 180°C przez 55 minut. Sprawdź, czy środek osiągnął co najmniej 71°C. Odstaw na 10 minut, wyjmij z formy i krój w plastry."
           ]
         }
@@ -3533,7 +3584,7 @@
           "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
           "accessDate": "2026-12-23",
           "usedFor": [
-            "Temperatura w środku potrawy."
+            "Ocena stopnia ugotowania."
           ]
         }
       ]
@@ -3717,7 +3768,7 @@
           "steps": [
             "Zetrzyj obrane ziemniaki na drobnej tarce i odlej nadmiar płynu po chwili osiadania skrobi. Do ziemniaków dodaj jajka, mąkę, sól, pieprz, cukier i paprykę. Dokładnie wymieszaj.",
             "Pokrój kiełbasę w kostkę. Wytop smalec ze skwarkami na patelni, dodaj kiełbasę i smaż 6 minut. Zdejmij z ognia, wmieszaj posiekany szczypiorek.",
-            "Wlej kiełbasę z tłuszczem do masy ziemniaczanej i wymieszaj. Przełóż do natłuszczonej, głębokiej formy, wyrównaj powierzchnię.",
+            "Dodaj kiełbasę z tłuszczem do masy i wymieszaj. Przełóż do natłuszczonej głębokiej formy, orientacyjnie 25 × 35 cm na 8 porcji. Wyrównaj. Przy większej ilości użyj dodatkowej formy.",
             "Piecz w 190°C przez około 90 minut, aż babka będzie rumiana i upieczona w środku. Odstaw na 10 minut, pokrój i podawaj ze skwarkami."
           ]
         }
@@ -3838,7 +3889,7 @@
             "Dodaj obrane marchewki, pietruszkę, seler, por, liście laurowe, ziele angielskie i sól. Gotuj bardzo łagodnie pod częściowym przykryciem około 70 minut, aż mięso będzie miękkie i osiągnie w środku 74°C.",
             "Przecedź wywar, odmierz 750 ml. W razie potrzeby dolej wrzątku. W małej, ostudzonej porcji namocz żelatynę przez 5 minut. Wymieszaj z resztą gorącego wywaru. Nie gotuj.",
             "Oddziel mięso od kości i podziel na mniejsze kawałki. Do miseczek włóż mięso, plasterki marchewki, ćwiartki jajek, groszek, kukurydzę i natkę. Zalej wywarem.",
-            "Ostudź miseczki, przykryj i wstaw do lodówki na co najmniej 6 godzin, aż galaretka stężeje."
+            "Szybko schłódź małe miseczki w kąpieli z lodem. Przykryj i od razu wstaw do lodówki. Chłodź w lodówce co najmniej 6 godzin, aż galaretka stężeje."
           ]
         }
       ],
@@ -3858,7 +3909,16 @@
           "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
           "accessDate": "2026-12-23",
           "usedFor": [
-            "Temperatura w środku potrawy."
+            "Ocena stopnia ugotowania."
+          ]
+        },
+        {
+          "publisher": "FoodSafety.gov",
+          "title": "4 Steps to Food Safety",
+          "url": "https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety",
+          "accessDate": "2026-12-23",
+          "usedFor": [
+            "Chłodzenie potrawy."
           ]
         }
       ]
@@ -3946,7 +4006,7 @@
           "steps": [
             "Podziel kalafior na różyczki i gotuj w osolonej wodzie 12–15 minut, do miękkości. Dokładnie odcedź i odparuj przez chwilę.",
             "Rozgnieć kalafior widelcem, nie na gładkie purée. Wmieszaj jajka, posiekaną dymkę i zioła, przeciśnięty czosnek, mąkę, sól oraz pieprz. Odstaw masę na 5 minut.",
-            "Zwilż dłonie, uformuj 8 płaskich kotletów i obtocz w bułce tartej. Kładź na patelnię z rozgrzanym olejem.",
+            "Zwilż dłonie, uformuj 8 kotletów jednakowej grubości i obtocz w bułce tartej. Kładź na patelnię z rozgrzanym olejem.",
             "Smaż na rozgrzanym oleju na średnim ogniu po 4–5 minut z każdej strony, aż będą złote. Odsącz na papierze i podawaj ciepłe."
           ]
         }
@@ -4254,10 +4314,11 @@
           },
           "verification": "Wersja do próby w domu. Czas zależy od sprzętu i wielkości porcji.",
           "stepTimersMinutes": {
+            "1": 1,
             "2": 15
           },
           "steps": [
-            "Z mąki, mleka, jajek do ciasta, roztopionego masła i szczypty soli przygotuj gładkie ciasto. Usmaż cienkie naleśniki na lekko natłuszczonej patelni, po około minucie z każdej strony.",
+            "Z mąki, mleka, jajek do ciasta, roztopionego masła i szczypty soli przygotuj gładkie ciasto. Na lekko natłuszczonej patelni smaż cienkie naleśniki około 1 minutę z każdej strony.",
             "Posiekaj cebulę, pieczarki zetrzyj lub drobno pokrój. Smaż cebulę na oleju 5 minut, dodaj pieczarki i smaż 15 minut, aż odparuje płyn. Dopraw solą i pieprzem.",
             "Zdejmij farsz z ognia, wmieszaj starty ser i poczekaj, aż masa przestygnie.",
             "Nałóż farsz na naleśniki, złóż boki do środka i ciasno zwiń w rulon. Roztrzep jajka do panierki. Obtocz krokiety w jajku, potem w bułce tartej.",
@@ -4477,7 +4538,7 @@
             "Oczyść pieczarki. Wykręć trzonki, kapelusze odłóż, a trzonki drobno posiekaj. Cebulę i czosnek posiekaj.",
             "Na połowie oleju smaż mięso z cebulą 7 minut, rozdrabniając je łopatką. Dodaj posiekane trzonki, czosnek, paprykę i oregano. Smaż jeszcze 5 minut. Dopraw solą i pieprzem. Wmieszaj połowę startego sera i natkę.",
             "Posmaruj kapelusze resztą oleju i napełnij farszem. Ustaw je w szerokiej patelni, podlej 2 łyżkami wody, przykryj i duś 12 minut na małym ogniu.",
-            "Posyp pozostałym serem, przykryj jeszcze na 2–3 minuty, aż ser się roztopi, a farsz osiągnie 71°C. Podawaj gorące z pomidorem."
+            "Posyp pozostałym serem, przykryj jeszcze na 2–3 minuty, aż ser się roztopi, a farsz osiągnie 74°C. Podawaj gorące z pomidorem."
           ]
         }
       ],
@@ -4497,7 +4558,16 @@
           "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
           "accessDate": "2026-12-23",
           "usedFor": [
-            "Temperatura w środku potrawy."
+            "Ocena stopnia ugotowania."
+          ]
+        },
+        {
+          "publisher": "FDA",
+          "title": "FDA Food Code § 3-401.11",
+          "url": "https://www.fda.gov/media/194741/download#page=91",
+          "accessDate": "2026-12-23",
+          "usedFor": [
+            "Bezpieczna obróbka cieplna rozdrobnionych ryb i farszów."
           ]
         }
       ]
@@ -4585,12 +4655,12 @@
           },
           "verification": "Wersja do próby w domu. Czas zależy od sprzętu i wielkości porcji.",
           "stepTimersMinutes": {
-            "1": 8,
+            "1": 60,
             "2": 15,
             "4": 25
           },
           "steps": [
-            "Rozkrusz drożdże i wymieszaj z kefirem o temperaturze pokojowej oraz cukrem. Dodaj mąkę, olej, jajko i sól. Wyrabiaj 8 minut. Przykryj i odstaw w ciepłe miejsce na około godzinę, aż ciasto podwoi objętość.",
+            "Rozkrusz drożdże i wymieszaj z kefirem o temperaturze pokojowej oraz cukrem. Dodaj mąkę, olej, jajko i sól. Wyrabiaj 8 minut. Przykryj i odstaw w ciepłe miejsce na około 60 minut, aż ciasto podwoi objętość.",
             "Oczyść pieczarki i pokrój w plasterki, cebulę posiekaj. Smaż cebulę na maśle 4 minuty, dodaj pieczarki i smaż około 15 minut, aż odparuje płyn. Dopraw i ostudź farsz.",
             "Podziel wyrośnięte ciasto na 12 porcji. Każdą rozpłaszcz na krążek, nałóż łyżkę farszu i dokładnie zlep brzegi. Zagnij końce na kształt rogalika i ułóż łączeniem w dół na blasze.",
             "Piecz w 190°C około 25 minut, aż pierożki się zarumienią. Przenieś na kratkę i odczekaj kilka minut przed podaniem."
@@ -4818,6 +4888,15 @@
             "Technika przygotowania i dobór składników."
           ],
           "accessDate": "2026-12-23"
+        },
+        {
+          "publisher": "FoodSafety.gov",
+          "title": "Safe Minimum Internal Temperature Chart",
+          "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+          "accessDate": "2026-12-23",
+          "usedFor": [
+            "Ocena stopnia ugotowania."
+          ]
         }
       ]
     },
@@ -5522,7 +5601,7 @@
             "3": 5
           },
           "steps": [
-            "Osusz filety i pokrój na kawałki szerokości 2 cm. Bardzo słone śledzie najpierw wymocz w zimnej wodzie w lodówce przez 30–60 minut.",
+            "Sprawdź, czy filety są bardzo słone. Jeśli tak, namocz je w zimnej wodzie w lodówce przez 30–60 minut. Następnie odcedź, osusz i pokrój na kawałki szerokości 2 cm.",
             "Pokrój czerwoną cebulę w piórka. Rozgrzej olej na patelni i smaż cebulę na małym ogniu około 10 minut, aż zmięknie.",
             "Dodaj posiekane śliwki, koncentrat, ocet, cukier, liście laurowe, gorczycę i ziele angielskie. Wymieszaj i duś 5 minut. Całkowicie ostudź sos.",
             "W pojemniku układaj na przemian śledzie i chłodny sos pomidorowo-cebulowy. Przykryj i schłódź co najmniej 2 godziny przed podaniem."
@@ -5777,7 +5856,7 @@
           "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
           "accessDate": "2026-12-23",
           "usedFor": [
-            "Temperatura w środku potrawy."
+            "Ocena stopnia ugotowania."
           ]
         }
       ]
@@ -6132,7 +6211,6 @@
         {
           "id": "oven",
           "device": "Piekarnik",
-          "temperatureCelsius": 180,
           "timeMinutes": {
             "min": 90,
             "max": 90
@@ -6145,10 +6223,11 @@
           "verification": "Wersja do próby w domu. Czas zależy od sprzętu i wielkości porcji.",
           "steps": [
             "Zagnieć mąkę, 100 g zimnego masła, 40 g cukru i 2 żółtka. Uformuj płaski placek, zawiń i schłódź 30 minut. Nagrzej piekarnik do 180°C.",
-            "Rozwałkuj ciasto, wytnij owal lub przełóż do formy 20 × 30 cm. Nakłuj widelcem i piecz 20–25 minut na złoto. Ostudź na kratce.",
-            "Ubij 2 białka ze szczyptą soli. Stopniowo wsyp 120 g cukru, ubijając aż piana będzie gęsta i lśniąca. Wyciśnij małe beziki na blaszkę z papierem i susz w 100°C przez 60–70 minut. Ostudź.",
+            "Rozwałkuj ciasto, wytnij owal lub przełóż do formy 20 × 30 cm. Nakłuj widelcem i piecz w 180°C przez 20–25 minut na złoto. Ostudź na kratce.",
+            "Ubij 2 białka ze szczyptą soli. Stopniowo wsyp 120 g cukru i ubij na gęstą, lśniącą pianę. Wyciśnij beziki na blachę z papierem. Obniż temperaturę do 100°C. Piecz w 100°C przez 60–70 minut, aż wyschną. Ostudź.",
             "Utrzyj 150 g kajmaku z 40 g miękkiego masła, rozsmaruj na kruchym spodzie i udekoruj bezikami. Pokrój na małe porcje."
-          ]
+          ],
+          "program": "Spód 180°C, beziki 100°C"
         }
       ]
     },
@@ -6230,7 +6309,7 @@
           "steps": [
             "Wyłóż dno tortownicy 24 cm papierem. Nagrzej piekarnik do 170°C. Utrzyj miękkie masło z cukrem na puch. Dodawaj kolejno jajka, stale miksując.",
             "Dodaj 200 g śmietany, następnie 300 g mąki przesianej z 8 g proszku do pieczenia. Wymieszaj tylko do połączenia.",
-            "Podziel ciasto na pół. Do jednej części wmieszaj 20 g kakao. Nakładaj naprzemiennie po 2 łyżki jasnej i ciemnej masy na środek formy.",
+            "Podziel ciasto na pół. Do jednej części wmieszaj 20 g kakao. Na środek płaskiego dna tortownicy nakładaj na przemian po 2 łyżki jasnej i ciemnej masy. Celuj zawsze w środek. Nie mieszaj warstw.",
             "Piecz około 40 minut, do suchego patyczka. Ostudź w formie, potem wyjmij i pokrój."
           ]
         }
@@ -6323,7 +6402,7 @@
           },
           "verification": "Wersja do próby w domu. Czas zależy od sprzętu i wielkości porcji.",
           "steps": [
-            "Podgrzej miód, cukier, masło, kakao, przyprawę i 100 g powideł. Mieszaj, aż masło się rozpuści. Przestudź. Nagrzej piekarnik do 175°C i wyłóż keksówkę papierem.",
+            "Podgrzej miód, cukier, masło, kakao, przyprawę i 100 g powideł. Mieszaj, aż masło się rozpuści. Przestudź. Nagrzej piekarnik do 175°C i wyłóż papierem keksówkę ok. 30 × 11 cm na 12 porcji.",
             "Wmieszaj jajka, następnie mąkę z sodą. Przełóż gęste ciasto do formy.",
             "Piecz 45–50 minut, aż patyczek będzie suchy. Ostudź całkowicie. Przekrój poziomo na dwa blaty.",
             "Posmaruj dolny blat 250 g powideł śliwkowych, przykryj górnym i lekko dociśnij. Odstaw na 60 minut przed krojeniem."
@@ -6434,7 +6513,7 @@
           "steps": [
             "Ugotuj budyń z 750 ml mleka i 80 g proszku. Przykryj folią przy powierzchni i ostudź. Nagrzej piekarnik do 180°C.",
             "Ubij 5 jajek z 250 g cukru, wlej 250 ml oleju i 250 ml mleka. Dodaj 500 g mąki z 12 g proszku. Podziel masę, do jednej połowy dodaj 25 g kakao.",
-            "Upiecz jasne i ciemne ciasto osobno w keksówkach przez około 40 minut. Ostudź, utrzyj 250 g miękkiego masła z zimnym budyniem.",
+            "Piecz oba ciasta kolejno w 180°C po 40 minut, do suchego patyczka. Na 12 porcji użyj dwóch keksówek ok. 30 × 11 cm. Ostudź i pokrój na plastry równej grubości. Utrzyj 250 g miękkiego masła z ostudzonym budyniem.",
             "Smaruj plastry kremem i łącz na przemian jasne i ciemne. Pokryj resztą kremu. W gorącej śmietance rozpuść czekoladę. Lekko przestudź, polej ciasto i schłódź je 2 godziny. Krój ukośnie."
           ]
         }
@@ -6647,14 +6726,15 @@
             "max": 35
           },
           "stepTimersMinutes": {
-            "3": 35
+            "3": 35,
+            "4": 60
           },
           "verification": "Wersja do próby w domu. Czas zależy od sprzętu i wielkości porcji.",
           "steps": [
             "Nagrzej piekarnik do 175°C. Wyłóż papierem blachę 25 × 35 cm. Zetrzyj 300 g marchewki, posiekaj orzechy. Wymieszaj 250 g mąki, 8 g proszku, 5 g sody, cynamon, imbir i szczyptę soli.",
             "W drugiej misce wymieszaj 4 jajka, 250 g cukru, 180 ml oleju i 120 g musu jabłkowego. Dodaj marchew, potem suche składniki i większość orzechów. Rozprowadź w formie.",
             "Piecz 30–35 minut, do suchego patyczka. Uchyl drzwiczki na 10 minut, potem wyjmij i całkowicie ostudź. Przekrój na dwa równe blaty.",
-            "Ubij 250 g serka, 150 g miękkiego masła, 150 g cukru pudru i wanilię na gładki krem. Przełóż blaty częścią kremu, resztą posmaruj wierzch i udekoruj orzechami. Schłódź godzinę."
+            "Ubij 250 g serka, 150 g miękkiego masła, 150 g cukru pudru i wanilię na gładki krem. Przełóż blaty częścią kremu, resztą posmaruj wierzch i udekoruj orzechami. Schłódź 60 minut."
           ]
         }
       ]
@@ -6927,10 +7007,10 @@
           },
           "verification": "Wersja do próby w domu. Czas zależy od sprzętu i wielkości porcji.",
           "steps": [
-            "Rozgrzej piekarnik do 170°C, góra i dół. Wymieszaj mąkę z proszkiem do pieczenia. Posmaruj formę z kominem (2 l) odrobiną oleju i oprósz mąką.",
+            "Nagrzej piekarnik do 170°C, góra i dół. Wymieszaj mąkę z proszkiem. Natłuść i oprósz mąką formę z kominem. Na 12 porcji użyj jednej formy dwulitrowej. Na mniej dobierz mniejszą, na więcej przygotuj kolejne.",
             "Ubij 3 jajka ze 180 g cukru na puszystą masę. Wlej 120 ml oleju oraz jogurt i skórkę cytrynową, miksuj krótko.",
             "Przesiej mąkę z proszkiem do masy w dwóch porcjach. Delikatnie wymieszaj szpatułką tylko do połączenia.",
-            "Przelej do formy i piecz 45 minut, do suchego patyczka. Ostudź 10 minut, wyjmij i całkowicie wystudź."
+            "Napełnij każdą formę do ⅔ wysokości. Piecz w 170°C około 45 minut, do suchego patyczka. Mniejsze babki sprawdź wcześniej. Ostudź 10 minut w formie, wyjmij i całkowicie wystudź."
           ]
         }
       ]
@@ -7053,7 +7133,7 @@
           "verification": "Wersja do próby w domu. Czas zależy od sprzętu i wielkości porcji.",
           "steps": [
             "Ubij białka z cukrem, dodaj żółtka i olej. Wmieszaj mąkę z proszkiem. Przełóż do formy 20 × 30 cm z papierem. Piecz w 170°C około 25 minut, do suchego patyczka. Ostudź.",
-            "Obierz i zetrzyj 2 kg jabłek. Duś pod przykryciem 15–25 minut do miękkości, dodaj 250 ml wody. Zdejmij z ognia, wsyp obie galaretki i mieszaj kilka minut. Ostudź do lekkiego zgęstnienia.",
+            "Obierz i zetrzyj 2 kg jabłek. Duś pod przykryciem 15–25 minut do miękkości, dodaj 250 ml wody. Zdejmij z ognia, wsyp odmierzone według listy ilości obu galaretek i mieszaj kilka minut. Ostudź do lekkiego zgęstnienia.",
             "Wyłóż masę jabłkową na biszkopt w formie z wysokim rantem. Schładzaj w lodówce, najlepiej przez noc, aż warstwa stężeje.",
             "Rozpuść żelatynę w gorącej wodzie i przestudź. Ubij śmietankę z mascarpone i pudrem. Wmieszaj żelatynę. Nałóż krem na jabłka. Posyp startą czekoladą i chłodź 4 godziny."
           ]
@@ -7142,8 +7222,8 @@
           "verification": "Wersja do próby w domu. Czas zależy od sprzętu i wielkości porcji.",
           "steps": [
             "Narysuj na papierze krążek o średnicy 22 cm i odwróć papier. Ubij 6 białek ze szczyptą soli. Gdy się spienią, dodawaj stopniowo 240 g cukru, ubijając na lśniącą sztywną pianę.",
-            "Wmieszaj 10 g skrobi i łyżeczkę soku z cytryny. Uformuj bezę w obrębie krążka, z lekkim wgłębieniem pośrodku.",
-            "Susz w 120°C przez około 105 minut. Wyłącz piekarnik i zostaw bezę w środku przy uchylonych drzwiczkach do wystudzenia.",
+            "Wmieszaj 10 g skrobi i łyżeczkę soku z cytryny. Delikatnie wymieszaj szpatułką, aby piana zachowała objętość.",
+            "Uformuj jeden krążek bezy na papierze, z lekkim wgłębieniem pośrodku. Piecz w 120°C przez około 105 minut, aż beza wyschnie. Wyłącz piekarnik i studź w środku przy uchylonych drzwiczkach.",
             "Ubij 200 ml zimnej śmietanki z cukrem pudrem. Nałóż na bezę tuż przed podaniem i udekoruj kwaśnymi owocami."
           ]
         }
@@ -7330,12 +7410,13 @@
             "max": 45
           },
           "stepTimersMinutes": {
+            "1": 60,
             "2": 20,
             "3": 2
           },
           "verification": "Wersja do próby w domu. Czas zależy od sprzętu i wielkości porcji.",
           "steps": [
-            "Zagnieć szybko mąkę tortową i krupczatkę, 200 g zimnego masła, 3 żółtka, 80 g cukru pudru i 5 g proszku. Uformuj kulę, zawiń i schłódź godzinę. Nagrzej piekarnik do 190°C.",
+            "Zagnieć szybko mąkę tortową i krupczatkę, 200 g zimnego masła, 3 żółtka, 80 g cukru pudru i 5 g proszku. Uformuj kulę, zawiń i schłódź 60 minut. Nagrzej piekarnik do 190°C.",
             "Podziel ciasto na pół. Wylep połową spód formy 20 × 30 cm, nakłuj widelcem i piecz około 20 minut. Upiecz tak samo drugi blat. Ostudź oba blaty.",
             "W 200 ml mleka rozmieszaj mąkę do kremu, budyń, żółtka i cukier wanilinowy. Resztę mleka zagotuj z cukrem. Wlej zawiesinę, mieszaj i gotuj 2 minuty. Zdejmij z ognia, wmieszaj masło do kremu.",
             "Rozprowadź krem na dolnym blacie i przykryj drugim. Schłódź przez 4 godziny, aby krem stężał. Oprósz cukrem pudrem i pokrój."

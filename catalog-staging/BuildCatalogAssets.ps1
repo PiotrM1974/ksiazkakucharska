@@ -117,7 +117,7 @@ if (Test-Path $stepPhotoAssignments) {
                 deviceKind = $assignment.deviceKind
                 variantId = $assignment.variantId
                 path = "steps/$([System.IO.Path]::GetFileName($asset.path))"
-                label = $asset.label
+                label = $assignment.label ?? $asset.label
                 canvaMediaId = $asset.canvaMediaId
                 dimensions = $asset.dimensions
                 source = $asset.source

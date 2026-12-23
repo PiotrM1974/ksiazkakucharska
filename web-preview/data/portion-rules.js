@@ -447,6 +447,9 @@ const portionRules = {
   "pl80-20": {
     "Przykryj i odstaw na 90 minut. Podziel na 8 porcji, każdą rozwałkuj w trójkąt i zwiń od podstawy w rogal.": "Przykryj i odstaw na 90 minut. Podziel na {8|porcję|porcje|porcji}, każdą rozwałkuj w trójkąt i zwiń od podstawy w rogal."
   },
+  "pl80-22": {
+    "Jeśli masa jest zbyt luźna, domieszaj skrobię ziemniaczaną. Zwilż dłonie i uformuj 12 pulpetów jednakowej wielkości.": "Jeśli masa jest zbyt luźna, domieszaj skrobię ziemniaczaną. Zwilż dłonie i uformuj {12|pulpet|pulpety|pulpetów} jednakowej wielkości."
+  },
   "pl80-24": {
     "Pokrój wołowinę w poprzek włókien na 8 plastrów i rozbij na grubość około 1 cm. Oprósz pieprzem. Cebulę posiekaj, czosnek drobno pokrój.": "Pokrój wołowinę w poprzek włókien na {8|plaster|plastry|plastrów} i rozbij na grubość około 1 cm. Oprósz pieprzem. Cebulę posiekaj, czosnek drobno pokrój."
   },
@@ -455,10 +458,11 @@ const portionRules = {
   },
   "pl80-31": {
     "Ugotuj 400 g ziemniaków w mundurkach, ostudź, obierz i przeciśnij. Pozostałe 800 g obierz i zetrzyj drobno. Odciśnij nadmiar soku, zachowując osiadłą skrobię.": "Ugotuj {400} g ziemniaków w mundurkach, ostudź, obierz i przeciśnij. Pozostałe {800} g obierz i zetrzyj drobno. Odciśnij nadmiar soku, zachowując osiadłą skrobię.",
-    "Podziel masę na 8 porcji. Każdą rozpłaszcz, nałóż porcję farszu i szczelnie uformuj podłużną kluskę. Gotuj partiami w lekko osolonym wrzątku 12–15 minut od wypłynięcia. Sprawdź, czy farsz osiągnął 71°C.": "Podziel masę na {8|porcję|porcje|porcji}. Każdą rozpłaszcz, nałóż porcję farszu i szczelnie uformuj podłużną kluskę. Gotuj partiami w lekko osolonym wrzątku 12–15 minut od wypłynięcia. Sprawdź, czy farsz osiągnął 71°C."
+    "Podziel masę na 8 porcji. Każdą rozpłaszcz, nałóż porcję farszu i szczelnie uformuj podłużną kluskę. Gotuj partiami w lekko osolonym wrzątku 12–15 minut od wypłynięcia. Sprawdź, czy farsz osiągnął 74°C.": "Podziel masę na {8|porcję|porcje|porcji}. Każdą rozpłaszcz, nałóż porcję farszu i szczelnie uformuj podłużną kluskę. Gotuj partiami w lekko osolonym wrzątku 12–15 minut od wypłynięcia. Sprawdź, czy farsz osiągnął 74°C."
   },
   "pl80-39": {
-    "Ugotuj 3 jajka na twardo przez 9 minut od zagotowania, ostudź i obierz. Cebulę drobno posiekaj, czosnek przeciśnij.": "Ugotuj {3|jajko|jajka|jajek} na twardo przez 9 minut od zagotowania, ostudź i obierz. Cebulę drobno posiekaj, czosnek przeciśnij."
+    "Ugotuj 2 jajka do nadzienia na twardo przez 9 minut od zagotowania. Ostudź i obierz. Cebulę posiekaj, czosnek przeciśnij.": "Połowę jajek zostaw surową. Drugą połowę ({2} szt.) przeznacz na nadzienie. Ugotuj w skorupkach na twardo przez 9 minut od zagotowania. Ostudź, obierz i w razie potrzeby odkrój część. Posiekaj cebulę i czosnek.",
+    "Smaż cebulę na oleju 5 minut, pod koniec dodaj czosnek. Roztrzep 2 jajka do masy. Wymieszaj z mięsem, bułką tartą, chrzanem, majerankiem, solą, pieprzem i cebulą.": "Smaż cebulę na oleju 5 minut, pod koniec dodaj czosnek. Roztrzep surowe jajka. Do masy odmierz drugą połowę ({2} szt.). Wymieszaj z mięsem, bułką tartą, chrzanem, majerankiem, solą, pieprzem i cebulą."
   },
   "pl80-40": {
     "Włóż mięso z powrotem, odlej 30 ml wody do zagęszczenia sosu, a resztę wlej do garnka i dodaj liść laurowy. Przykryj i duś na małym ogniu około 60 minut, aż karkówka będzie miękka.": "Włóż mięso z powrotem, odlej {30} ml wody do zagęszczenia sosu, a resztę wlej do garnka i dodaj liść laurowy. Przykryj i duś na małym ogniu około 60 minut, aż karkówka będzie miękka.",
@@ -467,11 +471,14 @@ const portionRules = {
   "pl80-42": {
     "Przecedź wywar, odmierz 750 ml. W razie potrzeby dolej wrzątku. W małej, ostudzonej porcji namocz żelatynę przez 5 minut. Wymieszaj z resztą gorącego wywaru. Nie gotuj.": "Przecedź wywar, odmierz {750} ml. W razie potrzeby dolej wrzątku. W małej, ostudzonej porcji namocz żelatynę przez 5 minut. Wymieszaj z resztą gorącego wywaru. Nie gotuj."
   },
+  "pl80-43": {
+    "Zwilż dłonie, uformuj 8 kotletów jednakowej grubości i obtocz w bułce tartej. Kładź na patelnię z rozgrzanym olejem.": "Zwilż dłonie, uformuj {8|kotlet|kotlety|kotletów} jednakowej grubości i obtocz w bułce tartej. Kładź na patelnię z rozgrzanym olejem."
+  },
   "pl80-49": {
     "Podziel wyrośnięte ciasto na 12 porcji. Każdą rozpłaszcz na krążek, nałóż łyżkę farszu i dokładnie zlep brzegi. Zagnij końce na kształt rogalika i ułóż łączeniem w dół na blasze.": "Podziel wyrośnięte ciasto na {12|porcję|porcje|porcji}. Każdą rozpłaszcz na krążek, nałóż łyżkę farszu i dokładnie zlep brzegi. Zagnij końce na kształt rogalika i ułóż łączeniem w dół na blasze."
   },
   "pl80-61": {
-    "Ubij 3 jajka z 150 g cukru przez 4 minuty. Wlej 180 g jogurtu i 100 ml oleju, krótko zmiksuj. Przesiej 250 g mąki z 8 g proszku do pieczenia i delikatnie wmieszaj.": "Ubij {3|jajko|jajka|jajek} z {150} g cukru przez 4 minuty. Wlej {180} g jogurtu i {100} ml oleju, krótko zmiksuj. Przesiej {250} g mąki z {8} g proszku do pieczenia i delikatnie wmieszaj.",
+    "Ubij 3 jajka z 150 g cukru przez 4 minuty. Wlej 180 g jogurtu i 100 ml oleju, krótko zmiksuj. Przesiej 250 g mąki z 8 g proszku do pieczenia i delikatnie wmieszaj.": "Ubij jajka ({3} szt.) z {150} g cukru przez 4 minuty. Wlej {180} g jogurtu i {100} ml oleju, krótko zmiksuj. Przesiej {250} g mąki z {8} g proszku do pieczenia i delikatnie wmieszaj. Część sztuki odmierz po rozmieszaniu.",
     "Rozprowadź ciasto w formie, ułóż 500 g śliwek skórką do dołu. Piecz około 40 minut, aż patyczek wbity w środek wyjdzie suchy.": "Rozprowadź ciasto w formie, ułóż {500} g śliwek skórką do dołu. Piecz około 40 minut, aż patyczek wbity w środek wyjdzie suchy."
   },
   "pl80-62": {
@@ -479,82 +486,81 @@ const portionRules = {
     "Ubij 200 ml zimnej śmietanki. Zahartuj żelatynę 2 łyżkami masy serowej, wlej cienką strużką do reszty masy, połącz ze śmietanką i wylej na spód. Chłodź 4 godziny.": "Ubij {200} ml zimnej śmietanki. Zahartuj żelatynę 2 łyżkami masy serowej, wlej cienką strużką do reszty masy, połącz ze śmietanką i wylej na spód. Chłodź 4 godziny."
   },
   "pl80-63": {
-    "Zagnieć 480 g mąki, 200 g masła, 80 g cukru pudru, 60 g miodu, 3 żółtka i 5 g sody. Podziel na trzy równe części. Każdą rozwałkuj na papierze do blachy 24 × 24 cm.": "Zagnieć {480} g mąki, {200} g masła, {80} g cukru pudru, {60} g miodu, {3|żółtko|żółtka|żółtek} i {5} g sody. Podziel na trzy równe części. Każdą rozwałkuj na papierze do blachy 24 × 24 cm.",
+    "Zagnieć 480 g mąki, 200 g masła, 80 g cukru pudru, 60 g miodu, 3 żółtka i 5 g sody. Podziel na trzy równe części. Każdą rozwałkuj na papierze do blachy 24 × 24 cm.": "Zagnieć {480} g mąki, {200} g masła, {80} g cukru pudru, {60} g miodu, żółtka ({3} szt.) i {5} g sody. Podziel na trzy równe części. Każdą rozwałkuj na papierze do blachy 24 × 24 cm. Część sztuki odmierz po rozmieszaniu.",
     "Odlej 150 ml mleka i rozmieszaj w nim 80 g proszku budyniowego. Resztę mleka zagotuj z 130 g cukru, wlej zawiesinę i mieszaj do zgęstnienia. Przykryj folią i ostudź do temperatury pokojowej.": "Odlej {150} ml mleka i rozmieszaj w nim {80} g proszku budyniowego. Resztę mleka zagotuj z {130} g cukru, wlej zawiesinę i mieszaj do zgęstnienia. Przykryj folią i ostudź do temperatury pokojowej.",
     "Utrzyj 200 g miękkiego masła, porcjami dodaj budyń. Przełóż blaty kremem, przykryj i schłódź co najmniej 12 godzin, by zmiękły.": "Utrzyj {200} g miękkiego masła, porcjami dodaj budyń. Przełóż blaty kremem, przykryj i schłódź co najmniej 12 godzin, by zmiękły."
   },
   "pl80-64": {
-    "Zagnieć mąkę, 100 g zimnego masła, 40 g cukru i 2 żółtka. Uformuj płaski placek, zawiń i schłódź 30 minut. Nagrzej piekarnik do 180°C.": "Zagnieć mąkę, {100} g zimnego masła, {40} g cukru i {2|żółtko|żółtka|żółtek}. Uformuj płaski placek, zawiń i schłódź 30 minut. Nagrzej piekarnik do 180°C.",
-    "Ubij 2 białka ze szczyptą soli. Stopniowo wsyp 120 g cukru, ubijając aż piana będzie gęsta i lśniąca. Wyciśnij małe beziki na blaszkę z papierem i susz w 100°C przez 60–70 minut. Ostudź.": "Ubij {2|białko|białka|białek} ze szczyptą soli. Stopniowo wsyp {120} g cukru, ubijając aż piana będzie gęsta i lśniąca. Wyciśnij małe beziki na blaszkę z papierem i susz w 100°C przez 60–70 minut. Ostudź.",
+    "Zagnieć mąkę, 100 g zimnego masła, 40 g cukru i 2 żółtka. Uformuj płaski placek, zawiń i schłódź 30 minut. Nagrzej piekarnik do 180°C.": "Zagnieć mąkę, {100} g zimnego masła, {40} g cukru i żółtka ({2} szt.). Uformuj płaski placek, zawiń i schłódź 30 minut. Nagrzej piekarnik do 180°C. Część sztuki odmierz po rozmieszaniu.",
+    "Ubij 2 białka ze szczyptą soli. Stopniowo wsyp 120 g cukru i ubij na gęstą, lśniącą pianę. Wyciśnij beziki na blachę z papierem. Obniż temperaturę do 100°C. Piecz w 100°C przez 60–70 minut, aż wyschną. Ostudź.": "Ubij białka ({2} szt.) ze szczyptą soli. Stopniowo wsyp {120} g cukru i ubij na gęstą, lśniącą pianę. Wyciśnij beziki na blachę z papierem. Obniż temperaturę do 100°C. Piecz w 100°C przez 60–70 minut, aż wyschną. Ostudź.",
     "Utrzyj 150 g kajmaku z 40 g miękkiego masła, rozsmaruj na kruchym spodzie i udekoruj bezikami. Pokrój na małe porcje.": "Utrzyj {150} g kajmaku z {40} g miękkiego masła, rozsmaruj na kruchym spodzie i udekoruj bezikami. Pokrój na małe porcje."
   },
   "pl80-65": {
     "Dodaj 200 g śmietany, następnie 300 g mąki przesianej z 8 g proszku do pieczenia. Wymieszaj tylko do połączenia.": "Dodaj {200} g śmietany, następnie {300} g mąki przesianej z {8} g proszku do pieczenia. Wymieszaj tylko do połączenia.",
-    "Podziel ciasto na pół. Do jednej części wmieszaj 20 g kakao. Nakładaj naprzemiennie po 2 łyżki jasnej i ciemnej masy na środek formy.": "Podziel ciasto na pół. Do jednej części wmieszaj {20} g kakao. Nakładaj naprzemiennie po 2 łyżki jasnej i ciemnej masy na środek formy."
+    "Podziel ciasto na pół. Do jednej części wmieszaj 20 g kakao. Na środek płaskiego dna tortownicy nakładaj na przemian po 2 łyżki jasnej i ciemnej masy. Celuj zawsze w środek. Nie mieszaj warstw.": "Podziel ciasto na pół. Do jednej części wmieszaj {20} g kakao. Na środek płaskiego dna tortownicy nakładaj na przemian po 2 łyżki jasnej i ciemnej masy. Celuj zawsze w środek. Nie mieszaj warstw."
   },
   "pl80-66": {
-    "Podgrzej miód, cukier, masło, kakao, przyprawę i 100 g powideł. Mieszaj, aż masło się rozpuści. Przestudź. Nagrzej piekarnik do 175°C i wyłóż keksówkę papierem.": "Podgrzej miód, cukier, masło, kakao, przyprawę i {100} g powideł. Mieszaj, aż masło się rozpuści. Przestudź. Nagrzej piekarnik do 175°C i wyłóż keksówkę papierem.",
+    "Podgrzej miód, cukier, masło, kakao, przyprawę i 100 g powideł. Mieszaj, aż masło się rozpuści. Przestudź. Nagrzej piekarnik do 175°C i wyłóż papierem keksówkę ok. 30 × 11 cm na 12 porcji.": "Podgrzej miód, cukier, masło, kakao, przyprawę i {100} g powideł. Mieszaj, aż masło się rozpuści. Przestudź. Nagrzej piekarnik do 175°C i wyłóż papierem keksówkę ok. 30 × 11 cm na 12 porcji.",
     "Posmaruj dolny blat 250 g powideł śliwkowych, przykryj górnym i lekko dociśnij. Odstaw na 60 minut przed krojeniem.": "Posmaruj dolny blat {250} g powideł śliwkowych, przykryj górnym i lekko dociśnij. Odstaw na 60 minut przed krojeniem."
   },
   "pl80-67": {
     "Ugotuj budyń z 750 ml mleka i 80 g proszku. Przykryj folią przy powierzchni i ostudź. Nagrzej piekarnik do 180°C.": "Ugotuj budyń z {750} ml mleka i {80} g proszku. Przykryj folią przy powierzchni i ostudź. Nagrzej piekarnik do 180°C.",
-    "Ubij 5 jajek z 250 g cukru, wlej 250 ml oleju i 250 ml mleka. Dodaj 500 g mąki z 12 g proszku. Podziel masę, do jednej połowy dodaj 25 g kakao.": "Ubij {5|jajko|jajka|jajek} z {250} g cukru, wlej {250} ml oleju i {250} ml mleka. Dodaj {500} g mąki z {12} g proszku. Podziel masę, do jednej połowy dodaj {25} g kakao.",
-    "Upiecz jasne i ciemne ciasto osobno w keksówkach przez około 40 minut. Ostudź, utrzyj 250 g miękkiego masła z zimnym budyniem.": "Upiecz jasne i ciemne ciasto osobno w keksówkach przez około 40 minut. Ostudź, utrzyj {250} g miękkiego masła z zimnym budyniem."
+    "Ubij 5 jajek z 250 g cukru, wlej 250 ml oleju i 250 ml mleka. Dodaj 500 g mąki z 12 g proszku. Podziel masę, do jednej połowy dodaj 25 g kakao.": "Ubij jajka ({5} szt.) z {250} g cukru, wlej {250} ml oleju i {250} ml mleka. Dodaj {500} g mąki z {12} g proszku. Podziel masę, do jednej połowy dodaj {25} g kakao. Część sztuki odmierz po rozmieszaniu.",
+    "Piecz oba ciasta kolejno w 180°C po 40 minut, do suchego patyczka. Na 12 porcji użyj dwóch keksówek ok. 30 × 11 cm. Ostudź i pokrój na plastry równej grubości. Utrzyj 250 g miękkiego masła z ostudzonym budyniem.": "Piecz oba ciasta kolejno w 180°C po 40 minut, do suchego patyczka. Na 12 porcji użyj dwóch keksówek ok. 30 × 11 cm. Ostudź i pokrój na plastry równej grubości. Utrzyj {250} g miękkiego masła z ostudzonym budyniem."
   },
   "pl80-68": {
-    "Zagnieć 450 g mąki, 250 g zimnego masła, 4 żółtka, 100 g cukru i 8 g proszku. Podziel na 3 części. Do jednej wmieszaj 20 g kakao. Schłódź 30 minut.": "Zagnieć {450} g mąki, {250} g zimnego masła, {4|żółtko|żółtka|żółtek}, {100} g cukru i {8} g proszku. Podziel na 3 części. Do jednej wmieszaj {20} g kakao. Schłódź 30 minut.",
+    "Zagnieć 450 g mąki, 250 g zimnego masła, 4 żółtka, 100 g cukru i 8 g proszku. Podziel na 3 części. Do jednej wmieszaj 20 g kakao. Schłódź 30 minut.": "Zagnieć {450} g mąki, {250} g zimnego masła, żółtka ({4} szt.), {100} g cukru i {8} g proszku. Podziel na 3 części. Do jednej wmieszaj {20} g kakao. Schłódź 30 minut. Część sztuki odmierz po rozmieszaniu.",
     "Zetrzyj jasną część na blachę 22 × 32 cm i lekko dociśnij. Posmaruj 300 g dżemu z czarnej porzeczki. Zetrzyj kakaową część na dżem.": "Zetrzyj jasną część na blachę 22 × 32 cm i lekko dociśnij. Posmaruj {300} g dżemu z czarnej porzeczki. Zetrzyj kakaową część na dżem.",
-    "Ubij 4 białka na sztywno, stopniowo dodaj 180 g cukru. Rozprowadź bezę i zetrzyj na wierzch ostatnią część ciasta.": "Ubij {4|białko|białka|białek} na sztywno, stopniowo dodaj {180} g cukru. Rozprowadź bezę i zetrzyj na wierzch ostatnią część ciasta."
+    "Ubij 4 białka na sztywno, stopniowo dodaj 180 g cukru. Rozprowadź bezę i zetrzyj na wierzch ostatnią część ciasta.": "Ubij białka ({4} szt.) na sztywno, stopniowo dodaj {180} g cukru. Rozprowadź bezę i zetrzyj na wierzch ostatnią część ciasta."
   },
   "pl80-69": {
     "Nagrzej piekarnik do 175°C. Wyłóż papierem blachę 25 × 35 cm. Zetrzyj 300 g marchewki, posiekaj orzechy. Wymieszaj 250 g mąki, 8 g proszku, 5 g sody, cynamon, imbir i szczyptę soli.": "Nagrzej piekarnik do 175°C. Wyłóż papierem blachę 25 × 35 cm. Zetrzyj {300} g marchewki, posiekaj orzechy. Wymieszaj {250} g mąki, {8} g proszku, {5} g sody, cynamon, imbir i szczyptę soli.",
-    "W drugiej misce wymieszaj 4 jajka, 250 g cukru, 180 ml oleju i 120 g musu jabłkowego. Dodaj marchew, potem suche składniki i większość orzechów. Rozprowadź w formie.": "W drugiej misce wymieszaj {4|jajko|jajka|jajek}, {250} g cukru, {180} ml oleju i {120} g musu jabłkowego. Dodaj marchew, potem suche składniki i większość orzechów. Rozprowadź w formie.",
-    "Ubij 250 g serka, 150 g miękkiego masła, 150 g cukru pudru i wanilię na gładki krem. Przełóż blaty częścią kremu, resztą posmaruj wierzch i udekoruj orzechami. Schłódź godzinę.": "Ubij {250} g serka, {150} g miękkiego masła, {150} g cukru pudru i wanilię na gładki krem. Przełóż blaty częścią kremu, resztą posmaruj wierzch i udekoruj orzechami. Schłódź godzinę."
+    "W drugiej misce wymieszaj 4 jajka, 250 g cukru, 180 ml oleju i 120 g musu jabłkowego. Dodaj marchew, potem suche składniki i większość orzechów. Rozprowadź w formie.": "W drugiej misce wymieszaj jajka ({4} szt.), {250} g cukru, {180} ml oleju i {120} g musu jabłkowego. Dodaj marchew, potem suche składniki i większość orzechów. Rozprowadź w formie. Część sztuki odmierz po rozmieszaniu.",
+    "Ubij 250 g serka, 150 g miękkiego masła, 150 g cukru pudru i wanilię na gładki krem. Przełóż blaty częścią kremu, resztą posmaruj wierzch i udekoruj orzechami. Schłódź 60 minut.": "Ubij {250} g serka, {150} g miękkiego masła, {150} g cukru pudru i wanilię na gładki krem. Przełóż blaty częścią kremu, resztą posmaruj wierzch i udekoruj orzechami. Schłódź 60 minut."
   },
   "pl80-70": {
-    "Ubij 6 jajek z 150 g cukru na jasną, gęstą masę, około 8 minut. Wlej 45 ml oleju. Przesiej 240 g mąki z 8 g proszku do pieczenia i delikatnie wmieszaj.": "Ubij {6|jajko|jajka|jajek} z {150} g cukru na jasną, gęstą masę, około 8 minut. Wlej {45} ml oleju. Przesiej {240} g mąki z {8} g proszku do pieczenia i delikatnie wmieszaj."
+    "Ubij 6 jajek z 150 g cukru na jasną, gęstą masę, około 8 minut. Wlej 45 ml oleju. Przesiej 240 g mąki z 8 g proszku do pieczenia i delikatnie wmieszaj.": "Ubij jajka ({6} szt.) z {150} g cukru na jasną, gęstą masę, około 8 minut. Wlej {45} ml oleju. Przesiej {240} g mąki z {8} g proszku do pieczenia i delikatnie wmieszaj. Część sztuki odmierz po rozmieszaniu."
   },
   "pl80-71": {
     "Przełóż ciasto do formy 26 cm wyłożonej papierem. Ułóż 600 g wypestkowanych śliwek. Zagnieć kruszonkę z 150 g mąki, 100 g cukru i 100 g masła. Posyp owoce.": "Przełóż ciasto do formy 26 cm wyłożonej papierem. Ułóż {600} g wypestkowanych śliwek. Zagnieć kruszonkę z {150} g mąki, {100} g cukru i {100} g masła. Posyp owoce."
   },
   "pl80-72": {
-    "Rozgrzej piekarnik do 170°C, góra i dół. Wymieszaj mąkę z proszkiem do pieczenia. Posmaruj formę z kominem (2 l) odrobiną oleju i oprósz mąką.": "Rozgrzej piekarnik do 170°C, góra i dół. Wymieszaj mąkę z proszkiem do pieczenia. Posmaruj formę z kominem ({2} l) odrobiną oleju i oprósz mąką.",
-    "Ubij 3 jajka ze 180 g cukru na puszystą masę. Wlej 120 ml oleju oraz jogurt i skórkę cytrynową, miksuj krótko.": "Ubij {3|jajko|jajka|jajek} ze {180} g cukru na puszystą masę. Wlej {120} ml oleju oraz jogurt i skórkę cytrynową, miksuj krótko."
+    "Ubij 3 jajka ze 180 g cukru na puszystą masę. Wlej 120 ml oleju oraz jogurt i skórkę cytrynową, miksuj krótko.": "Ubij jajka ({3} szt.) ze {180} g cukru na puszystą masę. Wlej {120} ml oleju oraz jogurt i skórkę cytrynową, miksuj krótko. Część sztuki odmierz po rozmieszaniu."
   },
   "pl80-73": {
-    "Obierz i zetrzyj 2 kg jabłek. Duś pod przykryciem 15–25 minut do miękkości, dodaj 250 ml wody. Zdejmij z ognia, wsyp obie galaretki i mieszaj kilka minut. Ostudź do lekkiego zgęstnienia.": "Obierz i zetrzyj {2} kg jabłek. Duś pod przykryciem 15–25 minut do miękkości, dodaj {250} ml wody. Zdejmij z ognia, wsyp obie galaretki i mieszaj kilka minut. Ostudź do lekkiego zgęstnienia."
+    "Obierz i zetrzyj 2 kg jabłek. Duś pod przykryciem 15–25 minut do miękkości, dodaj 250 ml wody. Zdejmij z ognia, wsyp odmierzone według listy ilości obu galaretek i mieszaj kilka minut. Ostudź do lekkiego zgęstnienia.": "Obierz i zetrzyj {2} kg jabłek. Duś pod przykryciem 15–25 minut do miękkości, dodaj {250} ml wody. Zdejmij z ognia, wsyp odmierzone według listy ilości obu galaretek i mieszaj kilka minut. Ostudź do lekkiego zgęstnienia."
   },
   "pl80-74": {
-    "Narysuj na papierze krążek o średnicy 22 cm i odwróć papier. Ubij 6 białek ze szczyptą soli. Gdy się spienią, dodawaj stopniowo 240 g cukru, ubijając na lśniącą sztywną pianę.": "Narysuj na papierze krążek o średnicy 22 cm i odwróć papier. Ubij {6|białko|białka|białek} ze szczyptą soli. Gdy się spienią, dodawaj stopniowo {240} g cukru, ubijając na lśniącą sztywną pianę.",
-    "Wmieszaj 10 g skrobi i łyżeczkę soku z cytryny. Uformuj bezę w obrębie krążka, z lekkim wgłębieniem pośrodku.": "Wmieszaj {10} g skrobi i łyżeczkę soku z cytryny. Uformuj bezę w obrębie krążka, z lekkim wgłębieniem pośrodku.",
+    "Narysuj na papierze krążek o średnicy 22 cm i odwróć papier. Ubij 6 białek ze szczyptą soli. Gdy się spienią, dodawaj stopniowo 240 g cukru, ubijając na lśniącą sztywną pianę.": "Narysuj na papierze krążek o średnicy 22 cm i odwróć papier. Ubij białka ({6} szt.) ze szczyptą soli. Gdy się spienią, dodawaj stopniowo {240} g cukru, ubijając na lśniącą sztywną pianę. Część sztuki odmierz po rozmieszaniu.",
+    "Wmieszaj 10 g skrobi i łyżeczkę soku z cytryny. Delikatnie wymieszaj szpatułką, aby piana zachowała objętość.": "Wmieszaj {10} g skrobi i łyżeczkę soku z cytryny. Delikatnie wymieszaj szpatułką, aby piana zachowała objętość.",
     "Ubij 200 ml zimnej śmietanki z cukrem pudrem. Nałóż na bezę tuż przed podaniem i udekoruj kwaśnymi owocami.": "Ubij {200} ml zimnej śmietanki z cukrem pudrem. Nałóż na bezę tuż przed podaniem i udekoruj kwaśnymi owocami."
   },
   "pl80-75": {
-    "Nagrzej piekarnik do 170°C i wyłóż blachę papierem. Oddziel 4 białka od żółtek. Użyj czystej, suchej miski.": "Nagrzej piekarnik do 170°C i wyłóż blachę papierem. Oddziel {4|białko|białka|białek} od żółtek. Użyj czystej, suchej miski.",
+    "Nagrzej piekarnik do 170°C i wyłóż blachę papierem. Oddziel 4 białka od żółtek. Użyj czystej, suchej miski.": "Nagrzej piekarnik do 170°C i wyłóż blachę papierem. Oddziel białka ({4} szt.) od żółtek. Użyj czystej, suchej miski. Część sztuki odmierz po rozmieszaniu.",
     "Ubij białka ze szczyptą soli na pianę. Stopniowo wsyp 150 g cukru i ubijaj, aż piana będzie gęsta i błyszcząca.": "Ubij białka ze szczyptą soli na pianę. Stopniowo wsyp {150} g cukru i ubijaj, aż piana będzie gęsta i błyszcząca.",
     "Szpatułką wmieszaj 300 g wiórków kokosowych i ekstrakt waniliowy. Łyżką nakładaj kopczyki na blachę, zachowując odstępy.": "Szpatułką wmieszaj {300} g wiórków kokosowych i ekstrakt waniliowy. Łyżką nakładaj kopczyki na blachę, zachowując odstępy."
   },
   "pl80-76": {
-    "Zagnieć szybko mąkę tortową i krupczatkę, 200 g zimnego masła, 3 żółtka, 80 g cukru pudru i 5 g proszku. Uformuj kulę, zawiń i schłódź godzinę. Nagrzej piekarnik do 190°C.": "Zagnieć szybko mąkę tortową i krupczatkę, {200} g zimnego masła, {3|żółtko|żółtka|żółtek}, {80} g cukru pudru i {5} g proszku. Uformuj kulę, zawiń i schłódź godzinę. Nagrzej piekarnik do 190°C.",
+    "Zagnieć szybko mąkę tortową i krupczatkę, 200 g zimnego masła, 3 żółtka, 80 g cukru pudru i 5 g proszku. Uformuj kulę, zawiń i schłódź 60 minut. Nagrzej piekarnik do 190°C.": "Zagnieć szybko mąkę tortową i krupczatkę, {200} g zimnego masła, żółtka ({3} szt.), {80} g cukru pudru i {5} g proszku. Uformuj kulę, zawiń i schłódź 60 minut. Nagrzej piekarnik do 190°C. Część sztuki odmierz po rozmieszaniu.",
     "W 200 ml mleka rozmieszaj mąkę do kremu, budyń, żółtka i cukier wanilinowy. Resztę mleka zagotuj z cukrem. Wlej zawiesinę, mieszaj i gotuj 2 minuty. Zdejmij z ognia, wmieszaj masło do kremu.": "W {200} ml mleka rozmieszaj mąkę do kremu, budyń, żółtka i cukier wanilinowy. Resztę mleka zagotuj z cukrem. Wlej zawiesinę, mieszaj i gotuj 2 minuty. Zdejmij z ognia, wmieszaj masło do kremu."
   },
   "pl80-77": {
     "Rozpuść 150 g czekolady z 120 g masła w kąpieli wodnej. Odstaw na 10 minut. Nagrzej piekarnik do 175°C. Wyłóż tortownicę 24 cm papierem.": "Rozpuść {150} g czekolady z {120} g masła w kąpieli wodnej. Odstaw na 10 minut. Nagrzej piekarnik do 175°C. Wyłóż tortownicę 24 cm papierem.",
-    "Ubij 3 jajka ze 150 g cukru na jasną masę. Wlej przestudzoną czekoladę i wymieszaj.": "Ubij {3|jajko|jajka|jajek} ze {150} g cukru na jasną masę. Wlej przestudzoną czekoladę i wymieszaj.",
+    "Ubij 3 jajka ze 150 g cukru na jasną masę. Wlej przestudzoną czekoladę i wymieszaj.": "Ubij jajka ({3} szt.) ze {150} g cukru na jasną masę. Wlej przestudzoną czekoladę i wymieszaj. Część sztuki odmierz po rozmieszaniu.",
     "Przesiej 180 g mąki, 20 g kakao i 5 g proszku. Wmieszaj krótko. Dodaj 250 g wydrylowanych, osuszonych wiśni.": "Przesiej {180} g mąki, {20} g kakao i {5} g proszku. Wmieszaj krótko. Dodaj {250} g wydrylowanych, osuszonych wiśni."
   },
   "pl80-78": {
     "Zalej 300 g maku wrzątkiem i odstaw na 20 minut. Odcedź bardzo dokładnie i przestudź. Zetrzyj 400 g obranych jabłek.": "Zalej {300} g maku wrzątkiem i odstaw na 20 minut. Odcedź bardzo dokładnie i przestudź. Zetrzyj {400} g obranych jabłek.",
-    "Utrzyj 120 g masła ze 100 g cukru. Dodaj 5 żółtek, mak, jabłka, proszek do pieczenia, 60 g kaszy manny i 80 g rodzynek. Nagrzej piekarnik do 180°C.": "Utrzyj {120} g masła ze {100} g cukru. Dodaj {5|żółtko|żółtka|żółtek}, mak, jabłka, proszek do pieczenia, {60} g kaszy manny i {80} g rodzynek. Nagrzej piekarnik do 180°C.",
-    "Ubij 5 białek na sztywną pianę z pozostałymi 80 g cukru i delikatnie wmieszaj do masy makowej.": "Ubij {5|białko|białka|białek} na sztywną pianę z pozostałymi {80} g cukru i delikatnie wmieszaj do masy makowej."
+    "Utrzyj 120 g masła ze 100 g cukru. Dodaj 5 żółtek, mak, jabłka, proszek do pieczenia, 60 g kaszy manny i 80 g rodzynek. Nagrzej piekarnik do 180°C.": "Utrzyj {120} g masła ze {100} g cukru. Dodaj żółtka ({5} szt.), mak, jabłka, proszek do pieczenia, {60} g kaszy manny i {80} g rodzynek. Nagrzej piekarnik do 180°C. Część sztuki odmierz po rozmieszaniu.",
+    "Ubij 5 białek na sztywną pianę z pozostałymi 80 g cukru i delikatnie wmieszaj do masy makowej.": "Ubij białka ({5} szt.) na sztywną pianę z pozostałymi {80} g cukru i delikatnie wmieszaj do masy makowej."
   },
   "pl80-79": {
-    "Nagrzej piekarnik do 180°C. Ubij 4 jajka ze 120 g cukru przez 7 minut, aż masa będzie gęsta i jasna.": "Nagrzej piekarnik do 180°C. Ubij {4|jajko|jajka|jajek} ze {120} g cukru przez 7 minut, aż masa będzie gęsta i jasna.",
+    "Nagrzej piekarnik do 180°C. Ubij 4 jajka ze 120 g cukru przez 7 minut, aż masa będzie gęsta i jasna.": "Nagrzej piekarnik do 180°C. Ubij jajka ({4} szt.) ze {120} g cukru przez 7 minut, aż masa będzie gęsta i jasna. Część sztuki odmierz po rozmieszaniu.",
     "Przesiej 100 g mąki i delikatnie wmieszaj szpatułką. Rozprowadź równą warstwą na blasze 30 × 40 cm z papierem.": "Przesiej {100} g mąki i delikatnie wmieszaj szpatułką. Rozprowadź równą warstwą na blasze 30 × 40 cm z papierem.",
     "Ubij 300 ml zimnej śmietanki z 200 g mascarpone i 40 g cukru pudru. Rozwiń biszkopt, posmaruj kremem, zwiń ponownie i chłodź 60 minut.": "Ubij {300} ml zimnej śmietanki z {200} g mascarpone i {40} g cukru pudru. Rozwiń biszkopt, posmaruj kremem, zwiń ponownie i chłodź 60 minut."
   },
   "pl80-80": {
-    "Rozgnieć 250 g twarogu widelcem. Dodaj 2 jajka i 25 g cukru, wymieszaj na gładko.": "Rozgnieć {250} g twarogu widelcem. Dodaj {2|jajko|jajka|jajek} i {25} g cukru, wymieszaj na gładko.",
+    "Rozgnieć 250 g twarogu widelcem. Dodaj 2 jajka i 25 g cukru, wymieszaj na gładko.": "Rozgnieć {250} g twarogu widelcem. Dodaj jajka ({2} szt.) i {25} g cukru, wymieszaj na gładko. Część sztuki odmierz po rozmieszaniu.",
     "Wsyp 150 g mąki i 5 g proszku do pieczenia, wlej 100 ml mleka. Wymieszaj na gęste ciasto.": "Wsyp {150} g mąki i {5} g proszku do pieczenia, wlej {100} ml mleka. Wymieszaj na gęste ciasto."
   }
 };

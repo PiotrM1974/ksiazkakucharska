@@ -6263,7 +6263,8 @@
         "recipeId": "pl80-12",
         "stepIndex": 1,
         "deviceKind": "POT",
-        "match": "Zagotuj mleko w garnku. Wlewaj ciasto cienkim strumieniem, robiąc małe kluski. Nie mieszaj przez minutę."
+        "match": "Zagotuj mleko w garnku. Wlewaj ciasto cienkim strumieniem, robiąc małe kluski. Gotuj bez mieszania przez 1 minutę.",
+        "label": "Podgrzewanie mleka w rondelku"
       }
     ]
   },
@@ -9580,7 +9581,8 @@
         "recipeId": "pl80-10",
         "stepIndex": 0,
         "deviceKind": "PAN",
-        "match": "Obierz cebulę i pokrój w piórka. Przygotuj parzoną kaszankę w naturalnej osłonce."
+        "match": "Obierz cebulę i pokrój w piórka. Przygotuj parzoną kaszankę w naturalnej osłonce.",
+        "label": "Krojenie cebuli"
       }
     ]
   },
@@ -13831,7 +13833,8 @@
         "recipeId": "pl80-70",
         "stepIndex": 0,
         "deviceKind": "OVEN",
-        "match": "Umyj truskawki i dokładnie osusz. Usuń szypułki, większe owoce przekrój. Nagrzej piekarnik do 170°C góra-dół. Wyłóż papierem formę 24 × 24 cm."
+        "match": "Umyj truskawki i dokładnie osusz. Usuń szypułki, większe owoce przekrój. Nagrzej piekarnik do 170°C góra-dół. Wyłóż papierem formę 24 × 24 cm.",
+        "label": "Wykładanie formy papierem"
       }
     ]
   },
@@ -13856,7 +13859,8 @@
         "recipeId": "pl80-65",
         "stepIndex": 0,
         "deviceKind": "OVEN",
-        "match": "Wyłóż dno tortownicy 24 cm papierem. Nagrzej piekarnik do 170°C. Utrzyj miękkie masło z cukrem na puch. Dodawaj kolejno jajka, stale miksując."
+        "match": "Wyłóż dno tortownicy 24 cm papierem. Nagrzej piekarnik do 170°C. Utrzyj miękkie masło z cukrem na puch. Dodawaj kolejno jajka, stale miksując.",
+        "label": "Wykładanie papierem dna tortownicy"
       }
     ]
   },
@@ -16142,7 +16146,8 @@
         "recipeId": "pl80-36",
         "stepIndex": 2,
         "deviceKind": "POT",
-        "match": "Wsyp opłukany ryż, dodaj paprykę, cukinię i gorący bulion. Wymieszaj, przykryj i gotuj na małym ogniu 18–20 minut. Nie mieszaj często."
+        "match": "Wsyp opłukany ryż, dodaj paprykę, cukinię i gorący bulion. Wymieszaj, przykryj i gotuj na małym ogniu 18–20 minut. Nie mieszaj często.",
+        "label": "Dodawanie ryżu do mięsa z warzywami"
       }
     ]
   },
@@ -22639,6 +22644,12 @@
         "stepIndex": 3,
         "deviceKind": "PAN",
         "match": "Wałkuj partiami cienko na lekko podsypanym blacie. Wykrawaj krążki około 7 cm, nakładaj małą porcję zimnego farszu i dokładnie zlepiaj brzegi, usuwając kieszenie powietrza."
+      },
+      {
+        "recipeId": "pl80-49",
+        "stepIndex": 2,
+        "deviceKind": "OVEN",
+        "match": "Podziel wyrośnięte ciasto na 12 porcji. Każdą rozpłaszcz na krążek, nałóż łyżkę farszu i dokładnie zlep brzegi. Zagnij końce na kształt rogalika i ułóż łączeniem w dół na blasze."
       }
     ]
   },
@@ -22675,7 +22686,8 @@
         "recipeId": "pl80-34",
         "stepIndex": 3,
         "deviceKind": "POT",
-        "match": "Gotuj pierogi partiami w osolonym wrzątku. Po wypłynięciu gotuj jeszcze 3–4 minuty. Wyławiaj cedzakiem i podawaj z odłożoną cebulką."
+        "match": "Gotuj pierogi partiami w osolonym wrzątku. Po wypłynięciu gotuj jeszcze 3–4 minuty. Wyławiaj cedzakiem i podawaj z odłożoną cebulką.",
+        "label": "Gotowanie pierogów"
       }
     ]
   },
@@ -27787,7 +27799,8 @@
         "recipeId": "pl80-22",
         "stepIndex": 2,
         "deviceKind": "POT",
-        "match": "W garnku rozgrzej olej i zeszklij cebulę przez 5 minut. Wlej passatę, zagotuj, po czym zmniejsz ogień."
+        "match": "W garnku rozgrzej olej i zeszklij cebulę przez 5 minut. Wlej passatę, zagotuj, po czym zmniejsz ogień.",
+        "label": "Podsmażanie cebuli"
       }
     ]
   },
@@ -30778,7 +30791,8 @@
         "recipeId": "pl80-22",
         "stepIndex": 2,
         "deviceKind": "POT",
-        "match": "W garnku rozgrzej olej i zeszklij cebulę przez 5 minut. Wlej passatę, zagotuj, po czym zmniejsz ogień."
+        "match": "W garnku rozgrzej olej i zeszklij cebulę przez 5 minut. Wlej passatę, zagotuj, po czym zmniejsz ogień.",
+        "label": "Sos pomidorowy"
       }
     ]
   },
@@ -36160,7 +36174,8 @@
         "recipeId": "pl80-65",
         "stepIndex": 0,
         "deviceKind": "OVEN",
-        "match": "Wyłóż dno tortownicy 24 cm papierem. Nagrzej piekarnik do 170°C. Utrzyj miękkie masło z cukrem na puch. Dodawaj kolejno jajka, stale miksując."
+        "match": "Wyłóż dno tortownicy 24 cm papierem. Nagrzej piekarnik do 170°C. Utrzyj miękkie masło z cukrem na puch. Dodawaj kolejno jajka, stale miksując.",
+        "label": "Ubijanie jajek z cukrem"
       }
     ]
   },
@@ -36223,7 +36238,8 @@
         "recipeId": "pl80-77",
         "stepIndex": 0,
         "deviceKind": "OVEN",
-        "match": "Rozpuść 150 g czekolady z 120 g masła w kąpieli wodnej. Odstaw na 10 minut. Nagrzej piekarnik do 175°C. Wyłóż tortownicę 24 cm papierem."
+        "match": "Rozpuść 150 g czekolady z 120 g masła w kąpieli wodnej. Odstaw na 10 minut. Nagrzej piekarnik do 175°C. Wyłóż tortownicę 24 cm papierem.",
+        "label": "Rozpuszczanie czekolady z masłem"
       }
     ]
   },
@@ -39144,7 +39160,8 @@
         "recipeId": "pl80-04",
         "stepIndex": 0,
         "deviceKind": "POT",
-        "match": "Wyjmij jajka wcześniej z lodówki. Zagotuj w rondlu tyle wody, by przykrywała jajka. Ostrożnie włóż jajka łyżką do wrzątku."
+        "match": "Wyjmij jajka wcześniej z lodówki. Zagotuj w rondlu tyle wody, by przykrywała jajka. Ostrożnie włóż jajka łyżką do wrzątku.",
+        "label": "Wkładanie jajek do gorącej wody"
       }
     ]
   },
@@ -62595,7 +62612,8 @@
         "recipeId": "pl80-29",
         "stepIndex": 0,
         "deviceKind": "POT",
-        "match": "Pokrój kiełbasę w półplasterki, cebulę w kostkę, paprykę w paski, a cukinię w półplasterki."
+        "match": "Pokrój kiełbasę w półplasterki, cebulę w kostkę, paprykę w paski, a cukinię w półplasterki.",
+        "label": "Krojenie papryki"
       }
     ]
   },
@@ -68579,7 +68597,8 @@
         "recipeId": "pl80-29",
         "stepIndex": 1,
         "deviceKind": "POT",
-        "match": "W garnku rozgrzej olej. Smaż cebulę z kiełbasą przez 10–12 minut, aż cebula zmięknie i kiełbasa się zarumieni."
+        "match": "W garnku rozgrzej olej. Smaż cebulę z kiełbasą przez 10–12 minut, aż cebula zmięknie i kiełbasa się zarumieni.",
+        "label": "Smażenie kiełbasy z cebulą"
       }
     ]
   },
@@ -68699,13 +68718,15 @@
         "recipeId": "pl80-04",
         "stepIndex": 1,
         "deviceKind": "POT",
-        "match": "Od ponownego zagotowania gotuj 5 minut na małym ogniu. Woda powinna delikatnie wrzeć."
+        "match": "Od ponownego zagotowania gotuj 5 minut na małym ogniu. Woda powinna delikatnie wrzeć.",
+        "label": "Gotowanie jajek"
       },
       {
         "recipeId": "pl80-06",
         "stepIndex": 0,
         "deviceKind": "POT",
-        "match": "Włóż jajka do wrzątku i gotuj 8 minut. Zalej zimną wodą, obierz i ostudź. Przekrój awokado, usuń pestkę i wyjmij miąższ."
+        "match": "Włóż jajka do wrzątku i gotuj 8 minut. Zalej zimną wodą, obierz i ostudź. Przekrój awokado, usuń pestkę i wyjmij miąższ.",
+        "label": "Gotowanie jajek"
       },
       {
         "recipeId": "pl80-57",
@@ -70542,6 +70563,13 @@
         "stepIndex": 1,
         "deviceKind": "PAN",
         "match": "Rozgrzej masło klarowane na patelni. Smaż rybę na średnim ogniu po około 4 minuty z każdej strony, aż mięso będzie nieprzezroczyste."
+      },
+      {
+        "recipeId": "pl80-33",
+        "stepIndex": 2,
+        "deviceKind": "PAN",
+        "match": "Rozgrzej masło klarowane na średnim ogniu. Smaż dzwonka około 5 minut z pierwszej strony, odwróć i smaż kolejne 4–5 minut, zależnie od grubości. Środek powinien osiągnąć 63°C.",
+        "label": "Smażenie kawałków ryby na patelni"
       }
     ]
   },
@@ -72723,10 +72751,10 @@
     "source": "https://aniagotuje.pl/przepis/chleb-na-zakwasie",
     "author": "AniaGotuje.pl",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
-    "sha256": "33CF3C00B34E4E211E01139187D26A634B042C45B9517A3412BCF25843A3A090",
+    "sha256": "661E0E3A6B1762C658A6AEDEF55FE851B2780D1EA5BEEBB51EBAEF0AE2FDD88D",
     "usage": "Aktywny zakwas w słoiku",
     "label": "Aktywny zakwas w słoiku",
-    "dimensions": "661x860",
+    "dimensions": "547x860",
     "assignments": [
       {
         "recipeId": "pl80-02",
@@ -72742,10 +72770,10 @@
     "source": "https://aniagotuje.pl/przepis/chleb-na-zakwasie",
     "author": "AniaGotuje.pl",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
-    "sha256": "661E0E3A6B1762C658A6AEDEF55FE851B2780D1EA5BEEBB51EBAEF0AE2FDD88D",
+    "sha256": "47A40494FDEE8E39F3806D2549185B5BAE6243D6D0BB93EAF585EBCCE450FA03",
     "usage": "Łączenie mąki z zakwasem",
     "label": "Łączenie mąki z zakwasem",
-    "dimensions": "547x860",
+    "dimensions": "662x860",
     "assignments": [
       {
         "recipeId": "pl80-02",
@@ -72761,10 +72789,10 @@
     "source": "https://aniagotuje.pl/przepis/chleb-na-zakwasie",
     "author": "AniaGotuje.pl",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
-    "sha256": "47A40494FDEE8E39F3806D2549185B5BAE6243D6D0BB93EAF585EBCCE450FA03",
+    "sha256": "94831524E0367BF4C0D522F03B334B86008497381DF31ED11097B37B147D5A0E",
     "usage": "Składanie ciasta",
     "label": "Składanie ciasta",
-    "dimensions": "662x860",
+    "dimensions": "604x860",
     "assignments": [
       {
         "recipeId": "pl80-02",
@@ -72780,10 +72808,10 @@
     "source": "https://aniagotuje.pl/przepis/chleb-na-zakwasie",
     "author": "AniaGotuje.pl",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
-    "sha256": "A149C23A658A3923638FCD505F283A19D20E6087A89F4766BC627FEB88098FDC",
+    "sha256": "33D4FAE77CE323877FF4A438E8BB5D85F785F427C34C788FDD237BB7BF4350CF",
     "usage": "Bochenek w koszyku",
     "label": "Bochenek w koszyku",
-    "dimensions": "673x860",
+    "dimensions": "639x860",
     "assignments": [
       {
         "recipeId": "pl80-02",
@@ -72808,7 +72836,7 @@
         "recipeId": "pl80-02",
         "stepIndex": 2,
         "deviceKind": "OVEN",
-        "match": "Przełóż chleb do nagrzanego garnka żeliwnego. Piecz 30 minut pod przykryciem w 240°C, potem 30 minut bez pokrywki w 220°C. Ostudź na kratce."
+        "match": "Nagrzej piekarnik z garnkiem żeliwnym do 240°C. Przełóż chleb do gorącego garnka. Piecz pod pokrywką 30 minut. Zdejmij ją, zmniejsz temperaturę do 220°C i dopiecz 30 minut. Ostudź na kratce."
       }
     ]
   },
@@ -72827,7 +72855,7 @@
         "recipeId": "pl80-02",
         "stepIndex": 2,
         "deviceKind": "OVEN",
-        "match": "Przełóż chleb do nagrzanego garnka żeliwnego. Piecz 30 minut pod przykryciem w 240°C, potem 30 minut bez pokrywki w 220°C. Ostudź na kratce."
+        "match": "Nagrzej piekarnik z garnkiem żeliwnym do 240°C. Przełóż chleb do gorącego garnka. Piecz pod pokrywką 30 minut. Zdejmij ją, zmniejsz temperaturę do 220°C i dopiecz 30 minut. Ostudź na kratce."
       }
     ]
   },
@@ -73422,7 +73450,7 @@
         "recipeId": "pl80-11",
         "stepIndex": 2,
         "deviceKind": "PAN",
-        "match": "Wlej jajka i mieszaj łopatką na małym ogniu 2–3 minuty do kremowej konsystencji. Posyp szczypiorkiem."
+        "match": "Wlej jajka i mieszaj łopatką na małym ogniu 2–3 minuty, aż masa się zetnie i nie będzie płynnych miejsc. Posyp szczypiorkiem i podawaj od razu."
       }
     ]
   },
@@ -73504,7 +73532,8 @@
         "recipeId": "pl80-55",
         "stepIndex": 1,
         "deviceKind": "POT",
-        "match": "Pokrój paprykę, ogórek i szynkę w równą kostkę. Odsącz kukurydzę, drobno posiekaj koperek i szczypiorek."
+        "match": "Pokrój paprykę, ogórek i szynkę w równą kostkę. Odsącz kukurydzę, drobno posiekaj koperek i szczypiorek.",
+        "label": "Pokrojone warzywa, kukurydza i koperek"
       }
     ]
   },
@@ -73580,7 +73609,7 @@
         "recipeId": "pl80-14",
         "stepIndex": 1,
         "deviceKind": "PAN",
-        "match": "Rozgrzej oliwę na patelni. Ułóż krążki papryki i smaż minutę. Wbij po jajku w środek każdego."
+        "match": "Rozgrzej oliwę na patelni. Ułóż krążki papryki i smaż przez 1 minutę. Wbij po jajku w środek każdego."
       }
     ]
   },
@@ -73599,7 +73628,7 @@
         "recipeId": "pl80-14",
         "stepIndex": 1,
         "deviceKind": "PAN",
-        "match": "Rozgrzej oliwę na patelni. Ułóż krążki papryki i smaż minutę. Wbij po jajku w środek każdego."
+        "match": "Rozgrzej oliwę na patelni. Ułóż krążki papryki i smaż przez 1 minutę. Wbij po jajku w środek każdego."
       }
     ]
   },
@@ -73618,7 +73647,7 @@
         "recipeId": "pl80-14",
         "stepIndex": 2,
         "deviceKind": "PAN",
-        "match": "Przykryj patelnię i smaż 5–6 minut na małym ogniu, aż białko się zetnie. Dopraw solą, pieprzem i szczypiorkiem."
+        "match": "Przykryj patelnię i smaż na małym ogniu przez 5–6 minut. W razie potrzeby smaż dłużej, aż białko i żółtko całkowicie się zetną. Dopraw solą, pieprzem i szczypiorkiem."
       }
     ]
   },
@@ -74283,7 +74312,7 @@
         "recipeId": "pl80-22",
         "stepIndex": 1,
         "deviceKind": "POT",
-        "match": "Uformuj 12 małych pulpetów zwilżonymi dłońmi. Jeśli masa jest zbyt luźna, domieszaj skrobię ziemniaczaną."
+        "match": "Jeśli masa jest zbyt luźna, domieszaj skrobię ziemniaczaną. Zwilż dłonie i uformuj 12 pulpetów jednakowej wielkości."
       }
     ]
   },
@@ -74302,7 +74331,7 @@
         "recipeId": "pl80-22",
         "stepIndex": 3,
         "deviceKind": "POT",
-        "match": "Włóż pulpety do sosu, przykryj i gotuj na małym ogniu 15 minut, obracając ostrożnie w połowie czasu. Sprawdź, czy środek osiągnął 63°C. Posyp resztą koperku."
+        "match": "Włóż pulpety do sosu. Gotuj pod przykryciem na małym ogniu około 15 minut. W połowie obróć. Sprawdź termometrem, czy środek największego pulpeta utrzymuje co najmniej 71°C przez 17 sekund. Posyp resztą koperku."
       }
     ]
   },
@@ -74321,7 +74350,7 @@
         "recipeId": "pl80-22",
         "stepIndex": 3,
         "deviceKind": "POT",
-        "match": "Włóż pulpety do sosu, przykryj i gotuj na małym ogniu 15 minut, obracając ostrożnie w połowie czasu. Sprawdź, czy środek osiągnął 63°C. Posyp resztą koperku."
+        "match": "Włóż pulpety do sosu. Gotuj pod przykryciem na małym ogniu około 15 minut. W połowie obróć. Sprawdź termometrem, czy środek największego pulpeta utrzymuje co najmniej 71°C przez 17 sekund. Posyp resztą koperku."
       }
     ]
   },
@@ -74340,7 +74369,7 @@
         "recipeId": "pl80-23",
         "stepIndex": 0,
         "deviceKind": "OVEN",
-        "match": "Usuń z kaczki podroby i nadmiar tłuszczu, osusz. Natrzyj z zewnątrz i wewnątrz solą, pieprzem, majerankiem oraz przeciśniętym czosnkiem. Odstaw na 20 minut."
+        "match": "Usuń z kaczki podroby i nadmiar tłuszczu. Osusz i natrzyj solą, pieprzem, majerankiem i czosnkiem. Odstaw do lodówki na 20 minut. Nagrzej piekarnik do 180°C."
       }
     ]
   },
@@ -74351,34 +74380,15 @@
     "author": "AniaGotuje.pl",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
     "sha256": "85DC2FE319C2F641E6F48AF0D0DC7A856683AE85BD3E4153C2902C99BD35B48B",
-    "usage": "Jabłka do nadzienia",
-    "label": "Jabłka do nadzienia",
+    "usage": "Jabłka i żurawina do pieczenia osobno",
+    "label": "Jabłka i żurawina do pieczenia osobno",
     "dimensions": "690x860",
     "assignments": [
       {
         "recipeId": "pl80-23",
         "stepIndex": 1,
         "deviceKind": "OVEN",
-        "match": "Jabłka pokrój w ćwiartki i wymieszaj z żurawiną. Napełnij nimi kaczkę luźno, a otwór zepnij wykałaczkami lub zwiąż. Ułóż piersią do góry w brytfannie i dolej wodę."
-      }
-    ]
-  },
-  {
-    "assetId": "pl80-23-2b",
-    "path": "media/images/pl80-23-2b.jpg",
-    "source": "https://aniagotuje.pl/przepis/kaczka-pieczona",
-    "author": "AniaGotuje.pl",
-    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
-    "sha256": "86EB155670BF2387F9387F57E5462788D0A72F83D4D4815A4F3D4B17553FF893",
-    "usage": "Kaczka po nadzianiu",
-    "label": "Kaczka po nadzianiu",
-    "dimensions": "695x860",
-    "assignments": [
-      {
-        "recipeId": "pl80-23",
-        "stepIndex": 1,
-        "deviceKind": "OVEN",
-        "match": "Jabłka pokrój w ćwiartki i wymieszaj z żurawiną. Napełnij nimi kaczkę luźno, a otwór zepnij wykałaczkami lub zwiąż. Ułóż piersią do góry w brytfannie i dolej wodę."
+        "match": "Ułóż kaczkę bez nadzienia piersią do góry w brytfannie i dolej wodę. Jabłka pokrój w ćwiartki i wymieszaj z żurawiną w osobnym naczyniu żaroodpornym."
       }
     ]
   },
@@ -74397,7 +74407,7 @@
         "recipeId": "pl80-23",
         "stepIndex": 2,
         "deviceKind": "OVEN",
-        "match": "Piecz pod przykryciem w 160°C przez 120 minut. Polej wytopionym sosem, piecz odkrytą jeszcze 90 minut, polewając co 25–30 minut."
+        "match": "Piecz kaczkę w 180°C. Dla ptaka o masie 2,2 kg przewiduj 145–165 minut. Przy innej masie zacznij pomiary po około godzinie na kilogram. Owoce zapiekaj osobno w 180°C przez ostatnie 25 minut."
       }
     ]
   },
@@ -74416,7 +74426,7 @@
         "recipeId": "pl80-23",
         "stepIndex": 3,
         "deviceKind": "OVEN",
-        "match": "Zmierz temperaturę w udzie i środku nadzienia. Obie powinny wynosić co najmniej 74°C. W razie potrzeby dopiecz. Odstaw na 15 minut, podziel na porcje i podaj z jabłkami."
+        "match": "Zmierz temperaturę z dala od kości w najgrubszej części piersi, w głębi uda i przy skrzydle. W każdym miejscu musi być co najmniej 74°C. W razie potrzeby dopiecz. Odstaw na 15 minut i podaj z owocami."
       }
     ]
   },
@@ -74644,7 +74654,7 @@
         "recipeId": "pl80-26",
         "stepIndex": 1,
         "deviceKind": "POT",
-        "match": "W dużym garnku rozgrzej olej, zeszklij cebulę przez 5 minut. Dodaj mięso i obsmażaj 5 minut, mieszając. Wsyp słodką paprykę i kminek, krótko wymieszaj."
+        "match": "Rozgrzej olej w dużym garnku. Smaż cebulę przez 5 minut, aż się zeszkli. Dodaj mięso i obsmaż przez 5 minut, mieszając. Wsyp słodką paprykę i kminek, krótko wymieszaj."
       }
     ]
   },
@@ -74872,7 +74882,7 @@
         "recipeId": "pl80-28",
         "stepIndex": 1,
         "deviceKind": "OVEN",
-        "match": "Rozgrzej patelnię i obsmaż schab po około 1 minucie z każdej strony, także na końcach, łącznie około 5 minut."
+        "match": "Rozgrzej patelnię. Obsmaż schab przez 1 minutę z każdej strony, również na końcach, łącznie około 5 minut."
       }
     ]
   },
@@ -74996,10 +75006,10 @@
     "source": "https://aniagotuje.pl/przepis/papryka-faszerowana",
     "author": "AniaGotuje.pl",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
-    "sha256": "57B9AC29E1683D4273200A2178F9015C880A85F7F94F1D21533D452789D69307",
+    "sha256": "F204747532AC6291FE0E3DD399E3854076B465DF43893E381CE7A699DDD1F2D2",
     "usage": "Smażenie mięsa z cebulą",
     "label": "Smażenie mięsa z cebulą",
-    "dimensions": "577x860",
+    "dimensions": "697x860",
     "assignments": [
       {
         "recipeId": "pl80-30",
@@ -75015,10 +75025,10 @@
     "source": "https://aniagotuje.pl/przepis/papryka-faszerowana",
     "author": "AniaGotuje.pl",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
-    "sha256": "2CC29A351192EE871235294359D605B8BA3B94616239B2D0E14D6742EDB1300D",
+    "sha256": "660FE2EB33E8BEE49C98A441AEE71B8344058685D059B90395A78157715A9F7B",
     "usage": "Dodawanie ryżu do mięsa",
     "label": "Dodawanie ryżu do mięsa",
-    "dimensions": "701x860",
+    "dimensions": "719x860",
     "assignments": [
       {
         "recipeId": "pl80-30",
@@ -75176,7 +75186,7 @@
         "recipeId": "pl80-31",
         "stepIndex": 2,
         "deviceKind": "POT",
-        "match": "Podziel masę na 8 porcji. Każdą rozpłaszcz, nałóż porcję farszu i szczelnie uformuj podłużną kluskę. Gotuj partiami w lekko osolonym wrzątku 12–15 minut od wypłynięcia. Sprawdź, czy farsz osiągnął 71°C."
+        "match": "Podziel masę na 8 porcji. Każdą rozpłaszcz, nałóż porcję farszu i szczelnie uformuj podłużną kluskę. Gotuj partiami w lekko osolonym wrzątku 12–15 minut od wypłynięcia. Sprawdź, czy farsz osiągnął 74°C."
       }
     ]
   },
@@ -75195,7 +75205,7 @@
         "recipeId": "pl80-31",
         "stepIndex": 2,
         "deviceKind": "POT",
-        "match": "Podziel masę na 8 porcji. Każdą rozpłaszcz, nałóż porcję farszu i szczelnie uformuj podłużną kluskę. Gotuj partiami w lekko osolonym wrzątku 12–15 minut od wypłynięcia. Sprawdź, czy farsz osiągnął 71°C."
+        "match": "Podziel masę na 8 porcji. Każdą rozpłaszcz, nałóż porcję farszu i szczelnie uformuj podłużną kluskę. Gotuj partiami w lekko osolonym wrzątku 12–15 minut od wypłynięcia. Sprawdź, czy farsz osiągnął 74°C."
       }
     ]
   },
@@ -75220,7 +75230,8 @@
         "recipeId": "pl80-32",
         "stepIndex": 3,
         "deviceKind": "POT",
-        "match": "Boczek pokrój w kostkę i wytapiaj 6 minut. Dodaj posiekaną cebulę i smaż 4 minuty. Polej odcedzone kluski okrasą i od razu podawaj."
+        "match": "Boczek pokrój w kostkę i wytapiaj 6 minut. Dodaj posiekaną cebulę i smaż 4 minuty. Polej odcedzone kluski okrasą i od razu podawaj.",
+        "label": "Podsmażony boczek z cebulą"
       }
     ]
   },
@@ -75358,8 +75369,8 @@
     ]
   },
   {
-    "assetId": "pl80-33-3",
-    "path": "media/images/pl80-33-3.jpg",
+    "assetId": "pl80-33-3b",
+    "path": "media/images/pl80-33-3b.jpg",
     "source": "https://aniagotuje.pl/przepis/karp-smazony",
     "author": "AniaGotuje.pl",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
@@ -75391,7 +75402,7 @@
         "recipeId": "pl80-33",
         "stepIndex": 3,
         "deviceKind": "PAN",
-        "match": "Przełóż rybę na talerz wyłożony papierem na minutę, po czym podawaj z cytryną i ziemniakami."
+        "match": "Odstaw rybę na talerzu wyłożonym papierem na 1 minutę, aby odsączyć tłuszcz. Podawaj z cytryną i ziemniakami."
       }
     ]
   },
@@ -75790,7 +75801,7 @@
         "recipeId": "pl80-38",
         "stepIndex": 0,
         "deviceKind": "PAN",
-        "match": "Wymieszaj mąkę, mleko, wodę, jajka i szczyptę soli na gładkie ciasto. Odstaw na 10 minut. Usmaż cienkie naleśniki na lekko natłuszczonej patelni, po około 1 minucie z każdej strony."
+        "match": "Wymieszaj mąkę, mleko, wodę, jajka i szczyptę soli na gładkie ciasto. Odstaw na 10 minut. Na lekko natłuszczonej patelni smaż cienkie naleśniki około 1 minutę z każdej strony."
       }
     ]
   },
@@ -75809,13 +75820,14 @@
         "recipeId": "pl80-38",
         "stepIndex": 0,
         "deviceKind": "PAN",
-        "match": "Wymieszaj mąkę, mleko, wodę, jajka i szczyptę soli na gładkie ciasto. Odstaw na 10 minut. Usmaż cienkie naleśniki na lekko natłuszczonej patelni, po około 1 minucie z każdej strony."
+        "match": "Wymieszaj mąkę, mleko, wodę, jajka i szczyptę soli na gładkie ciasto. Odstaw na 10 minut. Na lekko natłuszczonej patelni smaż cienkie naleśniki około 1 minutę z każdej strony."
       },
       {
         "recipeId": "pl80-46",
         "stepIndex": 0,
         "deviceKind": "PAN",
-        "match": "Z mąki, mleka, jajek do ciasta, roztopionego masła i szczypty soli przygotuj gładkie ciasto. Usmaż cienkie naleśniki na lekko natłuszczonej patelni, po około minucie z każdej strony."
+        "match": "Z mąki, mleka, jajek do ciasta, roztopionego masła i szczypty soli przygotuj gładkie ciasto. Na lekko natłuszczonej patelni smaż cienkie naleśniki około 1 minutę z każdej strony.",
+        "label": "Usmażone cienkie naleśniki"
       }
     ]
   },
@@ -75929,7 +75941,7 @@
         "recipeId": "pl80-39",
         "stepIndex": 0,
         "deviceKind": "OVEN",
-        "match": "Ugotuj 3 jajka na twardo przez 9 minut od zagotowania, ostudź i obierz. Cebulę drobno posiekaj, czosnek przeciśnij."
+        "match": "Ugotuj 2 jajka do nadzienia na twardo przez 9 minut od zagotowania. Ostudź i obierz. Cebulę posiekaj, czosnek przeciśnij."
       }
     ]
   },
@@ -75948,7 +75960,7 @@
         "recipeId": "pl80-39",
         "stepIndex": 1,
         "deviceKind": "OVEN",
-        "match": "Smaż cebulę na oleju 5 minut, dodaj czosnek na ostatnią minutę. Wymieszaj mięso z surowym jajkiem, bułką tartą, chrzanem, majerankiem, solą, pieprzem i cebulą."
+        "match": "Smaż cebulę na oleju 5 minut, pod koniec dodaj czosnek. Roztrzep 2 jajka do masy. Wymieszaj z mięsem, bułką tartą, chrzanem, majerankiem, solą, pieprzem i cebulą."
       }
     ]
   },
@@ -75967,7 +75979,7 @@
         "recipeId": "pl80-39",
         "stepIndex": 1,
         "deviceKind": "OVEN",
-        "match": "Smaż cebulę na oleju 5 minut, dodaj czosnek na ostatnią minutę. Wymieszaj mięso z surowym jajkiem, bułką tartą, chrzanem, majerankiem, solą, pieprzem i cebulą."
+        "match": "Smaż cebulę na oleju 5 minut, pod koniec dodaj czosnek. Roztrzep 2 jajka do masy. Wymieszaj z mięsem, bułką tartą, chrzanem, majerankiem, solą, pieprzem i cebulą."
       }
     ]
   },
@@ -75986,7 +75998,7 @@
         "recipeId": "pl80-39",
         "stepIndex": 2,
         "deviceKind": "OVEN",
-        "match": "Połowę masy ułóż w natłuszczonej keksówce. Wzdłuż środka ułóż ugotowane jajka i przykryj resztą mięsa, szczelnie wypełniając przestrzenie."
+        "match": "Połowę masy ułóż w natłuszczonej keksówce. Wzdłuż środka ułóż ugotowane jajka, w razie potrzeby pokrojone. Przykryj resztą mięsa, szczelnie wypełniając przestrzenie."
       }
     ]
   },
@@ -76005,7 +76017,7 @@
         "recipeId": "pl80-39",
         "stepIndex": 2,
         "deviceKind": "OVEN",
-        "match": "Połowę masy ułóż w natłuszczonej keksówce. Wzdłuż środka ułóż ugotowane jajka i przykryj resztą mięsa, szczelnie wypełniając przestrzenie."
+        "match": "Połowę masy ułóż w natłuszczonej keksówce. Wzdłuż środka ułóż ugotowane jajka, w razie potrzeby pokrojone. Przykryj resztą mięsa, szczelnie wypełniając przestrzenie."
       }
     ]
   },
@@ -76176,7 +76188,7 @@
         "recipeId": "pl80-41",
         "stepIndex": 2,
         "deviceKind": "OVEN",
-        "match": "Wlej kiełbasę z tłuszczem do masy ziemniaczanej i wymieszaj. Przełóż do natłuszczonej, głębokiej formy, wyrównaj powierzchnię."
+        "match": "Dodaj kiełbasę z tłuszczem do masy i wymieszaj. Przełóż do natłuszczonej głębokiej formy, orientacyjnie 25 × 35 cm na 8 porcji. Wyrównaj. Przy większej ilości użyj dodatkowej formy."
       }
     ]
   },
@@ -76290,7 +76302,7 @@
         "recipeId": "pl80-42",
         "stepIndex": 4,
         "deviceKind": "POT",
-        "match": "Ostudź miseczki, przykryj i wstaw do lodówki na co najmniej 6 godzin, aż galaretka stężeje."
+        "match": "Szybko schłódź małe miseczki w kąpieli z lodem. Przykryj i od razu wstaw do lodówki. Chłodź w lodówce co najmniej 6 godzin, aż galaretka stężeje."
       }
     ]
   },
@@ -76347,7 +76359,7 @@
         "recipeId": "pl80-43",
         "stepIndex": 2,
         "deviceKind": "PAN",
-        "match": "Zwilż dłonie, uformuj 8 płaskich kotletów i obtocz w bułce tartej. Kładź na patelnię z rozgrzanym olejem."
+        "match": "Zwilż dłonie, uformuj 8 kotletów jednakowej grubości i obtocz w bułce tartej. Kładź na patelnię z rozgrzanym olejem."
       }
     ]
   },
@@ -76765,7 +76777,7 @@
         "recipeId": "pl80-48",
         "stepIndex": 3,
         "deviceKind": "PAN",
-        "match": "Posyp pozostałym serem, przykryj jeszcze na 2–3 minuty, aż ser się roztopi, a farsz osiągnie 71°C. Podawaj gorące z pomidorem."
+        "match": "Posyp pozostałym serem, przykryj jeszcze na 2–3 minuty, aż ser się roztopi, a farsz osiągnie 74°C. Podawaj gorące z pomidorem."
       }
     ]
   },
@@ -76784,7 +76796,7 @@
         "recipeId": "pl80-49",
         "stepIndex": 0,
         "deviceKind": "OVEN",
-        "match": "Rozkrusz drożdże i wymieszaj z kefirem o temperaturze pokojowej oraz cukrem. Dodaj mąkę, olej, jajko i sól. Wyrabiaj 8 minut. Przykryj i odstaw w ciepłe miejsce na około godzinę, aż ciasto podwoi objętość."
+        "match": "Rozkrusz drożdże i wymieszaj z kefirem o temperaturze pokojowej oraz cukrem. Dodaj mąkę, olej, jajko i sól. Wyrabiaj 8 minut. Przykryj i odstaw w ciepłe miejsce na około 60 minut, aż ciasto podwoi objętość."
       }
     ]
   },
@@ -76808,8 +76820,8 @@
     ]
   },
   {
-    "assetId": "pl80-49-3",
-    "path": "media/images/pl80-49-3.jpg",
+    "assetId": "pl80-49-4a",
+    "path": "media/images/pl80-49-4a.jpg",
     "source": "https://aniagotuje.pl/przepis/pierogi-pieczone-z-pieczarkami",
     "author": "AniaGotuje.pl",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
@@ -76820,9 +76832,9 @@
     "assignments": [
       {
         "recipeId": "pl80-49",
-        "stepIndex": 2,
+        "stepIndex": 3,
         "deviceKind": "OVEN",
-        "match": "Podziel wyrośnięte ciasto na 12 porcji. Każdą rozpłaszcz na krążek, nałóż łyżkę farszu i dokładnie zlep brzegi. Zagnij końce na kształt rogalika i ułóż łączeniem w dół na blasze."
+        "match": "Piecz w 190°C około 25 minut, aż pierożki się zarumienią. Przenieś na kratkę i odczekaj kilka minut przed podaniem."
       }
     ]
   },
@@ -77449,7 +77461,7 @@
         "recipeId": "pl80-58",
         "stepIndex": 0,
         "deviceKind": "PAN",
-        "match": "Osusz filety i pokrój na kawałki szerokości 2 cm. Bardzo słone śledzie najpierw wymocz w zimnej wodzie w lodówce przez 30–60 minut."
+        "match": "Sprawdź, czy filety są bardzo słone. Jeśli tak, namocz je w zimnej wodzie w lodówce przez 30–60 minut. Następnie odcedź, osusz i pokrój na kawałki szerokości 2 cm."
       }
     ]
   },
@@ -78057,7 +78069,7 @@
         "recipeId": "pl80-64",
         "stepIndex": 1,
         "deviceKind": "OVEN",
-        "match": "Rozwałkuj ciasto, wytnij owal lub przełóż do formy 20 × 30 cm. Nakłuj widelcem i piecz 20–25 minut na złoto. Ostudź na kratce."
+        "match": "Rozwałkuj ciasto, wytnij owal lub przełóż do formy 20 × 30 cm. Nakłuj widelcem i piecz w 180°C przez 20–25 minut na złoto. Ostudź na kratce."
       }
     ]
   },
@@ -78076,7 +78088,7 @@
         "recipeId": "pl80-64",
         "stepIndex": 1,
         "deviceKind": "OVEN",
-        "match": "Rozwałkuj ciasto, wytnij owal lub przełóż do formy 20 × 30 cm. Nakłuj widelcem i piecz 20–25 minut na złoto. Ostudź na kratce."
+        "match": "Rozwałkuj ciasto, wytnij owal lub przełóż do formy 20 × 30 cm. Nakłuj widelcem i piecz w 180°C przez 20–25 minut na złoto. Ostudź na kratce."
       }
     ]
   },
@@ -78095,7 +78107,13 @@
         "recipeId": "pl80-64",
         "stepIndex": 2,
         "deviceKind": "OVEN",
-        "match": "Ubij 2 białka ze szczyptą soli. Stopniowo wsyp 120 g cukru, ubijając aż piana będzie gęsta i lśniąca. Wyciśnij małe beziki na blaszkę z papierem i susz w 100°C przez 60–70 minut. Ostudź."
+        "match": "Ubij 2 białka ze szczyptą soli. Stopniowo wsyp 120 g cukru i ubij na gęstą, lśniącą pianę. Wyciśnij beziki na blachę z papierem. Obniż temperaturę do 100°C. Piecz w 100°C przez 60–70 minut, aż wyschną. Ostudź."
+      },
+      {
+        "recipeId": "pl80-74",
+        "stepIndex": 0,
+        "deviceKind": "OVEN",
+        "match": "Narysuj na papierze krążek o średnicy 22 cm i odwróć papier. Ubij 6 białek ze szczyptą soli. Gdy się spienią, dodawaj stopniowo 240 g cukru, ubijając na lśniącą sztywną pianę."
       }
     ]
   },
@@ -78114,7 +78132,7 @@
         "recipeId": "pl80-64",
         "stepIndex": 2,
         "deviceKind": "OVEN",
-        "match": "Ubij 2 białka ze szczyptą soli. Stopniowo wsyp 120 g cukru, ubijając aż piana będzie gęsta i lśniąca. Wyciśnij małe beziki na blaszkę z papierem i susz w 100°C przez 60–70 minut. Ostudź."
+        "match": "Ubij 2 białka ze szczyptą soli. Stopniowo wsyp 120 g cukru i ubij na gęstą, lśniącą pianę. Wyciśnij beziki na blachę z papierem. Obniż temperaturę do 100°C. Piecz w 100°C przez 60–70 minut, aż wyschną. Ostudź."
       }
     ]
   },
@@ -78209,26 +78227,7 @@
         "recipeId": "pl80-65",
         "stepIndex": 2,
         "deviceKind": "OVEN",
-        "match": "Podziel ciasto na pół. Do jednej części wmieszaj 20 g kakao. Nakładaj naprzemiennie po 2 łyżki jasnej i ciemnej masy na środek formy."
-      }
-    ]
-  },
-  {
-    "assetId": "pl80-65-3b",
-    "path": "media/images/pl80-65-3b.jpg",
-    "source": "https://aniagotuje.pl/przepis/babka-marmurkowa",
-    "author": "AniaGotuje.pl",
-    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
-    "sha256": "21B4C10DBAFAB28162B7B9E39BD25191E366E8D3B528A376CECB227FF85A9A1E",
-    "usage": "Jasne i ciemne ciasto nakładane na przemian",
-    "label": "Jasne i ciemne ciasto nakładane na przemian",
-    "dimensions": "666x860",
-    "assignments": [
-      {
-        "recipeId": "pl80-65",
-        "stepIndex": 2,
-        "deviceKind": "OVEN",
-        "match": "Podziel ciasto na pół. Do jednej części wmieszaj 20 g kakao. Nakładaj naprzemiennie po 2 łyżki jasnej i ciemnej masy na środek formy."
+        "match": "Podziel ciasto na pół. Do jednej części wmieszaj 20 g kakao. Na środek płaskiego dna tortownicy nakładaj na przemian po 2 łyżki jasnej i ciemnej masy. Celuj zawsze w środek. Nie mieszaj warstw."
       }
     ]
   },
@@ -78266,7 +78265,7 @@
         "recipeId": "pl80-66",
         "stepIndex": 0,
         "deviceKind": "OVEN",
-        "match": "Podgrzej miód, cukier, masło, kakao, przyprawę i 100 g powideł. Mieszaj, aż masło się rozpuści. Przestudź. Nagrzej piekarnik do 175°C i wyłóż keksówkę papierem."
+        "match": "Podgrzej miód, cukier, masło, kakao, przyprawę i 100 g powideł. Mieszaj, aż masło się rozpuści. Przestudź. Nagrzej piekarnik do 175°C i wyłóż papierem keksówkę ok. 30 × 11 cm na 12 porcji."
       }
     ]
   },
@@ -78418,7 +78417,7 @@
         "recipeId": "pl80-67",
         "stepIndex": 2,
         "deviceKind": "OVEN",
-        "match": "Upiecz jasne i ciemne ciasto osobno w keksówkach przez około 40 minut. Ostudź, utrzyj 250 g miękkiego masła z zimnym budyniem."
+        "match": "Piecz oba ciasta kolejno w 180°C po 40 minut, do suchego patyczka. Na 12 porcji użyj dwóch keksówek ok. 30 × 11 cm. Ostudź i pokrój na plastry równej grubości. Utrzyj 250 g miękkiego masła z ostudzonym budyniem."
       }
     ]
   },
@@ -78437,7 +78436,7 @@
         "recipeId": "pl80-67",
         "stepIndex": 2,
         "deviceKind": "OVEN",
-        "match": "Upiecz jasne i ciemne ciasto osobno w keksówkach przez około 40 minut. Ostudź, utrzyj 250 g miękkiego masła z zimnym budyniem."
+        "match": "Piecz oba ciasta kolejno w 180°C po 40 minut, do suchego patyczka. Na 12 porcji użyj dwóch keksówek ok. 30 × 11 cm. Ostudź i pokrój na plastry równej grubości. Utrzyj 250 g miękkiego masła z ostudzonym budyniem."
       }
     ]
   },
@@ -78741,7 +78740,7 @@
         "recipeId": "pl80-69",
         "stepIndex": 3,
         "deviceKind": "OVEN",
-        "match": "Ubij 250 g serka, 150 g miękkiego masła, 150 g cukru pudru i wanilię na gładki krem. Przełóż blaty częścią kremu, resztą posmaruj wierzch i udekoruj orzechami. Schłódź godzinę."
+        "match": "Ubij 250 g serka, 150 g miękkiego masła, 150 g cukru pudru i wanilię na gładki krem. Przełóż blaty częścią kremu, resztą posmaruj wierzch i udekoruj orzechami. Schłódź 60 minut."
       }
     ]
   },
@@ -78760,7 +78759,7 @@
         "recipeId": "pl80-69",
         "stepIndex": 3,
         "deviceKind": "OVEN",
-        "match": "Ubij 250 g serka, 150 g miękkiego masła, 150 g cukru pudru i wanilię na gładki krem. Przełóż blaty częścią kremu, resztą posmaruj wierzch i udekoruj orzechami. Schłódź godzinę."
+        "match": "Ubij 250 g serka, 150 g miękkiego masła, 150 g cukru pudru i wanilię na gładki krem. Przełóż blaty częścią kremu, resztą posmaruj wierzch i udekoruj orzechami. Schłódź 60 minut."
       }
     ]
   },
@@ -78969,7 +78968,7 @@
         "recipeId": "pl80-72",
         "stepIndex": 0,
         "deviceKind": "OVEN",
-        "match": "Rozgrzej piekarnik do 170°C, góra i dół. Wymieszaj mąkę z proszkiem do pieczenia. Posmaruj formę z kominem (2 l) odrobiną oleju i oprósz mąką."
+        "match": "Nagrzej piekarnik do 170°C, góra i dół. Wymieszaj mąkę z proszkiem. Natłuść i oprósz mąką formę z kominem. Na 12 porcji użyj jednej formy dwulitrowej. Na mniej dobierz mniejszą, na więcej przygotuj kolejne."
       }
     ]
   },
@@ -79026,7 +79025,7 @@
         "recipeId": "pl80-72",
         "stepIndex": 3,
         "deviceKind": "OVEN",
-        "match": "Przelej do formy i piecz 45 minut, do suchego patyczka. Ostudź 10 minut, wyjmij i całkowicie wystudź."
+        "match": "Napełnij każdą formę do ⅔ wysokości. Piecz w 170°C około 45 minut, do suchego patyczka. Mniejsze babki sprawdź wcześniej. Ostudź 10 minut w formie, wyjmij i całkowicie wystudź."
       }
     ]
   },
@@ -79045,7 +79044,7 @@
         "recipeId": "pl80-72",
         "stepIndex": 3,
         "deviceKind": "OVEN",
-        "match": "Przelej do formy i piecz 45 minut, do suchego patyczka. Ostudź 10 minut, wyjmij i całkowicie wystudź."
+        "match": "Napełnij każdą formę do ⅔ wysokości. Piecz w 170°C około 45 minut, do suchego patyczka. Mniejsze babki sprawdź wcześniej. Ostudź 10 minut w formie, wyjmij i całkowicie wystudź."
       }
     ]
   },
@@ -79064,7 +79063,7 @@
         "recipeId": "pl80-72",
         "stepIndex": 3,
         "deviceKind": "OVEN",
-        "match": "Przelej do formy i piecz 45 minut, do suchego patyczka. Ostudź 10 minut, wyjmij i całkowicie wystudź."
+        "match": "Napełnij każdą formę do ⅔ wysokości. Piecz w 170°C około 45 minut, do suchego patyczka. Mniejsze babki sprawdź wcześniej. Ostudź 10 minut w formie, wyjmij i całkowicie wystudź."
       }
     ]
   },
@@ -79121,7 +79120,7 @@
         "recipeId": "pl80-73",
         "stepIndex": 1,
         "deviceKind": "OVEN",
-        "match": "Obierz i zetrzyj 2 kg jabłek. Duś pod przykryciem 15–25 minut do miękkości, dodaj 250 ml wody. Zdejmij z ognia, wsyp obie galaretki i mieszaj kilka minut. Ostudź do lekkiego zgęstnienia."
+        "match": "Obierz i zetrzyj 2 kg jabłek. Duś pod przykryciem 15–25 minut do miękkości, dodaj 250 ml wody. Zdejmij z ognia, wsyp odmierzone według listy ilości obu galaretek i mieszaj kilka minut. Ostudź do lekkiego zgęstnienia."
       }
     ]
   },
@@ -79140,7 +79139,7 @@
         "recipeId": "pl80-73",
         "stepIndex": 1,
         "deviceKind": "OVEN",
-        "match": "Obierz i zetrzyj 2 kg jabłek. Duś pod przykryciem 15–25 minut do miękkości, dodaj 250 ml wody. Zdejmij z ognia, wsyp obie galaretki i mieszaj kilka minut. Ostudź do lekkiego zgęstnienia."
+        "match": "Obierz i zetrzyj 2 kg jabłek. Duś pod przykryciem 15–25 minut do miękkości, dodaj 250 ml wody. Zdejmij z ognia, wsyp odmierzone według listy ilości obu galaretek i mieszaj kilka minut. Ostudź do lekkiego zgęstnienia."
       }
     ]
   },
@@ -79202,40 +79201,21 @@
     ]
   },
   {
-    "assetId": "pl80-74-1",
-    "path": "media/images/pl80-74-1.jpg",
-    "source": "https://aniagotuje.pl/przepis/daklas",
-    "author": "AniaGotuje.pl",
-    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
-    "sha256": "376F7C6B3C77B4443CCCAE49CDAFB965E0DCCE6A3CC102498F207A3DFCE21CCB",
-    "usage": "Ubita piana bezowa",
-    "label": "Ubita piana bezowa",
-    "dimensions": "810x810",
-    "assignments": [
-      {
-        "recipeId": "pl80-74",
-        "stepIndex": 0,
-        "deviceKind": "OVEN",
-        "match": "Narysuj na papierze krążek o średnicy 22 cm i odwróć papier. Ubij 6 białek ze szczyptą soli. Gdy się spienią, dodawaj stopniowo 240 g cukru, ubijając na lśniącą sztywną pianę."
-      }
-    ]
-  },
-  {
     "assetId": "pl80-74-2",
     "path": "media/images/pl80-74-2.jpg",
     "source": "https://aniagotuje.pl/przepis/daklas",
     "author": "AniaGotuje.pl",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
-    "sha256": "C2D726CAA358A02F66431B3F67DDEB5F3D591AF93C66042D3DFCE093D8DE3DBC",
-    "usage": "Krążek bezowy na papierze",
-    "label": "Krążek bezowy na papierze",
+    "sha256": "376F7C6B3C77B4443CCCAE49CDAFB965E0DCCE6A3CC102498F207A3DFCE21CCB",
+    "usage": "Gęsta piana bezowa",
+    "label": "Gęsta piana bezowa",
     "dimensions": "810x810",
     "assignments": [
       {
         "recipeId": "pl80-74",
         "stepIndex": 1,
         "deviceKind": "OVEN",
-        "match": "Wmieszaj 10 g skrobi i łyżeczkę soku z cytryny. Uformuj bezę w obrębie krążka, z lekkim wgłębieniem pośrodku."
+        "match": "Wmieszaj 10 g skrobi i łyżeczkę soku z cytryny. Delikatnie wymieszaj szpatułką, aby piana zachowała objętość."
       }
     ]
   },
@@ -79245,16 +79225,16 @@
     "source": "https://aniagotuje.pl/przepis/daklas",
     "author": "AniaGotuje.pl",
     "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
-    "sha256": "C350BC876EA93BE37E92C95E701FADCC59905D644940C220DAB37C30E7A6E635",
-    "usage": "Studzenie bezy na kratce",
-    "label": "Studzenie bezy na kratce",
-    "dimensions": "720x860",
+    "sha256": "C2D726CAA358A02F66431B3F67DDEB5F3D591AF93C66042D3DFCE093D8DE3DBC",
+    "usage": "Jeden krążek bezowy do suszenia",
+    "label": "Jeden krążek bezowy do suszenia",
+    "dimensions": "810x810",
     "assignments": [
       {
         "recipeId": "pl80-74",
         "stepIndex": 2,
         "deviceKind": "OVEN",
-        "match": "Susz w 120°C przez około 105 minut. Wyłącz piekarnik i zostaw bezę w środku przy uchylonych drzwiczkach do wystudzenia."
+        "match": "Uformuj jeden krążek bezy na papierze, z lekkim wgłębieniem pośrodku. Piecz w 120°C przez około 105 minut, aż beza wyschnie. Wyłącz piekarnik i studź w środku przy uchylonych drzwiczkach."
       }
     ]
   },
@@ -79368,7 +79348,7 @@
         "recipeId": "pl80-76",
         "stepIndex": 0,
         "deviceKind": "OVEN",
-        "match": "Zagnieć szybko mąkę tortową i krupczatkę, 200 g zimnego masła, 3 żółtka, 80 g cukru pudru i 5 g proszku. Uformuj kulę, zawiń i schłódź godzinę. Nagrzej piekarnik do 190°C."
+        "match": "Zagnieć szybko mąkę tortową i krupczatkę, 200 g zimnego masła, 3 żółtka, 80 g cukru pudru i 5 g proszku. Uformuj kulę, zawiń i schłódź 60 minut. Nagrzej piekarnik do 190°C."
       }
     ]
   },
@@ -79387,7 +79367,7 @@
         "recipeId": "pl80-76",
         "stepIndex": 0,
         "deviceKind": "OVEN",
-        "match": "Zagnieć szybko mąkę tortową i krupczatkę, 200 g zimnego masła, 3 żółtka, 80 g cukru pudru i 5 g proszku. Uformuj kulę, zawiń i schłódź godzinę. Nagrzej piekarnik do 190°C."
+        "match": "Zagnieć szybko mąkę tortową i krupczatkę, 200 g zimnego masła, 3 żółtka, 80 g cukru pudru i 5 g proszku. Uformuj kulę, zawiń i schłódź 60 minut. Nagrzej piekarnik do 190°C."
       }
     ]
   },
@@ -79559,25 +79539,6 @@
         "stepIndex": 2,
         "deviceKind": "OVEN",
         "match": "Przesiej 180 g mąki, 20 g kakao i 5 g proszku. Wmieszaj krótko. Dodaj 250 g wydrylowanych, osuszonych wiśni."
-      }
-    ]
-  },
-  {
-    "assetId": "pl80-77-4a",
-    "path": "media/images/pl80-77-4a.jpg",
-    "source": "https://aniagotuje.pl/przepis/ciasto-czekoladowe-z-wisniami",
-    "author": "AniaGotuje.pl",
-    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
-    "sha256": "4B990627E0889EF1DBDB11831F334B23E5DA5458753A138E09BAFF4E4587DFF2",
-    "usage": "Upieczone ciasto czekoladowe",
-    "label": "Upieczone ciasto czekoladowe",
-    "dimensions": "695x860",
-    "assignments": [
-      {
-        "recipeId": "pl80-77",
-        "stepIndex": 3,
-        "deviceKind": "OVEN",
-        "match": "Przełóż ciasto do formy i piecz około 40 minut. Środek może pozostać lekko wilgotny. Ostudź przed krojeniem."
       }
     ]
   },
