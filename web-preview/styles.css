@@ -61,7 +61,9 @@ h1{font-size:clamp(36px,3.7vw,54px);line-height:1.01;margin-top:13px;max-width:8
 .search-box{color:var(--muted);width:clamp(270px,28vw,440px)}
 .search-box input{width:100%;min-width:0;background:none;border:none;outline:0}
 .toolbar,.recipe-list,.stat-strip,.variant-row{display:grid;gap:16px}
-.toolbar{grid-template-columns:repeat(4,minmax(0,1fr));margin:18px 0}
+.toolbar{grid-template-columns:repeat(3,minmax(0,1fr));margin:18px 0}
+#protein-help{grid-column:1/-1;color:var(--muted);line-height:1.45}
+#protein-note:empty{display:none}
 input,select{min-width:0;max-width:100%;border:1px solid #bdcfc5;background:white;padding:10px;border-radius:12px}
 .select-wrap,.control-field{display:grid;gap:6px;font-size:14px;min-width:0;font-weight:600}
 .select-wrap select,.control-field select{font-weight:400;width:100%}
@@ -326,6 +328,7 @@ body:has(#photo-idea[open]){overflow:hidden}
 #stock-status:not(:empty){padding:12px 16px;background:var(--mint);border-radius:16px;margin-top:10px}
 #stock-status button{margin-left:8px}
 .match-card span,.match-card small{font-size:16px}
+@media(max-width:540px){.toolbar{grid-template-columns:1fr}}
 @media(max-width:390px){.intro .primary-button{padding-inline:10px;font-size:14px;gap:4px}.feature-controls{gap:4px}.feature-controls button{width:40px;height:40px}}
 #timer-confirm form{display:flex;flex-wrap:wrap;gap:12px}
 .detail-body .recipe-controls{margin-top:8px}

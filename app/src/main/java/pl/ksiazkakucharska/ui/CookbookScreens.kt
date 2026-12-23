@@ -68,6 +68,13 @@ import pl.ksiazkakucharska.domain.catalog.MediaUsageStatus
 import pl.ksiazkakucharska.domain.catalog.PreparationDevice
 import pl.ksiazkakucharska.domain.catalog.PreparationVariant
 import pl.ksiazkakucharska.domain.catalog.Recipe
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
+import kotlin.math.roundToInt
+import pl.ksiazkakucharska.domain.nutrition.proteinPerServing
+import pl.ksiazkakucharska.domain.nutrition.sourceProteinPerServing
+import pl.ksiazkakucharska.domain.catalog.EnergyFilter
+import pl.ksiazkakucharska.domain.catalog.ProteinFilter
 import pl.ksiazkakucharska.domain.catalog.RecipeCatalogFilters
 import pl.ksiazkakucharska.domain.catalog.RecipeCategory
 import pl.ksiazkakucharska.domain.catalog.PreparationVerification
@@ -113,6 +120,7 @@ internal fun CatalogScreen(
         }
     }
     val index = remember(collection) { CatalogIndex(collection) }
+    LaunchedEffect(index) { withContext(Dispatchers.Default) { index.prepareNutrition() } }
     val results = remember(index, filters, search) { index.find(filters, search) }
     val active = filters != RecipeCatalogFilters() || search.isNotBlank()
     fun update(next: RecipeCatalogFilters) {
@@ -224,7 +232,7 @@ internal fun CatalogScreen(
                       }
                     }
                     Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-                        val summary = (filters.cuisines.map { it.label } + listOfNotNull(filters.category?.label, filters.device?.label, filters.maximumMinutes?.let { "do $it min" })).joinToString(" · ")
+                        val summary = (filters.cuisines.map { it.label } + listOfNotNull(filters.category?.label, filters.device?.label, filters.maximumMinutes?.let { "do $it min" }, filters.protein?.label, filters.energy?.label)).joinToString(" · ")
                         Text((summary.ifEmpty { if (showFavoritesOnly) "Ulubione" else if (active) "Wyniki" else "Co dziś gotujemy?" }) + " (${results.size})",
                             Modifier.weight(1f), fontFamily = FontFamily.Serif, fontWeight = FontWeight.Bold, style = MaterialTheme.typography.titleLarge)
                         if (active) TextButton({ focus.clearFocus(); search = ""; update(RecipeCatalogFilters()) }) { Text("Wyczyść") }
@@ -236,7 +244,7 @@ internal fun CatalogScreen(
                     if (showFavoritesOnly && favorites.isEmpty()) "Dotknij serca przy przepisie, żeby go tu zapisać." else "Zmień filtry lub wpisz inną nazwę.")
             }
             items(results, key = { it.id }) { recipe ->
-                RecipeCard(recipe, recipe.id in favorites, { focus.clearFocus(); onOpen(recipe, filters.device) }, { onFavorite(recipe.id) })
+                RecipeCard(recipe, recipe.id in favorites, filters.protein != null, { focus.clearFocus(); onOpen(recipe, filters.device) }, { onFavorite(recipe.id) })
             }
         }
         val scrolled by remember(state) { androidx.compose.runtime.derivedStateOf { state.firstVisibleItemIndex > 0 } }
@@ -271,6 +279,14 @@ private fun FilterDialog(index: CatalogIndex, current: RecipeCatalogFilters, sea
                     FilterGroup("Ile masz czasu?", listOf(15, 30, 45, 60).map { Triple(it, "$it min", count(draft.copy(maximumMinutes = it))) }, setOfNotNull(draft.maximumMinutes)) { minutes ->
                         draft = draft.copy(maximumMinutes = minutes.takeUnless { draft.maximumMinutes == it })
                     }
+                    FilterGroup("Białko w porcji", ProteinFilter.entries.map { Triple(it, it.label, count(draft.copy(protein = it))) }, setOfNotNull(draft.protein)) { protein ->
+                        draft = draft.copy(protein = protein.takeUnless { draft.protein == it })
+                    }
+                    Text("W daniach wysokobiałkowych co najmniej 20% energii pochodzi z białka. Dla „Źródła białka” próg wynosi 12%. Szacunki obejmują rozpoznane składniki.",
+                        style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    FilterGroup("Kalorie na porcję", EnergyFilter.entries.map { Triple(it, it.label, count(draft.copy(energy = it))) }, setOfNotNull(draft.energy)) { energy ->
+                        draft = draft.copy(energy = energy.takeUnless { draft.energy == it })
+                    }
                     FilterGroup("Urządzenie", index.devices.map { Triple(it, it.label, count(draft.copy(device = it))) }, setOfNotNull(draft.device)) { device ->
                         draft = draft.copy(device = device.takeUnless { draft.device == it })
                     }
@@ -285,7 +301,7 @@ private fun FilterDialog(index: CatalogIndex, current: RecipeCatalogFilters, sea
                 Row(Modifier.padding(top = 10.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                     TextButton({ draft = RecipeCatalogFilters() }) { Text("Wyczyść") }
                     if (scroll.canScrollForward) TextButton({
-                        scope.launch { scroll.animateScrollTo(scroll.maxValue) }
+                        scope.launch { scroll.animateScrollTo((scroll.value + scroll.viewportSize * 4 / 5).coerceAtMost(scroll.maxValue)) }
                     }, Modifier.semantics { contentDescription = "Pokaż dalsze filtry" }) {
                         Text(if (windowSizeDp().width < 490.dp) "↓" else "Więcej ↓")
                     }
@@ -312,7 +328,7 @@ private fun <T> FilterGroup(title: String, entries: List<Triple<T, String, Int>>
 }
 
 @Composable
-private fun RecipeCard(recipe: Recipe, favorite: Boolean, onOpen: () -> Unit, onFavorite: () -> Unit) {
+private fun RecipeCard(recipe: Recipe, favorite: Boolean, showProtein: Boolean, onOpen: () -> Unit, onFavorite: () -> Unit) {
     Card(
         onClick = onOpen, modifier = Modifier.fillMaxWidth(),
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
@@ -332,10 +348,17 @@ private fun RecipeCard(recipe: Recipe, favorite: Boolean, onOpen: () -> Unit, on
                 Text("· " + recipe.preparationVariants.map { it.device.label }.distinct().joinToString(), style = MaterialTheme.typography.bodyMedium,
                     maxLines = 1, overflow = TextOverflow.Ellipsis, color = MaterialTheme.colorScheme.onSurfaceVariant)
             }
-            Text(remember(recipe) { calorieLabel(recipe) }, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.primary)
+            Text(remember(recipe, showProtein) {
+                val protein = if (showProtein) recipe.proteinLabel() else null
+                listOfNotNull(calorieLabel(recipe), protein).joinToString(" · ")
+            }, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.primary)
             if (recipe.photo() == null) Text("Brak zdjęcia", style = MaterialTheme.typography.bodySmall)
         }
     }
+}
+
+private fun Recipe.proteinLabel(useSource: Boolean = true): String? = proteinPerServing(useSource)?.takeIf { it >= 0.5 }?.let {
+    "≈ ${it.roundToInt()} g białka"
 }
 
 private val sourceEnergy = Regex("""(\d+)\s*kcal\s*/\s*100\s*g\b""", RegexOption.IGNORE_CASE)
@@ -405,6 +428,7 @@ internal fun RecipeDetailsScreen(
         val hasManualWeight = ingredientWeights.values.any { it.replace(',', '.').toBigDecimalOrNull()?.let { value -> value > BigDecimal.ZERO } == true }
         val sourceKcalFallback = recipe.sourceKcalPerServing.takeIf { !hasManualWeight }
         val displayedKcalPerServing = calorieEstimate.kcalPerServing ?: sourceKcalFallback
+        val protein = calorieRecipe.proteinLabel(useSource = !hasManualWeight)
         val hasPieceWeight = recipe.ingredients.mapIndexed { index, ingredient ->
             ingredient.unit == IngredientUnit.PIECE && ingredientWeights[index]?.replace(',', '.')?.toBigDecimalOrNull()?.let { it > BigDecimal.ZERO } == true
         }.any { it }
@@ -414,6 +438,11 @@ internal fun RecipeDetailsScreen(
             style = MaterialTheme.typography.titleMedium,
             color = MaterialTheme.colorScheme.primary,
         )
+        if (protein != null) {
+            val basis = if (!hasManualWeight && recipe.sourceProteinPerServing() != null) "według źródła." else "z rozpoznanych składników. Pomijamy dodatki opcjonalne."
+            Text("$protein na porcję $basis",
+                style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        }
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
             Text("Liczba osób", style = MaterialTheme.typography.titleMedium)
             OutlinedButton(onClick = { onServings(servingCount - 1); ready = arrayListOf() }, enabled = servingCount > 1,

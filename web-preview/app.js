@@ -239,10 +239,21 @@ function setView(next) {
 const searchKey = text => text.toLocaleLowerCase('pl').replaceAll('ł','l').normalize('NFD').replace(/\p{Mn}+/gu,'').replace(/air[ -]+fryer/g,'airfryer').trim();
 const searchWords = new WeakMap();
 const mealKeywords = {'Śniadania':'śniadanie','Dania główne':'obiady','Kolacje':'kolacja kolację','Przekąski':'przekąska przekąskę'};
+function matchesNutrition(recipe, {protein, energy}) {
+  if ((protein || energy) && recipe.needsNutritionReview) return false;
+  const {kcalPerServing:kcal, proteinPerServing:grams} = recipe;
+  if (energy) {
+    if (!(kcal > 0) || energy !== (kcal <= 400 ? 'light' : kcal <= 600 ? 'medium' : 'large')) return false;
+  }
+  if (!protein) return true;
+  if (!(grams > 0) || !Number.isFinite(grams) || (kcal != null && grams * 4 > kcal)) return false;
+  if (protein === 'grams25') return grams >= 25;
+  return kcal > 0 && grams * 400 >= kcal * (protein === 'high' ? 20 : 12);
+}
 function recipeMatches(recipe, tokens, filters) {
   const {cuisine, category, device, time:maxTime} = filters;
   if (!searchWords.has(recipe)) searchWords.set(recipe,searchKey([recipe.title, recipe.category, mealKeywords[recipe.category], recipe.description, ...recipe.cuisines, ...recipe.preparationVariants.map(deviceLabel), ...recipe.ingredients.map(i=>i.name)].join(' ')));
-  return tokens.every(token=>searchWords.get(recipe).includes(token)) &&
+  return matchesNutrition(recipe,filters) && tokens.every(token=>searchWords.get(recipe).includes(token)) &&
     (!cuisine || recipe.cuisines.includes(cuisine)) && (!category || recipe.category === category) &&
     (!device || recipe.preparationVariants.some(v => deviceLabel(v) === device)) && (!maxTime || totalMinutes(recipe) <= maxTime);
 }
@@ -271,7 +282,7 @@ function renderRecipes() {
   const activeFilters = controls.filter(s=>s.value).map(s=>s.selectedOptions[0].dataset.label);
   $('#result-count').textContent = activeFilters.length ? activeFilters.join(' · ')+' ('+list.length+')' : 'Wyniki: ' + list.length;
   $('#show-results').textContent = 'Pokaż wyniki (' + list.length + ')';
-  $('#recipe-list').innerHTML = list.length ? list.map(recipe => recipeCard(recipe)).join('') : `<div class="utility-empty">Nie znaleziono dań. Zmień filtry albo wpisz inną nazwę składnika.</div>`;
+  $('#recipe-list').innerHTML = list.length ? list.map(recipe => recipeCard(recipe, filters.protein)).join('') : `<div class="utility-empty">Nie znaleziono dań. Zmień filtry albo wpisz inną nazwę składnika.</div>`;
   if (!detailOpen && !list.some(recipe => recipe.id === selectedId)) selectedId = null;
   if (detailOpen && selectedId) renderDetail(currentRecipe()); else $('#detail-panel').innerHTML = '<div class="detail-loading">Wybierz inny filtr, aby zobaczyć przepisy.</div>';
   syncDetailLayout();
@@ -318,7 +329,8 @@ window.addEventListener('popstate', () => {
   }
   if (detailOpen) { detailOpen = false; detailHistoryState = false; syncDetailLayout(); }
 });
-function recipeCard(recipe) {
+function recipeCard(recipe, showProtein) {
+  const protein = showProtein ? '<span>≈ '+Math.round(recipe.proteinPerServing)+' g białka</span>' : '';
   const initial = recipe.title.trim().charAt(0);
   const photo = recipePhoto(recipe);
   const liveTotal = estimateLiveCalories(recipe, 1, {});
@@ -329,7 +341,7 @@ function recipeCard(recipe) {
       <span class="recipe-art">${photo ? `<img src="${photo}" alt="" loading="lazy">` : escapeHTML(initial)}</span>
       <span class="recipe-card-copy"><span class="recipe-meta">${escapeHTML(cuisines)} · ${escapeHTML(recipe.category)}</span>
       <strong>${escapeHTML(recipe.title)}</strong>
-      <span class="recipe-mini-stats"><span>${icon('Clock')}${totalMinutes(recipe)} min</span><span>${icon('Fire')}${kcal}</span></span></span>
+      <span class="recipe-mini-stats"><span>${icon('Clock')}${totalMinutes(recipe)} min</span><span>${icon('Fire')}${kcal}</span>${protein}</span></span>
     </button>
     <button class="favorite-button ${favorites.has(recipe.id) ? 'active' : ''}" data-favorite="${escapeHTML(recipe.id)}" aria-label="${favorites.has(recipe.id) ? 'Usuń z' : 'Dodaj do'} ulubionych" aria-pressed="${favorites.has(recipe.id)}">${icon('Heart')}</button>
   </article>`;
@@ -388,7 +400,7 @@ function renderDetail(recipe) {
     <div class="verification">${escapeHTML(verification)}${variant?.deviceModel ? ` · ${escapeHTML(variant.deviceModel)}` : ''}${variant?.temperatureCelsius ? ` · ${variant.temperatureCelsius}°C` : ''}</div>${variant?.settings?.length ? `<div class="setting-list">${variant.settings.map(s => `<span>${escapeHTML(s.name)}: <b>${escapeHTML(s.value)}</b></span>`).join('')}</div>` : ''}<p class="weight-note" id="weight-time-note">${escapeHTML(weightTimeNote)}</p></section>
     ${recipe.id==='pl50-42' ? '<p class="weight-note">Około 190 min łącznie · pieczenie 2 × 25 min · studzenie budyniu 60 min · chłodzenie ciasta 30 min</p>' : ''}
     <div class="stat-strip"><div class="stat"><strong>${servings || recipe.servings}</strong><span>OSOBY</span></div><div class="stat"><strong>${recipe.id==='pl50-42'?140:recipe.preparationMinutes} min</strong><span>${recipe.id==='pl50-42'?'POZA PIECZENIEM':'PRZYGOT.'}</span></div><div class="stat"><strong>${recipe.id==='pl50-42'?'2 × 25':cookDuration} min</strong><span>${recipe.id==='pl50-42'?'PIECZENIE':'GOTOWANIE*'}</span></div><div class="stat"><strong>${baseDuration} min</strong><span>BAZOWO</span></div></div>
-    <div class="calorie-note"><strong>${displayedKcalTotal == null ? sourceEnergy(recipe) || 'Wpisz masę brakujących składników, aby oszacować kcal' : `≈ ${fmt(Math.round(displayedKcalTotal/(servings||recipe.servings)))} kcal / osobę · ${fmt(Math.round(displayedKcalTotal))} kcal łącznie`}</strong><small>${displayedKcalTotal == null && sourceEnergy(recipe) ? escapeHTML(recipe.calorieBasis) : sourceKcalFallback != null ? `Orientacyjna wartość na podstawie źródła: ${escapeHTML(recipe.calorieBasis || 'zapisana w katalogu')}` : 'Szacunek z typowych wartości i mas składników; zmienia się po wpisaniu aktualnej masy'}</small></div>
+    <div class="calorie-note"><strong>${displayedKcalTotal == null ? sourceEnergy(recipe) || 'Wpisz masę brakujących składników, aby oszacować kcal' : `≈ ${fmt(Math.round(displayedKcalTotal/(servings||recipe.servings)))} kcal / osobę · ${fmt(Math.round(displayedKcalTotal))} kcal łącznie`}</strong><small>${displayedKcalTotal == null && sourceEnergy(recipe) ? escapeHTML(recipe.calorieBasis) : sourceKcalFallback != null ? `Orientacyjna wartość na podstawie źródła: ${escapeHTML(recipe.calorieBasis || 'zapisana w katalogu')}` : 'Szacunek z typowych wartości i mas składników; zmienia się po wpisaniu aktualnej masy'}</small><small id="protein-note">${proteinNote(recipe, scale, ingredientWeights)}</small></div>
     <section class="detail-section"><h4>Składniki <small class="serving-caption">· liczba porcji ${servings || recipe.servings}</small></h4><p class="weight-note">Zaznacz przygotowane produkty. Zakupy uwzględniają zapasy ze spiżarni, niezależnie od zaznaczeń.</p><label class="toggle-weight"><input type="checkbox" id="toggle-weights" ${showWeights ? "checked" : ""}>Chcę wpisać dokładne masy</label><p class="weight-note">Dla składnika na sztuki wpisz masę jadalnej części jednej sztuki, bez kości i opakowania. Dla pozostałych podaj łączną masę jadalną w gramach.</p><ul class="ingredient-list">${ingredients}</ul></section>
     <section class="detail-section"><h4>Przygotowanie</h4><ol class="step-list">${steps}</ol></section>
     <details class="recipe-more"><summary>Uwagi i źródła</summary>
@@ -400,10 +412,55 @@ function renderDetail(recipe) {
 }
 
 const nutritionKeys = Object.keys(window.CATALOG_RULES.refs).sort((a,b)=>b.length-a.length);
+function ingredientKey(name) {
+  return name.trim().toLowerCase().replace(/ł/g,'l').normalize('NFD').replace(/\p{Mn}/gu,'').replace(/\s+/g,' ');
+}
+function sourceProteinPerServing(recipe) {
+  const match = /^.+?: (?:szacunkowo )?(\d+) kcal na [^.;\n]{1,60}?[,;] (?:z |w tym |autor podaje )?(\d+(?:[,.]\d+)?) g białka\b/u.exec(recipe.calorieBasis || '');
+  if (!match || Number(match[1]) !== recipe.sourceKcalPerServing) return null;
+  const grams = Number(match[2].replace(',','.'));
+  return grams > 0 ? grams : null;
+}
+function needsNutritionReview(recipe) {
+  return /przeliczenia przed użyciem|przeliczyć z masy odsączonej/.test(recipe.calorieBasis);
+}
+function estimateProtein(recipe, scale = 1, weights = {}) {
+  if (!Object.values(weights).some(value => Number(value)>0)) {
+    const source = sourceProteinPerServing(recipe);
+    if (source != null) return source;
+    if (needsNutritionReview(recipe)) return null;
+  }
+  const table = window.CATALOG_RULES.protein;
+  let total = 0;
+  for (const [index,item] of recipe.ingredients.entries()) {
+    if (item.optional) continue;
+    const name = ingredientKey(item.name);
+    const dry = !recipe.isUserCreated && ((recipe.id === 'indian-red-lentil-dal' && name === 'soczewica czerwona') ||
+      (recipe.id === 'indian-makhani-dhal-01' && name === 'czarna soczewica'));
+    const ref = table[dry ? 'soczewica sucha' : name];
+    if (!ref) continue;
+    const qty = item.quantity == null ? null : Number(item.quantity) * scale;
+    const override = Number(weights[index]);
+    let mass = 0;
+    if (Number.isFinite(override) && override > 0) mass = override * (item.unit === 'szt.' ? qty ?? 1 : 1);
+    else if (item.unit === 'g' || (ref.liquid && item.unit === 'ml')) mass = qty;
+    else if (item.unit === 'kg' || (ref.liquid && item.unit === 'l')) mass = qty * 1000;
+    else if (item.unit === 'szt.' || (item.unit === 'kromka' && ref.piece === 40)) mass = qty * ref.piece;
+    total += mass * ref.grams / 100;
+  }
+  const grams = total / (recipe.servings * scale);
+  return Number.isFinite(grams) && grams > 0 ? grams : null;
+}
+function proteinNote(recipe, scale, weights) {
+  const grams = estimateProtein(recipe, scale, weights);
+  const source = !Object.values(weights).some(value => Number(value)>0) && sourceProteinPerServing(recipe) != null;
+  const basis = source ? 'według źródła.' : 'z rozpoznanych składników. Pomijamy dodatki opcjonalne.';
+  return grams >= 0.5 ? '≈ '+Math.round(grams)+' g białka na porcję '+basis : '';
+}
 function withCatalogCalories(recipe) {
   const live = estimateLiveCalories(recipe, 1, {});
   const fallback = recipe.sourceKcalPerServing;
-  return {...recipe, kcalPerServing:live == null ? fallback : Math.round(live/recipe.servings),
+  return {...recipe, needsNutritionReview:live == null && needsNutritionReview(recipe), proteinPerServing:estimateProtein(recipe), kcalPerServing:live == null ? fallback : Math.round(live/recipe.servings),
     totalKcal:live == null ? (fallback == null ? null : fallback * recipe.servings) : Math.round(live)};
 }
 function estimateLiveCalories(recipe, scale, weights = ingredientWeights) {
@@ -412,7 +469,7 @@ function estimateLiveCalories(recipe, scale, weights = ingredientWeights) {
   for (const [index,item] of recipe.ingredients.entries()) {
     if (item.optional) continue;
     if (item.preparation === 'do głębokiego smażenia') return null;
-    const folded = item.name.trim().toLowerCase().replace(/ł/g,'l').normalize('NFD').replace(/\p{Mn}/gu,'').replace(/\s+/g,' ');
+    const folded = ingredientKey(item.name);
     const name=(Object.hasOwn(aliases,folded) ? aliases[folded] : folded).replace(/,/g,' ');
     const ref=refs[nutritionKeys.find(key=>(' '+name+' ').includes(' '+key+' '))];
     if (!ref) return null;
@@ -929,8 +986,9 @@ document.addEventListener('keydown', event => {
   if ($('dialog[open]')) return;
   if (event.key === 'Escape') { if (!$('#cook-modal').classList.contains('hidden')) closeCookMode(); else closeRecipe(); }
 });
-['#search','#cuisine-filter','#category-filter','#device-filter','#time-filter'].forEach(sel => $(sel).addEventListener(sel === '#search' ? 'input' : 'change', renderRecipes));
-$('#clear-filters').addEventListener('click', () => { $('#search').value=''; $('#cuisine-filter').value=''; $('#category-filter').value=''; $('#device-filter').value=''; $('#time-filter').value=''; renderRecipes(); });
+$('#search').addEventListener('input', renderRecipes);
+$$('#filters select').forEach(select => select.addEventListener('change', renderRecipes));
+$('#clear-filters').addEventListener('click', () => { $('#search').value=''; $$('#filters select').forEach(select => select.value=''); renderRecipes(); });
 $('#browse-button').addEventListener('click', () => {
   if (detailOpen || view !== 'recipes') setView('recipes');
   $('#workspace').scrollIntoView();
@@ -962,6 +1020,8 @@ function updateCalorieNote() {
   if(calorieBasis && shown==null && sourceEnergy(recipe)) calorieBasis.textContent=recipe.calorieBasis;
   else if(calorieBasis&&sourceFallback!=null) calorieBasis.textContent=`Orientacyjna wartość na podstawie źródła: ${recipe.calorieBasis||'zapisana w katalogu'}`;
   else if(calorieBasis) calorieBasis.textContent='Szacunek z typowych wartości i mas składników; zmienia się po wpisaniu aktualnej masy';
+  const protein=$('#protein-note');
+  if (protein) protein.textContent=proteinNote(recipe,scale,ingredientWeights);
   const note=$('#weight-time-note');
   if (note) note.textContent = timeNote(recipe, selectedVariant(recipe));
 }

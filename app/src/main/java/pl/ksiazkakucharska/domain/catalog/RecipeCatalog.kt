@@ -1,6 +1,9 @@
 package pl.ksiazkakucharska.domain.catalog
 
 import java.math.BigDecimal
+import pl.ksiazkakucharska.domain.nutrition.estimateCalories
+import pl.ksiazkakucharska.domain.nutrition.proteinPerServing
+import pl.ksiazkakucharska.domain.nutrition.needsNutritionReview
 
 /** Broad browse dimensions. A recipe may belong to more than one cuisine. */
 enum class RecipeCategory(val label: String) {
@@ -59,12 +62,37 @@ enum class MediaUsageStatus(val label: String) {
     UNVERIFIED("Prawa do sprawdzenia"),
 }
 
+enum class ProteinFilter(val label: String) {
+    HIGH("Wysokobiałkowe"),
+    SOURCE("Źródło białka"),
+    GRAMS_25("Min. 25 g białka");
+
+    fun matches(grams: Double?, kcal: Int?): Boolean {
+        if (grams == null || grams <= 0 || !grams.isFinite()) return false
+        if (kcal != null && grams * 4 > kcal) return false
+        if (this == GRAMS_25) return grams >= 25
+        if (kcal == null || kcal <= 0) return false
+        // EU 1924/2006, Annex. Compare before rounding grams for display.
+        return grams * 400 >= kcal.toDouble() * (if (this == HIGH) 20 else 12)
+    }
+}
+
+enum class EnergyFilter(val label: String, private val range: IntRange) {
+    LIGHT("Do 400 kcal", 1..400),
+    MEDIUM("401–600 kcal", 401..600),
+    LARGE("Ponad 600 kcal", 601..Int.MAX_VALUE);
+
+    fun matches(kcal: Int?) = kcal != null && kcal in range
+}
+
 data class RecipeSummary(
     val id: String,
     val category: RecipeCategory,
     val cuisines: Set<Cuisine>,
     val totalMinutes: Int,
     val devices: Set<PreparationDevice>,
+    val kcalPerServing: Int? = null,
+    val proteinPerServing: Double? = null,
 ) {
     init {
         require(id.isNotBlank()) { "Recipe id cannot be blank" }
@@ -79,6 +107,8 @@ data class RecipeCatalogFilters(
     val cuisines: Set<Cuisine> = emptySet(),
     val device: PreparationDevice? = null,
     val maximumMinutes: Int? = null,
+    val protein: ProteinFilter? = null,
+    val energy: EnergyFilter? = null,
 ) : java.io.Serializable {
     init {
         require(maximumMinutes == null || maximumMinutes >= 0) {
@@ -105,6 +135,18 @@ internal class CatalogIndex(recipes: List<Recipe>) {
         RecipeSummary(recipe.id, recipe.category, recipe.cuisines, recipe.preparationMinutes + recipe.cookingMinutes,
             recipe.preparationVariants.map { it.device }.toSet())
     }
+    private val nutritionalSummaries by lazy {
+        summaries.map { row ->
+            val recipe = byId.getValue(row.id)
+            row.copy(
+                kcalPerServing = estimateCalories(recipe).kcalPerServing ?: recipe.sourceKcalPerServing.takeUnless { recipe.needsNutritionReview() },
+                proteinPerServing = recipe.proteinPerServing(),
+            )
+        }
+    }
+
+    fun prepareNutrition() { nutritionalSummaries }
+
     private val words = recipes.associate { recipe ->
         recipe.id to searchKey(buildString {
             append(recipe.title).append(' ').append(recipe.category.label)
@@ -118,7 +160,8 @@ internal class CatalogIndex(recipes: List<Recipe>) {
 
     fun find(filters: RecipeCatalogFilters, query: String): List<Recipe> {
         val tokens = searchKey(query).split(' ').filter(String::isNotEmpty)
-        return filterRecipes(summaries, filters).filter { row ->
+        val rows = if (filters.protein == null && filters.energy == null) summaries else nutritionalSummaries
+        return filterRecipes(rows, filters).filter { row ->
             tokens.all { it in words.getValue(row.id) }
         }.map { byId.getValue(it.id) }
     }
@@ -132,7 +175,9 @@ fun filterRecipes(
     (filters.category == null || recipe.category == filters.category) &&
         (filters.cuisines.isEmpty() || recipe.cuisines.any(filters.cuisines::contains)) &&
         (filters.device == null || filters.device in recipe.devices) &&
-        (filters.maximumMinutes == null || recipe.totalMinutes <= filters.maximumMinutes)
+        (filters.maximumMinutes == null || recipe.totalMinutes <= filters.maximumMinutes) &&
+        filters.energy?.matches(recipe.kcalPerServing) != false &&
+        filters.protein?.matches(recipe.proteinPerServing, recipe.kcalPerServing) != false
 }
 
 /** Full recipe content is independent of any one appliance variant. */

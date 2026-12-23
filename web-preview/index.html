@@ -49,6 +49,19 @@
           <label class="select-wrap"><span>Rodzaj</span><select id="category-filter" aria-label="Filtruj według rodzaju"><option value="">Wszystkie</option></select></label>
           <label class="select-wrap"><span>Urządzenie</span><select id="device-filter" aria-label="Filtruj według urządzenia"><option value="">Wszystkie</option></select></label>
           <label class="select-wrap time-select"><span>Maks. czas</span><select id="time-filter" aria-label="Maksymalny czas"><option value="">Dowolny</option><option value="15">Do 15 min</option><option value="30">Do 30 min</option><option value="45">Do 45 min</option><option value="60">Do godziny</option></select></label>
+          <label class="select-wrap"><span>Białko w porcji</span>
+            <select id="protein-filter" aria-describedby="protein-help">
+              <option value="">Dowolne</option><option value="high">Wysokobiałkowe</option>
+              <option value="source">Źródło białka</option><option value="grams25">Min. 25 g białka</option>
+            </select>
+          </label>
+          <label class="select-wrap"><span>Kalorie na porcję</span>
+            <select id="energy-filter">
+              <option value="">Dowolne</option><option value="light">Do 400 kcal</option>
+              <option value="medium">401–600 kcal</option><option value="large">Ponad 600 kcal</option>
+            </select>
+          </label>
+          <small id="protein-help">W daniach wysokobiałkowych co najmniej 20% energii pochodzi z białka. Dla „Źródła białka” próg wynosi 12%. Szacunki obejmują rozpoznane składniki.</small>
           <button class="primary-button" id="show-results">Pokaż wyniki</button>
         </div>
 
