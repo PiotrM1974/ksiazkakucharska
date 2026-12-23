@@ -64,7 +64,7 @@ elif mode=='pack':
     if (resources/'bundled.json').read_bytes()!=(updates/'content.json').read_bytes():
         raise ValueError('Run bootstrap before assembling a release')
     with zipfile.ZipFile(apk) as z:
-        for name in ('portion-rules.json','bundled.json'):
+        for name in ('portion-rules.json','bundled.json','macro-rules.json'):
             if z.read(name)!=(resources/name).read_bytes(): raise ValueError('Stale APK resource: '+name)
         for p in assets.glob('*.json'):
             if z.read('assets/'+p.name)!=p.read_bytes(): raise ValueError('Stale APK asset: '+p.name)

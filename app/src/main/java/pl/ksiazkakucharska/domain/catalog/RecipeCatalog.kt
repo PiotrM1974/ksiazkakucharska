@@ -85,6 +85,13 @@ enum class EnergyFilter(val label: String, private val range: IntRange) {
     fun matches(kcal: Int?) = kcal != null && kcal in range
 }
 
+enum class DailyGoal(val kcal: Int) {
+    KCAL_1800(1800), KCAL_2000(2000), KCAL_2200(2200), KCAL_2400(2400);
+
+    val mealLimit get() = kcal / 3
+    fun matches(perServing: Int?) = perServing != null && perServing in 1..mealLimit
+}
+
 data class RecipeSummary(
     val id: String,
     val category: RecipeCategory,
@@ -109,6 +116,7 @@ data class RecipeCatalogFilters(
     val maximumMinutes: Int? = null,
     val protein: ProteinFilter? = null,
     val energy: EnergyFilter? = null,
+    val dailyGoal: DailyGoal? = null,
 ) : java.io.Serializable {
     init {
         require(maximumMinutes == null || maximumMinutes >= 0) {
@@ -160,10 +168,12 @@ internal class CatalogIndex(recipes: List<Recipe>) {
 
     fun find(filters: RecipeCatalogFilters, query: String): List<Recipe> {
         val tokens = searchKey(query).split(' ').filter(String::isNotEmpty)
-        val rows = if (filters.protein == null && filters.energy == null) summaries else nutritionalSummaries
-        return filterRecipes(rows, filters).filter { row ->
+        val rows = if (filters.protein == null && filters.energy == null && filters.dailyGoal == null) summaries else nutritionalSummaries
+        val hits = filterRecipes(rows, filters).filter { row ->
             tokens.all { it in words.getValue(row.id) }
-        }.map { byId.getValue(it.id) }
+        }
+        val ordered = if (filters.dailyGoal == null) hits else hits.sortedByDescending { it.kcalPerServing }
+        return ordered.map { byId.getValue(it.id) }
     }
 }
 
@@ -176,6 +186,7 @@ fun filterRecipes(
         (filters.cuisines.isEmpty() || recipe.cuisines.any(filters.cuisines::contains)) &&
         (filters.device == null || filters.device in recipe.devices) &&
         (filters.maximumMinutes == null || recipe.totalMinutes <= filters.maximumMinutes) &&
+        filters.dailyGoal?.matches(recipe.kcalPerServing) != false &&
         filters.energy?.matches(recipe.kcalPerServing) != false &&
         filters.protein?.matches(recipe.proteinPerServing, recipe.kcalPerServing) != false
 }

@@ -33,18 +33,45 @@ test('nutrition boundaries, missing energy and impossibly high protein', () => {
   }
 });
 
-test('protein measurements exclude extras, unknowns, stock and incompatible units', () => {
-  const r={servings:2,ingredients:[
+test('protein measurements use broth values and exclude extras and incompatible units', () => {
+  const r={servings:2,isUserCreated:true,ingredients:[
     {name:'PIERS Z KURCZAKA',unit:'kg',quantity:0.2},
     {name:'Jajka',unit:'szt.',quantity:2},
     {name:'Bulion wołowy',unit:'g',quantity:500},
     {name:'Wołowina',unit:'l',quantity:1},
     {name:'Ser feta',unit:'g',quantity:200,optional:true}
   ]};
-  assert.equal(env.estimateProtein(r),27.75);
-  assert.equal(env.estimateProtein(r,2),27.75);
-  assert.equal(env.estimateProtein(r,1,{1:60}),29);
-  assert.equal(env.estimateProtein({...r,ingredients:r.ingredients.slice(2)}),null);
+  assert.equal(env.estimateProtein(r),29.35);
+  assert.equal(env.estimateProtein(r,2),29.35);
+  assert.equal(env.estimateProtein(r,1,{1:60}),30.6);
+  assert.equal(env.estimateProtein({...r,ingredients:r.ingredients.slice(3)}),null);
+});
+
+test('daily target splits into three portions with no rounding over budget', () => {
+  for (const [daily,limit] of Object.entries({1800:600,2000:666,2200:733,2400:800})) {
+    assert.equal(env.matchesNutrition({kcalPerServing:limit},{daily}),true);
+    assert.equal(env.matchesNutrition({kcalPerServing:limit+1},{daily}),false);
+    assert.equal(env.matchesNutrition({kcalPerServing:null},{daily}),false);
+    assert.equal(env.matchesNutrition({kcalPerServing:200,needsNutritionReview:true},{daily}),false);
+  }
+  assert.deepEqual(find({daily:'1800',energy:'large'}),[]);
+  assert.ok(find({daily:'2000',energy:'large',protein:'high'}).length);
+});
+
+test('each recipe has per-serving macros, with weight changes and frying accounted for', () => {
+  for (const r of catalog) {
+    const m=env.estimateMacros(r);
+    assert.ok(m && !m.missing,r.id);
+    assert.ok([m.protein,m.fat,m.carbs].every(n=>Number.isFinite(n) && n>=0),r.id);
+    assert.deepEqual(env.estimateMacros(r,2),m,r.id);
+    assert.match(env.macroPanel(r,1,{},r.kcalPerServing),/Białko.*Tłuszcz.*Węglowodany/,r.id);
+  }
+  assert.ok(env.estimateMacros(catalog.find(r=>r.id==='pl50-47')).fat<40);
+  const egg={servings:1,ingredients:[{name:'Jajko',unit:'szt.',quantity:1}]};
+  const m=env.estimateMacros(egg,1,{0:100});
+  assert.equal(m.protein,12.5);
+  assert.equal(m.carbs,0.72);
+  assert.equal(m.fat,9.51);
 });
 
 test('catalog results respect active filters and source data', () => {

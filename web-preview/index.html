@@ -61,6 +61,14 @@
               <option value="medium">401–600 kcal</option><option value="large">Ponad 600 kcal</option>
             </select>
           </label>
+          <label class="select-wrap"><span>Cel dzienny · 3 posiłki</span>
+            <select id="daily-filter" aria-describedby="daily-help">
+              <option value="">Dowolny</option>
+              <option value="1800">1800 kcal dziennie</option><option value="2000">2000 kcal dziennie</option>
+              <option value="2200">2200 kcal dziennie</option><option value="2400">2400 kcal dziennie</option>
+            </select>
+          </label>
+          <small id="daily-help" aria-live="polite">Każdy posiłek ma do jednej trzeciej dziennego limitu.</small>
           <small id="protein-help">W daniach wysokobiałkowych co najmniej 20% energii pochodzi z białka. Dla „Źródła białka” próg wynosi 12%. Szacunki obejmują rozpoznane składniki.</small>
           <button class="primary-button" id="show-results">Pokaż wyniki</button>
         </div>

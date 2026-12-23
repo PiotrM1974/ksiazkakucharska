@@ -72,7 +72,9 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import kotlin.math.roundToInt
 import pl.ksiazkakucharska.domain.nutrition.proteinPerServing
-import pl.ksiazkakucharska.domain.nutrition.sourceProteinPerServing
+import pl.ksiazkakucharska.domain.nutrition.macrosPerServing
+import pl.ksiazkakucharska.domain.nutrition.ServingMacros
+import pl.ksiazkakucharska.domain.catalog.DailyGoal
 import pl.ksiazkakucharska.domain.catalog.EnergyFilter
 import pl.ksiazkakucharska.domain.catalog.ProteinFilter
 import pl.ksiazkakucharska.domain.catalog.RecipeCatalogFilters
@@ -232,7 +234,7 @@ internal fun CatalogScreen(
                       }
                     }
                     Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-                        val summary = (filters.cuisines.map { it.label } + listOfNotNull(filters.category?.label, filters.device?.label, filters.maximumMinutes?.let { "do $it min" }, filters.protein?.label, filters.energy?.label)).joinToString(" · ")
+                        val summary = (filters.cuisines.map { it.label } + listOfNotNull(filters.category?.label, filters.device?.label, filters.maximumMinutes?.let { "do $it min" }, filters.protein?.label, filters.energy?.label, filters.dailyGoal?.let { "${it.kcal} kcal dziennie · do ${it.mealLimit} kcal na posiłek" })).joinToString(" · ")
                         Text((summary.ifEmpty { if (showFavoritesOnly) "Ulubione" else if (active) "Wyniki" else "Co dziś gotujemy?" }) + " (${results.size})",
                             Modifier.weight(1f), fontFamily = FontFamily.Serif, fontWeight = FontWeight.Bold, style = MaterialTheme.typography.titleLarge)
                         if (active) TextButton({ focus.clearFocus(); search = ""; update(RecipeCatalogFilters()) }) { Text("Wyczyść") }
@@ -283,6 +285,14 @@ private fun FilterDialog(index: CatalogIndex, current: RecipeCatalogFilters, sea
                         draft = draft.copy(protein = protein.takeUnless { draft.protein == it })
                     }
                     Text("W daniach wysokobiałkowych co najmniej 20% energii pochodzi z białka. Dla „Źródła białka” próg wynosi 12%. Szacunki obejmują rozpoznane składniki.",
+                        style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    FilterGroup("Cel dzienny · 3 posiłki", DailyGoal.entries.map {
+                        Triple(it, "${it.kcal} kcal", count(draft.copy(dailyGoal = it)))
+                    }, setOfNotNull(draft.dailyGoal)) { goal ->
+                        draft = draft.copy(dailyGoal = goal.takeUnless { draft.dailyGoal == it })
+                    }
+                    Text(draft.dailyGoal?.let { "Do ${it.mealLimit} kcal na posiłek. Najbliższe limitowi dania są na początku listy." }
+                        ?: "Każdy posiłek ma do jednej trzeciej dziennego limitu.",
                         style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                     FilterGroup("Kalorie na porcję", EnergyFilter.entries.map { Triple(it, it.label, count(draft.copy(energy = it))) }, setOfNotNull(draft.energy)) { energy ->
                         draft = draft.copy(energy = energy.takeUnless { draft.energy == it })
@@ -357,8 +367,37 @@ private fun RecipeCard(recipe: Recipe, favorite: Boolean, showProtein: Boolean, 
     }
 }
 
-private fun Recipe.proteinLabel(useSource: Boolean = true): String? = proteinPerServing(useSource)?.takeIf { it >= 0.5 }?.let {
+private fun Recipe.proteinLabel(): String? = proteinPerServing()?.takeIf { it >= 0.5 }?.let {
     "≈ ${it.roundToInt()} g białka"
+}
+
+@Composable
+private fun MacroPanel(macros: ServingMacros, kcal: Int?) {
+    Surface(Modifier.fillMaxWidth(), shape = RoundedCornerShape(18.dp),
+        color = MaterialTheme.colorScheme.primaryContainer.copy(alpha = 0.45f)) {
+        Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+            Text("Makroskładniki na porcję", style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold)
+            FlowRow(horizontalArrangement = Arrangement.spacedBy(22.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                listOf("Białko" to macros.protein, "Tłuszcz" to macros.fat, "Węglowodany" to macros.carbs).forEach { (name, grams) ->
+                    Column {
+                        Text(name, style = MaterialTheme.typography.bodySmall)
+                        val value = (grams * 10).roundToInt() / 10.0
+                        Text("${value.toString().replace('.', ',')} g", style = MaterialTheme.typography.titleLarge,
+                            fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.primary)
+                    }
+                }
+            }
+            val note = buildString {
+                append("Szacunek bez błonnika i opcjonalnych dodatków.")
+                if (macros.sourceProtein) append(" Białko według źródła.")
+                if (macros.missing > 0) append(" Pominięte składniki z podaną ilością – ${macros.missing}.")
+                if (kcal != null && kotlin.math.abs(macros.energy - kcal) > kcal * 0.2) {
+                    append(" Z makroskładników wynika ok. ${macros.energy} kcal. Katalog przyjmuje inne wartości dla porcji.")
+                }
+            }
+            Text(note, style = MaterialTheme.typography.bodySmall)
+        }
+    }
 }
 
 private val sourceEnergy = Regex("""(\d+)\s*kcal\s*/\s*100\s*g\b""", RegexOption.IGNORE_CASE)
@@ -428,7 +467,12 @@ internal fun RecipeDetailsScreen(
         val hasManualWeight = ingredientWeights.values.any { it.replace(',', '.').toBigDecimalOrNull()?.let { value -> value > BigDecimal.ZERO } == true }
         val sourceKcalFallback = recipe.sourceKcalPerServing.takeIf { !hasManualWeight }
         val displayedKcalPerServing = calorieEstimate.kcalPerServing ?: sourceKcalFallback
-        val protein = calorieRecipe.proteinLabel(useSource = !hasManualWeight)
+        val macros = remember(recipe, servingCount, ingredientWeights) {
+            val weights = ingredientWeights.mapNotNull { (index, value) ->
+                value.replace(',', '.').toDoubleOrNull()?.takeIf { it.isFinite() && it > 0 }?.let { index to it }
+            }.toMap()
+            recipe.macrosPerServing(servingCount, weights)
+        }
         val hasPieceWeight = recipe.ingredients.mapIndexed { index, ingredient ->
             ingredient.unit == IngredientUnit.PIECE && ingredientWeights[index]?.replace(',', '.')?.toBigDecimalOrNull()?.let { it > BigDecimal.ZERO } == true
         }.any { it }
@@ -438,11 +482,8 @@ internal fun RecipeDetailsScreen(
             style = MaterialTheme.typography.titleMedium,
             color = MaterialTheme.colorScheme.primary,
         )
-        if (protein != null) {
-            val basis = if (!hasManualWeight && recipe.sourceProteinPerServing() != null) "według źródła." else "z rozpoznanych składników. Pomijamy dodatki opcjonalne."
-            Text("$protein na porcję $basis",
-                style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-        }
+        if (macros != null) MacroPanel(macros, displayedKcalPerServing)
+        else Text("Brak danych do obliczenia makroskładników.", style = MaterialTheme.typography.bodySmall)
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
             Text("Liczba osób", style = MaterialTheme.typography.titleMedium)
             OutlinedButton(onClick = { onServings(servingCount - 1); ready = arrayListOf() }, enabled = servingCount > 1,

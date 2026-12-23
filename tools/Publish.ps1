@@ -39,6 +39,7 @@ try {
         }
     }
     New-Item build -ItemType Directory -Force | Out-Null
+    node catalog-staging/export-catalog-rules.js --check
     node --test app/src/test/room-shopping-migration.cjs web-preview/tests/*.test.js > build/test-web.txt
     node catalog-staging/media/check-step-assignment-sync.js
     node catalog-staging/media/check-gallery-order.js

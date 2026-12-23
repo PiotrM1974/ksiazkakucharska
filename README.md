@@ -34,7 +34,7 @@ Wersja 0.2.7 zawiera 411 dań, 419 wariantów i 2260 kroków. Uwzględnia popraw
 [Wersja 0.2.3](docs/airfryer20/README.md) zawiera 341 przepisów, w tym 36 na Airfryera. [Zobacz 20 nowych dań](docs/airfryer20/index.html) wraz ze zdjęciami i czasami pieczenia. W poprzednim wydaniu wprowadzono [130 zdjęć kroków](docs/wersja-0.2.2/galerie.html), minutnik z wyborem czynności i poprawki w spiżarni. [Gotowanie bez przewijania](docs/kroki-0.2.1/README.md) i [ponowny audyt wersji 0.2.0](docs/Ponowny-audyt-0.2.0.html) dokumentują wcześniejsze zmiany. Przed ewentualną dystrybucją sprawdź [status ilustracji](catalog-staging/media/prawa-2026-12-22.md). Prywatna aktualizacja zachowuje podpis istniejącej instalacji.
 
 - Ekran startowy, katalog, szczegóły, tryb gotowania z minutnikami i utrzymaniem ekranu, spiżarnia, dopasowanie składników, ulubione i lista zakupów.
-- Filtry kuchni, kategorii, urządzenia i czasu otwierają się w katalogu. Szczegóły przepisu i kolejne kroki gotowania mają osobne ekrany także w poziomie.
+- Filtry kuchni, kategorii, urządzenia, czasu, białka, kalorii na porcję i celu dziennego otwierają się w katalogu. Szczegóły przepisu i kolejne kroki gotowania mają osobne ekrany także w poziomie.
 - [Pomysł ze zdjęcia](docs/POMYSL-ZE-ZDJECIA.md) obsługuje aparat, galerię i ręczny wybór składników. Rozpoznawanie jedzenia wymaga osobnego klucza OpenAI.
 - Room z migracjami, przepisami, wariantami urządzeń, ulubionymi, spiżarnią, pozycjami zakupów i wybranymi przepisami/porcjami.
 - Formularz tworzenia i edycji własnych przepisów, wyboru kategorii/kuchni/metody oraz usuwania z potwierdzeniem.
@@ -44,6 +44,19 @@ Wersja 0.2.7 zawiera 411 dań, 419 wariantów i 2260 kroków. Uwzględnia popraw
 - Kopia JSON zachowuje ścieżki do ilustracji. Klucz API i zdjęcia do analizy pozostają poza eksportem.
 
 Szacowanie kalorii korzysta z lokalnej tabeli typowych wartości energetycznych na podstawie [USDA FoodData Central](https://fdc.nal.usda.gov/); wynik jest przybliżony i zależy od marki, odmiany oraz rzeczywistej masy produktów. Ilości w sztukach lub jednostkach bez bezpiecznego przelicznika są pomijane z ostrzeżeniem.
+
+## Makroskładniki i cel dzienny
+
+W szczegółach widać gramy białka, tłuszczu i węglowodanów przyswajalnych na jedną porcję. Zmiana liczby porcji skaluje składniki. Wpisana masa zastępuje domyślne przeliczenie sztuki lub całego składnika. Wynik może odbiegać od etykiety, szczególnie przy smażeniu, odsączaniu i gotowaniu wywaru. Gdy przeliczenie 4/9/4 kcal na gram różni się od kalorii katalogowych o ponad 20%, aplikacja pokazuje też tę różnicę w szczegółach.
+
+Cel 1800, 2000, 2200 lub 2400 kcal dzieli się na trzy posiłki. Limit na porcję wynosi odpowiednio 600, 666, 733 lub 800 kcal po zaokrągleniu w dół. Lista zaczyna się od dań najbliższych limitowi i uwzględnia pozostałe filtry. Podstawą są kalorie z karty przepisu. Filtr pomija brakujące i zakwestionowane wartości. Nie zlicza zjedzonych posiłków.
+
+Wspólne dane są w `app/src/main/resources/macro-rules.json`. Po zmianie tabeli odśwież podgląd poleceniem `node catalog-staging/export-catalog-rules.js`. Zmiana tej tabeli wymaga nowej wersji APK.
+
+- `foods` zawiera kolejno gramy białka, tłuszczu i węglowodanów na 100 g. Numery NDB pochodzą z [USDA FoodData Central, SR Legacy 04/2018](https://fdc.nal.usda.gov/download-datasets/). Od węglowodanów ogółem odejmujemy błonnik, gdy jest podany. Dla jaj i piersi z kurczaka zachowujemy [polskie wartości białka](https://www.mp.pl/pacjent/dieta/zasady/69819). Identyfikatory 50001–50008 oznaczają lokalne przybliżenia dla twarogu, śmietanki, śmietany, lekkiego mleka kokosowego, zakwasu żytniego, coli, twarogu chudego i anko.
+- `aliases` przypisuje pełne znormalizowane nazwy do produktów lub podobnych odpowiedników. Wartość białka podana w źródle dla tej samej porcji ma pierwszeństwo do momentu wpisania własnej masy.
+- `measures` podaje typowe gramy na jednostkę, a `edible` udział części jadalnej w masie brutto. Dla objętości z katalogu bez osobnego przelicznika przyjęto 1 g/ml.
+- `adjustments` zawiera założenia dla wybranych przepisów, np. ilość tłuszczu wchłoniętego podczas smażenia. Wiersz zawiera ilość, jednostkę, szacowaną masę spożytą i ewentualnie identyfikator zamiennika. Reguła działa po dopasowaniu przepisu, nazwy, ilości i jednostki. Składniki opcjonalne i pozycje bez ilości ani przelicznika pomijamy.
 
 ## Budowanie lokalnie
 

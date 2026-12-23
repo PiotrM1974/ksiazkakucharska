@@ -239,9 +239,10 @@ function setView(next) {
 const searchKey = text => text.toLocaleLowerCase('pl').replaceAll('ł','l').normalize('NFD').replace(/\p{Mn}+/gu,'').replace(/air[ -]+fryer/g,'airfryer').trim();
 const searchWords = new WeakMap();
 const mealKeywords = {'Śniadania':'śniadanie','Dania główne':'obiady','Kolacje':'kolacja kolację','Przekąski':'przekąska przekąskę'};
-function matchesNutrition(recipe, {protein, energy}) {
-  if ((protein || energy) && recipe.needsNutritionReview) return false;
+function matchesNutrition(recipe, {protein, energy, daily}) {
+  if ((protein || energy || daily) && recipe.needsNutritionReview) return false;
   const {kcalPerServing:kcal, proteinPerServing:grams} = recipe;
+  if (daily && !(kcal > 0 && kcal <= Math.floor(Number(daily)/3))) return false;
   if (energy) {
     if (!(kcal > 0) || energy !== (kcal <= 400 ? 'light' : kcal <= 600 ? 'medium' : 'large')) return false;
   }
@@ -264,6 +265,10 @@ function renderRecipes() {
   const controls = $$('#filters select');
   const filters = Object.fromEntries(controls.map(c => [c.id.split('-')[0],c.value]));
   const list = collection.filter(recipe => recipeMatches(recipe,tokens,filters));
+  if (filters.daily) list.sort((a,b)=>b.kcalPerServing-a.kcalPerServing);
+  $('#daily-help').textContent = filters.daily
+    ? 'Do '+Math.floor(Number(filters.daily)/3)+' kcal na posiłek. Najbliższe limitowi dania są na początku listy.'
+    : 'Każdy posiłek ma do jednej trzeciej dziennego limitu.';
   for (const select of controls) {
     const key = select.id.split('-')[0];
     for (const option of select.options) {
@@ -400,7 +405,7 @@ function renderDetail(recipe) {
     <div class="verification">${escapeHTML(verification)}${variant?.deviceModel ? ` · ${escapeHTML(variant.deviceModel)}` : ''}${variant?.temperatureCelsius ? ` · ${variant.temperatureCelsius}°C` : ''}</div>${variant?.settings?.length ? `<div class="setting-list">${variant.settings.map(s => `<span>${escapeHTML(s.name)}: <b>${escapeHTML(s.value)}</b></span>`).join('')}</div>` : ''}<p class="weight-note" id="weight-time-note">${escapeHTML(weightTimeNote)}</p></section>
     ${recipe.id==='pl50-42' ? '<p class="weight-note">Około 190 min łącznie · pieczenie 2 × 25 min · studzenie budyniu 60 min · chłodzenie ciasta 30 min</p>' : ''}
     <div class="stat-strip"><div class="stat"><strong>${servings || recipe.servings}</strong><span>OSOBY</span></div><div class="stat"><strong>${recipe.id==='pl50-42'?140:recipe.preparationMinutes} min</strong><span>${recipe.id==='pl50-42'?'POZA PIECZENIEM':'PRZYGOT.'}</span></div><div class="stat"><strong>${recipe.id==='pl50-42'?'2 × 25':cookDuration} min</strong><span>${recipe.id==='pl50-42'?'PIECZENIE':'GOTOWANIE*'}</span></div><div class="stat"><strong>${baseDuration} min</strong><span>BAZOWO</span></div></div>
-    <div class="calorie-note"><strong>${displayedKcalTotal == null ? sourceEnergy(recipe) || 'Wpisz masę brakujących składników, aby oszacować kcal' : `≈ ${fmt(Math.round(displayedKcalTotal/(servings||recipe.servings)))} kcal / osobę · ${fmt(Math.round(displayedKcalTotal))} kcal łącznie`}</strong><small>${displayedKcalTotal == null && sourceEnergy(recipe) ? escapeHTML(recipe.calorieBasis) : sourceKcalFallback != null ? `Orientacyjna wartość na podstawie źródła: ${escapeHTML(recipe.calorieBasis || 'zapisana w katalogu')}` : 'Szacunek z typowych wartości i mas składników; zmienia się po wpisaniu aktualnej masy'}</small><small id="protein-note">${proteinNote(recipe, scale, ingredientWeights)}</small></div>
+    <div class="calorie-note"><strong>${displayedKcalTotal == null ? sourceEnergy(recipe) || 'Wpisz masę brakujących składników, aby oszacować kcal' : `≈ ${fmt(Math.round(displayedKcalTotal/(servings||recipe.servings)))} kcal / osobę · ${fmt(Math.round(displayedKcalTotal))} kcal łącznie`}</strong><small>${displayedKcalTotal == null && sourceEnergy(recipe) ? escapeHTML(recipe.calorieBasis) : sourceKcalFallback != null ? `Orientacyjna wartość na podstawie źródła: ${escapeHTML(recipe.calorieBasis || 'zapisana w katalogu')}` : 'Szacunek z typowych wartości i mas składników; zmienia się po wpisaniu aktualnej masy'}</small><div id="macro-panel">${macroPanel(recipe, scale, ingredientWeights, displayedKcalTotal == null ? null : Math.round(displayedKcalTotal/(servings||recipe.servings)))}</div></div>
     <section class="detail-section"><h4>Składniki <small class="serving-caption">· liczba porcji ${servings || recipe.servings}</small></h4><p class="weight-note">Zaznacz przygotowane produkty. Zakupy uwzględniają zapasy ze spiżarni, niezależnie od zaznaczeń.</p><label class="toggle-weight"><input type="checkbox" id="toggle-weights" ${showWeights ? "checked" : ""}>Chcę wpisać dokładne masy</label><p class="weight-note">Dla składnika na sztuki wpisz masę jadalnej części jednej sztuki, bez kości i opakowania. Dla pozostałych podaj łączną masę jadalną w gramach.</p><ul class="ingredient-list">${ingredients}</ul></section>
     <section class="detail-section"><h4>Przygotowanie</h4><ol class="step-list">${steps}</ol></section>
     <details class="recipe-more"><summary>Uwagi i źródła</summary>
@@ -424,38 +429,69 @@ function sourceProteinPerServing(recipe) {
 function needsNutritionReview(recipe) {
   return /przeliczenia przed użyciem|przeliczyć z masy odsączonej/.test(recipe.calorieBasis);
 }
-function estimateProtein(recipe, scale = 1, weights = {}) {
-  if (!Object.values(weights).some(value => Number(value)>0)) {
-    const source = sourceProteinPerServing(recipe);
-    if (source != null) return source;
-    if (needsNutritionReview(recipe)) return null;
-  }
-  const table = window.CATALOG_RULES.protein;
-  let total = 0;
+function estimateMacros(recipe, scale = 1, weights = {}) {
+  const {foods, aliases, measures, edible, adjustments} = window.CATALOG_RULES.macros;
+  const sum = [0,0,0];
+  let counted = 0, missing = 0;
+  const manual = Object.values(weights).some(value => Number(value)>0);
   for (const [index,item] of recipe.ingredients.entries()) {
     if (item.optional) continue;
     const name = ingredientKey(item.name);
-    const dry = !recipe.isUserCreated && ((recipe.id === 'indian-red-lentil-dal' && name === 'soczewica czerwona') ||
-      (recipe.id === 'indian-makhani-dhal-01' && name === 'czarna soczewica'));
-    const ref = table[dry ? 'soczewica sucha' : name];
-    if (!ref) continue;
-    const qty = item.quantity == null ? null : Number(item.quantity) * scale;
+    const id = aliases[name];
+    let food = foods[id];
     const override = Number(weights[index]);
-    let mass = 0;
-    if (Number.isFinite(override) && override > 0) mass = override * (item.unit === 'szt.' ? qty ?? 1 : 1);
-    else if (item.unit === 'g' || (ref.liquid && item.unit === 'ml')) mass = qty;
-    else if (item.unit === 'kg' || (ref.liquid && item.unit === 'l')) mass = qty * 1000;
-    else if (item.unit === 'szt.' || (item.unit === 'kromka' && ref.piece === 40)) mass = qty * ref.piece;
-    total += mass * ref.grams / 100;
+    const weighed = Number.isFinite(override) && override > 0;
+    const raw = Number(item.quantity);
+    const qty = item.quantity == null ? null : raw * scale;
+    const unit = item.unit;
+    const units = measures[name] || {};
+    const adjustment = !recipe.isUserCreated && adjustments[recipe.id]?.[name];
+    let mass = null;
+    if (weighed) mass = override * (unit === 'szt.' ? qty ?? 1 : 1);
+    else if (adjustment && raw === adjustment[0] && unit === adjustment[1]) {
+      mass = adjustment[2] * scale;
+      if (adjustment[3]) food = foods[adjustment[3]];
+    }
+    else if (qty > 0) {
+      const density = units.ml ?? 1;
+      if (unit === 'g') mass = qty * (edible[name] ?? 1);
+      else if (unit === 'kg') mass = qty * 1000 * (edible[name] ?? 1);
+      else if ((unit === 'ml' || unit === 'l') && (!recipe.isUserCreated || units.ml != null)) mass = qty * density * (unit === 'l' ? 1000 : 1);
+      else if (unit === 'łyżka') mass = qty * (units[unit] ?? 15*density);
+      else if (unit === 'łyżeczka') mass = qty * (units[unit] ?? 5*density);
+      else if (unit === 'szczypta' || unit === 'gałązka' || unit === 'liść') mass = qty * (units[unit] ?? 0.5);
+      else if (units[unit] != null || (!unit && !recipe.isUserCreated && units['szt.'] != null)) mass = qty * (units[unit || 'szt.']);
+    }
+    if (!food || mass == null || !Number.isFinite(mass)) {
+      if (raw > 0 || weighed) missing++;
+      continue;
+    }
+    counted++;
+    for (let i=0;i<3;i++) sum[i] += mass * food[i] / 100;
   }
-  const grams = total / (recipe.servings * scale);
-  return Number.isFinite(grams) && grams > 0 ? grams : null;
+  if (!counted || !(recipe.servings * scale > 0)) return null;
+  const [protein,fat,carbs] = sum.map(n => n / (recipe.servings * scale));
+  const source = manual ? null : sourceProteinPerServing(recipe);
+  return {protein:source ?? protein, fat, carbs, missing, source:source != null};
 }
-function proteinNote(recipe, scale, weights) {
-  const grams = estimateProtein(recipe, scale, weights);
-  const source = !Object.values(weights).some(value => Number(value)>0) && sourceProteinPerServing(recipe) != null;
-  const basis = source ? 'według źródła.' : 'z rozpoznanych składników. Pomijamy dodatki opcjonalne.';
-  return grams >= 0.5 ? '≈ '+Math.round(grams)+' g białka na porcję '+basis : '';
+function estimateProtein(recipe, scale = 1, weights = {}) {
+  if (needsNutritionReview(recipe)) return null;
+  const grams = estimateMacros(recipe,scale,weights)?.protein;
+  return grams > 0 ? grams : null;
+}
+function macroPanel(recipe, scale, weights, kcal) {
+  const m = estimateMacros(recipe,scale,weights);
+  if (!m) return 'Brak danych do obliczenia makroskładników.';
+  const energy = Math.round(4 * (m.protein + m.carbs) + 9 * m.fat);
+  let note = 'Szacunek bez błonnika i opcjonalnych dodatków.';
+  if (m.source) note += ' Białko według źródła.';
+  if (m.missing) note += ' Pominięte składniki z podaną ilością – '+m.missing+'.';
+  if (kcal != null && Math.abs(energy-kcal)>kcal*0.2) {
+    note += ' Z makroskładników wynika ok. '+energy+' kcal. Katalog przyjmuje inne wartości dla porcji.';
+  }
+  const stat = (name,grams) => '<div>'+name+'<b>'+(Math.round(grams*10)/10).toFixed(1).replace('.',',')+' g</b></div>';
+  return '<h4>Makroskładniki na porcję</h4><div class="macro-values">'+stat('Białko',m.protein)+stat('Tłuszcz',m.fat)+
+    stat('Węglowodany',m.carbs)+'</div><small>'+note+'</small>';
 }
 function withCatalogCalories(recipe) {
   const live = estimateLiveCalories(recipe, 1, {});
@@ -1020,8 +1056,8 @@ function updateCalorieNote() {
   if(calorieBasis && shown==null && sourceEnergy(recipe)) calorieBasis.textContent=recipe.calorieBasis;
   else if(calorieBasis&&sourceFallback!=null) calorieBasis.textContent=`Orientacyjna wartość na podstawie źródła: ${recipe.calorieBasis||'zapisana w katalogu'}`;
   else if(calorieBasis) calorieBasis.textContent='Szacunek z typowych wartości i mas składników; zmienia się po wpisaniu aktualnej masy';
-  const protein=$('#protein-note');
-  if (protein) protein.textContent=proteinNote(recipe,scale,ingredientWeights);
+  const macros=$('#macro-panel');
+  if (macros) macros.innerHTML=macroPanel(recipe,scale,ingredientWeights,shown==null ? null : Math.round(shown/(servings||recipe.servings)));
   const note=$('#weight-time-note');
   if (note) note.textContent = timeNote(recipe, selectedVariant(recipe));
 }

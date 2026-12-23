@@ -6,6 +6,7 @@ import org.junit.Test
 import pl.ksiazkakucharska.data.demo.demoRecipes
 import pl.ksiazkakucharska.data.demo.parseStagedRecipes
 import pl.ksiazkakucharska.domain.nutrition.proteinPerServing
+import pl.ksiazkakucharska.domain.nutrition.macrosPerServing
 
 class NutritionFiltersTest {
     @Test fun thresholdsUseUnroundedProteinAndSeparateGramsFromEnergyShare() {
@@ -35,8 +36,36 @@ class NutritionFiltersTest {
                 RecipeIngredient("Ser feta", 200.toBigDecimal(), IngredientUnit.GRAM, optional = true),
                 RecipeIngredient("Twaróg"),
             ))
-        assertEquals(27.75, recipe.proteinPerServing()!!, 1e-8)
-        assertNull(recipe.copy(ingredients = recipe.ingredients.drop(2)).proteinPerServing())
+        assertEquals(27.75 + 1.6, recipe.proteinPerServing()!!, 1e-8) // includes stock, not beef
+        assertEquals(1.6, recipe.copy(ingredients = recipe.ingredients.drop(2)).proteinPerServing()!!, 1e-8)
+        assertNull(recipe.copy(ingredients = recipe.ingredients.drop(3)).macrosPerServing())
+    }
+
+    @Test fun dailyGoalsUseThreeEqualMealsAndRespectOtherFilters() {
+        assertEquals(listOf(600,666,733,800), DailyGoal.entries.map { it.mealLimit })
+        for (goal in DailyGoal.entries) {
+            assertTrue(goal.matches(goal.mealLimit))
+            assertFalse(goal.matches(goal.mealLimit + 1))
+            assertFalse(goal.matches(null))
+            assertFalse(goal.matches(0))
+        }
+    }
+
+    @Test fun allBundledMealsHaveThreeMacrosAndScaleByServing() {
+        val catalog = demoRecipes + parseStagedRecipes(File("src/main/assets/staged-recipes.json").readText())
+        for (r in catalog) {
+            val m = checkNotNull(r.macrosPerServing()) { r.id }
+            assertEquals(r.id, 0, m.missing)
+            assertTrue(r.id, listOf(m.protein,m.fat,m.carbs).all { it.isFinite() && it >= 0 } && m.energy > 0)
+            val scaled = r.macrosPerServing(r.servings * 2)!!
+            assertEquals(r.id, m.protein, scaled.protein, 1e-8)
+            assertEquals(r.id, m.fat, scaled.fat, 1e-8)
+            assertEquals(r.id, m.carbs, scaled.carbs, 1e-8)
+        }
+        assertTrue(catalog.single { it.id == "pl50-47" }.macrosPerServing()!!.fat < 40)
+        val index = CatalogIndex(catalog)
+        val hits = index.find(RecipeCatalogFilters(dailyGoal = DailyGoal.KCAL_1800, energy = EnergyFilter.LARGE), "")
+        assertTrue(hits.isEmpty())
     }
 
     @Test fun actualCatalogSupportsCombinedFiltersSourceMacrosAndReset() {

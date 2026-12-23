@@ -13,8 +13,8 @@ android {
         applicationId = "pl.ksiazkakucharska"
         minSdk = 26
         targetSdk = 36
-        versionCode = 13
-        versionName = "0.3.3"
+        versionCode = 14
+        versionName = "0.3.4"
     }
 
     buildTypes {
