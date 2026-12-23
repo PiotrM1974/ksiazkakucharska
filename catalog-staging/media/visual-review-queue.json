@@ -1,7 +1,7 @@
 {
   "scope": "All current staging and non-staging steps. Status is visual-review evidence, not technical image coverage. Historical narrative reviews are not automatically accepted. Fingerprint changes invalidate prior review.",
   "counts": {
-    "verified": 2565
+    "verified": 2681
   },
   "steps": [
     {
@@ -60653,6 +60653,2535 @@
       "fingerprint": "1dfd208e5f4f26a0e4a4dd2a20a3713daf75002803270967b770857002183387",
       "status": "verified",
       "observation": "Placki twarogowe"
+    },
+    {
+      "key": "ua30-01|PAN|0",
+      "recipeId": "ua30-01",
+      "title": "Syrnyky z truskawkowym nadzieniem",
+      "cuisine": "Ukraińska",
+      "deviceKind": "PAN",
+      "stepIndex": 0,
+      "text": "Osusz twaróg i rozgnieć widelcem. Dodaj jajko, cukier, cukier wanilinowy, sól i 50 g mąki; wymieszaj. Truskawki umyj, osusz i pokrój w małą kostkę.",
+      "gallery": [
+        {
+          "assetId": "ua30-01-1",
+          "path": "media/images/ua30-01-1.jpg",
+          "sha256": "2a58627eff4e8356c48692c8287a3e9aba2c7918e5bdf0070985de466c8984ca"
+        },
+        {
+          "assetId": "ua30-01-1a",
+          "path": "media/images/ua30-01-1a.jpg",
+          "sha256": "9b61b45f7663584c001eedd075fabfe0725d095bbeeb606d7bac6b0ba0b6314b"
+        }
+      ],
+      "fingerprint": "46c45835c6d0c0aad55c727028216c7b0873ad48d56abb22223c15e914c06797",
+      "status": "verified",
+      "observation": "Syrnyky z truskawkowym nadzieniem · Osusz twaróg i rozgnieć widelcem Syrnyky z truskawkowym nadzieniem · Osusz twaróg i rozgnieć widelcem"
+    },
+    {
+      "key": "ua30-01|PAN|1",
+      "recipeId": "ua30-01",
+      "title": "Syrnyky z truskawkowym nadzieniem",
+      "cuisine": "Ukraińska",
+      "deviceKind": "PAN",
+      "stepIndex": 1,
+      "text": "Podziel masę na porcje wielkości mandarynki. Każdą spłaszcz na dłoni oprószonej mąką, połóż łyżeczkę truskawek, zamknij farsz i uformuj gruby krążek. Obtocz w pozostałej mące.",
+      "gallery": [
+        {
+          "assetId": "ua30-01-2",
+          "path": "media/images/ua30-01-2.jpg",
+          "sha256": "115b7ceadaeb251df69c1f276998915a6600ddcb2aab2174eb84cc08b6e5c420"
+        },
+        {
+          "assetId": "ua30-01-2a",
+          "path": "media/images/ua30-01-2a.jpg",
+          "sha256": "5e687c31dcaf873ec410261429a9beab26b32f5cd29ed0dfedca34fae04c8ac8"
+        },
+        {
+          "assetId": "ua30-01-2b",
+          "path": "media/images/ua30-01-2b.jpg",
+          "sha256": "0dc5b6d1c9357e5db07b80fd04f97b82dd92e2eb47a9d114905b2b091fe43b19"
+        }
+      ],
+      "fingerprint": "e7f3ce07802cf68089e751b8ca24f6142830fea8bb2aa4600ce9f70bf1e8e055",
+      "status": "verified",
+      "observation": "Syrnyky z truskawkowym nadzieniem · Podziel masę na porcje wielkości mandarynki Syrnyky z truskawkowym nadzieniem · Podziel masę na porcje wielkości mandarynki Syrnyky z truskawkowym nadzieniem · Podziel masę na porcje wielkości mandarynki"
+    },
+    {
+      "key": "ua30-01|PAN|2",
+      "recipeId": "ua30-01",
+      "title": "Syrnyky z truskawkowym nadzieniem",
+      "cuisine": "Ukraińska",
+      "deviceKind": "PAN",
+      "stepIndex": 2,
+      "text": "Smaż na średnio małym ogniu na oleju po 3–4 minuty z każdej strony. Zmniejsz ogień, przykryj i dosmaż 2 minuty; przekrój jeden placek, by sprawdzić, czy środek jest gorący, a masa ścięta.",
+      "gallery": [
+        {
+          "assetId": "ua30-01-3a",
+          "path": "media/images/ua30-01-3a.jpg",
+          "sha256": "3308996399b1e84cec931e86edfd612a5673bf6830d3475d492fb8e6140ac6a2"
+        },
+        {
+          "assetId": "ua30-01-3",
+          "path": "media/images/ua30-01-3.jpg",
+          "sha256": "f150cd91c807f7dca499ddc8032248441d660c36263dd24ceba20a197f08afd4"
+        }
+      ],
+      "fingerprint": "e5f62c1a3a919ce77c352499b42b80e34f9ff5fdc7fa499232fc29edc4a99f45",
+      "status": "verified",
+      "observation": "Syrnyky z truskawkowym nadzieniem · Smaż na średnio małym ogniu na oleju po 3–4 minuty z każdej strony Syrnyky z truskawkowym nadzieniem · gotowa potrawa"
+    },
+    {
+      "key": "ua30-02|POT|0",
+      "recipeId": "ua30-02",
+      "title": "Forszmak odeski z jabłkiem",
+      "cuisine": "Ukraińska",
+      "deviceKind": "POT",
+      "stepIndex": 0,
+      "text": "Ugotuj jajka na twardo przez 9 minut od zagotowania, ostudź i obierz. Śledzia oczyść z ości, jabłko obierz, usuń gniazdo nasienne, cebulę obierz.",
+      "gallery": [
+        {
+          "assetId": "pl20-08-1",
+          "path": "media/images/pl20-08-1.jpg",
+          "sha256": "9988e4c65deb78861f4c8da3b13976eb23dd5fadffd3337ed8fb0d506886c1de"
+        }
+      ],
+      "fingerprint": "e3755003331c79528ba87222386edae5b5a192aa82d3a6bec0c9b665c3c2db77",
+      "status": "verified",
+      "observation": "Gotowanie jajek w garnku"
+    },
+    {
+      "key": "ua30-02|POT|1",
+      "recipeId": "ua30-02",
+      "title": "Forszmak odeski z jabłkiem",
+      "cuisine": "Ukraińska",
+      "deviceKind": "POT",
+      "stepIndex": 1,
+      "text": "Jabłko i cebulę pokrój w kostkę, jajka posiekaj. Śledzia drobno posiekaj nożem lub krótko pulsacyjnie zmiksuj.",
+      "gallery": [
+        {
+          "assetId": "ua30-02-2",
+          "path": "media/images/ua30-02-2.jpg",
+          "sha256": "d821a16d58091ab5ca7c72ded3b8a4e3a50ea991fccb12895c6eb17e2bd121c2"
+        },
+        {
+          "assetId": "pl20-12-1",
+          "path": "media/images/pl20-12-1.jpg",
+          "sha256": "31d1a17619a8cc971f3ab6809c53bc7261f2dfb24a4dd120f6e78df7b0d42aee"
+        }
+      ],
+      "fingerprint": "ecb8dda54c4369088890d02a9246b9b7cc3093b6ce468a30bde67bac9b918955",
+      "status": "verified",
+      "observation": "Forszmak odeski z jabłkiem · Jabłko i cebulę pokrój w kostkę, jajka posiekaj Obrane i posiekane jajka na twardo"
+    },
+    {
+      "key": "ua30-02|POT|2",
+      "recipeId": "ua30-02",
+      "title": "Forszmak odeski z jabłkiem",
+      "cuisine": "Ukraińska",
+      "deviceKind": "POT",
+      "stepIndex": 2,
+      "text": "Wymieszaj śledzia z jajkami, jabłkiem, cebulą i miękkim masłem. Dopraw pieprzem i sokiem z cytryny; schłodź 15 minut i podawaj jako pastę.",
+      "gallery": [
+        {
+          "assetId": "ua30-02-3",
+          "path": "media/images/ua30-02-3.jpg",
+          "sha256": "c25fda6eb854678f9c4074b67aaf9d2938e1fccea3c9a94fc6cacc540b5458b4"
+        }
+      ],
+      "fingerprint": "a72ced29c0b449a9a71d218e84b084a7499b1bc1433e6e33631924a439eba7d4",
+      "status": "verified",
+      "observation": "Forszmak odeski z jabłkiem · gotowa potrawa"
+    },
+    {
+      "key": "ua30-03|PAN|0",
+      "recipeId": "ua30-03",
+      "title": "Bakłażan po odesku z czosnkiem i papryką",
+      "cuisine": "Ukraińska",
+      "deviceKind": "PAN",
+      "stepIndex": 0,
+      "text": "Bakłażana pokrój w kostkę 2 cm, posól i odstaw na 10 minut. Paprykę oczyść i pokrój w paski, czosnek posiekaj, pietruszkę drobno poszatkuj.",
+      "gallery": [
+        {
+          "assetId": "m2egg-step-22",
+          "path": "media/images/m2egg-step-22.jpg",
+          "sha256": "605a79d637a9fa9fd645a5cc40164f65ee63c90fe7348c22d52d6b86677fa547"
+        }
+      ],
+      "fingerprint": "28b88ef731db1a9c6c2c9cafe54a211c8bdd624c990dccbe6596af680b4b7c06",
+      "status": "verified",
+      "observation": "Krojenie bakłażana w plastry i kostkę"
+    },
+    {
+      "key": "ua30-03|PAN|1",
+      "recipeId": "ua30-03",
+      "title": "Bakłażan po odesku z czosnkiem i papryką",
+      "cuisine": "Ukraińska",
+      "deviceKind": "PAN",
+      "stepIndex": 1,
+      "text": "Osusz bakłażana. Rozgrzej połowę oleju i smaż go partiami 6–8 minut, aż zmięknie i lekko się zarumieni; przełóż do miski.",
+      "gallery": [
+        {
+          "assetId": "m2ve-step-15",
+          "path": "media/images/m2ve-step-15.jpg",
+          "sha256": "5232ae48a3b60f1189ae70ddd0c7d052ce612695da03e486972c4e112fda3fca"
+        }
+      ],
+      "fingerprint": "c7fd8e731e61e7af14f574d2e7e903c249c41f642b528bb160209828a70cda2b",
+      "status": "verified",
+      "observation": "Zrumienione kostki bakłażana na patelni"
+    },
+    {
+      "key": "ua30-03|PAN|2",
+      "recipeId": "ua30-03",
+      "title": "Bakłażan po odesku z czosnkiem i papryką",
+      "cuisine": "Ukraińska",
+      "deviceKind": "PAN",
+      "stepIndex": 2,
+      "text": "Na reszcie oleju smaż paprykę 8 minut. Dodaj czosnek na ostatnią minutę, po czym wymieszaj z bakłażanem, octem i pietruszką. Dopraw i odstaw na 10 minut przed podaniem.",
+      "gallery": [
+        {
+          "assetId": "ua30-03-3",
+          "path": "media/images/ua30-03-3.jpg",
+          "sha256": "8eaa30bd8eb24deb6a530f89b30ecd1166248de557ffbb7c9b50f946c3a84ecc"
+        }
+      ],
+      "fingerprint": "71b2bf122d24585f81ed4e059430aa4052f4ad7354c16b2cc3112ee9f0b91383",
+      "status": "verified",
+      "observation": "Bakłażan po odesku z czosnkiem i papryką · gotowa potrawa"
+    },
+    {
+      "key": "ua30-04|POT|0",
+      "recipeId": "ua30-04",
+      "title": "Winegret ukraiński z fasolą",
+      "cuisine": "Ukraińska",
+      "deviceKind": "POT",
+      "stepIndex": 0,
+      "text": "Ugotuj buraki w jednym garnku 35–45 minut, a ziemniaki i marchew w drugim 20–25 minut, do miękkości. Ostudź i obierz.",
+      "gallery": [
+        {
+          "assetId": "pl50-30-1",
+          "path": "media/images/pl50-30-1.jpg",
+          "sha256": "fe50da280ca3ea84129f4fb0f4e8fd6ebcaa1682ce6421eb8c725f9cb649198d"
+        },
+        {
+          "assetId": "p1bee-step-30",
+          "path": "media/images/p1bee-step-30.jpg",
+          "sha256": "24e1d5997dd7a2d940112e608c7f02b4e2fa443e96909ebf9df4b3b4b336f44d"
+        }
+      ],
+      "fingerprint": "db149053c81f59f97f0fa98ef014d43297ab940f2d91bdfa5d7e1245f6ba0e3d",
+      "status": "verified",
+      "observation": "Gotowanie ziemniaków w mundurkach w garnku Obieranie buraka i marchewki na desce"
+    },
+    {
+      "key": "ua30-04|POT|1",
+      "recipeId": "ua30-04",
+      "title": "Winegret ukraiński z fasolą",
+      "cuisine": "Ukraińska",
+      "deviceKind": "POT",
+      "stepIndex": 1,
+      "text": "Pokrój warzywa i ogórki w kostkę około 1 cm. Kapustę odciśnij i skróć długie włókna nożem.",
+      "gallery": [
+        {
+          "assetId": "ua30-04-2",
+          "path": "media/images/ua30-04-2.jpg",
+          "sha256": "e9d854dd40946daa6f6f523adde239af2a76ba7775a7934fe38ae0c14c33c51c"
+        },
+        {
+          "assetId": "ua30-04-2a",
+          "path": "media/images/ua30-04-2a.jpg",
+          "sha256": "d259224c06a5826b440c9aa33c499af5afc860ad456705576950f8428402b041"
+        }
+      ],
+      "fingerprint": "08eeacf60a591df58cb883aeebb0190162b5686ab259b6521ab02d4d907243da",
+      "status": "verified",
+      "observation": "Winegret ukraiński z fasolą · Pokrój warzywa i ogórki w kostkę około 1 cm Winegret ukraiński z fasolą · Pokrój warzywa i ogórki w kostkę około 1 cm"
+    },
+    {
+      "key": "ua30-04|POT|2",
+      "recipeId": "ua30-04",
+      "title": "Winegret ukraiński z fasolą",
+      "cuisine": "Ukraińska",
+      "deviceKind": "POT",
+      "stepIndex": 2,
+      "text": "Wymieszaj olej z octem, musztardą i solą. Buraki osobno połącz z łyżką sosu, potem wymieszaj z pozostałymi warzywami, fasolą i resztą sosu. Schłodź 15 minut.",
+      "gallery": [
+        {
+          "assetId": "ua30-04-3",
+          "path": "media/images/ua30-04-3.jpg",
+          "sha256": "d0911064876824f9c770b5f09f34ec1c77a84ccaf6183c8a9ad4d36b2f69fed5"
+        }
+      ],
+      "fingerprint": "bf6740ac7c88168f3cddf79f01f5edc9e98ed3fd444c4a9a3ab1f24a8e2bc283",
+      "status": "verified",
+      "observation": "Winegret ukraiński z fasolą · gotowa potrawa"
+    },
+    {
+      "key": "ua30-05|NO_COOKING|0",
+      "recipeId": "ua30-05",
+      "title": "Smarowidło z solonego sała z czosnkiem",
+      "cuisine": "Ukraińska",
+      "deviceKind": "NO_COOKING",
+      "stepIndex": 0,
+      "text": "Użyj solonego sała bez skóry, oznaczonego jako gotowe do jedzenia. Schłodź przez 10 minut i pokrój w kostkę.",
+      "gallery": [
+        {
+          "assetId": "ua30-05-1",
+          "path": "media/images/ua30-05-1.jpg",
+          "sha256": "6f07fbdb49f967e8a0c3d72d935cb66056cffeafd9a6a38e47f341fdc7270670"
+        }
+      ],
+      "fingerprint": "3741c502c606105804428935501d54e61755e3a2a1ed2a12aed28a5e9e6d53cd",
+      "status": "verified",
+      "observation": "Smarowidło z solonego sała z czosnkiem · Użyj solonego sała bez skóry, oznaczonego jako gotowe do jedzenia"
+    },
+    {
+      "key": "ua30-05|NO_COOKING|1",
+      "recipeId": "ua30-05",
+      "title": "Smarowidło z solonego sała z czosnkiem",
+      "cuisine": "Ukraińska",
+      "deviceKind": "NO_COOKING",
+      "stepIndex": 1,
+      "text": "Obierz czosnek i posiekaj koperek. Zmiel sało z czosnkiem w malakserze krótkimi pulsami, aż powstanie pasta.",
+      "gallery": [
+        {
+          "assetId": "pexels-step-garlic-10432379",
+          "path": "media/images/pexels-step-garlic-10432379.jpg",
+          "sha256": "ada31ea0e2a0fb27c2e68e38705118d9ca399e52cbe8553e199d1c6a90471ba4"
+        }
+      ],
+      "fingerprint": "f80277464df6f48ebec32874ed9497a2710a0e32ed4a46a685f6d5b9401b3151",
+      "status": "verified",
+      "observation": "Siekanie czosnku"
+    },
+    {
+      "key": "ua30-05|NO_COOKING|2",
+      "recipeId": "ua30-05",
+      "title": "Smarowidło z solonego sała z czosnkiem",
+      "cuisine": "Ukraińska",
+      "deviceKind": "NO_COOKING",
+      "stepIndex": 2,
+      "text": "Wymieszaj z koperkiem, papryką i pieprzem. Przełóż do zamykanego pojemnika i schłodź 20 minut; podawaj jako smarowidło.",
+      "gallery": [
+        {
+          "assetId": "ua30-05-3",
+          "path": "media/images/ua30-05-3.jpg",
+          "sha256": "bb862566dfccd98bc66437d8f9e2ab51d35a8c33419475da8be4b4a4765a2bc4"
+        }
+      ],
+      "fingerprint": "2f799984d57200fac03ac88bf7ec5f2d6b6839867e7fc411ea2425951eaeec83",
+      "status": "verified",
+      "observation": "Smarowidło z solonego sała z czosnkiem · gotowa potrawa"
+    },
+    {
+      "key": "ua30-06|PAN|0",
+      "recipeId": "ua30-06",
+      "title": "Huculskie knysze ziemniaczane z bryndzą",
+      "cuisine": "Ukraińska",
+      "deviceKind": "PAN",
+      "stepIndex": 0,
+      "text": "Ugotuj ziemniaki w mundurkach przez 20 minut, aż będą miękkie. Odcedź, ostudź na tyle, by dało się je obrać, i przeciśnij przez praskę.",
+      "gallery": [
+        {
+          "assetId": "pl50-30-1",
+          "path": "media/images/pl50-30-1.jpg",
+          "sha256": "fe50da280ca3ea84129f4fb0f4e8fd6ebcaa1682ce6421eb8c725f9cb649198d"
+        },
+        {
+          "assetId": "everyday-kopytka-potatoes-ricer",
+          "path": "media/images/everyday-kopytka-potatoes-ricer.jpg",
+          "sha256": "eb553dbaa1a2a2840b76e0baa9c08a640b7b6fa96a937fa75e98c2c8b0889858"
+        }
+      ],
+      "fingerprint": "fcf3362350c8f8ed24976f39b393b644a27ffa589b7f91be56196e7aa645b458",
+      "status": "verified",
+      "observation": "Gotowanie ziemniaków w mundurkach w garnku Miękkie ziemniaki i przeciskanie przez praskę"
+    },
+    {
+      "key": "ua30-06|PAN|1",
+      "recipeId": "ua30-06",
+      "title": "Huculskie knysze ziemniaczane z bryndzą",
+      "cuisine": "Ukraińska",
+      "deviceKind": "PAN",
+      "stepIndex": 1,
+      "text": "Dodaj rozkruszoną bryndzę, jajko, mąkę i sól. Zagnieć miękką masę; uformuj wałek i podziel na równe kawałki.",
+      "gallery": [
+        {
+          "assetId": "ua30-06-2",
+          "path": "media/images/ua30-06-2.jpg",
+          "sha256": "ed4c0fbb8e4105dfe2519f70fe018104a11aa849c025a82c5bab0e60eb6fef95"
+        },
+        {
+          "assetId": "ua30-06-2a",
+          "path": "media/images/ua30-06-2a.jpg",
+          "sha256": "8a0effdfd7932241938033da258865a4c476b7488a135bb59e111ddb2fd24db2"
+        }
+      ],
+      "fingerprint": "7199237f7f685abfd79d47a39951d0a210c6bb03da6cebfe2a45554ccb2498e0",
+      "status": "verified",
+      "observation": "Huculskie knysze ziemniaczane z bryndzą · Dodaj rozkruszoną bryndzę, jajko, mąkę i sól Huculskie knysze ziemniaczane z bryndzą · Dodaj rozkruszoną bryndzę, jajko, mąkę i sól"
+    },
+    {
+      "key": "ua30-06|PAN|2",
+      "recipeId": "ua30-06",
+      "title": "Huculskie knysze ziemniaczane z bryndzą",
+      "cuisine": "Ukraińska",
+      "deviceKind": "PAN",
+      "stepIndex": 2,
+      "text": "Uformuj owalne, lekko spłaszczone knysze. Smaż na oleju na średnim ogniu po 3–4 minuty z każdej strony, aż będą złote. Podawaj gorące.",
+      "gallery": [
+        {
+          "assetId": "pl80-45-4",
+          "path": "media/images/pl80-45-4.jpg",
+          "sha256": "7474487e70a98297710670407ffc7f86b4b42db249ddc42d4166c9e4f4108780"
+        },
+        {
+          "assetId": "ua30-06-3",
+          "path": "media/images/ua30-06-3.jpg",
+          "sha256": "939db2be31547ea61d001600b939037c47bc8379ba675969d1a82cbf8fd8aeb8"
+        }
+      ],
+      "fingerprint": "5a6c3cad62e62906ff7c42801e92c9d0a12b188707e3280a0b0fa88413d244c8",
+      "status": "verified",
+      "observation": "Smażenie kotletów ziemniaczanych Huculskie knysze ziemniaczane z bryndzą · gotowa potrawa"
+    },
+    {
+      "key": "ua30-07|POT|0",
+      "recipeId": "ua30-07",
+      "title": "Młode ziemniaki z bryndzą i skwarkami",
+      "cuisine": "Ukraińska",
+      "deviceKind": "POT",
+      "stepIndex": 0,
+      "text": "Wyszoruj ziemniaki, włóż do osolonej wody i gotuj 18–22 minuty, aż będą miękkie. Odcedź i lekko spłaszcz każdy ziemniak.",
+      "gallery": [
+        {
+          "assetId": "babypotpic-drained-colander",
+          "path": "media/images/babypotpic-drained-colander.jpg",
+          "sha256": "d202384da8adddc2320c5dbf69fddc82a34dcf11e28cfe10502869a5ecf55105"
+        }
+      ],
+      "fingerprint": "0d2c2b12eecbff54a1cc15935083001f952ecc797792de39a51d9806af9d6751",
+      "status": "verified",
+      "observation": "Ugotowane młode ziemniaki odciekają w durszlaku"
+    },
+    {
+      "key": "ua30-07|POT|1",
+      "recipeId": "ua30-07",
+      "title": "Młode ziemniaki z bryndzą i skwarkami",
+      "cuisine": "Ukraińska",
+      "deviceKind": "POT",
+      "stepIndex": 1,
+      "text": "Pokrój gotowe solone sało w kostkę i wytapiaj na patelni 6–8 minut, aż powstaną złote skwarki. Używaj produktu gotowego do spożycia.",
+      "gallery": [
+        {
+          "assetId": "carPa-step-19",
+          "path": "media/images/carPa-step-19.jpg",
+          "sha256": "fda704bea7951b834f97e06b48e4f5b9968c2db26e5f27f092715589ed3cc83e"
+        }
+      ],
+      "fingerprint": "e45597811847a1698667a4af23c1db4d749db99cd6ad9069ae6311712ab95a7a",
+      "status": "verified",
+      "observation": "Wytapianie guanciale na suchej patelni"
+    },
+    {
+      "key": "ua30-07|POT|2",
+      "recipeId": "ua30-07",
+      "title": "Młode ziemniaki z bryndzą i skwarkami",
+      "cuisine": "Ukraińska",
+      "deviceKind": "POT",
+      "stepIndex": 2,
+      "text": "Ułóż ziemniaki na półmisku, polej odrobiną wytopionego tłuszczu i posyp skwarkami, pokruszoną bryndzą oraz natką pietruszki. Podawaj gorące.",
+      "gallery": [
+        {
+          "assetId": "ua30-07-3",
+          "path": "media/images/ua30-07-3.jpg",
+          "sha256": "740a61a64668c22ea8541ffca3d774ba2a96a40620f198ee9921191a77a369a2"
+        }
+      ],
+      "fingerprint": "f2a5e9e2cfb0f2965490634cd51cbb615fd0f3a4c6dc1aebf983300d83e7c03c",
+      "status": "verified",
+      "observation": "Młode ziemniaki z bryndzą i skwarkami · gotowa potrawa"
+    },
+    {
+      "key": "ua30-08|OVEN|0",
+      "recipeId": "ua30-08",
+      "title": "Perepiczka kijowska w wersji pieczonej",
+      "cuisine": "Ukraińska",
+      "deviceKind": "OVEN",
+      "stepIndex": 0,
+      "text": "Użyj schłodzonego ciasta francuskiego i kiełbasek parzonych. Nagrzej piekarnik do 180°C i wyłóż blachę papierem do pieczenia.",
+      "gallery": [
+        {
+          "assetId": "ua30-08-1",
+          "path": "media/images/ua30-08-1.jpg",
+          "sha256": "c4dc5125bd911240db5a73ce65571f83cfee89c14488bd700bce6289ea412ebc"
+        }
+      ],
+      "fingerprint": "89984db52c9154502b5a10cafed3f15f3c29571c74e40d814103dc93392782fe",
+      "status": "verified",
+      "observation": "Perepiczka kijowska w wersji pieczonej · Użyj schłodzonego ciasta francuskiego i kiełbasek parzonych"
+    },
+    {
+      "key": "ua30-08|OVEN|1",
+      "recipeId": "ua30-08",
+      "title": "Perepiczka kijowska w wersji pieczonej",
+      "cuisine": "Ukraińska",
+      "deviceKind": "OVEN",
+      "stepIndex": 1,
+      "text": "Rozwałkuj ciasto na lekko podsypanym mąką blacie i pokrój w tyle pasków, ile masz kiełbasek. Zdejmij osłonki z kiełbasek i owiń każdą paskiem ciasta spiralnie.",
+      "gallery": [
+        {
+          "assetId": "ua30-08-2",
+          "path": "media/images/ua30-08-2.jpg",
+          "sha256": "612b41a56ff7b5819c193ecdd7fccd6ec522ddddc8dd13c4fbf2b7c5c7e17472"
+        }
+      ],
+      "fingerprint": "7016ddd267f141b1b4fb72f0e6cc82c460540b56952a4afb1e34ff0eaf849282",
+      "status": "verified",
+      "observation": "Perepiczka kijowska w wersji pieczonej · Rozwałkuj ciasto na lekko podsypanym mąką blacie i pokrój w tyle pasków, ile masz kiełbasek"
+    },
+    {
+      "key": "ua30-08|OVEN|2",
+      "recipeId": "ua30-08",
+      "title": "Perepiczka kijowska w wersji pieczonej",
+      "cuisine": "Ukraińska",
+      "deviceKind": "OVEN",
+      "stepIndex": 2,
+      "text": "Ułóż kiełbaski na blasze. Roztrzep jajko, posmaruj ciasto i posyp sezamem. Piecz 15–20 minut, aż ciasto wyraźnie urośnie i się zarumieni.",
+      "gallery": [
+        {
+          "assetId": "ua30-08-3a",
+          "path": "media/images/ua30-08-3a.jpg",
+          "sha256": "457a6bef76038eddba5204e83580191270d19729cc7e8f582b6817bc4bd88867"
+        },
+        {
+          "assetId": "ua30-08-3",
+          "path": "media/images/ua30-08-3.jpg",
+          "sha256": "82cebd9b5688673c7f266a7a3eb75504c44fe90fa8d2fa27d90152f7d4c19df0"
+        }
+      ],
+      "fingerprint": "707d663100684f6aa3b9bf3009ef28358fe4adca0b7cef6453309aea494da318",
+      "status": "verified",
+      "observation": "Perepiczka kijowska w wersji pieczonej · Ułóż kiełbaski na blasze Perepiczka kijowska w wersji pieczonej · gotowa potrawa"
+    },
+    {
+      "key": "ua30-09|PAN|0",
+      "recipeId": "ua30-09",
+      "title": "Buraczana ikra z orzechami",
+      "cuisine": "Ukraińska",
+      "deviceKind": "PAN",
+      "stepIndex": 0,
+      "text": "Obierz ugotowane buraki i zetrzyj na grubych oczkach. Cebulę posiekaj drobno, orzechy posiekaj, czosnek przeciśnij przez praskę.",
+      "gallery": [
+        {
+          "assetId": "pl20-16-1",
+          "path": "media/images/pl20-16-1.jpg",
+          "sha256": "1c1edcebb1e9d7fa0cdf04a09bc475f703b8e089cba33a500719ae1fbb37bc0c"
+        }
+      ],
+      "fingerprint": "dc5ab23f82a8e1e4df1ed7e2cf009f0cccc5bb688f4040df8fe72b58288b3a64",
+      "status": "verified",
+      "observation": "Drobno starte ugotowane buraki"
+    },
+    {
+      "key": "ua30-09|PAN|1",
+      "recipeId": "ua30-09",
+      "title": "Buraczana ikra z orzechami",
+      "cuisine": "Ukraińska",
+      "deviceKind": "PAN",
+      "stepIndex": 1,
+      "text": "Rozgrzej olej na patelni i smaż cebulę przez 5 minut. Dodaj buraki i duś bez przykrycia 8–10 minut, mieszając, aż odparują.",
+      "gallery": [
+        {
+          "assetId": "pl80-39-2",
+          "path": "media/images/pl80-39-2.jpg",
+          "sha256": "f0ee1fbb9e574c834e2fa33e6a7e2e661065068103d6e553d4c642307ea6ad42"
+        },
+        {
+          "assetId": "pl20-16-2",
+          "path": "media/images/pl20-16-2.jpg",
+          "sha256": "933bcb2a496c2b94a87b6be07a2f3116666e9424508fcfa64655eb3b9481e00c"
+        }
+      ],
+      "fingerprint": "bf2491d87454ac806bf826f910039fb0d800f2b8d86882c19f1680d3235428b8",
+      "status": "verified",
+      "observation": "Smażenie cebuli Zasmażanie tartych buraków na patelni"
+    },
+    {
+      "key": "ua30-09|PAN|2",
+      "recipeId": "ua30-09",
+      "title": "Buraczana ikra z orzechami",
+      "cuisine": "Ukraińska",
+      "deviceKind": "PAN",
+      "stepIndex": 2,
+      "text": "Zdejmij z ognia, dodaj czosnek, orzechy, ocet, sól i pieprz. Wymieszaj i ostudź; podawaj jako pastę do pieczywa lub przekąska.",
+      "gallery": [
+        {
+          "assetId": "ua30-09-3",
+          "path": "media/images/ua30-09-3.jpg",
+          "sha256": "d32f59dcabd014ea18b60a82d15d14946cf155a79c8da73b8c0eba0e08fc6a73"
+        }
+      ],
+      "fingerprint": "ba49b008e722f9c36c8d6c3e4518c4530cd9c6d21b9854e402479a93a4d25adb",
+      "status": "verified",
+      "observation": "Buraczana ikra z orzechami · gotowa potrawa"
+    },
+    {
+      "key": "ua30-10|PAN|0",
+      "recipeId": "ua30-10",
+      "title": "Wytrawne placki z kapusty",
+      "cuisine": "Ukraińska",
+      "deviceKind": "PAN",
+      "stepIndex": 0,
+      "text": "Poszatkuj kapustę cienko. Wrzuć do wrzącej wody na 5–6 minut, odcedź i dokładnie odciśnij. Cebulę zetrzyj lub drobno posiekaj.",
+      "gallery": [
+        {
+          "assetId": "ua30-10-1",
+          "path": "media/images/ua30-10-1.jpg",
+          "sha256": "afe51d04c159b99e72362c032ebb713764f343b69f3578a5cb00b925910cd24d"
+        },
+        {
+          "assetId": "ua30-10-1a",
+          "path": "media/images/ua30-10-1a.jpg",
+          "sha256": "f28c89f92f12682fe1d7c2c087da80b3c56bcc901444715837e064e3bd402fc2"
+        }
+      ],
+      "fingerprint": "ef39e3d8d0ce496f43a35a13848d1d2efc92e589263722153b8dacf499559d4e",
+      "status": "verified",
+      "observation": "Wytrawne placki z kapusty · Poszatkuj kapustę cienko Wytrawne placki z kapusty · Poszatkuj kapustę cienko"
+    },
+    {
+      "key": "ua30-10|PAN|1",
+      "recipeId": "ua30-10",
+      "title": "Wytrawne placki z kapusty",
+      "cuisine": "Ukraińska",
+      "deviceKind": "PAN",
+      "stepIndex": 1,
+      "text": "Wymieszaj kefir z jajkami, mąką, solą i pieprzem. Dodaj kapustę i cebulę; ciasto powinno być gęste i utrzymywać się na łyżce.",
+      "gallery": [
+        {
+          "assetId": "ua30-10-2",
+          "path": "media/images/ua30-10-2.jpg",
+          "sha256": "82bce20959d166376519414a74f958737b3d0292f75e7472e8e7dde5ddbdcb61"
+        },
+        {
+          "assetId": "ua30-10-2a",
+          "path": "media/images/ua30-10-2a.jpg",
+          "sha256": "b95b4733919e9ceab24c3c44505bd37e3399bcacbe8976e37e5ce3cc5df4d538"
+        }
+      ],
+      "fingerprint": "5388449fd7cac38b7d9d4f35e4d5cb696247009294cf72c87733cc3eb14789d7",
+      "status": "verified",
+      "observation": "Wytrawne placki z kapusty · Wymieszaj kefir z jajkami, mąką, solą i pieprzem Wytrawne placki z kapusty · Wymieszaj kefir z jajkami, mąką, solą i pieprzem"
+    },
+    {
+      "key": "ua30-10|PAN|2",
+      "recipeId": "ua30-10",
+      "title": "Wytrawne placki z kapusty",
+      "cuisine": "Ukraińska",
+      "deviceKind": "PAN",
+      "stepIndex": 2,
+      "text": "Rozgrzej cienką warstwę oleju na patelni. Nakładaj porcje ciasta, lekko spłaszczaj i smaż na średnim ogniu po 3–4 minuty z każdej strony. Odsącz i podawaj na ciepło.",
+      "gallery": [
+        {
+          "assetId": "ua30-10-3a",
+          "path": "media/images/ua30-10-3a.jpg",
+          "sha256": "536da741bcaedf870679a72e5782f17c601a7ef0d9beb24b3f356dfdc5576bd7"
+        },
+        {
+          "assetId": "ua30-10-3",
+          "path": "media/images/ua30-10-3.jpg",
+          "sha256": "448047389a2985a1075167370eef47d8fb617a5941f9bb5f40db06314a71278a"
+        }
+      ],
+      "fingerprint": "54879ae8719c3b0e6c068a9f309c19019da9bf3c9f96e49de61c37a9d14a507f",
+      "status": "verified",
+      "observation": "Wytrawne placki z kapusty · Rozgrzej cienką warstwę oleju na patelni Wytrawne placki z kapusty · gotowa potrawa"
+    },
+    {
+      "key": "ua30-11|POT|0",
+      "recipeId": "ua30-11",
+      "title": "Banosz z boczniakami, serem i marynowaną cebulą",
+      "cuisine": "Ukraińska",
+      "deviceKind": "POT",
+      "stepIndex": 0,
+      "text": "Pokrój cebulę w cienkie półplasterki. Zalej octem wymieszanym z wodą i szczyptą soli; odstaw na 30 minut, potem odcedź.",
+      "gallery": [
+        {
+          "assetId": "ua30-11-1",
+          "path": "media/images/ua30-11-1.jpg",
+          "sha256": "e1befd8113f39b4569871e190a593feaf9ded3b3cd650827fdabd5a2279402e0"
+        }
+      ],
+      "fingerprint": "d9b3ff3f3130f458c00179d27a4a93b5c7e1a793d101bf83b00861a866dc935e",
+      "status": "verified",
+      "observation": "Banosz z boczniakami, serem i marynowaną cebulą · Pokrój cebulę w cienkie półplasterki"
+    },
+    {
+      "key": "ua30-11|POT|1",
+      "recipeId": "ua30-11",
+      "title": "Banosz z boczniakami, serem i marynowaną cebulą",
+      "cuisine": "Ukraińska",
+      "deviceKind": "POT",
+      "stepIndex": 1,
+      "text": "Oczyść boczniaki i porwij lub pokrój w paski. Rozgrzej masło z olejem na patelni, smaż grzyby 5–7 minut, aż odparują i lekko się zrumienią. Dopraw pieprzem.",
+      "gallery": [
+        {
+          "assetId": "ua30-11-2",
+          "path": "media/images/ua30-11-2.jpg",
+          "sha256": "69f94e4ee489e0de075b83ced77d691f643a36658ce7b9a87fdd0a28c4810adb"
+        },
+        {
+          "assetId": "ua30-11-2a",
+          "path": "media/images/ua30-11-2a.jpg",
+          "sha256": "9963fb44ec9d751ac1ab37c3cf9994bbd6221b401f5053d974ece31539eba882"
+        }
+      ],
+      "fingerprint": "6d29368b2e662ebaf309c243e4213fe282412412815655e5440035bc3d319215",
+      "status": "verified",
+      "observation": "Banosz z boczniakami, serem i marynowaną cebulą · Oczyść boczniaki i porwij lub pokrój w paski Banosz z boczniakami, serem i marynowaną cebulą · Oczyść boczniaki i porwij lub pokrój w paski"
+    },
+    {
+      "key": "ua30-11|POT|2",
+      "recipeId": "ua30-11",
+      "title": "Banosz z boczniakami, serem i marynowaną cebulą",
+      "cuisine": "Ukraińska",
+      "deviceKind": "POT",
+      "stepIndex": 2,
+      "text": "Wsyp kaszę do rondla, wlej mleko, dodaj sól i doprowadź do lekkiego wrzenia. Gotuj na małym ogniu, cały czas mieszając, 10–15 minut albo według czasu z opakowania. Gdy zgęstnieje, wmieszaj śmietanę.",
+      "gallery": [
+        {
+          "assetId": "ua30-11-3",
+          "path": "media/images/ua30-11-3.jpg",
+          "sha256": "826e92c3f34c9da78fa72fe6741b470f171b4b467cbc6cdecce745f5c4704e2e"
+        },
+        {
+          "assetId": "ua30-11-3a",
+          "path": "media/images/ua30-11-3a.jpg",
+          "sha256": "27082b3e31f7dda922cc0b1e64656fed2df4548530c77fb0a7590d575f539f88"
+        }
+      ],
+      "fingerprint": "06f2cdb3be5c5cecde08643a4a92eba0b417f89aa5bc3dbcafba8388b4fe9315",
+      "status": "verified",
+      "observation": "Banosz z boczniakami, serem i marynowaną cebulą · Wsyp kaszę do rondla, wlej mleko, dodaj sól i doprowadź do lekkiego wrzenia Banosz z boczniakami, serem i marynowaną cebulą · Wsyp kaszę do rondla, wlej mleko, dodaj sól i doprowadź do lekkiego wrzenia"
+    },
+    {
+      "key": "ua30-11|POT|3",
+      "recipeId": "ua30-11",
+      "title": "Banosz z boczniakami, serem i marynowaną cebulą",
+      "cuisine": "Ukraińska",
+      "deviceKind": "POT",
+      "stepIndex": 3,
+      "text": "Nałóż gorący banosz do misek, dodaj pokruszoną bryndzę i podsmażone boczniaki. Na wierzchu rozłóż odcedzoną cebulę i podawaj od razu.",
+      "gallery": [
+        {
+          "assetId": "ua30-11-4a",
+          "path": "media/images/ua30-11-4a.jpg",
+          "sha256": "b9138f5ff25294ad2b748d0d3d74076c5019c01a543a06529ba8dd9b0f8bce2b"
+        },
+        {
+          "assetId": "ua30-11-4b",
+          "path": "media/images/ua30-11-4b.jpg",
+          "sha256": "9bac7a36e724ba5cd0a4e1fb80e53c5df64406f8e38d90920582dcdf9091c1bd"
+        },
+        {
+          "assetId": "ua30-11-4",
+          "path": "media/images/ua30-11-4.jpg",
+          "sha256": "5f7c393cadea052f49a095f305e61f175b7e2cc7d86ec05719086f5741b069a2"
+        }
+      ],
+      "fingerprint": "66e00803c56dc2469a07d03c50210b3de4b15bff0550d4f5d5fa49ac98f20864",
+      "status": "verified",
+      "observation": "Banosz z boczniakami, serem i marynowaną cebulą · Nałóż gorący banosz do misek, dodaj pokruszoną bryndzę i podsmażone boczniaki Banosz z boczniakami, serem i marynowaną cebulą · Nałóż gorący banosz do misek, dodaj pokruszoną bryndzę i podsmażone boczniaki Banosz z boczniakami, serem i marynowaną cebulą · gotowa potrawa"
+    },
+    {
+      "key": "ua30-12|POT|0",
+      "recipeId": "ua30-12",
+      "title": "Kapuśniak czerkaski z żeberkami i kaszą jaglaną",
+      "cuisine": "Ukraińska",
+      "deviceKind": "POT",
+      "stepIndex": 0,
+      "text": "Poszatkuj świeżą kapustę. Kiszoną lekko odciśnij i skróć długie włókna. Obierz cebulę, połowę posiekaj i zostaw do skwarek.",
+      "gallery": [
+        {
+          "assetId": "joc-okonomiyaki-cabbage-slice",
+          "path": "media/images/joc-okonomiyaki-cabbage-slice.jpg",
+          "sha256": "194880f059a32c8dc23c875e423ad280dee0ab785ca5563b56fd3f073c7c0158"
+        }
+      ],
+      "fingerprint": "919a3bb15ba49dda66a9587fc293735de7316aa8a1b4f6d13be1b73fdfed0f27",
+      "status": "verified",
+      "observation": "Kapusta krojona w paski do okonomiyaki"
+    },
+    {
+      "key": "ua30-12|POT|1",
+      "recipeId": "ua30-12",
+      "title": "Kapuśniak czerkaski z żeberkami i kaszą jaglaną",
+      "cuisine": "Ukraińska",
+      "deviceKind": "POT",
+      "stepIndex": 1,
+      "text": "Włóż pokrojone żeberka do dużego garnka, dodaj pozostałą cebulę i zalej 2,8 l wody. Doprowadź do wrzenia, zbierz pianę i gotuj na małym ogniu około 35 minut. Kaszę jaglaną przepłucz gorącą wodą i dodaj do wywaru.",
+      "gallery": [
+        {
+          "assetId": "ua30-12-2",
+          "path": "media/images/ua30-12-2.jpg",
+          "sha256": "ad65a051893d5ccceedb5f4135446e317c932e693446a01d2cc02cd852d411ac"
+        },
+        {
+          "assetId": "ua30-12-2a",
+          "path": "media/images/ua30-12-2a.jpg",
+          "sha256": "f3298c1b2174b0832ef21f864ce9d700d33584ac25b5ec6aea6ab331bba9bf67"
+        }
+      ],
+      "fingerprint": "aaea900292dfc030cfb534eb12d90a21eeb9ac938aa35114599fd938c0dee259",
+      "status": "verified",
+      "observation": "Kapuśniak czerkaski z żeberkami i kaszą jaglaną · Włóż pokrojone żeberka do dużego garnka, dodaj pozostałą cebulę i zalej 2,8 l wody Kapuśniak czerkaski z żeberkami i kaszą jaglaną · Włóż pokrojone żeberka do dużego garnka, dodaj pozostałą cebulę i zalej 2,8 l wody"
+    },
+    {
+      "key": "ua30-12|POT|2",
+      "recipeId": "ua30-12",
+      "title": "Kapuśniak czerkaski z żeberkami i kaszą jaglaną",
+      "cuisine": "Ukraińska",
+      "deviceKind": "POT",
+      "stepIndex": 2,
+      "text": "Obierz ziemniaki, pokrój w kostkę i ugotuj osobno do miękkości, około 25 minut. Odcedź i rozgnieć tłuczkiem na gładką, gęstą masę.",
+      "gallery": [
+        {
+          "assetId": "inparathapic-mashing",
+          "path": "media/images/inparathapic-mashing-potatoes.jpg",
+          "sha256": "b58b52d64ea5041cda33d1beec3270bb463fd492e209f150886842f34278d464"
+        }
+      ],
+      "fingerprint": "69d1fc516ff13fd6b3936e07fc2ec94fe61f9a807038d0d3df16f11f4aba18c7",
+      "status": "verified",
+      "observation": "Rozgniecione ziemniaki na farsz"
+    },
+    {
+      "key": "ua30-12|POT|3",
+      "recipeId": "ua30-12",
+      "title": "Kapuśniak czerkaski z żeberkami i kaszą jaglaną",
+      "cuisine": "Ukraińska",
+      "deviceKind": "POT",
+      "stepIndex": 3,
+      "text": "Do wywaru dodaj obie kapusty oraz rozgniecione ziemniaki. Wlej sok pomidorowy, wymieszaj i gotuj łagodnie około 30 minut, aż kapusta i kasza będą miękkie.",
+      "gallery": [
+        {
+          "assetId": "plNow1-step-57",
+          "path": "media/images/plNow1-step-57.jpg",
+          "sha256": "ad2e8ec5d3a6f6b3724cabb51186f9e16bff994da596d1ef5173a93938e09c9d"
+        }
+      ],
+      "fingerprint": "979abec1d963c19e4c991f3497438e7b63837873ad3f7932369cbb1e05184e6d",
+      "status": "verified",
+      "observation": "Poszatkowana świeża kapusta w garnku"
+    },
+    {
+      "key": "ua30-12|POT|4",
+      "recipeId": "ua30-12",
+      "title": "Kapuśniak czerkaski z żeberkami i kaszą jaglaną",
+      "cuisine": "Ukraińska",
+      "deviceKind": "POT",
+      "stepIndex": 4,
+      "text": "Pokrój słoninę i wytop na patelni. Dodaj posiekaną cebulę, smaż 5–8 minut i przełóż skwarki z cebulą do zupy. Dopraw pieprzem i w razie potrzeby solą. Odstaw pod przykryciem na 10 minut.",
+      "gallery": [
+        {
+          "assetId": "ua30-12-5a",
+          "path": "media/images/ua30-12-5a.jpg",
+          "sha256": "8b5191677f302d354bde05586320064fa73fb6b4bc4c6a576bf355a700928718"
+        },
+        {
+          "assetId": "ua30-12-5",
+          "path": "media/images/ua30-12-5.jpg",
+          "sha256": "b6f727273de6ab7a5d2a0e8a139d57eb6906cef59cb9c4749d182deea9b480fa"
+        }
+      ],
+      "fingerprint": "4972dd394d1475a5a849b83505030e10edb9065847a016db0fe3bda93c0ef017",
+      "status": "verified",
+      "observation": "Kapuśniak czerkaski z żeberkami i kaszą jaglaną · Pokrój słoninę i wytop na patelni Kapuśniak czerkaski z żeberkami i kaszą jaglaną · gotowa potrawa"
+    },
+    {
+      "key": "ua30-13|POT|0",
+      "recipeId": "ua30-13",
+      "title": "Zielony barszcz ze szczawiem i jajkiem",
+      "cuisine": "Ukraińska",
+      "deviceKind": "POT",
+      "stepIndex": 0,
+      "text": "Pokrój wieprzowinę na kawałki. Zalej wodą w garnku, zagotuj powoli i zbierz pianę. Dodaj liście laurowe i ziarna pieprzu; gotuj na małym ogniu 30–35 minut.",
+      "gallery": [
+        {
+          "assetId": "ua30-13-1",
+          "path": "media/images/ua30-13-1.jpg",
+          "sha256": "c3fa346e3435e0f5f3212b5d5a67c953b03e653676f032aace44397a00610abc"
+        },
+        {
+          "assetId": "ua30-13-1a",
+          "path": "media/images/ua30-13-1a.jpg",
+          "sha256": "e19cc338c75b28a4b4fdc28921c5c1c39fb21e9d63aed458bd67ec206080cbda"
+        }
+      ],
+      "fingerprint": "5dbee29fb2e0671195a637ce78f63cb3b37fe8202ab22f6298d6e2b38896f759",
+      "status": "verified",
+      "observation": "Zielony barszcz ze szczawiem i jajkiem · Pokrój wieprzowinę na kawałki Zielony barszcz ze szczawiem i jajkiem · Pokrój wieprzowinę na kawałki"
+    },
+    {
+      "key": "ua30-13|POT|1",
+      "recipeId": "ua30-13",
+      "title": "Zielony barszcz ze szczawiem i jajkiem",
+      "cuisine": "Ukraińska",
+      "deviceKind": "POT",
+      "stepIndex": 1,
+      "text": "Pokrój cebulę i marchew w drobną kostkę. Dodaj do wywaru i gotuj 10 minut. Ziemniaki obierz, pokrój w kostkę i włóż do garnka; gotuj około 15 minut, do miękkości.",
+      "gallery": [
+        {
+          "assetId": "ua30-13-2",
+          "path": "media/images/ua30-13-2.jpg",
+          "sha256": "b2c2843986f3b62f70bab720959feb6aa5f5f7e4b0ccb3031e265cd698d18b04"
+        },
+        {
+          "assetId": "ua30-13-2a",
+          "path": "media/images/ua30-13-2a.jpg",
+          "sha256": "ec4b6a64065257bc8865e4cbbc9ff03a329d7f6d0487d8175751990ee4962d87"
+        }
+      ],
+      "fingerprint": "91e946f543e456f9b7ddd9854e94953bf3cadce9c8fd6fc56981b61c590bc86f",
+      "status": "verified",
+      "observation": "Zielony barszcz ze szczawiem i jajkiem · Pokrój cebulę i marchew w drobną kostkę Zielony barszcz ze szczawiem i jajkiem · Pokrój cebulę i marchew w drobną kostkę"
+    },
+    {
+      "key": "ua30-13|POT|2",
+      "recipeId": "ua30-13",
+      "title": "Zielony barszcz ze szczawiem i jajkiem",
+      "cuisine": "Ukraińska",
+      "deviceKind": "POT",
+      "stepIndex": 2,
+      "text": "W osobnym rondelku ugotuj jajka na twardo przez 9–10 minut, schłodź i obierz. Szczaw umyj, usuń twarde ogonki, osusz i posiekaj razem z koperkiem.",
+      "gallery": [
+        {
+          "assetId": "pl20-08-1",
+          "path": "media/images/pl20-08-1.jpg",
+          "sha256": "9988e4c65deb78861f4c8da3b13976eb23dd5fadffd3337ed8fb0d506886c1de"
+        },
+        {
+          "assetId": "ua30-13-3a",
+          "path": "media/images/ua30-13-3a.jpg",
+          "sha256": "7c0dc18ce931d863bfd07ceda6704d2d9f7302d6f1c0b291a6be085472c5996a"
+        }
+      ],
+      "fingerprint": "2e61db9eadf21049624ce573ba5401679b617b139f86ee36a75ffad7d097fbdc",
+      "status": "verified",
+      "observation": "Gotowanie jajek w garnku Zielony barszcz ze szczawiem i jajkiem · W osobnym rondelku ugotuj jajka na twardo przez 9–10 minut, schłodź i obierz"
+    },
+    {
+      "key": "ua30-13|POT|3",
+      "recipeId": "ua30-13",
+      "title": "Zielony barszcz ze szczawiem i jajkiem",
+      "cuisine": "Ukraińska",
+      "deviceKind": "POT",
+      "stepIndex": 3,
+      "text": "Wsyp szczaw i koperek do zupy 2–3 minuty przed końcem gotowania. Spróbuj, dopraw solą i zdejmij garnek z ognia.",
+      "gallery": [
+        {
+          "assetId": "ua30-13-4",
+          "path": "media/images/ua30-13-4.jpg",
+          "sha256": "9e9ff0ced55eeb7311d2315273fc8b5f5a65d9b930181110012aac25c9ff251e"
+        }
+      ],
+      "fingerprint": "36fdda674940b4d039a676b3848708a9f09e09ed72badee7698429b21d454e9a",
+      "status": "verified",
+      "observation": "Zielony barszcz ze szczawiem i jajkiem · Wsyp szczaw i koperek do zupy 2–3 minuty przed końcem gotowania"
+    },
+    {
+      "key": "ua30-13|POT|4",
+      "recipeId": "ua30-13",
+      "title": "Zielony barszcz ze szczawiem i jajkiem",
+      "cuisine": "Ukraińska",
+      "deviceKind": "POT",
+      "stepIndex": 4,
+      "text": "Odstaw barszcz pod przykryciem na 30 minut, by smaki się połączyły. Podawaj z połówką jajka i łyżką śmietany w każdej misce.",
+      "gallery": [
+        {
+          "assetId": "ua30-13-5",
+          "path": "media/images/ua30-13-5.jpg",
+          "sha256": "ec722892ca67c55d4e9b95232f4d5b61ffc32311c91299847fe9875ec83427de"
+        }
+      ],
+      "fingerprint": "16cdb9485478b7d3a88c2ee616c809a9f8c410f31c375b8587ebb430d8cac18c",
+      "status": "verified",
+      "observation": "Zielony barszcz ze szczawiem i jajkiem · gotowa potrawa"
+    },
+    {
+      "key": "ua30-14|POT|0",
+      "recipeId": "ua30-14",
+      "title": "Kozacki kulisz z kurczakiem i prosem",
+      "cuisine": "Ukraińska",
+      "deviceKind": "POT",
+      "stepIndex": 0,
+      "text": "Pokrój mięso z uda kurczaka w kostkę wielkości kęsa. Opłucz proso na sicie gorącą wodą, aż woda będzie prawie klarowna; odsącz.",
+      "gallery": [
+        {
+          "assetId": "ua30-14-1",
+          "path": "media/images/ua30-14-1.jpg",
+          "sha256": "20c9677a7075f3ea742259b13353ac6a54e39c77452fcdda9e72f8bd220dd560"
+        },
+        {
+          "assetId": "ua30-14-1a",
+          "path": "media/images/ua30-14-1a.jpg",
+          "sha256": "a1d42e0216c02663996a3cbfde82092a7de73af052d20e0ffabbcfcdb823df2d"
+        }
+      ],
+      "fingerprint": "c53f136501b2d06bb8c4b939fe507c2d5228fee36aa83870a4a5a8fec0296e67",
+      "status": "verified",
+      "observation": "Kozacki kulisz z kurczakiem i prosem · Pokrój mięso z uda kurczaka w kostkę wielkości kęsa Kozacki kulisz z kurczakiem i prosem · Pokrój mięso z uda kurczaka w kostkę wielkości kęsa"
+    },
+    {
+      "key": "ua30-14|POT|1",
+      "recipeId": "ua30-14",
+      "title": "Kozacki kulisz z kurczakiem i prosem",
+      "cuisine": "Ukraińska",
+      "deviceKind": "POT",
+      "stepIndex": 1,
+      "text": "Rozgrzej olej w ciężkim garnku i smaż kurczaka przez 5 minut, mieszając, aż lekko się zrumieni.",
+      "gallery": [
+        {
+          "assetId": "ua30-14-2",
+          "path": "media/images/ua30-14-2.jpg",
+          "sha256": "11e8d8278d443bc1c5cec41e2d0b6e05f22b727c6f013c91a82b1daca60aa540"
+        }
+      ],
+      "fingerprint": "4179fcfdf81859b94ec8aa6ff7e7a6e27341ae869404f20c7c0519e40388ff0c",
+      "status": "verified",
+      "observation": "Kozacki kulisz z kurczakiem i prosem · Rozgrzej olej w ciężkim garnku i smaż kurczaka przez 5 minut, mieszając, aż lekko się zrumieni"
+    },
+    {
+      "key": "ua30-14|POT|2",
+      "recipeId": "ua30-14",
+      "title": "Kozacki kulisz z kurczakiem i prosem",
+      "cuisine": "Ukraińska",
+      "deviceKind": "POT",
+      "stepIndex": 2,
+      "text": "Pokrój cebulę i marchew w kostkę, czosnek posiekaj. Dodaj warzywa do kurczaka i smaż razem 5 minut, aż cebula zmięknie.",
+      "gallery": [
+        {
+          "assetId": "ua30-14-3",
+          "path": "media/images/ua30-14-3.jpg",
+          "sha256": "304643a5394eea3a4ed6d8a92b85b94f2440f451ce1a342e9cc8230ec76568b2"
+        }
+      ],
+      "fingerprint": "569a283c1bf771020a5334fd858aa1119d3d964c4115c1d623d495497c548e6f",
+      "status": "verified",
+      "observation": "Kozacki kulisz z kurczakiem i prosem · Pokrój cebulę i marchew w kostkę, czosnek posiekaj"
+    },
+    {
+      "key": "ua30-14|POT|3",
+      "recipeId": "ua30-14",
+      "title": "Kozacki kulisz z kurczakiem i prosem",
+      "cuisine": "Ukraińska",
+      "deviceKind": "POT",
+      "stepIndex": 3,
+      "text": "Wsyp odsączone proso, wlej bulion, dopraw solą i pieprzem. Przykryj i gotuj na małym ogniu około 20 minut, mieszając raz lub dwa, aż ziarna zmiękną.",
+      "gallery": [
+        {
+          "assetId": "ua30-14-4",
+          "path": "media/images/ua30-14-4.jpg",
+          "sha256": "801ceb82f8c0ccf34170d43e36e299e5c304478deac58963683648fd9c98d02a"
+        }
+      ],
+      "fingerprint": "42eade2730db89e4023614dc722a293db86e96522ad9be7838f0e0eb425a079f",
+      "status": "verified",
+      "observation": "Kozacki kulisz z kurczakiem i prosem · Wsyp odsączone proso, wlej bulion, dopraw solą i pieprzem"
+    },
+    {
+      "key": "ua30-14|POT|4",
+      "recipeId": "ua30-14",
+      "title": "Kozacki kulisz z kurczakiem i prosem",
+      "cuisine": "Ukraińska",
+      "deviceKind": "POT",
+      "stepIndex": 4,
+      "text": "Wlej śmietankę, wymieszaj i gotuj jeszcze 3–5 minut, aż środek kurczaka osiągnie 74°C. Zdejmij z ognia, odstaw na chwilę pod przykryciem i podawaj gorące.",
+      "gallery": [
+        {
+          "assetId": "ua30-14-5a",
+          "path": "media/images/ua30-14-5a.jpg",
+          "sha256": "064ef2891a12264e052f9402694da938b292877b928f0c954c5eed710169820d"
+        },
+        {
+          "assetId": "ua30-14-5",
+          "path": "media/images/ua30-14-5.jpg",
+          "sha256": "e36c0453c6f609f0aacfec8f877c88ae5994430acba168c9600669d0a23e0924"
+        }
+      ],
+      "fingerprint": "63bd16ec83df954d43d13fa18d6288af131112d627e153cf79ee2b963ff1bbe2",
+      "status": "verified",
+      "observation": "Kozacki kulisz z kurczakiem i prosem · Wlej śmietankę, wymieszaj i gotuj jeszcze 3–5 minut, aż środek kurczaka osiągnie 74°C Kozacki kulisz z kurczakiem i prosem · gotowa potrawa"
+    },
+    {
+      "key": "ua30-15|OVEN|0",
+      "recipeId": "ua30-15",
+      "title": "Szpundra wieprzowa z burakami",
+      "cuisine": "Ukraińska",
+      "deviceKind": "OVEN",
+      "stepIndex": 0,
+      "text": "Nagrzej piekarnik do 180°C. Pokrój łopatkę w kostkę 3 cm. Wymieszaj z musztardą, połową oleju, solą i pieprzem. Ułóż w naczyniu żaroodpornym z połową cebuli pokrojoną w piórka i rozgniecionym czosnkiem.",
+      "gallery": [
+        {
+          "assetId": "ua30-15-1",
+          "path": "media/images/ua30-15-1.jpg",
+          "sha256": "a36c39ed80bb128ce5c3e669cfa1b7cfac7f96c0d9d2f0b6abe2ff83e4365c3d"
+        },
+        {
+          "assetId": "ua30-15-1a",
+          "path": "media/images/ua30-15-1a.jpg",
+          "sha256": "239bd55bfa139e7fbd6b2f4be1060b3d1f91802bcdf14b5a22de38eb09de4fe9"
+        }
+      ],
+      "fingerprint": "8cbf43072af3beb6e4accc84761778b0c081e3ee840f94e04e74833afad2e8ec",
+      "status": "verified",
+      "observation": "Szpundra wieprzowa z burakami · Nagrzej piekarnik do 180°C Szpundra wieprzowa z burakami · Nagrzej piekarnik do 180°C"
+    },
+    {
+      "key": "ua30-15|OVEN|1",
+      "recipeId": "ua30-15",
+      "title": "Szpundra wieprzowa z burakami",
+      "cuisine": "Ukraińska",
+      "deviceKind": "OVEN",
+      "stepIndex": 1,
+      "text": "Umyj buraki, zawiń w folię i piecz razem z mięsem w 180°C; mięso wyjmij po około 40 minutach, buraki dopiekaj do miękkości, łącznie około 60 minut. Ostudź buraki, obierz, pokrój w półplasterki i zalej octem z 50 ml wody na 10 minut.",
+      "gallery": [
+        {
+          "assetId": "ua30-15-2",
+          "path": "media/images/ua30-15-2.jpg",
+          "sha256": "5de0873c19ee31d629d52da24e7478a22478175f9e15076762465d68115ffe85"
+        },
+        {
+          "assetId": "ua30-15-2a",
+          "path": "media/images/ua30-15-2a.jpg",
+          "sha256": "9fe48f9d27f5fec4b092af0d512cb413204e7eaec94ab960b20b8bc90107a2e9"
+        }
+      ],
+      "fingerprint": "06b144cdee8cddab18a7747dfb94a0269721b5db01b36be471622aae68139795",
+      "status": "verified",
+      "observation": "Szpundra wieprzowa z burakami · Umyj buraki, zawiń w folię i piecz razem z mięsem w 180°C; mięso wyjmij po około 40 minutach, buraki dopiekaj do miękkości, łącznie około 60 minut Szpundra wieprzowa z burakami · Umyj buraki, zawiń w folię i piecz razem z mięsem w 180°C; mięso wyjmij po około 40 minutach, buraki dopiekaj do miękkości, łącznie około 60 minut"
+    },
+    {
+      "key": "ua30-15|OVEN|2",
+      "recipeId": "ua30-15",
+      "title": "Szpundra wieprzowa z burakami",
+      "cuisine": "Ukraińska",
+      "deviceKind": "OVEN",
+      "stepIndex": 2,
+      "text": "Posiekaj pozostałą cebulę, smaż na reszcie oleju przez 5 minut. Dodaj masło, wsyp mąkę i mieszaj minutę. Dodaj starte pomidory, duś 5 minut i wmieszaj upieczone mięso z cebulą.",
+      "gallery": [
+        {
+          "assetId": "ua30-15-3",
+          "path": "media/images/ua30-15-3.jpg",
+          "sha256": "d086220448313ac27867f3e8e4424a6abbce48453b90da2522603752519586cb"
+        },
+        {
+          "assetId": "ua30-15-3a",
+          "path": "media/images/ua30-15-3a.jpg",
+          "sha256": "c82fed14e5221e364ed905483f6a91b9829913f4fb422b3904f8f8847c58c418"
+        }
+      ],
+      "fingerprint": "93d810046264bfeddfab5523656b599c0414346b1572c3ae6e95326e08c2a8ac",
+      "status": "verified",
+      "observation": "Szpundra wieprzowa z burakami · Posiekaj pozostałą cebulę, smaż na reszcie oleju przez 5 minut Szpundra wieprzowa z burakami · Posiekaj pozostałą cebulę, smaż na reszcie oleju przez 5 minut"
+    },
+    {
+      "key": "ua30-15|OVEN|3",
+      "recipeId": "ua30-15",
+      "title": "Szpundra wieprzowa z burakami",
+      "cuisine": "Ukraińska",
+      "deviceKind": "OVEN",
+      "stepIndex": 3,
+      "text": "Dodaj odsączone buraki. Wymieszaj śmietanę z 50 ml wody i wlej na patelnię; duś razem 5–10 minut, aż mięso będzie miękkie. Podawaj z tartym chrzanem i tymiankiem.",
+      "gallery": [
+        {
+          "assetId": "ua30-15-4a",
+          "path": "media/images/ua30-15-4a.jpg",
+          "sha256": "933e2cc4170362ad064a710f94a679ede3917c50caa84411084f74058b853dbc"
+        },
+        {
+          "assetId": "ua30-15-4",
+          "path": "media/images/ua30-15-4.jpg",
+          "sha256": "ec6163e2edc3f299c821d0d41a8fefc53d508e045bf075928499057c8c07c8b5"
+        }
+      ],
+      "fingerprint": "989e13b8341d0542e646cc66463d348c47ae7980fd05932a0cadf55f1f5632c4",
+      "status": "verified",
+      "observation": "Szpundra wieprzowa z burakami · Dodaj odsączone buraki Szpundra wieprzowa z burakami · gotowa potrawa"
+    },
+    {
+      "key": "ua30-16|OVEN|0",
+      "recipeId": "ua30-16",
+      "title": "Kruczenyki wieprzowe z koperkiem i słoniną",
+      "cuisine": "Ukraińska",
+      "deviceKind": "OVEN",
+      "stepIndex": 0,
+      "text": "Pokrój polędwiczkę na plastry grubości około 2 cm i rozbij cienko między arkuszami papieru. Oprósz z obu stron solą i pieprzem.",
+      "gallery": [
+        {
+          "assetId": "jptonpic-joc-pound",
+          "path": "media/images/jptonpic-joc-pound.jpg",
+          "sha256": "8d11a836577f024410b69ae0c94c4d04b1d423025f8c3e0760afd2bf912fb6fc"
+        }
+      ],
+      "fingerprint": "726eabf3323f556eaa1aed30108cadb52f02559be2abc05152a38c5f838a7edb",
+      "status": "verified",
+      "observation": "Rozbijanie kotleta wieprzowego tłuczkiem"
+    },
+    {
+      "key": "ua30-16|OVEN|1",
+      "recipeId": "ua30-16",
+      "title": "Kruczenyki wieprzowe z koperkiem i słoniną",
+      "cuisine": "Ukraińska",
+      "deviceKind": "OVEN",
+      "stepIndex": 1,
+      "text": "Zmiksuj słoninę z czosnkiem, koperkiem i tymiankiem na gęstą pastę. Nałóż po łyżeczce farszu na każdy plaster mięsa.",
+      "gallery": [
+        {
+          "assetId": "ua30-16-2",
+          "path": "media/images/ua30-16-2.jpg",
+          "sha256": "faca4deb76ab944d7e00a7b8a9ff4c3ecd0bec5c3d2bcd846a787e36f85ebf68"
+        },
+        {
+          "assetId": "ua30-16-2a",
+          "path": "media/images/ua30-16-2a.jpg",
+          "sha256": "550b78b5464c81628bad2c9236e4c5696d691553bdd55ba06f97789fa08bd140"
+        }
+      ],
+      "fingerprint": "e685894b01df07fdfbfda3c4982e7bd1c0e1197d5dd8f7dd7396ec2f024a3b0e",
+      "status": "verified",
+      "observation": "Kruczenyki wieprzowe z koperkiem i słoniną · Zmiksuj słoninę z czosnkiem, koperkiem i tymiankiem na gęstą pastę Kruczenyki wieprzowe z koperkiem i słoniną · Zmiksuj słoninę z czosnkiem, koperkiem i tymiankiem na gęstą pastę"
+    },
+    {
+      "key": "ua30-16|OVEN|2",
+      "recipeId": "ua30-16",
+      "title": "Kruczenyki wieprzowe z koperkiem i słoniną",
+      "cuisine": "Ukraińska",
+      "deviceKind": "OVEN",
+      "stepIndex": 2,
+      "text": "Zwiń ciasno mięso wokół farszu, podwiń boki i zabezpiecz wykałaczką. Nagrzej piekarnik do 180°C. Roztrzep jajko.",
+      "gallery": [
+        {
+          "assetId": "ua30-16-3",
+          "path": "media/images/ua30-16-3.jpg",
+          "sha256": "0455110c6a6f37db3d30cf8483c7dfa7b472b66edb9db5906056b8bd5ac9d5f8"
+        }
+      ],
+      "fingerprint": "cbf3eeb178c6ef90b73ad2f4c163573d0209aac345f89201db115755442e00d8",
+      "status": "verified",
+      "observation": "Kruczenyki wieprzowe z koperkiem i słoniną · Zwiń ciasno mięso wokół farszu, podwiń boki i zabezpiecz wykałaczką"
+    },
+    {
+      "key": "ua30-16|OVEN|3",
+      "recipeId": "ua30-16",
+      "title": "Kruczenyki wieprzowe z koperkiem i słoniną",
+      "cuisine": "Ukraińska",
+      "deviceKind": "OVEN",
+      "stepIndex": 3,
+      "text": "Obtocz roladki kolejno w mące, jajku i kaszy mannie. Obsmaż na rozgrzanym oleju, obracając, aż będą złote ze wszystkich stron, około 6–8 minut.",
+      "gallery": [
+        {
+          "assetId": "ua30-16-4",
+          "path": "media/images/ua30-16-4.jpg",
+          "sha256": "cd9511bbe2847b321b4c2c2088b2b930a5f9db9ccd1c8dd3f9943d7ef05dbac9"
+        },
+        {
+          "assetId": "ua30-16-4a",
+          "path": "media/images/ua30-16-4a.jpg",
+          "sha256": "325b73b253c979c32ab0da0083c79c99fa0159beb98a1789f5c6bb89dce9ce80"
+        }
+      ],
+      "fingerprint": "a136e1f0a9ddfc3bd69d2854d62b8de9b6521877da0fe9bcf74e5ae4c1ed48f6",
+      "status": "verified",
+      "observation": "Kruczenyki wieprzowe z koperkiem i słoniną · Obtocz roladki kolejno w mące, jajku i kaszy mannie Kruczenyki wieprzowe z koperkiem i słoniną · Obtocz roladki kolejno w mące, jajku i kaszy mannie"
+    },
+    {
+      "key": "ua30-16|OVEN|4",
+      "recipeId": "ua30-16",
+      "title": "Kruczenyki wieprzowe z koperkiem i słoniną",
+      "cuisine": "Ukraińska",
+      "deviceKind": "OVEN",
+      "stepIndex": 4,
+      "text": "Przenieś do naczynia lub na blachę i dopiekaj w 180°C około 15 minut, aż nadzienie osiągnie 74°C. Usuń wykałaczki i podawaj gorące.",
+      "gallery": [
+        {
+          "assetId": "ua30-16-5",
+          "path": "media/images/ua30-16-5.jpg",
+          "sha256": "4955789f713f09082fec95b13973e16285489443649526f76a83402efc4cece5"
+        }
+      ],
+      "fingerprint": "5fb5482637d4be176b306b86713401e0253515961b2b186cd99b30bd9d1a64cf",
+      "status": "verified",
+      "observation": "Kruczenyki wieprzowe z koperkiem i słoniną · gotowa potrawa"
+    },
+    {
+      "key": "ua30-17|OVEN|0",
+      "recipeId": "ua30-17",
+      "title": "Hałuszki połtawskie z rwanym kurczakiem",
+      "cuisine": "Ukraińska",
+      "deviceKind": "OVEN",
+      "stepIndex": 0,
+      "text": "Natrzyj mięso z uda kurczaka musztardą, suszonym czosnkiem i przyprawą. Ułóż w natłuszczonym naczyniu, przykryj folią i piecz w piekarniku nagrzanym do 160°C około 90 minut, aż będzie miękkie i osiągnie 74°C w środku.",
+      "gallery": [
+        {
+          "assetId": "ua30-17-1",
+          "path": "media/images/ua30-17-1.jpg",
+          "sha256": "1bc624018062ffca9bcdcb7a431c87d355c1a3e9ffab83032936bb09ebf85b5d"
+        }
+      ],
+      "fingerprint": "1b66e3721a08c58f728afdf75686439580849102133ab7673e76156fde65e779",
+      "status": "verified",
+      "observation": "Hałuszki połtawskie z rwanym kurczakiem · Natrzyj mięso z uda kurczaka musztardą, suszonym czosnkiem i przyprawą"
+    },
+    {
+      "key": "ua30-17|OVEN|1",
+      "recipeId": "ua30-17",
+      "title": "Hałuszki połtawskie z rwanym kurczakiem",
+      "cuisine": "Ukraińska",
+      "deviceKind": "OVEN",
+      "stepIndex": 1,
+      "text": "Wymieszaj mąkę, suche drożdże, cukier i sól. Wlej ciepłą wodę, dodaj 10 ml oleju i wyrabiaj 7–8 minut na sprężyste ciasto.",
+      "gallery": [
+        {
+          "assetId": "ua30-17-2",
+          "path": "media/images/ua30-17-2.jpg",
+          "sha256": "7b13e2aa5f31ddac6666bfebe83f878505f47e5c17d1399114e73235113bc412"
+        }
+      ],
+      "fingerprint": "47e8b9a2b0f1c55b586214822b56cf884a881fb80385b07f8d4ed82f6d7a9fe4",
+      "status": "verified",
+      "observation": "Hałuszki połtawskie z rwanym kurczakiem · Wymieszaj mąkę, suche drożdże, cukier i sól"
+    },
+    {
+      "key": "ua30-17|OVEN|2",
+      "recipeId": "ua30-17",
+      "title": "Hałuszki połtawskie z rwanym kurczakiem",
+      "cuisine": "Ukraińska",
+      "deviceKind": "OVEN",
+      "stepIndex": 2,
+      "text": "Przykryj ciasto i odstaw w ciepłe miejsce na 30 minut. Podziel na kawałki wielkości mandarynki, uformuj kulki i posmaruj wierzchy resztą oleju.",
+      "gallery": [
+        {
+          "assetId": "ua30-17-3",
+          "path": "media/images/ua30-17-3.jpg",
+          "sha256": "db23c6605991e5fe31e5d17f802487654eb625bbb700edb905b45ccc37944069"
+        },
+        {
+          "assetId": "ua30-17-3a",
+          "path": "media/images/ua30-17-3a.jpg",
+          "sha256": "08821461fcc691f8f186548a0e4a2881bbd71676dc336ade2544edafd76bcb83"
+        }
+      ],
+      "fingerprint": "71e0698ee291a65ca60dfc4aa3ce7251673d986de7a07d7364bd9ac1a57cea6f",
+      "status": "verified",
+      "observation": "Hałuszki połtawskie z rwanym kurczakiem · Przykryj ciasto i odstaw w ciepłe miejsce na 30 minut Hałuszki połtawskie z rwanym kurczakiem · Przykryj ciasto i odstaw w ciepłe miejsce na 30 minut"
+    },
+    {
+      "key": "ua30-17|OVEN|3",
+      "recipeId": "ua30-17",
+      "title": "Hałuszki połtawskie z rwanym kurczakiem",
+      "cuisine": "Ukraińska",
+      "deviceKind": "OVEN",
+      "stepIndex": 3,
+      "text": "Ułóż kulki w parowarze z odstępem. Gotuj na parze 15 minut, nie podnosząc pokrywki w trakcie.",
+      "gallery": [
+        {
+          "assetId": "ua30-17-4",
+          "path": "media/images/ua30-17-4.jpg",
+          "sha256": "d8c75895617c90adde266bd21a497b6668f35956d173ba587ab8db16c139eaf6"
+        }
+      ],
+      "fingerprint": "f2cf85be971ad565f55e1f6e786c697ec668e92572d68c2c40c8e31f0e482896",
+      "status": "verified",
+      "observation": "Hałuszki połtawskie z rwanym kurczakiem · Ułóż kulki w parowarze z odstępem"
+    },
+    {
+      "key": "ua30-17|OVEN|4",
+      "recipeId": "ua30-17",
+      "title": "Hałuszki połtawskie z rwanym kurczakiem",
+      "cuisine": "Ukraińska",
+      "deviceKind": "OVEN",
+      "stepIndex": 4,
+      "text": "Rozdziel miękkie mięso na włókna widelcami. Podawaj je obok ciepłych hałuszek, ze śmietaną.",
+      "gallery": [
+        {
+          "assetId": "ua30-17-5a",
+          "path": "media/images/ua30-17-5a.jpg",
+          "sha256": "57321c7c4edb1716356a93223a0199f4744b294788ddef30adb7d1fc46ed28f1"
+        },
+        {
+          "assetId": "ua30-17-5",
+          "path": "media/images/ua30-17-5.jpg",
+          "sha256": "70cd887089076632bbb85b511198edd7a1caff379dfe282177b2d884f3c35a21"
+        }
+      ],
+      "fingerprint": "46043b4ea3325c7e9d49ca5b0094871d1c2a018eb5dbb5743ce4571bc5e95e0f",
+      "status": "verified",
+      "observation": "Hałuszki połtawskie z rwanym kurczakiem · Rozdziel miękkie mięso na włókna widelcami Hałuszki połtawskie z rwanym kurczakiem · gotowa potrawa"
+    },
+    {
+      "key": "ua30-18|OVEN|0",
+      "recipeId": "ua30-18",
+      "title": "Ukraińska pieczeń z ziemniakami i karkówką",
+      "cuisine": "Ukraińska",
+      "deviceKind": "OVEN",
+      "stepIndex": 0,
+      "text": "Rozgrzej piekarnik do 180°C. Pokrój karkówkę w duże kawałki, ziemniaki na połówki lub ćwiartki, seler w kostkę, marchew w krążki, cebulę w piórka.",
+      "gallery": [
+        {
+          "assetId": "ua30-18-1",
+          "path": "media/images/ua30-18-1.jpg",
+          "sha256": "e868bc0c0cb732b7fc28ffdd3f2dba42046c608ef7d66430b785d1e9847a982e"
+        },
+        {
+          "assetId": "potWhich-step-25",
+          "path": "media/images/potWhich-step-25.jpg",
+          "sha256": "9bc54301571e2a931b9dbb0f2b1c620abeb5f7f4f02ed5677343125a22705923"
+        }
+      ],
+      "fingerprint": "9bcde88d63182c29a5bb155d70f1ae27245947fde6611b9f8bf74233c29eb5a8",
+      "status": "verified",
+      "observation": "Ukraińska pieczeń z ziemniakami i karkówką · Rozgrzej piekarnik do 180°C Krojenie ziemniaków na równe kawałki"
+    },
+    {
+      "key": "ua30-18|OVEN|1",
+      "recipeId": "ua30-18",
+      "title": "Ukraińska pieczeń z ziemniakami i karkówką",
+      "cuisine": "Ukraińska",
+      "deviceKind": "OVEN",
+      "stepIndex": 1,
+      "text": "Rozgrzej olej w żaroodpornym garnku. Obsmaż mięso ze wszystkich stron do zrumienienia, około 8–10 minut; przełóż na talerz.",
+      "gallery": [
+        {
+          "assetId": "ua30-18-2",
+          "path": "media/images/ua30-18-2.jpg",
+          "sha256": "3ad5bb6dd939e17923bde4b3b7e5dc16561f800f27b107a5eeb1023540cafe18"
+        }
+      ],
+      "fingerprint": "150f2bd42749e0041288cfdd46eb90fc83da440bfbf0af143021d3cf244d30ad",
+      "status": "verified",
+      "observation": "Ukraińska pieczeń z ziemniakami i karkówką · Rozgrzej olej w żaroodpornym garnku"
+    },
+    {
+      "key": "ua30-18|OVEN|2",
+      "recipeId": "ua30-18",
+      "title": "Ukraińska pieczeń z ziemniakami i karkówką",
+      "cuisine": "Ukraińska",
+      "deviceKind": "OVEN",
+      "stepIndex": 2,
+      "text": "Pokrój słoninę w kostkę i wytop ją na patelni. Dodaj cebulę, marchew i seler, smaż 6–8 minut, aż zmiękną. Włóż mięso z powrotem do garnka i dodaj warzywa ze słoniną.",
+      "gallery": [
+        {
+          "assetId": "carPa-step-19",
+          "path": "media/images/carPa-step-19.jpg",
+          "sha256": "fda704bea7951b834f97e06b48e4f5b9968c2db26e5f27f092715589ed3cc83e"
+        },
+        {
+          "assetId": "ua30-18-3a",
+          "path": "media/images/ua30-18-3a.jpg",
+          "sha256": "0cb083a5ddfab0866ab2d49f042da370a9e59b74d37ec61efaa281d187a7210f"
+        }
+      ],
+      "fingerprint": "ea83d4973d15e6377a2d0574b1bb4c76265d903d3b3b7687d1002adb421bc495",
+      "status": "verified",
+      "observation": "Wytapianie guanciale na suchej patelni Ukraińska pieczeń z ziemniakami i karkówką · Pokrój słoninę w kostkę i wytop ją na patelni"
+    },
+    {
+      "key": "ua30-18|OVEN|3",
+      "recipeId": "ua30-18",
+      "title": "Ukraińska pieczeń z ziemniakami i karkówką",
+      "cuisine": "Ukraińska",
+      "deviceKind": "OVEN",
+      "stepIndex": 3,
+      "text": "Dodaj ziemniaki, sól, pieprz i 500 ml wody. Przykryj i piecz 40 minut.",
+      "gallery": [
+        {
+          "assetId": "ua30-18-4",
+          "path": "media/images/ua30-18-4.jpg",
+          "sha256": "574da5f7d1b41f450537cc31819a3b5a9c0bd61cd8b41e03579076377f63d7ea"
+        }
+      ],
+      "fingerprint": "9f22842757535efddf44b2c5e7f3b5ca9a7e404edc4453dddaaad41a1c90fe76",
+      "status": "verified",
+      "observation": "Ukraińska pieczeń z ziemniakami i karkówką · Dodaj ziemniaki, sól, pieprz i 500 ml wody"
+    },
+    {
+      "key": "ua30-18|OVEN|4",
+      "recipeId": "ua30-18",
+      "title": "Ukraińska pieczeń z ziemniakami i karkówką",
+      "cuisine": "Ukraińska",
+      "deviceKind": "OVEN",
+      "stepIndex": 4,
+      "text": "Wymieszaj czerwone wino z koncentratem pomidorowym. Wlej do garnka bez mieszania warstw i piecz pod przykryciem dalsze 30 minut, aż mięso będzie miękkie. Posyp natką i podawaj.",
+      "gallery": [
+        {
+          "assetId": "ua30-18-5",
+          "path": "media/images/ua30-18-5.jpg",
+          "sha256": "25513602cb6d607616e71dbf6b699e45995c3d3a9f61929a4457cb33cd8f6bf7"
+        }
+      ],
+      "fingerprint": "ab1517c22c6a2d615f60bad55560981437cd4525179280ff9d88458968c44c32",
+      "status": "verified",
+      "observation": "Ukraińska pieczeń z ziemniakami i karkówką · gotowa potrawa"
+    },
+    {
+      "key": "ua30-19|PAN|0",
+      "recipeId": "ua30-19",
+      "title": "Hreczanyki z kurczakiem w sosie pomidorowym",
+      "cuisine": "Ukraińska",
+      "deviceKind": "PAN",
+      "stepIndex": 0,
+      "text": "Przepłucz kaszę, zalej 250 ml wody, lekko posól i gotuj pod przykryciem około 15 minut. Odstaw do całkowitego przestudzenia.",
+      "gallery": [
+        {
+          "assetId": "ua30-19-1",
+          "path": "media/images/ua30-19-1.jpg",
+          "sha256": "9d82bff22d6c770fc52e4152bc7a8e387cd419edd961751f3fe4c3e8deccc990"
+        }
+      ],
+      "fingerprint": "9778766dc7de4e0b01b30960a146b73c6a5fe87c43a889da55aa81f42c44b986",
+      "status": "verified",
+      "observation": "Hreczanyki z kurczakiem w sosie pomidorowym · Przepłucz kaszę, zalej 250 ml wody, lekko posól i gotuj pod przykryciem około 15 minut"
+    },
+    {
+      "key": "ua30-19|PAN|1",
+      "recipeId": "ua30-19",
+      "title": "Hreczanyki z kurczakiem w sosie pomidorowym",
+      "cuisine": "Ukraińska",
+      "deviceKind": "PAN",
+      "stepIndex": 1,
+      "text": "Drobno posiekaj słoninę. Połącz ją z ostudzoną kaszą, mięsem mielonym, jajkami, solą i pieprzem. Uformuj małe, płaskie kotleciki i obtocz w kaszy mannie.",
+      "gallery": [
+        {
+          "assetId": "ua30-19-2",
+          "path": "media/images/ua30-19-2.jpg",
+          "sha256": "4a2031f3e57f1dad85699eb1ad7c3adfd522748cd8c9be6d7c65d6c0b8f806f2"
+        },
+        {
+          "assetId": "ua30-19-2a",
+          "path": "media/images/ua30-19-2a.jpg",
+          "sha256": "dea0c9cfa337a9b0ae3d73467fb8dc5a67d2a14f7e7ebfb66f368c091d90ad28"
+        }
+      ],
+      "fingerprint": "8bd780424875f577227a50446dac8c0db273ace23868d33b2797d7f143df0663",
+      "status": "verified",
+      "observation": "Hreczanyki z kurczakiem w sosie pomidorowym · Drobno posiekaj słoninę Hreczanyki z kurczakiem w sosie pomidorowym · Drobno posiekaj słoninę"
+    },
+    {
+      "key": "ua30-19|PAN|2",
+      "recipeId": "ua30-19",
+      "title": "Hreczanyki z kurczakiem w sosie pomidorowym",
+      "cuisine": "Ukraińska",
+      "deviceKind": "PAN",
+      "stepIndex": 2,
+      "text": "Smaż hreczanyki na rozgrzanym oleju po 3–4 minuty z każdej strony, aż będą rumiane. Przełóż na talerz.",
+      "gallery": [
+        {
+          "assetId": "ua30-19-3",
+          "path": "media/images/ua30-19-3.jpg",
+          "sha256": "6980d08f5aac47c91e419661f6d05ec374674b355d2d814e7d71fd19786a511a"
+        }
+      ],
+      "fingerprint": "ba89c9c84f65c5868aa0118130be3184b00849f61219762e5fda3698e6bbc972",
+      "status": "verified",
+      "observation": "Hreczanyki z kurczakiem w sosie pomidorowym · Smaż hreczanyki na rozgrzanym oleju po 3–4 minuty z każdej strony, aż będą rumiane"
+    },
+    {
+      "key": "ua30-19|PAN|3",
+      "recipeId": "ua30-19",
+      "title": "Hreczanyki z kurczakiem w sosie pomidorowym",
+      "cuisine": "Ukraińska",
+      "deviceKind": "PAN",
+      "stepIndex": 3,
+      "text": "Na patelni wymieszaj koncentrat z 200 ml wody. Dodaj starte jabłko, posiekany czosnek i chili, cukier, kawę i sól. Gotuj 5 minut. Włóż kotleciki i duś pod przykryciem 7–10 minut, aż środek osiągnie 74°C.",
+      "gallery": [
+        {
+          "assetId": "ua30-19-4",
+          "path": "media/images/ua30-19-4.jpg",
+          "sha256": "5a9f05155f8abadefd9490e66d31445d5398c31ca05ff6f0523976558dc2befb"
+        }
+      ],
+      "fingerprint": "d5f9e83e1affe86e52aad47e8b31fccbdc9abdc4d14fb763a4c439ead29686ca",
+      "status": "verified",
+      "observation": "Hreczanyki z kurczakiem w sosie pomidorowym · gotowa potrawa"
+    },
+    {
+      "key": "ua30-20|POT|0",
+      "recipeId": "ua30-20",
+      "title": "Zupa drobiowa z hałuszkami",
+      "cuisine": "Ukraińska",
+      "deviceKind": "POT",
+      "stepIndex": 0,
+      "text": "Włóż kurczaka do garnka, zalej 2 l wody i dodaj połowę cebuli, połowę marchewki, liście laurowe oraz ziele angielskie. Powoli zagotuj, zbierz pianę i gotuj łagodnie 40 minut, aż kurczak osiągnie w środku 74°C.",
+      "gallery": [
+        {
+          "assetId": "claude-chicken-simmer-20261221",
+          "path": "media/images/krok-ai-022-137.jpg",
+          "sha256": "e9b50c1339127971296bb8a71a20eacdfc9fc904aff945063464291eab4a4801"
+        }
+      ],
+      "fingerprint": "1f2dcd08eea7c6dee3d4ee26b86c169b20e7165c6cd424385a804864293b769d",
+      "status": "verified",
+      "observation": "Zbieranie szumowin podczas gotowania kurczaka z imbirem i dymką"
+    },
+    {
+      "key": "ua30-20|POT|1",
+      "recipeId": "ua30-20",
+      "title": "Zupa drobiowa z hałuszkami",
+      "cuisine": "Ukraińska",
+      "deviceKind": "POT",
+      "stepIndex": 1,
+      "text": "Wyjmij mięso i warzywa. Pokrój ziemniaki w kostkę, resztę marchewki i cebuli drobno posiekaj. Dodaj do wywaru i gotuj około 20 minut, aż ziemniaki zmiękną.",
+      "gallery": [
+        {
+          "assetId": "ua30-13-2a",
+          "path": "media/images/ua30-13-2a.jpg",
+          "sha256": "ec4b6a64065257bc8865e4cbbc9ff03a329d7f6d0487d8175751990ee4962d87"
+        }
+      ],
+      "fingerprint": "76e7ab706a0578807321bb9d0645494608b4adfca194fad9beccf963d39e7662",
+      "status": "verified",
+      "observation": "Zupa drobiowa z hałuszkami · Wyjmij mięso i warzywa"
+    },
+    {
+      "key": "ua30-20|POT|2",
+      "recipeId": "ua30-20",
+      "title": "Zupa drobiowa z hałuszkami",
+      "cuisine": "Ukraińska",
+      "deviceKind": "POT",
+      "stepIndex": 2,
+      "text": "W misce wymieszaj mąkę, jajko, sól, 45 ml wody i olej na gęste, kleiste ciasto. Podziel kurczaka na kawałki i włóż z powrotem do zupy.",
+      "gallery": [
+        {
+          "assetId": "pl80-12-1",
+          "path": "media/images/pl80-12-1.jpg",
+          "sha256": "5abdfb02ec6ba834ed54787782312096c24b52272943e41faed0b9769fba3855"
+        },
+        {
+          "assetId": "pl80-12-1b",
+          "path": "media/images/pl80-12-1b.jpg",
+          "sha256": "150f913708f0e55584591d7e38cd10e0e85c7586d470c0990874e2f87990ef5b"
+        },
+        {
+          "assetId": "pieI-step-25",
+          "path": "media/images/pieI-step-25.jpg",
+          "sha256": "62410f042b1535ede91ba637510f6a68818dc54914b721881bdddd2a1e08fb41"
+        }
+      ],
+      "fingerprint": "2ca88c545f2ad404d223d93cdc845e600036c1e8e6e5977aa064fe08e798ced8",
+      "status": "verified",
+      "observation": "Mąka i jajko w misce Gładkie ciasto na lane kluski Rozdzielenie gotowanego kurczaka dwoma widelcami"
+    },
+    {
+      "key": "ua30-20|POT|3",
+      "recipeId": "ua30-20",
+      "title": "Zupa drobiowa z hałuszkami",
+      "cuisine": "Ukraińska",
+      "deviceKind": "POT",
+      "stepIndex": 3,
+      "text": "Małą łyżeczką odrywaj porcje ciasta i zsuwaj do lekko gotującej się zupy. Gotuj 5 minut, aż hałuszki wypłyną i będą ugotowane. Posyp natką i podawaj.",
+      "gallery": [
+        {
+          "assetId": "ua30-20-4",
+          "path": "media/images/ua30-20-4.jpg",
+          "sha256": "14bbe2077746131dc328e408bb5526e54f5ae4eebfdd15036acc300f01cc7a57"
+        }
+      ],
+      "fingerprint": "ead11ebc39c7943b05516538146d9ea163c6ed78bcafa750e917127f3b22cb5a",
+      "status": "verified",
+      "observation": "Zupa drobiowa z hałuszkami · gotowa potrawa"
+    },
+    {
+      "key": "ua30-21|POT|0",
+      "recipeId": "ua30-21",
+      "title": "Kutia pszenna z makiem, miodem i orzechami",
+      "cuisine": "Ukraińska",
+      "deviceKind": "POT",
+      "stepIndex": 0,
+      "text": "Przepłucz 300 g pszenicy. Zalej w garnku 1 l wody, zagotuj i gotuj na małym ogniu 40–50 minut, aż ziarna będą miękkie, ale zachowają kształt. Odcedź, jeśli pozostała woda, i ostudź.",
+      "gallery": [
+        {
+          "assetId": "ua30-21-1",
+          "path": "media/images/ua30-21-1.jpg",
+          "sha256": "29094a145afc5c339c34e2b5fa045e4d40dfd3b13c151d2787cd3d7050417d22"
+        }
+      ],
+      "fingerprint": "b8ffd0908ba924bfc0e55a12325eb468239f48008ac72d3847cc0afc1c299add",
+      "status": "verified",
+      "observation": "Kutia pszenna z makiem, miodem i orzechami · Przepłucz 300 g pszenicy"
+    },
+    {
+      "key": "ua30-21|POT|1",
+      "recipeId": "ua30-21",
+      "title": "Kutia pszenna z makiem, miodem i orzechami",
+      "cuisine": "Ukraińska",
+      "deviceKind": "POT",
+      "stepIndex": 1,
+      "text": "Zalej 100 g maku wrzątkiem na 20 minut. Odcedź dokładnie i utrzyj w malakserze lub moździerzu, aż puści mleczko. Dodaj do przestudzonej pszenicy.",
+      "gallery": [
+        {
+          "assetId": "ua30-21-2",
+          "path": "media/images/ua30-21-2.jpg",
+          "sha256": "efc5bb7ce9fd12c22b7232897f2e0eb3dca827ee67614a9df5c0958b3415a168"
+        }
+      ],
+      "fingerprint": "8fea542f4d8a6f793f626185f4eb4dc80f1539d44799b9f410f0716c7322e6d5",
+      "status": "verified",
+      "observation": "Kutia pszenna z makiem, miodem i orzechami · Zalej 100 g maku wrzątkiem na 20 minut"
+    },
+    {
+      "key": "ua30-21|POT|2",
+      "recipeId": "ua30-21",
+      "title": "Kutia pszenna z makiem, miodem i orzechami",
+      "cuisine": "Ukraińska",
+      "deviceKind": "POT",
+      "stepIndex": 2,
+      "text": "Posiekaj orzechy. Zalej rodzynki i morele gorącą wodą na 5 minut. Odsącz i pokrój morele. Umyj cytrynę, zetrzyj żółtą część skórki i wyciśnij sok. Drobno posiekaj imbir.",
+      "gallery": [
+        {
+          "assetId": "ua30-21-3",
+          "path": "media/images/ua30-21-3.jpg",
+          "sha256": "d8ee3b96a8389f607fd3b508f047ed53281bad34198d60626e5361cfd3f5c9a0"
+        },
+        {
+          "assetId": "ua30-21-3a",
+          "path": "media/images/ua30-21-3a.jpg",
+          "sha256": "502e884f9ce11ae68a929aa7c2c3947601a7ce75dc5fdb28ee102f6102a8ef7e"
+        }
+      ],
+      "fingerprint": "08f68bfa77d4b028bebd0347c525c2cfe73bff2ccbae79976962d787b6672278",
+      "status": "verified",
+      "observation": "Kutia pszenna z makiem, miodem i orzechami · Posiekaj orzechy Kutia pszenna z makiem, miodem i orzechami · Posiekaj orzechy"
+    },
+    {
+      "key": "ua30-21|POT|3",
+      "recipeId": "ua30-21",
+      "title": "Kutia pszenna z makiem, miodem i orzechami",
+      "cuisine": "Ukraińska",
+      "deviceKind": "POT",
+      "stepIndex": 3,
+      "text": "Wymieszaj wystudzoną pszenicę z makiem, dodaj bakalie, orzechy, imbir, skórkę i sok z cytryny. Dodaj miód do smaku i odstaw na 30 minut.",
+      "gallery": [
+        {
+          "assetId": "ua30-21-4a",
+          "path": "media/images/ua30-21-4a.jpg",
+          "sha256": "51722a700dc37746e1f9d72c00ab688d4b3fca33ed98a1b7c6862f4f93ddf21d"
+        },
+        {
+          "assetId": "ua30-21-4",
+          "path": "media/images/ua30-21-4.jpg",
+          "sha256": "f8ff7be455980b1dbec8512433a9393ec56b91243ad290b58e82fb71facf5897"
+        }
+      ],
+      "fingerprint": "cc13e33e42c83c8ba7067b3f554364355d07132d71bed244e988b2e702799134",
+      "status": "verified",
+      "observation": "Kutia pszenna z makiem, miodem i orzechami · Wymieszaj wystudzoną pszenicę z makiem, dodaj bakalie, orzechy, imbir, skórkę i sok z cytryny Kutia pszenna z makiem, miodem i orzechami · gotowa potrawa"
+    },
+    {
+      "key": "ua30-22|POT|0",
+      "recipeId": "ua30-22",
+      "title": "Uzwar z suszonych owoców i miodu",
+      "cuisine": "Ukraińska",
+      "deviceKind": "POT",
+      "stepIndex": 0,
+      "text": "Wsyp 350 g suszonych jabłek, gruszek, śliwek i moreli do durszlaka, dokładnie wypłucz pod zimną wodą.",
+      "gallery": [
+        {
+          "assetId": "ua30-22-1",
+          "path": "media/images/ua30-22-1.jpg",
+          "sha256": "a28ef8e052cea6c818af02d6a33aa77a51841df119f613820cc20dfcd932f35a"
+        }
+      ],
+      "fingerprint": "2171cd5910e9432c84b2f948533d46d6e89c874d8363881cb7120b18668a826b",
+      "status": "verified",
+      "observation": "Uzwar z suszonych owoców i miodu · Wsyp 350 g suszonych jabłek, gruszek, śliwek i moreli do durszlaka, dokładnie wypłucz pod zimną wodą"
+    },
+    {
+      "key": "ua30-22|POT|1",
+      "recipeId": "ua30-22",
+      "title": "Uzwar z suszonych owoców i miodu",
+      "cuisine": "Ukraińska",
+      "deviceKind": "POT",
+      "stepIndex": 1,
+      "text": "Przełóż owoce do garnka, zalej 3 l wody i zagotuj. Zmniejsz ogień, przykryj i gotuj łagodnie przez 30 minut.",
+      "gallery": [
+        {
+          "assetId": "ua30-22-2",
+          "path": "media/images/ua30-22-2.jpg",
+          "sha256": "46940b16bb427ebd02ca6c6cc57c0a3c9bb6aa2620fa4b0bcb153712c20bfddb"
+        },
+        {
+          "assetId": "ua30-22-2a",
+          "path": "media/images/ua30-22-2a.jpg",
+          "sha256": "ed0fd8ea14c4c926828405c64b2f2c91d134e540329f675d09638e027a66613b"
+        }
+      ],
+      "fingerprint": "49594fb727e023f185ff92841abe15966beb0e6008d2356a62e093151e9eb9a7",
+      "status": "verified",
+      "observation": "Uzwar z suszonych owoców i miodu · Przełóż owoce do garnka, zalej 3 l wody i zagotuj Uzwar z suszonych owoców i miodu · Przełóż owoce do garnka, zalej 3 l wody i zagotuj"
+    },
+    {
+      "key": "ua30-22|POT|2",
+      "recipeId": "ua30-22",
+      "title": "Uzwar z suszonych owoców i miodu",
+      "cuisine": "Ukraińska",
+      "deviceKind": "POT",
+      "stepIndex": 2,
+      "text": "Wyłącz palnik, dodaj goździki i mak. Przykryj i zostaw do naciągnięcia na 30 minut. Wyjmij goździki.",
+      "gallery": [
+        {
+          "assetId": "ua30-22-3",
+          "path": "media/images/ua30-22-3.jpg",
+          "sha256": "94005578fc41663e56e76f4833d6b21cce9942282809ecd56e0836d5d616105f"
+        }
+      ],
+      "fingerprint": "d48d7588ccb40e9006efbb006d0a797d18b6223f412ae1ea9eb6ffce2f0c7b43",
+      "status": "verified",
+      "observation": "Uzwar z suszonych owoców i miodu · Wyłącz palnik, dodaj goździki i mak"
+    },
+    {
+      "key": "ua30-22|POT|3",
+      "recipeId": "ua30-22",
+      "title": "Uzwar z suszonych owoców i miodu",
+      "cuisine": "Ukraińska",
+      "deviceKind": "POT",
+      "stepIndex": 3,
+      "text": "Do letniego napoju dodaj miód i wymieszaj. Wystudź, schłódź w lodówce i podawaj z owocami.",
+      "gallery": [
+        {
+          "assetId": "ua30-22-4",
+          "path": "media/images/ua30-22-4.jpg",
+          "sha256": "2998a8e39be9a98befe94ded9db8f4bfe10f011d4aa8107bc5b597c6fa6b83cf"
+        }
+      ],
+      "fingerprint": "46b048431b656fc521025d85621ff1e2b501fcdce6f42109a8eb822a30c3678a",
+      "status": "verified",
+      "observation": "Uzwar z suszonych owoców i miodu · gotowa potrawa"
+    },
+    {
+      "key": "ua30-23|OVEN|0",
+      "recipeId": "ua30-23",
+      "title": "Lwowski sernik z ziemniakami i rodzynkami",
+      "cuisine": "Ukraińska",
+      "deviceKind": "OVEN",
+      "stepIndex": 0,
+      "text": "Rozgrzej piekarnik do 180°C. Wyłóż tortownicę o średnicy 20 cm papierem do pieczenia. Utrzyj miękkie masło z cukrem, cukrem wanilinowym, solą i obiema skórkami.",
+      "gallery": [
+        {
+          "assetId": "lemSav-step-33",
+          "path": "media/images/lemSav-step-33.jpg",
+          "sha256": "3c1d1e4742fd28ec75779dab1fb5c86127209767c6d28969d00960eb86aeccae"
+        }
+      ],
+      "fingerprint": "289e586ed7ebf37b9ce665294953a29e291cb80c752a73e20d787794868f64d2",
+      "status": "verified",
+      "observation": "Ucieranie masła z cukrem mikserem"
+    },
+    {
+      "key": "ua30-23|OVEN|1",
+      "recipeId": "ua30-23",
+      "title": "Lwowski sernik z ziemniakami i rodzynkami",
+      "cuisine": "Ukraińska",
+      "deviceKind": "OVEN",
+      "stepIndex": 1,
+      "text": "Oddziel żółtka od białek. Dodawaj żółtka po jednym do masła. Zetrzyj drobno ugotowane ziemniaki, przetrzyj twaróg przez sito i wmieszaj oba składniki z mąką i rodzynkami.",
+      "gallery": [
+        {
+          "assetId": "pexels-step-egg-separation-8477757",
+          "path": "media/images/pexels-step-egg-separation-8477757.jpg",
+          "sha256": "486e531d9b46008968f6f89718342f44847ddf3868292c28d6f1b8bea06edf0e"
+        },
+        {
+          "assetId": "chizuA-step-135",
+          "path": "media/images/chizuA-step-135.jpg",
+          "sha256": "0bd73f7c465d1ef507e4230d6fea6ca3b0269ac8e23f73166d54d8514d1a2fc0"
+        }
+      ],
+      "fingerprint": "36badc98e21657aee8ac3a682d414868fdbba1901a26e46859b1def184815e86",
+      "status": "verified",
+      "observation": "Oddzielanie białka od żółtka Dodawanie żółtek do masy serowej"
+    },
+    {
+      "key": "ua30-23|OVEN|2",
+      "recipeId": "ua30-23",
+      "title": "Lwowski sernik z ziemniakami i rodzynkami",
+      "cuisine": "Ukraińska",
+      "deviceKind": "OVEN",
+      "stepIndex": 2,
+      "text": "Ubij białka na sztywną pianę i delikatnie połącz z masą serową. Przełóż do przygotowanej formy, wyrównaj i posyp posiekanymi orzechami.",
+      "gallery": [
+        {
+          "assetId": "ania-step-1066437",
+          "path": "media/images/ania-step-1066437-v-1080x1336.jpg",
+          "sha256": "b0cdb61a5913e1f481d5fd5eea486b99bde793d75fd59f9a36c37cd0cc32c68d"
+        }
+      ],
+      "fingerprint": "6568aa51e12214ac3a3421bc40c88874d06b99ea24f7dbdeaf097152785f23c0",
+      "status": "verified",
+      "observation": "Piana z białek na masie twarogowej przed połączeniem"
+    },
+    {
+      "key": "ua30-23|OVEN|3",
+      "recipeId": "ua30-23",
+      "title": "Lwowski sernik z ziemniakami i rodzynkami",
+      "cuisine": "Ukraińska",
+      "deviceKind": "OVEN",
+      "stepIndex": 3,
+      "text": "Piecz w 180°C około 60 minut, aż brzegi się zetną, a środek będzie lekko sprężysty. Wystudź. Rozpuść czekoladę ze śmietanką w kąpieli wodnej i polej sernik.",
+      "gallery": [
+        {
+          "assetId": "aed-chocolate-double-boiler-4",
+          "path": "media/images/aed-chocolate-double-boiler-4.jpg",
+          "sha256": "0d75548ac4cbdd0738a349260f047826f43f79b43d881475db56438748cb28d9"
+        },
+        {
+          "assetId": "ua30-23-4",
+          "path": "media/images/ua30-23-4.jpg",
+          "sha256": "e12c2dee0a76eaf72842b527caba16f1f1ab26dd58c78e2954b9d1d59289af54"
+        }
+      ],
+      "fingerprint": "585061c92a75bbae4ee4d1141545962dc5c90d1bab902e0839aef908cbf4ca89",
+      "status": "verified",
+      "observation": "Czekolada w misce nad rondlem Lwowski sernik z ziemniakami i rodzynkami · gotowa potrawa"
+    },
+    {
+      "key": "ua30-24|OVEN|0",
+      "recipeId": "ua30-24",
+      "title": "Tort kijowski z bezą orzechową",
+      "cuisine": "Ukraińska",
+      "deviceKind": "OVEN",
+      "stepIndex": 0,
+      "text": "Nagrzej piekarnik do 120°C. Praż orzechy laskowe na suchej patelni przez 5 minut, ostudź i posiekaj. Jedną trzecią zostaw do dekoracji. Na papierze do pieczenia odrysuj dwa koła o średnicy 20 cm.",
+      "gallery": [
+        {
+          "assetId": "ua30-24-1",
+          "path": "media/images/ua30-24-1.jpg",
+          "sha256": "810d025a4795cd74f7429710e13dc413be85fe89751ff050b1a25d90779df9ed"
+        }
+      ],
+      "fingerprint": "904ddb093abf634f92972590db42efe3e9bab8d6584295d7bc53ca6e483027dd",
+      "status": "verified",
+      "observation": "Tort kijowski z bezą orzechową · Nagrzej piekarnik do 120°C"
+    },
+    {
+      "key": "ua30-24|OVEN|1",
+      "recipeId": "ua30-24",
+      "title": "Tort kijowski z bezą orzechową",
+      "cuisine": "Ukraińska",
+      "deviceKind": "OVEN",
+      "stepIndex": 1,
+      "text": "Ubij białka na sztywno, stopniowo dodając cukier puder. Wmieszaj zwykły cukier, orzechy do bezy i mąkę.",
+      "gallery": [
+        {
+          "assetId": "ua30-24-2",
+          "path": "media/images/ua30-24-2.jpg",
+          "sha256": "01bf445892e4b5e3db2c841a20652898d85d2b68c3833db779fc3a7447c76332"
+        },
+        {
+          "assetId": "ua30-24-2a",
+          "path": "media/images/ua30-24-2a.jpg",
+          "sha256": "228c833127068dd52035263827373c559e453b197243ac7e99ef7f7771f043f2"
+        }
+      ],
+      "fingerprint": "6a381135046ec4c7d180b21200c4f0b0f8e60947282916b28b6d042012e4f946",
+      "status": "verified",
+      "observation": "Tort kijowski z bezą orzechową · Ubij białka na sztywno, stopniowo dodając cukier puder Tort kijowski z bezą orzechową · Ubij białka na sztywno, stopniowo dodając cukier puder"
+    },
+    {
+      "key": "ua30-24|OVEN|2",
+      "recipeId": "ua30-24",
+      "title": "Tort kijowski z bezą orzechową",
+      "cuisine": "Ukraińska",
+      "deviceKind": "OVEN",
+      "stepIndex": 2,
+      "text": "Rozprowadź masę na papierze w obrębie kół. Susz blaty bezowe w 120°C przez 120–150 minut, aż będą suche i łatwo odkleją się od papieru. Wyłącz piekarnik i pozostaw w nim blaty do wystudzenia.",
+      "gallery": [
+        {
+          "assetId": "ua30-24-3",
+          "path": "media/images/ua30-24-3.jpg",
+          "sha256": "20246a55946330f01116e37114720783727b6c16533301533d29c59688573b90"
+        }
+      ],
+      "fingerprint": "864339dae57e843071b25184236ab30dee0f156deb0efe0069dac0b538c3b187",
+      "status": "verified",
+      "observation": "Tort kijowski z bezą orzechową · Rozprowadź masę na papierze w obrębie kół"
+    },
+    {
+      "key": "ua30-24|OVEN|3",
+      "recipeId": "ua30-24",
+      "title": "Tort kijowski z bezą orzechową",
+      "cuisine": "Ukraińska",
+      "deviceKind": "OVEN",
+      "stepIndex": 3,
+      "text": "Roztrzep całe jajka z mlekiem i oboma cukrami do kremu. Mieszając, ogrzej do 71°C, aż krem zgęstnieje. Ostudź. Utrzyj masło i porcjami dodaj krem. Połowę wymieszaj z kakao. Przełóż i pokryj tort kremami. Posyp orzechami.",
+      "gallery": [
+        {
+          "assetId": "ua30-24-4a",
+          "path": "media/images/ua30-24-4a.jpg",
+          "sha256": "6443826e10c6a38f6508a3751d7807cde563b1574d798324baacd1bfe6a93f90"
+        },
+        {
+          "assetId": "ua30-24-4b",
+          "path": "media/images/ua30-24-4b.jpg",
+          "sha256": "358b6d10de084c0ef6ef07573b10864df9f112951787fbd3ef84264572aba1b4"
+        },
+        {
+          "assetId": "ua30-24-4",
+          "path": "media/images/ua30-24-4.jpg",
+          "sha256": "3ba5d1ca54cfd797ce4f9e0182879098bf1491b6e24b15d04a6e2bc844a0bf58"
+        }
+      ],
+      "fingerprint": "070b3e9ea50d8af45d65f82075b4b18d6a7cd54d42935c394798502e02056cbe",
+      "status": "verified",
+      "observation": "Tort kijowski z bezą orzechową · Roztrzep całe jajka z mlekiem i oboma cukrami do kremu Tort kijowski z bezą orzechową · Roztrzep całe jajka z mlekiem i oboma cukrami do kremu Tort kijowski z bezą orzechową · gotowa potrawa"
+    },
+    {
+      "key": "ua30-25|OVEN|0",
+      "recipeId": "ua30-25",
+      "title": "Klasyczna paska drożdżowa",
+      "cuisine": "Ukraińska",
+      "deviceKind": "OVEN",
+      "stepIndex": 0,
+      "text": "Rozkrusz drożdże do letniego mleka. Dodaj odrobinę cukru i mąki z odważonych porcji. Wymieszaj i odstaw na 15 minut, aż zaczyn się spieni.",
+      "gallery": [
+        {
+          "assetId": "pl50-48-1",
+          "path": "media/images/pl50-48-1.jpg",
+          "sha256": "1ca499e8287dc99435c175929e20695f26e1fa7b9ab53ad7b556e90d12c150c6"
+        },
+        {
+          "assetId": "pl50-18-1",
+          "path": "media/images/pl50-18-1.jpg",
+          "sha256": "254f920e512cc325695e3c4351e91d496b5f710c0b8673284647cd15fe5f0786"
+        }
+      ],
+      "fingerprint": "34abeb34eb53e10cae2cf8c3c543dc1fd6866c80ce8a3a7f550691020dccbb32",
+      "status": "verified",
+      "observation": "Drożdże w mleku Spieniony rozczyn drożdżowy na pampuchy"
+    },
+    {
+      "key": "ua30-25|OVEN|1",
+      "recipeId": "ua30-25",
+      "title": "Klasyczna paska drożdżowa",
+      "cuisine": "Ukraińska",
+      "deviceKind": "OVEN",
+      "stepIndex": 1,
+      "text": "Utrzyj jajka z pozostałym cukrem i cukrem wanilinowym. Dodaj zaczyn, śmietanę, sól i stopniowo mąkę. Wyrabiaj 8 minut. Wgnieć miękkie masło i osuszone po opłukaniu rodzynki.",
+      "gallery": [
+        {
+          "assetId": "ua30-25-2",
+          "path": "media/images/ua30-25-2.jpg",
+          "sha256": "1fb054dabed69644823b3131c49b40296dcc8944f96d4cd9bbe48c517ee48273"
+        },
+        {
+          "assetId": "ua30-25-2a",
+          "path": "media/images/ua30-25-2a.jpg",
+          "sha256": "36b5ced222771e77aac3efaa962c1d89151ef6b87c78be90482351073e7f83d4"
+        }
+      ],
+      "fingerprint": "cbc9a19a484450e4d0fd99f4a135bcb66791f8457943f7aed2210c3e1f81dbf9",
+      "status": "verified",
+      "observation": "Klasyczna paska drożdżowa · Utrzyj jajka z pozostałym cukrem i cukrem wanilinowym Klasyczna paska drożdżowa · Utrzyj jajka z pozostałym cukrem i cukrem wanilinowym"
+    },
+    {
+      "key": "ua30-25|OVEN|2",
+      "recipeId": "ua30-25",
+      "title": "Klasyczna paska drożdżowa",
+      "cuisine": "Ukraińska",
+      "deviceKind": "OVEN",
+      "stepIndex": 2,
+      "text": "Przykryj i odstaw w ciepłe miejsce na około 60 minut, aż ciasto podwoi objętość. Przełóż do wysokich foremek wyłożonych papierem, napełniając je do połowy. Odstaw na 25 minut. Rozgrzej piekarnik do 180°C.",
+      "gallery": [
+        {
+          "assetId": "ua30-25-3",
+          "path": "media/images/ua30-25-3.jpg",
+          "sha256": "f6459d471cf81de6230888b4609ea35d199218938754c36a71bd95b5d910a5e5"
+        },
+        {
+          "assetId": "ua30-25-3a",
+          "path": "media/images/ua30-25-3a.jpg",
+          "sha256": "a7cfb08c98c357d6ad1bf676d40d78b5ae5e3af46eccf7d9f07417d5ffd2f271"
+        }
+      ],
+      "fingerprint": "846d0e8d916e564406f58b0212b7252dc54b23c1079f55be071ddb82fbf298ff",
+      "status": "verified",
+      "observation": "Klasyczna paska drożdżowa · Przykryj i odstaw w ciepłe miejsce na około 60 minut, aż ciasto podwoi objętość Klasyczna paska drożdżowa · Przykryj i odstaw w ciepłe miejsce na około 60 minut, aż ciasto podwoi objętość"
+    },
+    {
+      "key": "ua30-25|OVEN|3",
+      "recipeId": "ua30-25",
+      "title": "Klasyczna paska drożdżowa",
+      "cuisine": "Ukraińska",
+      "deviceKind": "OVEN",
+      "stepIndex": 3,
+      "text": "Piecz w 180°C około 40 minut, aż wierzch będzie rumiany, a patyczek suchy. Ostudź na kratce przed wyjęciem z formy. Utrzyj cukier puder z sokiem z cytryny na lukier i polej wystudzoną paskę.",
+      "gallery": [
+        {
+          "assetId": "ua30-25-4a",
+          "path": "media/images/ua30-25-4a.jpg",
+          "sha256": "90c49aa031b66ad6abc459fb43e53c64b40ec28f3fe4ceaa70ded3bd207ca5fb"
+        },
+        {
+          "assetId": "ua30-25-4",
+          "path": "media/images/ua30-25-4.jpg",
+          "sha256": "7687176d96e0b65169fe9818475d041cd593ed3cf1e57d6633ad5d7e28171286"
+        }
+      ],
+      "fingerprint": "98298f833f765b27944f1c9a823ece244867eaea29c08fa8f71a8155dfb71064",
+      "status": "verified",
+      "observation": "Klasyczna paska drożdżowa · Piecz w 180°C około 40 minut, aż wierzch będzie rumiany, a patyczek suchy Klasyczna paska drożdżowa · gotowa potrawa"
+    },
+    {
+      "key": "ua30-26|OVEN|0",
+      "recipeId": "ua30-26",
+      "title": "Medivnyk ze śmietanowym kremem",
+      "cuisine": "Ukraińska",
+      "deviceKind": "OVEN",
+      "stepIndex": 0,
+      "text": "W rondlu podgrzej miód, cukier i masło, mieszając do rozpuszczenia. Zdejmij z ognia, przestudź do letniej temperatury i energicznie wmieszaj roztrzepane jajka.",
+      "gallery": [
+        {
+          "assetId": "ua30-26-1",
+          "path": "media/images/ua30-26-1.jpg",
+          "sha256": "878ddef6f9d749e563d0e98d80caaa5e6f51a725183a73b21bc207652a7ef605"
+        },
+        {
+          "assetId": "ua30-26-1a",
+          "path": "media/images/ua30-26-1a.jpg",
+          "sha256": "daed5175b8c2067223217947b049963191efc980684e4319f9f775b06934c4a5"
+        }
+      ],
+      "fingerprint": "02dda1576536d542f29a68cc31956f9d2e8a1b950a1bb0e7d1c7ec14820c0b37",
+      "status": "verified",
+      "observation": "Medivnyk ze śmietanowym kremem · W rondlu podgrzej miód, cukier i masło, mieszając do rozpuszczenia Medivnyk ze śmietanowym kremem · W rondlu podgrzej miód, cukier i masło, mieszając do rozpuszczenia"
+    },
+    {
+      "key": "ua30-26|OVEN|1",
+      "recipeId": "ua30-26",
+      "title": "Medivnyk ze śmietanowym kremem",
+      "cuisine": "Ukraińska",
+      "deviceKind": "OVEN",
+      "stepIndex": 1,
+      "text": "Zagnieć z mąką i sodą. Rozgrzej piekarnik do 180°C. Rozwałkuj na papierze cienkie krążki średnicy 20 cm. Nakłuj widelcem i piecz każdy blat 5–6 minut. Upiecz również skrawki. Ostudź.",
+      "gallery": [
+        {
+          "assetId": "ua30-26-2",
+          "path": "media/images/ua30-26-2.jpg",
+          "sha256": "ac09c92ba78bc40972d155490e05a8ae5bb6d44810eab8743ca8e114f06582a3"
+        },
+        {
+          "assetId": "ua30-26-2a",
+          "path": "media/images/ua30-26-2a.jpg",
+          "sha256": "0f2a45d2f44817a366b383a187c35a267bd127f9b72e3b0956c9198709b0b5d7"
+        }
+      ],
+      "fingerprint": "dbd2e98ca1a520efad782fc5333849c4a6e4fce4740fed75c1b751e0f1b3a24c",
+      "status": "verified",
+      "observation": "Medivnyk ze śmietanowym kremem · Zagnieć z mąką i sodą Medivnyk ze śmietanowym kremem · Zagnieć z mąką i sodą"
+    },
+    {
+      "key": "ua30-26|OVEN|2",
+      "recipeId": "ua30-26",
+      "title": "Medivnyk ze śmietanowym kremem",
+      "cuisine": "Ukraińska",
+      "deviceKind": "OVEN",
+      "stepIndex": 2,
+      "text": "Ubij zimną śmietankę z cukrem pudrem na gęsty krem. Ostrożnie wmieszaj kwaśną śmietanę. Posiekaj orzechy.",
+      "gallery": [
+        {
+          "assetId": "ua30-26-3",
+          "path": "media/images/ua30-26-3.jpg",
+          "sha256": "0db30880a7e125648e3c1d229d56368baf00090d84799ef7633d2d6a0440f5b5"
+        }
+      ],
+      "fingerprint": "01a5234fb60ac0a775f9509f61ce4f9df2332e2d45fcbf3f843165ca0d49b688",
+      "status": "verified",
+      "observation": "Medivnyk ze śmietanowym kremem · Ubij zimną śmietankę z cukrem pudrem na gęsty krem"
+    },
+    {
+      "key": "ua30-26|OVEN|3",
+      "recipeId": "ua30-26",
+      "title": "Medivnyk ze śmietanowym kremem",
+      "cuisine": "Ukraińska",
+      "deviceKind": "OVEN",
+      "stepIndex": 3,
+      "text": "Przełóż blaty kremem, posmaruj także wierzch i boki. Posyp pokruszonymi skrawkami i orzechami. Schłódź w lodówce przez co najmniej 360 minut, aż blaty zmiękną.",
+      "gallery": [
+        {
+          "assetId": "ua30-26-4a",
+          "path": "media/images/ua30-26-4a.jpg",
+          "sha256": "4d0d821d117ed026d4e330cd0fd4a88ad02a863e8a2cfe001948d5068e863eb3"
+        },
+        {
+          "assetId": "ua30-26-4b",
+          "path": "media/images/ua30-26-4b.jpg",
+          "sha256": "f738aaaf98741ea854942085d49b5f88dd48abe4265e88742e6feea9c8dcef6f"
+        },
+        {
+          "assetId": "ua30-26-4",
+          "path": "media/images/ua30-26-4.jpg",
+          "sha256": "0bb5dc29d10a981f66b24d74cc2dff918620d3796e33fb3a5c3d7570ad8546c7"
+        }
+      ],
+      "fingerprint": "b1861f1c0f82144e2d4d82667fd9b4f54cbbfbf78b468c7993f48d50efb0c6d0",
+      "status": "verified",
+      "observation": "Medivnyk ze śmietanowym kremem · Przełóż blaty kremem, posmaruj także wierzch i boki Medivnyk ze śmietanowym kremem · Przełóż blaty kremem, posmaruj także wierzch i boki Medivnyk ze śmietanowym kremem · gotowa potrawa"
+    },
+    {
+      "key": "ua30-27|OVEN|0",
+      "recipeId": "ua30-27",
+      "title": "Pampuszki czosnkowe",
+      "cuisine": "Ukraińska",
+      "deviceKind": "OVEN",
+      "stepIndex": 0,
+      "text": "Zostaw odrobinę soli do sosu. Wymieszaj mąkę z drożdżami, cukrem i resztą soli. Wlej letnie mleko i dodaj miękkie masło. Wyrabiaj 8 minut, aż ciasto będzie gładkie i elastyczne.",
+      "gallery": [
+        {
+          "assetId": "ua30-27-1",
+          "path": "media/images/ua30-27-1.jpg",
+          "sha256": "3872622c3eefca9b437e917d5f90289965efa0e65b910e97abee8a77de187f55"
+        }
+      ],
+      "fingerprint": "7df2b8e552cca9cbdc93490b1fde9a1df7d72006cfacd50221f0374814fb72e2",
+      "status": "verified",
+      "observation": "Pampuszki czosnkowe · Zostaw odrobinę soli do sosu"
+    },
+    {
+      "key": "ua30-27|OVEN|1",
+      "recipeId": "ua30-27",
+      "title": "Pampuszki czosnkowe",
+      "cuisine": "Ukraińska",
+      "deviceKind": "OVEN",
+      "stepIndex": 1,
+      "text": "Przykryj ciasto i odstaw na 60 minut w ciepłe miejsce, aż podwoi objętość. Podziel na kawałki wielkości małej mandarynki i uformuj kulki.",
+      "gallery": [
+        {
+          "assetId": "ua30-27-2",
+          "path": "media/images/ua30-27-2.jpg",
+          "sha256": "3c29aae34b16c83d7f2b271bde2ce170b65be40fdaec29452197b850f7ca3b0c"
+        }
+      ],
+      "fingerprint": "ca9a47d0366f6674e305e6e9926c9122b130a1ebb737377d7fa43d54fa1b605e",
+      "status": "verified",
+      "observation": "Pampuszki czosnkowe · Przykryj ciasto i odstaw na 60 minut w ciepłe miejsce, aż podwoi objętość"
+    },
+    {
+      "key": "ua30-27|OVEN|2",
+      "recipeId": "ua30-27",
+      "title": "Pampuszki czosnkowe",
+      "cuisine": "Ukraińska",
+      "deviceKind": "OVEN",
+      "stepIndex": 2,
+      "text": "Ułóż kulki ciasno w formie wyłożonej papierem do pieczenia. Przykryj i odstaw na 20 minut. Nagrzej piekarnik do 180°C i piecz pampuszki przez 25 minut, aż będą rumiane.",
+      "gallery": [
+        {
+          "assetId": "ua30-27-3",
+          "path": "media/images/ua30-27-3.jpg",
+          "sha256": "da8b932fe403e88f45c407ba5e9fdc8e86ef324ce1837c1ba7d7564c38d79173"
+        },
+        {
+          "assetId": "ua30-27-3a",
+          "path": "media/images/ua30-27-3a.jpg",
+          "sha256": "7843de679e26404e13ed717d11fe429dad8baee487bc931480ac8756c6c6f4ba"
+        }
+      ],
+      "fingerprint": "36297d3fc3da06ec0474d46364693460adc9255b3d0a13eb1b390aee902345bb",
+      "status": "verified",
+      "observation": "Pampuszki czosnkowe · Ułóż kulki ciasno w formie wyłożonej papierem do pieczenia Pampuszki czosnkowe · Ułóż kulki ciasno w formie wyłożonej papierem do pieczenia"
+    },
+    {
+      "key": "ua30-27|OVEN|3",
+      "recipeId": "ua30-27",
+      "title": "Pampuszki czosnkowe",
+      "cuisine": "Ukraińska",
+      "deviceKind": "OVEN",
+      "stepIndex": 3,
+      "text": "Utrzyj 20 g czosnku z 30 ml oleju, 20 ml wody, koperkiem i szczyptą soli. Posmaruj gorące pampuszki sosem i podawaj.",
+      "gallery": [
+        {
+          "assetId": "ua30-27-4a",
+          "path": "media/images/ua30-27-4a.jpg",
+          "sha256": "c6c8906f20511b193d50d95499f8ff501837cb381ad64a10748f9290f9595ad6"
+        },
+        {
+          "assetId": "ua30-27-4b",
+          "path": "media/images/ua30-27-4b.jpg",
+          "sha256": "a8fe306ce0f40cf59a02dd5cfd03653ff563aa3d918315b859ef5e6c35aa1ef7"
+        },
+        {
+          "assetId": "ua30-27-4",
+          "path": "media/images/ua30-27-4.jpg",
+          "sha256": "cc853cabea920b112ccbede53b27faae725be8ef7804366398e04187ae701696"
+        }
+      ],
+      "fingerprint": "a7712c3b4543ec7c213231b74667bf9bc0362b80e3b80e5d47f74fa1279bc0b9",
+      "status": "verified",
+      "observation": "Pampuszki czosnkowe · Utrzyj 20 g czosnku z 30 ml oleju, 20 ml wody, koperkiem i szczyptą soli Pampuszki czosnkowe · Utrzyj 20 g czosnku z 30 ml oleju, 20 ml wody, koperkiem i szczyptą soli Pampuszki czosnkowe · gotowa potrawa"
+    },
+    {
+      "key": "ua30-28|OVEN|0",
+      "recipeId": "ua30-28",
+      "title": "Szuliki, czyli łamańce z makiem",
+      "cuisine": "Ukraińska",
+      "deviceKind": "OVEN",
+      "stepIndex": 0,
+      "text": "Wymieszaj mąkę, proszek do pieczenia, cukier, mak do ciasta, kminek i sól. Rozetrzyj z zimnym masłem na kruszonkę. Dodaj jajko oraz śmietanę i zagnieć zwarte ciasto.",
+      "gallery": [
+        {
+          "assetId": "pl80-64-1",
+          "path": "media/images/pl80-64-1.jpg",
+          "sha256": "779de5cdd4d4650f9a06464258abda87a74f89dd2a16c096482b6215dd897a75"
+        },
+        {
+          "assetId": "pl20-19-1",
+          "path": "media/images/pl20-19-1.jpg",
+          "sha256": "ab534705407d720c0a2d095f9a60835b77cc51711af41d45eb0d48867fb93efe"
+        }
+      ],
+      "fingerprint": "8b90e3bd4ead8d632099d029f14e509166715c8e10e6b6d3982078421cf8606c",
+      "status": "verified",
+      "observation": "Zagniatanie kruchego ciasta Zagniecione kruche ciasto przed podziałem i chłodzeniem"
+    },
+    {
+      "key": "ua30-28|OVEN|1",
+      "recipeId": "ua30-28",
+      "title": "Szuliki, czyli łamańce z makiem",
+      "cuisine": "Ukraińska",
+      "deviceKind": "OVEN",
+      "stepIndex": 1,
+      "text": "Nagrzej piekarnik do 185°C. Rozwałkuj ciasto między arkuszami papieru do pieczenia na grubość 3 mm. Zdejmij górny arkusz, nakłuj placek widelcem i przenieś na blachę.",
+      "gallery": [
+        {
+          "assetId": "kitchn-scallion-roll-sheet",
+          "path": "media/images/scallpanpic-197.jpg",
+          "sha256": "047380981e1ab4b49d9ebf8988afe73a451fee549bf7c3df5a707d1bb32a291a"
+        },
+        {
+          "assetId": "deepai-pastry-fork-20261221",
+          "path": "media/images/deepai-pastry-fork-20261221.jpeg",
+          "sha256": "7f7c8493e875333c9a7c3afe9b5ee777d54b12cbccc82a8cccce2000be94d407"
+        }
+      ],
+      "fingerprint": "70b9c9294328a3c9bc080c8df811d42e98ca794574af0b11ad3a3b8f5e1bdd75",
+      "status": "verified",
+      "observation": "Rozwałkowywanie cienkiego prostokąta ciasta Wałkowanie i wycinanie koła, potem nakłuwanie surowego krążka widelcem na blasze. Schłodzenie opisuje tekst."
+    },
+    {
+      "key": "ua30-28|OVEN|2",
+      "recipeId": "ua30-28",
+      "title": "Szuliki, czyli łamańce z makiem",
+      "cuisine": "Ukraińska",
+      "deviceKind": "OVEN",
+      "stepIndex": 2,
+      "text": "Piecz w 185°C około 15 minut, aż placek się zezłoci. Ostudź i połam na nieregularne kawałki.",
+      "gallery": [
+        {
+          "assetId": "ua30-26-2a",
+          "path": "media/images/ua30-26-2a.jpg",
+          "sha256": "0f2a45d2f44817a366b383a187c35a267bd127f9b72e3b0956c9198709b0b5d7"
+        }
+      ],
+      "fingerprint": "0c9c35334c3c0262e1ff24d0af68606634ccd3fdb624c044997883ccaf9ee778",
+      "status": "verified",
+      "observation": "Szuliki, czyli łamańce z makiem · Piecz w 185°C około 15 minut, aż placek się zezłoci"
+    },
+    {
+      "key": "ua30-28|OVEN|3",
+      "recipeId": "ua30-28",
+      "title": "Szuliki, czyli łamańce z makiem",
+      "cuisine": "Ukraińska",
+      "deviceKind": "OVEN",
+      "stepIndex": 3,
+      "text": "W rondelku wymieszaj mak na sos z mlekiem, miodem i cynamonem. Podgrzewaj na małym ogniu przez 7–10 minut, mieszając. Polej łamańce gorącym sosem tuż przed podaniem.",
+      "gallery": [
+        {
+          "assetId": "ua30-28-4",
+          "path": "media/images/ua30-28-4.jpg",
+          "sha256": "13c13aa8eb108e97f79ac9de4de3f9b9fdd0f0e424c943e38d615cbe3ee11123"
+        }
+      ],
+      "fingerprint": "e91b9de9dcc90f060c3c4f9fadb438da5a9a45bddb4fd2aac31aba609701b39b",
+      "status": "verified",
+      "observation": "Szuliki, czyli łamańce z makiem · gotowa potrawa"
+    },
+    {
+      "key": "ua30-29|OVEN|0",
+      "recipeId": "ua30-29",
+      "title": "Nalysnyky z twarogiem pieczone w śmietanie",
+      "cuisine": "Ukraińska",
+      "deviceKind": "OVEN",
+      "stepIndex": 0,
+      "text": "Roztrzep jajka do ciasta z cukrem do ciasta i solą. Dodaj połowę mleka i mąkę, wymieszaj bez grudek, po czym dolej resztę mleka i olej. Odstaw na 15 minut.",
+      "gallery": [
+        {
+          "assetId": "ua30-29-1",
+          "path": "media/images/ua30-29-1.jpg",
+          "sha256": "f4945d167038c7b58db3aeab5fced7ecf9b79de535b89dd2aef1c30936395c6e"
+        },
+        {
+          "assetId": "ua30-29-1a",
+          "path": "media/images/ua30-29-1a.jpg",
+          "sha256": "9462cdbd6cb651d5a05877dea3a8209c68fa9428f3fc7cfaa4e5d2c6f825eb63"
+        }
+      ],
+      "fingerprint": "595d03ae539d1c4f16e2921950bca3759a98f37efc7888dc3d67abee6d8f7c4e",
+      "status": "verified",
+      "observation": "Nalysnyky z twarogiem pieczone w śmietanie · Roztrzep jajka do ciasta z cukrem do ciasta i solą Nalysnyky z twarogiem pieczone w śmietanie · Roztrzep jajka do ciasta z cukrem do ciasta i solą"
+    },
+    {
+      "key": "ua30-29|OVEN|1",
+      "recipeId": "ua30-29",
+      "title": "Nalysnyky z twarogiem pieczone w śmietanie",
+      "cuisine": "Ukraińska",
+      "deviceKind": "OVEN",
+      "stepIndex": 1,
+      "text": "Smaż cienkie naleśniki na rozgrzanej patelni po około 1 minucie z każdej strony. Wymieszaj twaróg z cukrem do farszu, jajkiem do farszu i sparzonymi rodzynkami.",
+      "gallery": [
+        {
+          "assetId": "ua30-29-2",
+          "path": "media/images/ua30-29-2.jpg",
+          "sha256": "af35c7f1d99d89ef47c845c2a8c88deca32e3e675d92a533ea2a40b0d98d22b5"
+        },
+        {
+          "assetId": "ua30-29-2a",
+          "path": "media/images/ua30-29-2a.jpg",
+          "sha256": "66e16bcdcec7aeb1fbd393342654e57441c021ab0b75bbd520837d460968fbcf"
+        }
+      ],
+      "fingerprint": "5c1a8091f238305f4679421477a56bf92c51883d18c0598e5a6010467393564d",
+      "status": "verified",
+      "observation": "Nalysnyky z twarogiem pieczone w śmietanie · Smaż cienkie naleśniki na rozgrzanej patelni po około 1 minucie z każdej strony Nalysnyky z twarogiem pieczone w śmietanie · Smaż cienkie naleśniki na rozgrzanej patelni po około 1 minucie z każdej strony"
+    },
+    {
+      "key": "ua30-29|OVEN|2",
+      "recipeId": "ua30-29",
+      "title": "Nalysnyky z twarogiem pieczone w śmietanie",
+      "cuisine": "Ukraińska",
+      "deviceKind": "OVEN",
+      "stepIndex": 2,
+      "text": "Nałóż farsz na naleśniki, zawiń boki i zwiń w rulon. Ułóż ciasno w posmarowanym masłem naczyniu żaroodpornym.",
+      "gallery": [
+        {
+          "assetId": "ua30-29-3",
+          "path": "media/images/ua30-29-3.jpg",
+          "sha256": "84b3e6a52a212e2d160167d3d5bd7d140f553513c60bebfc78130b657218a2ed"
+        },
+        {
+          "assetId": "ua30-29-3a",
+          "path": "media/images/ua30-29-3a.jpg",
+          "sha256": "e3bce76a7cc33426aa4894827239cf91e384552e53e32a90e2d8ddd42ebd6a1b"
+        }
+      ],
+      "fingerprint": "e776da227f61fed754c3f801408ea878dd60b8f2c7da45929cbf957e076e181a",
+      "status": "verified",
+      "observation": "Nalysnyky z twarogiem pieczone w śmietanie · Nałóż farsz na naleśniki, zawiń boki i zwiń w rulon Nalysnyky z twarogiem pieczone w śmietanie · Nałóż farsz na naleśniki, zawiń boki i zwiń w rulon"
+    },
+    {
+      "key": "ua30-29|OVEN|3",
+      "recipeId": "ua30-29",
+      "title": "Nalysnyky z twarogiem pieczone w śmietanie",
+      "cuisine": "Ukraińska",
+      "deviceKind": "OVEN",
+      "stepIndex": 3,
+      "text": "Posmaruj śmietaną i pozostałym roztopionym masłem. Przykryj. Wstaw do piekarnika nagrzanego do 170°C i zapiekaj około 30 minut, aż farsz osiągnie 74°C. Podawaj na ciepło.",
+      "gallery": [
+        {
+          "assetId": "ua30-29-4a",
+          "path": "media/images/ua30-29-4a.jpg",
+          "sha256": "f3df4f7d06e9e11c3fae744e3083e833fc078f63ff939f0be59cb075455ccb38"
+        },
+        {
+          "assetId": "ua30-29-4",
+          "path": "media/images/ua30-29-4.jpg",
+          "sha256": "fcb4158058ecad2b34c16ca3c429feb95e2076e9536ad5e53e86aacac96e617e"
+        }
+      ],
+      "fingerprint": "02a32eb2bd7c24c7f60a323296ec45ca9bb27d576d40da2e89ea046c474dfda6",
+      "status": "verified",
+      "observation": "Nalysnyky z twarogiem pieczone w śmietanie · Posmaruj śmietaną i pozostałym roztopionym masłem Nalysnyky z twarogiem pieczone w śmietanie · gotowa potrawa"
+    },
+    {
+      "key": "ua30-30|POT|0",
+      "recipeId": "ua30-30",
+      "title": "Kisiel wiśniowy",
+      "cuisine": "Ukraińska",
+      "deviceKind": "POT",
+      "stepIndex": 0,
+      "text": "Wsyp 500 g wiśni do garnka i zalej 2 l wody. Dodaj 150 g cukru, zagotuj i gotuj 10 minut, aż owoce zmiękną.",
+      "gallery": [
+        {
+          "assetId": "ua30-30-1",
+          "path": "media/images/ua30-30-1.jpg",
+          "sha256": "6ea01b2e5862c33087827f19907725d06d5d1582557d255e9a78cb2c61c693cb"
+        },
+        {
+          "assetId": "ua30-30-1a",
+          "path": "media/images/ua30-30-1a.jpg",
+          "sha256": "a0e400365f04fe129b2f090c5a0bd05c3b5201e231f168fe8136d6fd76a202f3"
+        }
+      ],
+      "fingerprint": "096baa07df09290116bce56d8c1d17ebc1aa54638a5a2496a76ba97a0f7d8d2d",
+      "status": "verified",
+      "observation": "Kisiel wiśniowy · Wsyp 500 g wiśni do garnka i zalej 2 l wody Kisiel wiśniowy · Wsyp 500 g wiśni do garnka i zalej 2 l wody"
+    },
+    {
+      "key": "ua30-30|POT|1",
+      "recipeId": "ua30-30",
+      "title": "Kisiel wiśniowy",
+      "cuisine": "Ukraińska",
+      "deviceKind": "POT",
+      "stepIndex": 1,
+      "text": "Wymieszaj 70 g skrobi ziemniaczanej ze 100 ml zimnej wody, aż nie będzie grudek.",
+      "gallery": [
+        {
+          "assetId": "slur2-step-119",
+          "path": "media/images/slur2-step-119.jpg",
+          "sha256": "c2935cfb593c6a22df2371c827897bfdb764025732db4aaf962ed12fe135674f"
+        }
+      ],
+      "fingerprint": "01c10d244a7f167e3db76d6b45e1623f590443e677b208c42e422089f4e0969b",
+      "status": "verified",
+      "observation": "Dodanie wody do skrobi i roztrzepanie na gładką zawiesinę"
+    },
+    {
+      "key": "ua30-30|POT|2",
+      "recipeId": "ua30-30",
+      "title": "Kisiel wiśniowy",
+      "cuisine": "Ukraińska",
+      "deviceKind": "POT",
+      "stepIndex": 2,
+      "text": "Wlewaj zawiesinę cienkim strumieniem do gotujących się wiśni, stale mieszając. Gotuj jeszcze 1–2 minuty, aż kisiel zgęstnieje i stanie się klarowny.",
+      "gallery": [
+        {
+          "assetId": "ua30-30-3",
+          "path": "media/images/ua30-30-3.jpg",
+          "sha256": "e924a891cb9db72709712d70a2ab84780fa518af9cc9b3978310226405b8386a"
+        }
+      ],
+      "fingerprint": "3e921d01eeef1e555925cf60e2f60be439b0daf8fcb787944576a37b6cfdcc70",
+      "status": "verified",
+      "observation": "Kisiel wiśniowy · Wlewaj zawiesinę cienkim strumieniem do gotujących się wiśni, stale mieszając"
+    },
+    {
+      "key": "ua30-30|POT|3",
+      "recipeId": "ua30-30",
+      "title": "Kisiel wiśniowy",
+      "cuisine": "Ukraińska",
+      "deviceKind": "POT",
+      "stepIndex": 3,
+      "text": "Rozlej do pucharków i podawaj na ciepło lub po ostudzeniu.",
+      "gallery": [
+        {
+          "assetId": "ua30-30-4",
+          "path": "media/images/ua30-30-4.jpg",
+          "sha256": "13c1fd5c69b0eede1ab17f21e746ad20840d67c7e3a295b1357020b2d41dc5e7"
+        }
+      ],
+      "fingerprint": "6a760a96530e5989a734f6fe8e969e43d070a1fdd25d087ff40d5083bc3ce7be",
+      "status": "verified",
+      "observation": "Kisiel wiśniowy · gotowa potrawa"
     }
   ]
 }

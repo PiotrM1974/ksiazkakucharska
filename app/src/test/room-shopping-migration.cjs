@@ -13,7 +13,7 @@ const update = table => [generated("RecipeDao"), generated("UserDataDao")].join(
   .match(new RegExp('return "(UPDATE `' + table + '` [^"]+)"'))[1];
 const sql = source => [...source.matchAll(/SQLite\.execSQL\(connection, "([^"]+)"\)/g)].map(m => m[1]);
 
-for (const [prefix, size] of [["pl50-", 50], ["pl80-", 80]])
+for (const [prefix, size] of [["pl50-", 50], ["pl80-", 80], ["ua30-", 30]])
 test(`Room • dodanie ${size} dań dwa razy zachowuje jeden wpis na danie, ulubione i plan zakupów`, () => {
   const db = new DatabaseSync(":memory:");
   try {

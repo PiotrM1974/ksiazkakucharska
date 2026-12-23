@@ -561,5 +561,44 @@
   "pl80-80": {
     "Rozgnieć 250 g twarogu widelcem. Dodaj 2 jajka i 25 g cukru, wymieszaj na gładko.": "Rozgnieć {250} g twarogu widelcem. Dodaj jajka ({2} szt.) i {25} g cukru, wymieszaj na gładko. Część sztuki odmierz po rozmieszaniu.",
     "Wsyp 150 g mąki i 5 g proszku do pieczenia, wlej 100 ml mleka. Wymieszaj na gęste ciasto.": "Wsyp {150} g mąki i {5} g proszku do pieczenia, wlej {100} ml mleka. Wymieszaj na gęste ciasto."
+  },
+  "ua30-01": {
+    "Osusz twaróg i rozgnieć widelcem. Dodaj jajko, cukier, cukier wanilinowy, sól i 50 g mąki; wymieszaj. Truskawki umyj, osusz i pokrój w małą kostkę.": "Osusz twaróg i rozgnieć widelcem. Dodaj jajko, cukier, cukier wanilinowy, sól i {50} g mąki; wymieszaj. Truskawki umyj, osusz i pokrój w małą kostkę."
+  },
+  "ua30-12": {
+    "Włóż pokrojone żeberka do dużego garnka, dodaj pozostałą cebulę i zalej 2,8 l wody. Doprowadź do wrzenia, zbierz pianę i gotuj na małym ogniu około 35 minut. Kaszę jaglaną przepłucz gorącą wodą i dodaj do wywaru.": "Włóż pokrojone żeberka do dużego garnka, dodaj pozostałą cebulę i zalej {2,8} l wody. Doprowadź do wrzenia, zbierz pianę i gotuj na małym ogniu około 35 minut. Kaszę jaglaną przepłucz gorącą wodą i dodaj do wywaru."
+  },
+  "ua30-15": {
+    "Umyj buraki, zawiń w folię i piecz razem z mięsem w 180°C; mięso wyjmij po około 40 minutach, buraki dopiekaj do miękkości, łącznie około 60 minut. Ostudź buraki, obierz, pokrój w półplasterki i zalej octem z 50 ml wody na 10 minut.": "Umyj buraki, zawiń w folię i piecz razem z mięsem w 180°C; mięso wyjmij po około 40 minutach, buraki dopiekaj do miękkości, łącznie około 60 minut. Ostudź buraki, obierz, pokrój w półplasterki i zalej octem z {50} ml wody na 10 minut.",
+    "Dodaj odsączone buraki. Wymieszaj śmietanę z 50 ml wody i wlej na patelnię; duś razem 5–10 minut, aż mięso będzie miękkie. Podawaj z tartym chrzanem i tymiankiem.": "Dodaj odsączone buraki. Wymieszaj śmietanę z {50} ml wody i wlej na patelnię; duś razem 5–10 minut, aż mięso będzie miękkie. Podawaj z tartym chrzanem i tymiankiem."
+  },
+  "ua30-17": {
+    "Wymieszaj mąkę, suche drożdże, cukier i sól. Wlej ciepłą wodę, dodaj 10 ml oleju i wyrabiaj 7–8 minut na sprężyste ciasto.": "Wymieszaj mąkę, suche drożdże, cukier i sól. Wlej ciepłą wodę, dodaj {10} ml oleju i wyrabiaj 7–8 minut na sprężyste ciasto."
+  },
+  "ua30-18": {
+    "Dodaj ziemniaki, sól, pieprz i 500 ml wody. Przykryj i piecz 40 minut.": "Dodaj ziemniaki, sól, pieprz i {500} ml wody. Przykryj i piecz 40 minut."
+  },
+  "ua30-19": {
+    "Przepłucz kaszę, zalej 250 ml wody, lekko posól i gotuj pod przykryciem około 15 minut. Odstaw do całkowitego przestudzenia.": "Przepłucz kaszę, zalej {250} ml wody, lekko posól i gotuj pod przykryciem około 15 minut. Odstaw do całkowitego przestudzenia.",
+    "Na patelni wymieszaj koncentrat z 200 ml wody. Dodaj starte jabłko, posiekany czosnek i chili, cukier, kawę i sól. Gotuj 5 minut. Włóż kotleciki i duś pod przykryciem 7–10 minut, aż środek osiągnie 74°C.": "Na patelni wymieszaj koncentrat z {200} ml wody. Dodaj starte jabłko, posiekany czosnek i chili, cukier, kawę i sól. Gotuj 5 minut. Włóż kotleciki i duś pod przykryciem 7–10 minut, aż środek osiągnie 74°C."
+  },
+  "ua30-20": {
+    "Włóż kurczaka do garnka, zalej 2 l wody i dodaj połowę cebuli, połowę marchewki, liście laurowe oraz ziele angielskie. Powoli zagotuj, zbierz pianę i gotuj łagodnie 40 minut, aż kurczak osiągnie w środku 74°C.": "Włóż kurczaka do garnka, zalej {2} l wody i dodaj połowę cebuli, połowę marchewki, liście laurowe oraz ziele angielskie. Powoli zagotuj, zbierz pianę i gotuj łagodnie 40 minut, aż kurczak osiągnie w środku 74°C.",
+    "W misce wymieszaj mąkę, jajko, sól, 45 ml wody i olej na gęste, kleiste ciasto. Podziel kurczaka na kawałki i włóż z powrotem do zupy.": "W misce wymieszaj mąkę, jajko, sól, {45} ml wody i olej na gęste, kleiste ciasto. Podziel kurczaka na kawałki i włóż z powrotem do zupy."
+  },
+  "ua30-21": {
+    "Przepłucz 300 g pszenicy. Zalej w garnku 1 l wody, zagotuj i gotuj na małym ogniu 40–50 minut, aż ziarna będą miękkie, ale zachowają kształt. Odcedź, jeśli pozostała woda, i ostudź.": "Przepłucz {300} g pszenicy. Zalej w garnku {1} l wody, zagotuj i gotuj na małym ogniu 40–50 minut, aż ziarna będą miękkie, ale zachowają kształt. Odcedź, jeśli pozostała woda, i ostudź.",
+    "Zalej 100 g maku wrzątkiem na 20 minut. Odcedź dokładnie i utrzyj w malakserze lub moździerzu, aż puści mleczko. Dodaj do przestudzonej pszenicy.": "Zalej {100} g maku wrzątkiem na 20 minut. Odcedź dokładnie i utrzyj w malakserze lub moździerzu, aż puści mleczko. Dodaj do przestudzonej pszenicy."
+  },
+  "ua30-22": {
+    "Wsyp 350 g suszonych jabłek, gruszek, śliwek i moreli do durszlaka, dokładnie wypłucz pod zimną wodą.": "Wsyp {350} g suszonych jabłek, gruszek, śliwek i moreli do durszlaka, dokładnie wypłucz pod zimną wodą.",
+    "Przełóż owoce do garnka, zalej 3 l wody i zagotuj. Zmniejsz ogień, przykryj i gotuj łagodnie przez 30 minut.": "Przełóż owoce do garnka, zalej {3} l wody i zagotuj. Zmniejsz ogień, przykryj i gotuj łagodnie przez 30 minut."
+  },
+  "ua30-27": {
+    "Utrzyj 20 g czosnku z 30 ml oleju, 20 ml wody, koperkiem i szczyptą soli. Posmaruj gorące pampuszki sosem i podawaj.": "Utrzyj {20} g czosnku z {30} ml oleju, {20} ml wody, koperkiem i szczyptą soli. Posmaruj gorące pampuszki sosem i podawaj."
+  },
+  "ua30-30": {
+    "Wsyp 500 g wiśni do garnka i zalej 2 l wody. Dodaj 150 g cukru, zagotuj i gotuj 10 minut, aż owoce zmiękną.": "Wsyp {500} g wiśni do garnka i zalej {2} l wody. Dodaj {150} g cukru, zagotuj i gotuj 10 minut, aż owoce zmiękną.",
+    "Wymieszaj 70 g skrobi ziemniaczanej ze 100 ml zimnej wody, aż nie będzie grudek.": "Wymieszaj {70} g skrobi ziemniaczanej ze {100} ml zimnej wody, aż nie będzie grudek."
   }
 }

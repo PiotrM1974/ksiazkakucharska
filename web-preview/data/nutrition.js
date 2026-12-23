@@ -47,6 +47,16 @@ window.CATALOG_RULES = {
         10.18,
         7.27
       ],
+      "1050": [
+        2.96,
+        19.1,
+        3.66
+      ],
+      "1052": [
+        2.17,
+        30.91,
+        2.96
+      ],
       "1053": [
         2.84,
         36.08,
@@ -102,6 +112,11 @@ window.CATALOG_RULES = {
         0.39,
         3.6
       ],
+      "2011": [
+        5.97,
+        13,
+        31.63
+      ],
       "2015": [
         14.29,
         14.01,
@@ -111,6 +126,11 @@ window.CATALOG_RULES = {
         16.55,
         0.73,
         63.73
+      ],
+      "2028": [
+        14.14,
+        12.89,
+        19.09
       ],
       "2033": [
         17.99,
@@ -212,6 +232,11 @@ window.CATALOG_RULES = {
         7.66,
         0
       ],
+      "5332": [
+        17.44,
+        8.1,
+        0.04
+      ],
       "6081": [
         14.6,
         4.7,
@@ -272,10 +297,20 @@ window.CATALOG_RULES = {
         6.52,
         57.6
       ],
+      "8160": [
+        8.8,
+        1.2,
+        78
+      ],
       "9003": [
         0.26,
         0.17,
         11.41
+      ],
+      "9011": [
+        0.93,
+        0.32,
+        57.19
       ],
       "9032": [
         3.39,
@@ -301,6 +336,11 @@ window.CATALOG_RULES = {
         0.77,
         0.1,
         7.84
+      ],
+      "9068": [
+        0.92,
+        0.44,
+        9.42
       ],
       "9087": [
         2.45,
@@ -432,6 +472,11 @@ window.CATALOG_RULES = {
         9.02,
         0
       ],
+      "10165": [
+        5.05,
+        80.5,
+        0
+      ],
       "10219": [
         16.88,
         21.19,
@@ -456,6 +501,11 @@ window.CATALOG_RULES = {
         1.61,
         0.17,
         6.76
+      ],
+      "11081": [
+        1.68,
+        0.18,
+        7.96
       ],
       "11090": [
         2.82,
@@ -627,6 +677,11 @@ window.CATALOG_RULES = {
         0.1,
         20.94
       ],
+      "11616": [
+        2,
+        0.7,
+        0.3
+      ],
       "11626": [
         1.4,
         0.06,
@@ -646,6 +701,11 @@ window.CATALOG_RULES = {
         0.99,
         0.3,
         3.93
+      ],
+      "11886": [
+        0.85,
+        0.29,
+        3.13
       ],
       "11935": [
         1.04,
@@ -737,10 +797,20 @@ window.CATALOG_RULES = {
         0,
         3.55
       ],
+      "14096": [
+        0.07,
+        0,
+        2.61
+      ],
       "14106": [
         0.07,
         0,
         2.6
+      ],
+      "14214": [
+        12.2,
+        0.5,
+        75.4
       ],
       "14411": [
         0,
@@ -811,6 +881,11 @@ window.CATALOG_RULES = {
         22.53,
         1.06,
         46.09
+      ],
+      "16050": [
+        9.73,
+        0.35,
+        18.79
       ],
       "16069": [
         24.63,
@@ -952,6 +1027,11 @@ window.CATALOG_RULES = {
         0,
         0
       ],
+      "18374": [
+        8.4,
+        1.9,
+        10
+      ],
       "18375": [
         40.44,
         7.61,
@@ -1076,6 +1156,11 @@ window.CATALOG_RULES = {
         12.68,
         1.05,
         68.93
+      ],
+      "20075": [
+        10.69,
+        1.99,
+        62.66
       ],
       "20081": [
         10.33,
@@ -1204,6 +1289,7 @@ window.CATALOG_RULES = {
       "brokul pedowy": 11090,
       "brokul tenderstem": 11090,
       "brukselka": 11098,
+      "bryndza": 1019,
       "budyn waniliowy": 20027,
       "budyn waniliowy bez cukru": 20027,
       "bulion": 6194,
@@ -1232,6 +1318,7 @@ window.CATALOG_RULES = {
       "buraki": 11080,
       "buraki cwiklowe": 11080,
       "buraki gotowane": 11080,
+      "buraki ugotowane": 11081,
       "cala kaczka": 5140,
       "caly kurczak": 5006,
       "caly kurczak lub kura": 5006,
@@ -1314,6 +1401,8 @@ window.CATALOG_RULES = {
       "cukier do bezikow": 19335,
       "cukier do biszkoptu": 19335,
       "cukier do ciasta": 19335,
+      "cukier do farszu": 19335,
+      "cukier do kremu": 19335,
       "cukier do kruszonki": 19335,
       "cukier do nadzienia": 19335,
       "cukier do obtoczenia": 19335,
@@ -1379,6 +1468,7 @@ window.CATALOG_RULES = {
       "czosnek": 11215,
       "czosnek granulowany": 2020,
       "czosnek i cebula granulowane": 11215,
+      "czosnek suszony": 2020,
       "daktyle bez pestek": 9087,
       "dashi": 6194,
       "deggi mirch lub lagodne chili mielone": 11819,
@@ -1394,6 +1484,8 @@ window.CATALOG_RULES = {
       "drozdze": 18375,
       "drozdze instant": 18375,
       "drozdze piekarskie": 18375,
+      "drozdze piekarskie swieze": 18374,
+      "drozdze suszone": 18375,
       "drozdze suszone instant": 18375,
       "drozdze swieze": 18375,
       "duze jajka": 1123,
@@ -1421,6 +1513,7 @@ window.CATALOG_RULES = {
       "ekstrakt waniliowy do sosu": 2050,
       "falafel gotowy": 16138,
       "fasola azuki gotowana z puszki": 16145,
+      "fasola biala ugotowana": 16050,
       "fasola borlotti ugotowana": 16145,
       "fasola butter beans odsaczona": 16145,
       "fasola czarna": 16145,
@@ -1436,10 +1529,12 @@ window.CATALOG_RULES = {
       "feta": 1019,
       "filet anchois": 15002,
       "filet lub dzwonka karpia": 15008,
+      "filet sledziowy malosolny gotowy do spozycia": 15039,
       "filet z bialej ryby": 15015,
       "filet z dorsza": 15015,
       "filet z kurczaka": 5062,
       "filet z lososia bez skory": 15236,
+      "filet z uda kurczaka": 5096,
       "filety makreli saba ze skora": 15046,
       "filety mieszanych ryb srodziemnomorskich": 15015,
       "filety pollock bez skory i osci": 15015,
@@ -1479,6 +1574,7 @@ window.CATALOG_RULES = {
       "gotowe skorki gyoza": 18368,
       "gotowe slodkie ciasto kruche": 18402,
       "gozdziki": 2015,
+      "gozdziki cale": 2011,
       "grana padano": 1033,
       "granaty": 9286,
       "granulowana cebula": 11282,
@@ -1519,6 +1615,7 @@ window.CATALOG_RULES = {
       "jablka do pieczenia": 9003,
       "jablka kwasne": 9003,
       "jablko": 9003,
+      "jablko kwasne": 9003,
       "jaggery lub cukier palmowy": 19335,
       "jagniecina chuda w kostce": 17224,
       "jagniecina mielona": 17224,
@@ -1585,12 +1682,14 @@ window.CATALOG_RULES = {
       "kasza gryczana sucha": 20008,
       "kasza jaglana": 20031,
       "kasza jeczmienna": 20004,
+      "kasza kukurydziana drobna": 8160,
       "kasza manna": 20066,
       "kaszanka": 7916,
       "kasztany wodne": 11588,
       "katsuobushi (suszone platki bonito)": 15121,
       "kawa espresso": 14411,
       "kawa espresso instant": 14411,
+      "kawa rozpuszczalna": 14214,
       "kefir": 1116,
       "ketchup": 11935,
       "ketchup lub cukier": 11935,
@@ -1696,12 +1795,16 @@ window.CATALOG_RULES = {
       "majonez": 4025,
       "majonez lekki": 4025,
       "majonez wasabi": 4025,
+      "mak": 2033,
+      "mak do ciasta": 2033,
       "mak mielony": 2033,
+      "mak na sos": 2033,
       "mak niebieski": 2033,
       "maka": 20081,
       "maka bezglutenowa do pieczywa": 20081,
       "maka chapati/atta": 20081,
       "maka chlebowa mocna": 20081,
+      "maka do podsypywania": 20081,
       "maka krupczatka": 20081,
       "maka kukurydziana drobna": 20019,
       "maka kukurydziana/polenta": 20019,
@@ -1806,12 +1909,14 @@ window.CATALOG_RULES = {
       "mieso kielbasiane sniadaniowe": 7916,
       "mieso mielone wieprzowe": 10219,
       "mieso mielone wieprzowo-wolowe": 10219,
+      "mieso mielone z kurczaka": 5332,
       "mieso z udek kurczaka bez kosci i skory": 5096,
       "mieszane filety rybne bez skory": 15015,
       "mieszanka fasoli i soczewicy z puszki": 16145,
       "mieszanka jedrnych warzyw": 11124,
       "mieszanka mlodych lisci": 11250,
       "mieszanka pieciu smakow": 2015,
+      "mieszanka suszonych owocow": 9011,
       "mieta": 2044,
       "mieta lub kolendra": 2044,
       "mieta suszona": 2044,
@@ -1841,6 +1946,7 @@ window.CATALOG_RULES = {
       "mleko 3,2%": 1079,
       "mleko do beszamelu": 1079,
       "mleko do budyniu": 1079,
+      "mleko do ciasta": 1079,
       "mleko do ragu": 1079,
       "mleko evaporated": 1096,
       "mleko kokosowe": 12117,
@@ -1885,6 +1991,7 @@ window.CATALOG_RULES = {
       "ocet ryzowy": 2053,
       "ocet ryzowy chinski": 2053,
       "ocet slodowy": 2053,
+      "ocet winny": 2053,
       "ocet winny bialy": 2053,
       "ocet winny czerwony": 2053,
       "ocet z bialego wina": 2053,
@@ -1961,6 +2068,7 @@ window.CATALOG_RULES = {
       "oregano suszone": 2044,
       "oregano swieze": 2044,
       "orzechy ginkgo gotowane": 11588,
+      "orzechy laskowe": 12120,
       "orzechy laskowe obrane": 12120,
       "orzechy pekan": 12142,
       "orzechy wloskie": 12155,
@@ -1980,6 +2088,7 @@ window.CATALOG_RULES = {
       "palki z kurczaka ze skora": 5006,
       "pancetta": 10123,
       "panko": 18079,
+      "papryczka chili": 11819,
       "papryczki chipotle w adobo": 6164,
       "papryczki serrano": 11819,
       "papryka": 11821,
@@ -2120,10 +2229,12 @@ window.CATALOG_RULES = {
       "provolone": 1009,
       "przecier lub koncentrat pomidorowy": 11546,
       "przyprawa cajun": 2015,
+      "przyprawa do kurczaka": 2028,
       "przyprawa do piernika": 2015,
       "przyprawa gyros": 2015,
       "przyprawa korzenna": 2015,
       "przyprawa pieciu smakow": 2015,
+      "pszenica na kutie": 20075,
       "queso fresco lub feta": 1019,
       "ras el hanout": 2015,
       "reblochon lub pont-l'eveque": 1009,
@@ -2175,6 +2286,7 @@ window.CATALOG_RULES = {
       "salata little gem": 11250,
       "salata lodowa": 11250,
       "salata rzymska": 11250,
+      "salo solone gotowe do spozycia": 10165,
       "salsa ostra": 6164,
       "samosy wegetarianskie": 16138,
       "schab bez kosci": 10024,
@@ -2224,18 +2336,26 @@ window.CATALOG_RULES = {
       "sliwki": 9279,
       "sliwki suszone": 9291,
       "sliwki wegierki": 9279,
+      "slodka musztarda": 2046,
       "slodka pasta z czerwonej fasoli azuki (anko)": 50008,
+      "slonina": 10004,
+      "slonina wedzona": 10004,
       "slonina wieprzowa": 10004,
       "smalec": 4002,
       "smalec ze skwarkami": 4002,
+      "smietana": 1056,
       "smietana 12%": 50003,
       "smietana 18%": 1056,
+      "smietana 30%": 50002,
       "smietana kwasna": 1056,
+      "smietana kwasna 18%": 1056,
       "smietanka": 1053,
       "smietanka 18%": 1056,
+      "smietanka 20%": 1050,
       "smietanka 30%": 50002,
       "smietanka 30% do sosu": 50002,
       "smietanka 30–36%": 50002,
+      "smietanka 33%": 1052,
       "smietanka 36%": 1053,
       "smietanka do ubijania": 1053,
       "smietanka kokosowa": 12117,
@@ -2246,6 +2366,7 @@ window.CATALOG_RULES = {
       "soczewica ugotowana": 16070,
       "soda oczyszczona": 18372,
       "sok cytrynowy do wierzchu": 9152,
+      "sok pomidorowy": 11886,
       "sok yuzu": 9152,
       "sok z cytryny": 9152,
       "sok z limonki": 9152,
@@ -2304,6 +2425,7 @@ window.CATALOG_RULES = {
       "suszone chili ancho": 11819,
       "suszone chili syczuanskie": 11819,
       "suszone grzyby": 11260,
+      "suszone morele": 9032,
       "suszone morele miekkie": 9032,
       "suszone oregano": 2044,
       "suszone papryczki ancho": 11819,
@@ -2321,6 +2443,7 @@ window.CATALOG_RULES = {
       "szafran": 2015,
       "szalotka": 11677,
       "szalotki": 11677,
+      "szczaw swiezy": 11616,
       "szczypior dymka": 11291,
       "szczypior dymki": 11291,
       "szczypiorek": 11291,
@@ -2401,12 +2524,14 @@ window.CATALOG_RULES = {
       "wieprzowina gulaszowa": 10070,
       "wieprzowina mielona": 10219,
       "wieprzowina mielona lub kurczak mielony": 10219,
+      "wino czerwone wytrawne": 14096,
       "wino marsala": 14106,
       "wino shaoxing": 14106,
       "wino shaoxing lub sherry": 14106,
       "wino shaoxing lub wytrawne sherry": 14106,
       "wiorki kokosowe": 12108,
       "wisnie bez pestek": 9064,
+      "wisnie mrozone bez pestek": 9068,
       "woda": 14411,
       "woda ciepla": 14411,
       "woda do brytfanny": 14411,
@@ -3166,6 +3291,9 @@ window.CATALOG_RULES = {
         "szt.": 1,
         "łyżeczka": 2.5
       },
+      "gozdziki cale": {
+        "szt.": 0.2
+      },
       "granaty": {
         "szt.": 160
       },
@@ -3228,6 +3356,9 @@ window.CATALOG_RULES = {
         "szt.": 150
       },
       "jablko": {
+        "szt.": 150
+      },
+      "jablko kwasne": {
         "szt.": 150
       },
       "jagniecina z karkowki": {
@@ -3827,6 +3958,9 @@ window.CATALOG_RULES = {
         "ml": 1
       },
       "mleko do budyniu": {
+        "ml": 1
+      },
+      "mleko do ciasta": {
         "ml": 1
       },
       "mleko do ragu": {
@@ -4618,10 +4752,19 @@ window.CATALOG_RULES = {
       "smalec ze skwarkami": {
         "ml": 0.91
       },
+      "smietana": {
+        "ml": 1
+      },
       "smietana 18%": {
         "ml": 1
       },
+      "smietana 30%": {
+        "ml": 1
+      },
       "smietana kwasna": {
+        "ml": 1
+      },
+      "smietana kwasna 18%": {
         "ml": 1
       },
       "smietanka": {
@@ -4637,6 +4780,9 @@ window.CATALOG_RULES = {
         "ml": 1
       },
       "smietanka 30–36%": {
+        "ml": 1
+      },
+      "smietanka 33%": {
         "ml": 1
       },
       "smietanka 36%": {

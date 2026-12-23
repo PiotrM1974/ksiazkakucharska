@@ -1,0 +1,3058 @@
+{
+  "batchId": "ukrainian-03",
+  "cuisine": "Ukraińska",
+  "recipes": [
+    {
+      "id": "ua30-01",
+      "title": "Syrnyky z truskawkowym nadzieniem",
+      "category": "Śniadania",
+      "servings": 3,
+      "sourceTimesMinutes": {
+        "preparation": 20,
+        "cooking": 12
+      },
+      "ingredients": [
+        {
+          "name": "Twaróg półtłusty",
+          "quantity": 400,
+          "unit": "g"
+        },
+        {
+          "name": "Truskawki",
+          "quantity": 120,
+          "unit": "g"
+        },
+        {
+          "name": "Jajko",
+          "quantity": 1,
+          "unit": "szt."
+        },
+        {
+          "name": "Mąka pszenna",
+          "quantity": 70,
+          "unit": "g"
+        },
+        {
+          "name": "Cukier",
+          "quantity": 25,
+          "unit": "g"
+        },
+        {
+          "name": "Cukier wanilinowy",
+          "quantity": 8,
+          "unit": "g"
+        },
+        {
+          "name": "Sól",
+          "quantity": 1,
+          "unit": "g"
+        },
+        {
+          "name": "Olej rzepakowy",
+          "quantity": 25,
+          "unit": "ml"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 403,
+        "basis": "Szacunek z ilości białka, tłuszczu i węglowodanów w porcji.",
+        "status": "Wartość orientacyjna."
+      },
+      "variants": [
+        {
+          "id": "pan",
+          "device": "Patelnia",
+          "timeMinutes": {
+            "min": 12,
+            "max": 12
+          },
+          "verification": "Smaż do ścięcia masy w środku i złotego koloru z obu stron.",
+          "stepTimersMinutes": {
+            "3": 4
+          },
+          "steps": [
+            "Osusz twaróg i rozgnieć widelcem. Dodaj jajko, cukier, cukier wanilinowy, sól i 50 g mąki; wymieszaj. Truskawki umyj, osusz i pokrój w małą kostkę.",
+            "Podziel masę na porcje wielkości mandarynki. Każdą spłaszcz na dłoni oprószonej mąką, połóż łyżeczkę truskawek, zamknij farsz i uformuj gruby krążek. Obtocz w pozostałej mące.",
+            "Smaż na średnio małym ogniu na oleju po 3–4 minuty z każdej strony. Zmniejsz ogień, przykryj i dosmaż 2 minuty; przekrój jeden placek, by sprawdzić, czy środek jest gorący, a masa ścięta."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Рецепт сирників з полуницею",
+          "publisher": "Євген Клопотенко",
+          "url": "https://klopotenko.com/syrnyky-z-polunyczeyu-za-reczeptom-yevgena-klopotenka/",
+          "usedFor": [
+            "Dobór produktów i technika przygotowania."
+          ],
+          "accessDate": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "ua30-02",
+      "title": "Forszmak odeski z jabłkiem",
+      "category": "Przekąski",
+      "servings": 6,
+      "sourceTimesMinutes": {
+        "preparation": 35,
+        "cooking": 10
+      },
+      "ingredients": [
+        {
+          "name": "Filet śledziowy małosolny gotowy do spożycia",
+          "quantity": 250,
+          "unit": "g"
+        },
+        {
+          "name": "Jajka",
+          "quantity": 2,
+          "unit": "szt."
+        },
+        {
+          "name": "Jabłko kwaśne",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "Cebula",
+          "quantity": 60,
+          "unit": "g"
+        },
+        {
+          "name": "Masło",
+          "quantity": 70,
+          "unit": "g"
+        },
+        {
+          "name": "Sok z cytryny",
+          "quantity": 10,
+          "unit": "ml"
+        },
+        {
+          "name": "Pieprz czarny",
+          "quantity": 1,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 189,
+        "basis": "Szacunek z ilości białka, tłuszczu i węglowodanów w porcji.",
+        "status": "Wartość orientacyjna."
+      },
+      "variants": [
+        {
+          "id": "pot",
+          "device": "Garnek",
+          "timeMinutes": {
+            "min": 10,
+            "max": 10
+          },
+          "verification": "Masa ma być smarowna, ale zachować drobne kawałki śledzia.",
+          "stepTimersMinutes": {
+            "1": 9,
+            "3": 15
+          },
+          "steps": [
+            "Ugotuj jajka na twardo przez 9 minut od zagotowania, ostudź i obierz. Śledzia oczyść z ości, jabłko obierz, usuń gniazdo nasienne, cebulę obierz.",
+            "Jabłko i cebulę pokrój w kostkę, jajka posiekaj. Śledzia drobno posiekaj nożem lub krótko pulsacyjnie zmiksuj.",
+            "Wymieszaj śledzia z jajkami, jabłkiem, cebulą i miękkim masłem. Dopraw pieprzem i sokiem z cytryny; schłodź 15 minut i podawaj jako pastę."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Одеський форшмак: рецепт від Савви Лібкіна",
+          "publisher": "ТСН",
+          "url": "https://tsn.ua/lady/kukhnya/recepty/odeskyy-forshmak-retsept-vid-savvy-libkina-2893076.html",
+          "usedFor": [
+            "Dobór produktów i technika przygotowania."
+          ],
+          "accessDate": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "ua30-03",
+      "title": "Bakłażan po odesku z czosnkiem i papryką",
+      "category": "Przekąski",
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 30,
+        "cooking": 25
+      },
+      "ingredients": [
+        {
+          "name": "Bakłażan",
+          "quantity": 600,
+          "unit": "g"
+        },
+        {
+          "name": "Papryka czerwona",
+          "quantity": 250,
+          "unit": "g"
+        },
+        {
+          "name": "Czosnek",
+          "quantity": 12,
+          "unit": "g"
+        },
+        {
+          "name": "Olej",
+          "quantity": 35,
+          "unit": "ml"
+        },
+        {
+          "name": "Ocet winny",
+          "quantity": 10,
+          "unit": "ml"
+        },
+        {
+          "name": "Natka pietruszki",
+          "quantity": 12,
+          "unit": "g"
+        },
+        {
+          "name": "Sól",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "name": "Pieprz",
+          "quantity": 1,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 117,
+        "basis": "Szacunek z ilości białka, tłuszczu i węglowodanów w porcji.",
+        "status": "Wartość orientacyjna."
+      },
+      "variants": [
+        {
+          "id": "pan",
+          "device": "Patelnia",
+          "timeMinutes": {
+            "min": 25,
+            "max": 25
+          },
+          "verification": "Bakłażan ma być miękki, a papryka całkowicie zmiękczona.",
+          "stepTimersMinutes": {
+            "1": 10,
+            "2": 8,
+            "3": 10
+          },
+          "steps": [
+            "Bakłażana pokrój w kostkę 2 cm, posól i odstaw na 10 minut. Paprykę oczyść i pokrój w paski, czosnek posiekaj, pietruszkę drobno poszatkuj.",
+            "Osusz bakłażana. Rozgrzej połowę oleju i smaż go partiami 6–8 minut, aż zmięknie i lekko się zarumieni; przełóż do miski.",
+            "Na reszcie oleju smaż paprykę 8 minut. Dodaj czosnek na ostatnią minutę, po czym wymieszaj z bakłażanem, octem i pietruszką. Dopraw i odstaw na 10 minut przed podaniem."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Баклажаны по-одесски",
+          "publisher": "YummyBook",
+          "url": "https://yummybook.ru/recept/baklazhany-po-odesski",
+          "usedFor": [
+            "Dobór produktów i technika przygotowania."
+          ],
+          "accessDate": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "ua30-04",
+      "title": "Winegret ukraiński z fasolą",
+      "category": "Sałatki",
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 45,
+        "cooking": 45
+      },
+      "ingredients": [
+        {
+          "name": "Buraki",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "name": "Ziemniaki",
+          "quantity": 250,
+          "unit": "g"
+        },
+        {
+          "name": "Marchew",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "Fasola biała ugotowana",
+          "quantity": 180,
+          "unit": "g"
+        },
+        {
+          "name": "Ogórki kiszone",
+          "quantity": 120,
+          "unit": "g"
+        },
+        {
+          "name": "Kapusta kiszona",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Olej słonecznikowy",
+          "quantity": 30,
+          "unit": "ml"
+        },
+        {
+          "name": "Ocet winny",
+          "quantity": 10,
+          "unit": "ml"
+        },
+        {
+          "name": "Musztarda",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "name": "Sól",
+          "quantity": 2,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 207,
+        "basis": "Szacunek z ilości białka, tłuszczu i węglowodanów w porcji.",
+        "status": "Wartość orientacyjna."
+      },
+      "variants": [
+        {
+          "id": "pot",
+          "device": "Garnek",
+          "timeMinutes": {
+            "min": 45,
+            "max": 45
+          },
+          "verification": "Warzywa mają być miękkie po nakłuciu, ale zachować kształt kostki.",
+          "stepTimersMinutes": {
+            "1": 45,
+            "3": 15
+          },
+          "steps": [
+            "Ugotuj buraki w jednym garnku 35–45 minut, a ziemniaki i marchew w drugim 20–25 minut, do miękkości. Ostudź i obierz.",
+            "Pokrój warzywa i ogórki w kostkę około 1 cm. Kapustę odciśnij i skróć długie włókna nożem.",
+            "Wymieszaj olej z octem, musztardą i solą. Buraki osobno połącz z łyżką sosu, potem wymieszaj z pozostałymi warzywami, fasolą i resztą sosu. Schłodź 15 minut."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Класичний рецепт вінегрету з квасолею",
+          "publisher": "Євген Клопотенко",
+          "url": "https://klopotenko.com/klasychnyj-reczept-vinegretu-gotuyemo-z-kvasoleyu-ta-zapravkoyu-z-vynnogo-ocztu/",
+          "usedFor": [
+            "Dobór produktów i technika przygotowania."
+          ],
+          "accessDate": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "ua30-05",
+      "title": "Smarowidło z solonego sała z czosnkiem",
+      "category": "Przekąski",
+      "servings": 12,
+      "sourceTimesMinutes": {
+        "preparation": 45,
+        "cooking": 0
+      },
+      "ingredients": [
+        {
+          "name": "Sało solone gotowe do spożycia",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "name": "Czosnek",
+          "quantity": 15,
+          "unit": "g"
+        },
+        {
+          "name": "Koperek",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "name": "Papryka słodka",
+          "quantity": 2,
+          "unit": "g"
+        },
+        {
+          "name": "Pieprz czarny",
+          "quantity": 1,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 189,
+        "basis": "Szacunek z ilości białka, tłuszczu i węglowodanów w porcji.",
+        "status": "Wartość orientacyjna."
+      },
+      "variants": [
+        {
+          "id": "no-cook",
+          "device": "Bez gotowania",
+          "timeMinutes": {
+            "min": 0,
+            "max": 0
+          },
+          "verification": "Sało ma być drobno zmielone i łatwe do rozsmarowania; używaj wyłącznie gotowego produktu solonego.",
+          "stepTimersMinutes": {
+            "1": 10,
+            "3": 20
+          },
+          "steps": [
+            "Użyj solonego sała bez skóry, oznaczonego jako gotowe do jedzenia. Schłodź przez 10 minut i pokrój w kostkę.",
+            "Obierz czosnek i posiekaj koperek. Zmiel sało z czosnkiem w malakserze krótkimi pulsami, aż powstanie pasta.",
+            "Wymieszaj z koperkiem, papryką i pieprzem. Przełóż do zamykanego pojemnika i schłodź 20 minut; podawaj jako smarowidło."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Сало з часником",
+          "publisher": "Kashevar",
+          "url": "https://kashevar.com/recipes/salo-spread-garlic",
+          "usedFor": [
+            "Dobór produktów i technika przygotowania."
+          ],
+          "accessDate": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "ua30-06",
+      "title": "Huculskie knysze ziemniaczane z bryndzą",
+      "category": "Przekąski",
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 30,
+        "cooking": 35
+      },
+      "ingredients": [
+        {
+          "name": "Ziemniaki mączyste",
+          "quantity": 700,
+          "unit": "g"
+        },
+        {
+          "name": "Bryndza",
+          "quantity": 130,
+          "unit": "g"
+        },
+        {
+          "name": "Jajko",
+          "quantity": 1,
+          "unit": "szt."
+        },
+        {
+          "name": "Mąka pszenna",
+          "quantity": 60,
+          "unit": "g"
+        },
+        {
+          "name": "Olej",
+          "quantity": 25,
+          "unit": "ml"
+        },
+        {
+          "name": "Sól",
+          "quantity": 2,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 340,
+        "basis": "Szacunek z ilości białka, tłuszczu i węglowodanów w porcji.",
+        "status": "Wartość orientacyjna."
+      },
+      "variants": [
+        {
+          "id": "pan",
+          "device": "Patelnia",
+          "timeMinutes": {
+            "min": 35,
+            "max": 35
+          },
+          "verification": "Knysze mają być rumiane z obu stron i gorące w środku.",
+          "stepTimersMinutes": {
+            "1": 20,
+            "3": 4
+          },
+          "steps": [
+            "Ugotuj ziemniaki w mundurkach przez 20 minut, aż będą miękkie. Odcedź, ostudź na tyle, by dało się je obrać, i przeciśnij przez praskę.",
+            "Dodaj rozkruszoną bryndzę, jajko, mąkę i sól. Zagnieć miękką masę; uformuj wałek i podziel na równe kawałki.",
+            "Uformuj owalne, lekko spłaszczone knysze. Smaż na oleju na średnim ogniu po 3–4 minuty z każdej strony, aż będą złote. Podawaj gorące."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Книші з картоплею і бринзою",
+          "publisher": "Cookpad Україна",
+          "url": "https://cookpad.com/ua/recipes/16552978",
+          "usedFor": [
+            "Dobór produktów i technika przygotowania."
+          ],
+          "accessDate": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "ua30-07",
+      "title": "Młode ziemniaki z bryndzą i skwarkami",
+      "category": "Kolacje",
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 10,
+        "cooking": 30
+      },
+      "ingredients": [
+        {
+          "name": "Młode ziemniaki",
+          "quantity": 1000,
+          "unit": "g"
+        },
+        {
+          "name": "Sało solone gotowe do spożycia",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Bryndza",
+          "quantity": 120,
+          "unit": "g"
+        },
+        {
+          "name": "Natka pietruszki",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "name": "Sól",
+          "quantity": 2,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 458,
+        "basis": "Szacunek z ilości białka, tłuszczu i węglowodanów w porcji.",
+        "status": "Wartość orientacyjna."
+      },
+      "variants": [
+        {
+          "id": "pot",
+          "device": "Garnek",
+          "timeMinutes": {
+            "min": 30,
+            "max": 30
+          },
+          "verification": "Ziemniaki mają dać się łatwo nakłuć; skwarki powinny być złote.",
+          "stepTimersMinutes": {
+            "1": 22,
+            "2": 8
+          },
+          "steps": [
+            "Wyszoruj ziemniaki, włóż do osolonej wody i gotuj 18–22 minuty, aż będą miękkie. Odcedź i lekko spłaszcz każdy ziemniak.",
+            "Pokrój gotowe solone sało w kostkę i wytapiaj na patelni 6–8 minut, aż powstaną złote skwarki. Używaj produktu gotowego do spożycia.",
+            "Ułóż ziemniaki na półmisku, polej odrobiną wytopionego tłuszczu i posyp skwarkami, pokruszoną bryndzą oraz natką pietruszki. Podawaj gorące."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Картопля з бринзою",
+          "publisher": "Goodwine",
+          "url": "https://goodwine.ua/recipes/kartoplya-z-brynzoyu/",
+          "usedFor": [
+            "Dobór produktów i technika przygotowania."
+          ],
+          "accessDate": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "ua30-08",
+      "title": "Perepiczka kijowska w wersji pieczonej",
+      "category": "Przekąski",
+      "servings": 8,
+      "sourceTimesMinutes": {
+        "preparation": 20,
+        "cooking": 20
+      },
+      "ingredients": [
+        {
+          "name": "Ciasto francuskie",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "name": "Kiełbaski",
+          "quantity": 8,
+          "unit": "szt."
+        },
+        {
+          "name": "Jajko",
+          "quantity": 1,
+          "unit": "szt."
+        },
+        {
+          "name": "Sezam",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "name": "Mąka do podsypywania",
+          "quantity": 15,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 377,
+        "basis": "Szacunek z ilości białka, tłuszczu i węglowodanów w porcji.",
+        "status": "Wartość orientacyjna."
+      },
+      "variants": [
+        {
+          "id": "oven",
+          "device": "Piekarnik",
+          "program": "Góra i dół",
+          "temperatureCelsius": 180,
+          "timeMinutes": {
+            "min": 20,
+            "max": 20
+          },
+          "verification": "Ciasto francuskie ma być wyrośnięte i złociste.",
+          "stepTimersMinutes": {
+            "3": 20
+          },
+          "steps": [
+            "Użyj schłodzonego ciasta francuskiego i kiełbasek parzonych. Nagrzej piekarnik do 180°C i wyłóż blachę papierem do pieczenia.",
+            "Rozwałkuj ciasto na lekko podsypanym mąką blacie i pokrój w tyle pasków, ile masz kiełbasek. Zdejmij osłonki z kiełbasek i owiń każdą paskiem ciasta spiralnie.",
+            "Ułóż kiełbaski na blasze. Roztrzep jajko, posmaruj ciasto i posyp sezamem. Piecz 15–20 minut, aż ciasto wyraźnie urośnie i się zarumieni."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Київська перепічка",
+          "publisher": "Кулінаріо",
+          "url": "https://kulinario.me/uk/r/1027",
+          "usedFor": [
+            "Dobór produktów i technika przygotowania."
+          ],
+          "accessDate": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "ua30-09",
+      "title": "Buraczana ikra z orzechami",
+      "category": "Przekąski",
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 30,
+        "cooking": 20
+      },
+      "ingredients": [
+        {
+          "name": "Buraki ugotowane",
+          "quantity": 500,
+          "unit": "g"
+        },
+        {
+          "name": "Cebula",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Olej",
+          "quantity": 20,
+          "unit": "ml"
+        },
+        {
+          "name": "Orzechy włoskie",
+          "quantity": 35,
+          "unit": "g"
+        },
+        {
+          "name": "Czosnek",
+          "quantity": 8,
+          "unit": "g"
+        },
+        {
+          "name": "Ocet jabłkowy",
+          "quantity": 10,
+          "unit": "ml"
+        },
+        {
+          "name": "Sól",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "name": "Pieprz",
+          "quantity": 1,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 163,
+        "basis": "Szacunek z ilości białka, tłuszczu i węglowodanów w porcji.",
+        "status": "Wartość orientacyjna."
+      },
+      "variants": [
+        {
+          "id": "pan",
+          "device": "Patelnia",
+          "timeMinutes": {
+            "min": 20,
+            "max": 20
+          },
+          "verification": "Buraki mają być miękkie i odparowane, masa gęsta, nie wodnista.",
+          "stepTimersMinutes": {
+            "2": 10
+          },
+          "steps": [
+            "Obierz ugotowane buraki i zetrzyj na grubych oczkach. Cebulę posiekaj drobno, orzechy posiekaj, czosnek przeciśnij przez praskę.",
+            "Rozgrzej olej na patelni i smaż cebulę przez 5 minut. Dodaj buraki i duś bez przykrycia 8–10 minut, mieszając, aż odparują.",
+            "Zdejmij z ognia, dodaj czosnek, orzechy, ocet, sól i pieprz. Wymieszaj i ostudź; podawaj jako pastę do pieczywa lub przekąska."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Бурякова ікра для канапок",
+          "publisher": "Євген Клопотенко",
+          "url": "https://klopotenko.com/dlya-kanapok-ta-zakusok-prosta-buryakova-ikra-za-reczeptom-yevgena-klopotenka/",
+          "usedFor": [
+            "Dobór produktów i technika przygotowania."
+          ],
+          "accessDate": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "ua30-10",
+      "title": "Wytrawne placki z kapusty",
+      "category": "Śniadania",
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 20,
+        "cooking": 25
+      },
+      "ingredients": [
+        {
+          "name": "Kapusta biała",
+          "quantity": 400,
+          "unit": "g"
+        },
+        {
+          "name": "Kefir",
+          "quantity": 200,
+          "unit": "ml"
+        },
+        {
+          "name": "Jajka",
+          "quantity": 2,
+          "unit": "szt."
+        },
+        {
+          "name": "Mąka pszenna",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "Cebula",
+          "quantity": 80,
+          "unit": "g"
+        },
+        {
+          "name": "Olej",
+          "quantity": 25,
+          "unit": "ml"
+        },
+        {
+          "name": "Sól",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "name": "Pieprz",
+          "quantity": 1,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 273,
+        "basis": "Szacunek z ilości białka, tłuszczu i węglowodanów w porcji.",
+        "status": "Wartość orientacyjna."
+      },
+      "variants": [
+        {
+          "id": "pan",
+          "device": "Patelnia",
+          "timeMinutes": {
+            "min": 25,
+            "max": 25
+          },
+          "verification": "Smażone placki mają być rumiane, a kapusta miękka.",
+          "stepTimersMinutes": {
+            "1": 6,
+            "3": 4
+          },
+          "steps": [
+            "Poszatkuj kapustę cienko. Wrzuć do wrzącej wody na 5–6 minut, odcedź i dokładnie odciśnij. Cebulę zetrzyj lub drobno posiekaj.",
+            "Wymieszaj kefir z jajkami, mąką, solą i pieprzem. Dodaj kapustę i cebulę; ciasto powinno być gęste i utrzymywać się na łyżce.",
+            "Rozgrzej cienką warstwę oleju na patelni. Nakładaj porcje ciasta, lekko spłaszczaj i smaż na średnim ogniu po 3–4 minuty z każdej strony. Odsącz i podawaj na ciepło."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Капустяні оладки",
+          "publisher": "Кухарі",
+          "url": "https://www.kuhari.com.ua/recept-kapustyani-oladki.html",
+          "usedFor": [
+            "Dobór produktów i technika przygotowania."
+          ],
+          "accessDate": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "ua30-11",
+      "title": "Banosz z boczniakami, serem i marynowaną cebulą",
+      "category": "Dania główne",
+      "servings": 2,
+      "sourceTimesMinutes": {
+        "preparation": 35,
+        "cooking": 20
+      },
+      "ingredients": [
+        {
+          "name": "Kasza kukurydziana drobna",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "Mleko 2%",
+          "quantity": 450,
+          "unit": "ml"
+        },
+        {
+          "name": "Boczniaki",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "Cebula czerwona",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Ocet jabłkowy",
+          "quantity": 100,
+          "unit": "ml"
+        },
+        {
+          "name": "Woda",
+          "quantity": 200,
+          "unit": "ml"
+        },
+        {
+          "name": "Masło",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "name": "Olej słonecznikowy",
+          "quantity": 15,
+          "unit": "ml"
+        },
+        {
+          "name": "Śmietana",
+          "quantity": 15,
+          "unit": "g"
+        },
+        {
+          "name": "Bryndza",
+          "quantity": 50,
+          "unit": "g"
+        },
+        {
+          "name": "Sól",
+          "quantity": 4,
+          "unit": "g"
+        },
+        {
+          "name": "Pieprz",
+          "quantity": 1,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 635,
+        "basis": "Szacunek z ilości białka, tłuszczu i węglowodanów w porcji.",
+        "status": "Wartość orientacyjna."
+      },
+      "variants": [
+        {
+          "id": "pot",
+          "device": "Garnek",
+          "timeMinutes": {
+            "min": 20,
+            "max": 20
+          },
+          "verification": "Mieszaj kaszę stale podczas gotowania; ma zgęstnieć bez przypalenia.",
+          "stepTimersMinutes": {
+            "1": 30,
+            "2": 7,
+            "3": 15
+          },
+          "steps": [
+            "Pokrój cebulę w cienkie półplasterki. Zalej octem wymieszanym z wodą i szczyptą soli; odstaw na 30 minut, potem odcedź.",
+            "Oczyść boczniaki i porwij lub pokrój w paski. Rozgrzej masło z olejem na patelni, smaż grzyby 5–7 minut, aż odparują i lekko się zrumienią. Dopraw pieprzem.",
+            "Wsyp kaszę do rondla, wlej mleko, dodaj sól i doprowadź do lekkiego wrzenia. Gotuj na małym ogniu, cały czas mieszając, 10–15 minut albo według czasu z opakowania. Gdy zgęstnieje, wmieszaj śmietanę.",
+            "Nałóż gorący banosz do misek, dodaj pokruszoną bryndzę i podsmażone boczniaki. Na wierzchu rozłóż odcedzoną cebulę i podawaj od razu."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Banosz z boczniakami",
+          "publisher": "Klopotenko.com",
+          "url": "https://klopotenko.com/banosh/",
+          "usedFor": [
+            "Dobór produktów i technika przygotowania."
+          ],
+          "accessDate": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "ua30-12",
+      "title": "Kapuśniak czerkaski z żeberkami i kaszą jaglaną",
+      "category": "Zupy",
+      "servings": 8,
+      "sourceTimesMinutes": {
+        "preparation": 30,
+        "cooking": 100
+      },
+      "ingredients": [
+        {
+          "name": "Żeberka wieprzowe",
+          "quantity": 500,
+          "unit": "g"
+        },
+        {
+          "name": "Kapusta biała",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "name": "Kasza jaglana",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Ziemniaki",
+          "quantity": 700,
+          "unit": "g"
+        },
+        {
+          "name": "Cebula",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "name": "Słonina",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Sok pomidorowy",
+          "quantity": 300,
+          "unit": "ml"
+        },
+        {
+          "name": "Woda",
+          "quantity": 2800,
+          "unit": "ml"
+        },
+        {
+          "name": "Sól",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "name": "Pieprz",
+          "quantity": 1,
+          "unit": "g"
+        },
+        {
+          "name": "Kapusta kiszona",
+          "quantity": 500,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 332,
+        "basis": "Szacunek z ilości białka, tłuszczu i węglowodanów w porcji.",
+        "status": "Wartość orientacyjna."
+      },
+      "variants": [
+        {
+          "id": "pot",
+          "device": "Garnek",
+          "timeMinutes": {
+            "min": 100,
+            "max": 100
+          },
+          "verification": "Żeberka mają być miękkie, a jaglanka rozgotowana i zagęszczająca zupę.",
+          "stepTimersMinutes": {
+            "2": 35,
+            "3": 25,
+            "4": 30,
+            "5": 10
+          },
+          "steps": [
+            "Poszatkuj świeżą kapustę. Kiszoną lekko odciśnij i skróć długie włókna. Obierz cebulę, połowę posiekaj i zostaw do skwarek.",
+            "Włóż pokrojone żeberka do dużego garnka, dodaj pozostałą cebulę i zalej 2,8 l wody. Doprowadź do wrzenia, zbierz pianę i gotuj na małym ogniu około 35 minut. Kaszę jaglaną przepłucz gorącą wodą i dodaj do wywaru.",
+            "Obierz ziemniaki, pokrój w kostkę i ugotuj osobno do miękkości, około 25 minut. Odcedź i rozgnieć tłuczkiem na gładką, gęstą masę.",
+            "Do wywaru dodaj obie kapusty oraz rozgniecione ziemniaki. Wlej sok pomidorowy, wymieszaj i gotuj łagodnie około 30 minut, aż kapusta i kasza będą miękkie.",
+            "Pokrój słoninę i wytop na patelni. Dodaj posiekaną cebulę, smaż 5–8 minut i przełóż skwarki z cebulą do zupy. Dopraw pieprzem i w razie potrzeby solą. Odstaw pod przykryciem na 10 minut."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Autentyczny kapuśniak z żeberkami z Czerkaszczyzny",
+          "publisher": "Klopotenko.com",
+          "url": "https://klopotenko.com/avtentychnyj-reczept-z-cherkashhyny-kapusnyak-zi-svynyachymy-rebramy-vid-yevgena-klopotenka/",
+          "usedFor": [
+            "Dobór produktów i technika przygotowania."
+          ],
+          "accessDate": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "ua30-13",
+      "title": "Zielony barszcz ze szczawiem i jajkiem",
+      "category": "Zupy",
+      "servings": 6,
+      "sourceTimesMinutes": {
+        "preparation": 55,
+        "cooking": 65
+      },
+      "ingredients": [
+        {
+          "name": "Łopatka wieprzowa bez kości",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "name": "Szczaw świeży",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "name": "Ziemniaki",
+          "quantity": 600,
+          "unit": "g"
+        },
+        {
+          "name": "Marchew",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Cebula",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Koperek",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "name": "Jajka",
+          "quantity": 3,
+          "unit": "szt."
+        },
+        {
+          "name": "Liść laurowy",
+          "quantity": 2,
+          "unit": "szt."
+        },
+        {
+          "name": "Pieprz czarny w ziarnach",
+          "quantity": 3,
+          "unit": "szt."
+        },
+        {
+          "name": "Woda",
+          "quantity": 2500,
+          "unit": "ml"
+        },
+        {
+          "name": "Śmietana",
+          "quantity": 120,
+          "unit": "g"
+        },
+        {
+          "name": "Sól",
+          "quantity": 6,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 244,
+        "basis": "Szacunek z ilości białka, tłuszczu i węglowodanów w porcji.",
+        "status": "Wartość orientacyjna."
+      },
+      "variants": [
+        {
+          "id": "pot",
+          "device": "Garnek",
+          "timeMinutes": {
+            "min": 65,
+            "max": 65
+          },
+          "verification": "Dodaj szczaw dopiero na końcu; po jego dodaniu zupy już długo nie gotuj.",
+          "stepTimersMinutes": {
+            "1": 35,
+            "2": 15,
+            "3": 10,
+            "4": 3,
+            "5": 30
+          },
+          "steps": [
+            "Pokrój wieprzowinę na kawałki. Zalej wodą w garnku, zagotuj powoli i zbierz pianę. Dodaj liście laurowe i ziarna pieprzu; gotuj na małym ogniu 30–35 minut.",
+            "Pokrój cebulę i marchew w drobną kostkę. Dodaj do wywaru i gotuj 10 minut. Ziemniaki obierz, pokrój w kostkę i włóż do garnka; gotuj około 15 minut, do miękkości.",
+            "W osobnym rondelku ugotuj jajka na twardo przez 9–10 minut, schłodź i obierz. Szczaw umyj, usuń twarde ogonki, osusz i posiekaj razem z koperkiem.",
+            "Wsyp szczaw i koperek do zupy 2–3 minuty przed końcem gotowania. Spróbuj, dopraw solą i zdejmij garnek z ognia.",
+            "Odstaw barszcz pod przykryciem na 30 minut, by smaki się połączyły. Podawaj z połówką jajka i łyżką śmietany w każdej misce."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Zielony barszcz ze szczawiem",
+          "publisher": "Klopotenko.com",
+          "url": "https://klopotenko.com/zelenyj-borshh-klasychnyj-reczept-vid-yevgena-klopotenka/",
+          "usedFor": [
+            "Dobór produktów i technika przygotowania."
+          ],
+          "accessDate": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "ua30-14",
+      "title": "Kozacki kulisz z kurczakiem i prosem",
+      "category": "Dania główne",
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 15,
+        "cooking": 35
+      },
+      "ingredients": [
+        {
+          "name": "Filet z uda kurczaka",
+          "quantity": 500,
+          "unit": "g"
+        },
+        {
+          "name": "Kasza jaglana",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "name": "Cebula",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "Marchew",
+          "quantity": 120,
+          "unit": "g"
+        },
+        {
+          "name": "Czosnek",
+          "quantity": 12,
+          "unit": "g"
+        },
+        {
+          "name": "Bulion drobiowy",
+          "quantity": 500,
+          "unit": "ml"
+        },
+        {
+          "name": "Śmietanka 20%",
+          "quantity": 100,
+          "unit": "ml"
+        },
+        {
+          "name": "Olej",
+          "quantity": 50,
+          "unit": "ml"
+        },
+        {
+          "name": "Sól",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "name": "Pieprz",
+          "quantity": 1,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 503,
+        "basis": "Szacunek z ilości białka, tłuszczu i węglowodanów w porcji.",
+        "status": "Wartość orientacyjna."
+      },
+      "variants": [
+        {
+          "id": "pot",
+          "device": "Garnek",
+          "timeMinutes": {
+            "min": 35,
+            "max": 35
+          },
+          "verification": "Proso ma być miękkie, a kulisz gęsty jak treściwa kasza na łyżkę.",
+          "stepTimersMinutes": {
+            "2": 5,
+            "3": 5,
+            "4": 20,
+            "5": 5
+          },
+          "steps": [
+            "Pokrój mięso z uda kurczaka w kostkę wielkości kęsa. Opłucz proso na sicie gorącą wodą, aż woda będzie prawie klarowna; odsącz.",
+            "Rozgrzej olej w ciężkim garnku i smaż kurczaka przez 5 minut, mieszając, aż lekko się zrumieni.",
+            "Pokrój cebulę i marchew w kostkę, czosnek posiekaj. Dodaj warzywa do kurczaka i smaż razem 5 minut, aż cebula zmięknie.",
+            "Wsyp odsączone proso, wlej bulion, dopraw solą i pieprzem. Przykryj i gotuj na małym ogniu około 20 minut, mieszając raz lub dwa, aż ziarna zmiękną.",
+            "Wlej śmietankę, wymieszaj i gotuj jeszcze 3–5 minut, aż środek kurczaka osiągnie 74°C. Zdejmij z ognia, odstaw na chwilę pod przykryciem i podawaj gorące."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Kozacki kulisz z kurczakiem i prosem",
+          "publisher": "Klopotenko.com",
+          "url": "https://klopotenko.com/kulish-z-kurkoyu-vid-yevgena-klopotenka/",
+          "usedFor": [
+            "Dobór produktów i technika przygotowania."
+          ],
+          "accessDate": "2026-12-23"
+        },
+        {
+          "title": "Safe Minimum Internal Temperature Chart",
+          "publisher": "FoodSafety.gov",
+          "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+          "accessDate": "2026-12-23",
+          "usedFor": [
+            "Temperatura wewnętrzna potrawy."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ua30-15",
+      "title": "Szpundra wieprzowa z burakami",
+      "category": "Dania główne",
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 40,
+        "cooking": 80
+      },
+      "ingredients": [
+        {
+          "name": "Łopatka wieprzowa",
+          "quantity": 600,
+          "unit": "g"
+        },
+        {
+          "name": "Buraki",
+          "quantity": 500,
+          "unit": "g"
+        },
+        {
+          "name": "Cebula",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "name": "Pomidory",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "name": "Czosnek",
+          "quantity": 12,
+          "unit": "g"
+        },
+        {
+          "name": "Ocet jabłkowy",
+          "quantity": 15,
+          "unit": "ml"
+        },
+        {
+          "name": "Słodka musztarda",
+          "quantity": 15,
+          "unit": "g"
+        },
+        {
+          "name": "Masło",
+          "quantity": 40,
+          "unit": "g"
+        },
+        {
+          "name": "Mąka pszenna",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "name": "Śmietana",
+          "quantity": 60,
+          "unit": "g"
+        },
+        {
+          "name": "Chrzan tarty",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "name": "Tymianek",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "name": "Olej",
+          "quantity": 15,
+          "unit": "ml"
+        },
+        {
+          "name": "Sól",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "name": "Pieprz",
+          "quantity": 1,
+          "unit": "g"
+        },
+        {
+          "name": "Woda",
+          "quantity": 100,
+          "unit": "ml"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 581,
+        "basis": "Szacunek z ilości białka, tłuszczu i węglowodanów w porcji.",
+        "status": "Wartość orientacyjna."
+      },
+      "variants": [
+        {
+          "id": "oven",
+          "device": "Piekarnik",
+          "program": "Góra i dół",
+          "temperatureCelsius": 180,
+          "timeMinutes": {
+            "min": 80,
+            "max": 80
+          },
+          "verification": "Mięso musi być miękkie, a buraki po zamarynowaniu kwaśno-słodkie.",
+          "stepTimersMinutes": {
+            "2": 60,
+            "3": 5,
+            "4": 10
+          },
+          "steps": [
+            "Nagrzej piekarnik do 180°C. Pokrój łopatkę w kostkę 3 cm. Wymieszaj z musztardą, połową oleju, solą i pieprzem. Ułóż w naczyniu żaroodpornym z połową cebuli pokrojoną w piórka i rozgniecionym czosnkiem.",
+            "Umyj buraki, zawiń w folię i piecz razem z mięsem w 180°C; mięso wyjmij po około 40 minutach, buraki dopiekaj do miękkości, łącznie około 60 minut. Ostudź buraki, obierz, pokrój w półplasterki i zalej octem z 50 ml wody na 10 minut.",
+            "Posiekaj pozostałą cebulę, smaż na reszcie oleju przez 5 minut. Dodaj masło, wsyp mąkę i mieszaj minutę. Dodaj starte pomidory, duś 5 minut i wmieszaj upieczone mięso z cebulą.",
+            "Dodaj odsączone buraki. Wymieszaj śmietanę z 50 ml wody i wlej na patelnię; duś razem 5–10 minut, aż mięso będzie miękkie. Podawaj z tartym chrzanem i tymiankiem."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Szpundra",
+          "publisher": "Klopotenko.com",
+          "url": "https://klopotenko.com/shpundra/",
+          "usedFor": [
+            "Dobór produktów i technika przygotowania."
+          ],
+          "accessDate": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "ua30-16",
+      "title": "Kruczenyki wieprzowe z koperkiem i słoniną",
+      "category": "Dania główne",
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 25,
+        "cooking": 25
+      },
+      "ingredients": [
+        {
+          "name": "Polędwiczka wieprzowa",
+          "quantity": 500,
+          "unit": "g"
+        },
+        {
+          "name": "Słonina",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Czosnek",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "name": "Koperek",
+          "quantity": 15,
+          "unit": "g"
+        },
+        {
+          "name": "Tymianek",
+          "quantity": 1,
+          "unit": "g"
+        },
+        {
+          "name": "Mąka pszenna",
+          "quantity": 50,
+          "unit": "g"
+        },
+        {
+          "name": "Jajko",
+          "quantity": 1,
+          "unit": "szt."
+        },
+        {
+          "name": "Kasza manna",
+          "quantity": 50,
+          "unit": "g"
+        },
+        {
+          "name": "Olej",
+          "quantity": 30,
+          "unit": "ml"
+        },
+        {
+          "name": "Sól",
+          "quantity": 4,
+          "unit": "g"
+        },
+        {
+          "name": "Pieprz",
+          "quantity": 1,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 540,
+        "basis": "Szacunek z ilości białka, tłuszczu i węglowodanów w porcji.",
+        "status": "Wartość orientacyjna."
+      },
+      "variants": [
+        {
+          "id": "oven",
+          "device": "Piekarnik",
+          "program": "Góra i dół",
+          "temperatureCelsius": 180,
+          "timeMinutes": {
+            "min": 25,
+            "max": 25
+          },
+          "verification": "Obsmażone roladki dopiecz w piekarniku; wieprzowina musi być gotowa w środku.",
+          "stepTimersMinutes": {
+            "4": 8,
+            "5": 15
+          },
+          "steps": [
+            "Pokrój polędwiczkę na plastry grubości około 2 cm i rozbij cienko między arkuszami papieru. Oprósz z obu stron solą i pieprzem.",
+            "Zmiksuj słoninę z czosnkiem, koperkiem i tymiankiem na gęstą pastę. Nałóż po łyżeczce farszu na każdy plaster mięsa.",
+            "Zwiń ciasno mięso wokół farszu, podwiń boki i zabezpiecz wykałaczką. Nagrzej piekarnik do 180°C. Roztrzep jajko.",
+            "Obtocz roladki kolejno w mące, jajku i kaszy mannie. Obsmaż na rozgrzanym oleju, obracając, aż będą złote ze wszystkich stron, około 6–8 minut.",
+            "Przenieś do naczynia lub na blachę i dopiekaj w 180°C około 15 minut, aż nadzienie osiągnie 74°C. Usuń wykałaczki i podawaj gorące."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Kruczenyki ze słoniną i czosnkiem",
+          "publisher": "Klopotenko.com",
+          "url": "https://klopotenko.com/iz-salom-i-chasnykom-smachnyj-i-prostyj-reczept-kruchenykiv-iz-zolotystoyu-skorynkoyu/",
+          "usedFor": [
+            "Dobór produktów i technika przygotowania."
+          ],
+          "accessDate": "2026-12-23"
+        },
+        {
+          "title": "Safe Minimum Internal Temperature Chart",
+          "publisher": "FoodSafety.gov",
+          "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+          "accessDate": "2026-12-23",
+          "usedFor": [
+            "Temperatura wewnętrzna potrawy."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ua30-17",
+      "title": "Hałuszki połtawskie z rwanym kurczakiem",
+      "category": "Dania główne",
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 45,
+        "cooking": 105
+      },
+      "ingredients": [
+        {
+          "name": "Mąka pszenna",
+          "quantity": 450,
+          "unit": "g"
+        },
+        {
+          "name": "Drożdże suszone",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "name": "Woda ciepła",
+          "quantity": 250,
+          "unit": "ml"
+        },
+        {
+          "name": "Cukier",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "name": "Olej",
+          "quantity": 40,
+          "unit": "ml"
+        },
+        {
+          "name": "Sól",
+          "quantity": 4,
+          "unit": "g"
+        },
+        {
+          "name": "Filet z uda kurczaka",
+          "quantity": 450,
+          "unit": "g"
+        },
+        {
+          "name": "Musztarda",
+          "quantity": 50,
+          "unit": "g"
+        },
+        {
+          "name": "Czosnek suszony",
+          "quantity": 2,
+          "unit": "g"
+        },
+        {
+          "name": "Przyprawa do kurczaka",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "name": "Śmietana",
+          "quantity": 100,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 673,
+        "basis": "Szacunek z ilości białka, tłuszczu i węglowodanów w porcji.",
+        "status": "Wartość orientacyjna."
+      },
+      "variants": [
+        {
+          "id": "oven",
+          "device": "Piekarnik",
+          "program": "Góra i dół",
+          "temperatureCelsius": 160,
+          "timeMinutes": {
+            "min": 105,
+            "max": 105
+          },
+          "verification": "Ciasto powinno wyrosnąć, a hałuszki ugotować się na parze bez stykania się.",
+          "stepTimersMinutes": {
+            "1": 90,
+            "2": 8,
+            "3": 30,
+            "4": 15
+          },
+          "steps": [
+            "Natrzyj mięso z uda kurczaka musztardą, suszonym czosnkiem i przyprawą. Ułóż w natłuszczonym naczyniu, przykryj folią i piecz w piekarniku nagrzanym do 160°C około 90 minut, aż będzie miękkie i osiągnie 74°C w środku.",
+            "Wymieszaj mąkę, suche drożdże, cukier i sól. Wlej ciepłą wodę, dodaj 10 ml oleju i wyrabiaj 7–8 minut na sprężyste ciasto.",
+            "Przykryj ciasto i odstaw w ciepłe miejsce na 30 minut. Podziel na kawałki wielkości mandarynki, uformuj kulki i posmaruj wierzchy resztą oleju.",
+            "Ułóż kulki w parowarze z odstępem. Gotuj na parze 15 minut, nie podnosząc pokrywki w trakcie.",
+            "Rozdziel miękkie mięso na włókna widelcami. Podawaj je obok ciepłych hałuszek, ze śmietaną."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Połtawskie hałuszki z rwanym mięsem",
+          "publisher": "Klopotenko.com",
+          "url": "https://klopotenko.com/spravzhni-poltavski-galushky-vid-inny-popershnyuk/",
+          "usedFor": [
+            "Dobór produktów i technika przygotowania."
+          ],
+          "accessDate": "2026-12-23"
+        },
+        {
+          "title": "Safe Minimum Internal Temperature Chart",
+          "publisher": "FoodSafety.gov",
+          "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+          "accessDate": "2026-12-23",
+          "usedFor": [
+            "Temperatura wewnętrzna potrawy."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ua30-18",
+      "title": "Ukraińska pieczeń z ziemniakami i karkówką",
+      "category": "Dania główne",
+      "servings": 6,
+      "sourceTimesMinutes": {
+        "preparation": 30,
+        "cooking": 90
+      },
+      "ingredients": [
+        {
+          "name": "Karkówka wieprzowa",
+          "quantity": 800,
+          "unit": "g"
+        },
+        {
+          "name": "Ziemniaki",
+          "quantity": 1200,
+          "unit": "g"
+        },
+        {
+          "name": "Słonina wędzona",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "Seler korzeniowy",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "name": "Cebula",
+          "quantity": 180,
+          "unit": "g"
+        },
+        {
+          "name": "Marchew",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "Wino czerwone wytrawne",
+          "quantity": 100,
+          "unit": "ml"
+        },
+        {
+          "name": "Koncentrat pomidorowy",
+          "quantity": 30,
+          "unit": "g"
+        },
+        {
+          "name": "Olej",
+          "quantity": 45,
+          "unit": "ml"
+        },
+        {
+          "name": "Woda",
+          "quantity": 500,
+          "unit": "ml"
+        },
+        {
+          "name": "Natka pietruszki",
+          "quantity": 15,
+          "unit": "g"
+        },
+        {
+          "name": "Sól",
+          "quantity": 7,
+          "unit": "g"
+        },
+        {
+          "name": "Pieprz",
+          "quantity": 2,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 763,
+        "basis": "Szacunek z ilości białka, tłuszczu i węglowodanów w porcji.",
+        "status": "Wartość orientacyjna."
+      },
+      "variants": [
+        {
+          "id": "oven",
+          "device": "Piekarnik",
+          "program": "Góra i dół",
+          "temperatureCelsius": 180,
+          "timeMinutes": {
+            "min": 90,
+            "max": 90
+          },
+          "verification": "Mięso ma być kruche, a ziemniaki miękkie i całe.",
+          "stepTimersMinutes": {
+            "2": 10,
+            "3": 8,
+            "4": 40,
+            "5": 30
+          },
+          "steps": [
+            "Rozgrzej piekarnik do 180°C. Pokrój karkówkę w duże kawałki, ziemniaki na połówki lub ćwiartki, seler w kostkę, marchew w krążki, cebulę w piórka.",
+            "Rozgrzej olej w żaroodpornym garnku. Obsmaż mięso ze wszystkich stron do zrumienienia, około 8–10 minut; przełóż na talerz.",
+            "Pokrój słoninę w kostkę i wytop ją na patelni. Dodaj cebulę, marchew i seler, smaż 6–8 minut, aż zmiękną. Włóż mięso z powrotem do garnka i dodaj warzywa ze słoniną.",
+            "Dodaj ziemniaki, sól, pieprz i 500 ml wody. Przykryj i piecz 40 minut.",
+            "Wymieszaj czerwone wino z koncentratem pomidorowym. Wlej do garnka bez mieszania warstw i piecz pod przykryciem dalsze 30 minut, aż mięso będzie miękkie. Posyp natką i podawaj."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wieprzowina ze słoniną z kociołka",
+          "publisher": "Klopotenko.com",
+          "url": "https://klopotenko.com/gotuyemo-v-kazanku-reczept-pecheni-zi-svynynoyu-ta-salom/",
+          "usedFor": [
+            "Dobór produktów i technika przygotowania."
+          ],
+          "accessDate": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "ua30-19",
+      "title": "Hreczanyki z kurczakiem w sosie pomidorowym",
+      "category": "Dania główne",
+      "servings": 6,
+      "sourceTimesMinutes": {
+        "preparation": 40,
+        "cooking": 40
+      },
+      "ingredients": [
+        {
+          "name": "Kasza gryczana sucha",
+          "quantity": 125,
+          "unit": "g"
+        },
+        {
+          "name": "Mięso mielone z kurczaka",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "name": "Słonina",
+          "quantity": 50,
+          "unit": "g"
+        },
+        {
+          "name": "Jajka",
+          "quantity": 2,
+          "unit": "szt."
+        },
+        {
+          "name": "Kasza manna",
+          "quantity": 40,
+          "unit": "g"
+        },
+        {
+          "name": "Olej",
+          "quantity": 30,
+          "unit": "ml"
+        },
+        {
+          "name": "Koncentrat pomidorowy",
+          "quantity": 45,
+          "unit": "g"
+        },
+        {
+          "name": "Woda",
+          "quantity": 450,
+          "unit": "ml"
+        },
+        {
+          "name": "Czosnek",
+          "quantity": 15,
+          "unit": "g"
+        },
+        {
+          "name": "Papryczka chili",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "name": "Jabłko",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "Kawa rozpuszczalna",
+          "quantity": 2,
+          "unit": "g"
+        },
+        {
+          "name": "Sól",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "name": "Pieprz",
+          "quantity": 1,
+          "unit": "g"
+        },
+        {
+          "name": "Cukier",
+          "quantity": 2,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 319,
+        "basis": "Szacunek z ilości białka, tłuszczu i węglowodanów w porcji.",
+        "status": "Wartość orientacyjna."
+      },
+      "variants": [
+        {
+          "id": "pan",
+          "device": "Patelnia",
+          "timeMinutes": {
+            "min": 40,
+            "max": 40
+          },
+          "verification": "Kotlety mają być dopieczone i zwarte; sos powinien oblepiać hreczanyki.",
+          "stepTimersMinutes": {
+            "1": 15,
+            "3": 4,
+            "4": 10
+          },
+          "steps": [
+            "Przepłucz kaszę, zalej 250 ml wody, lekko posól i gotuj pod przykryciem około 15 minut. Odstaw do całkowitego przestudzenia.",
+            "Drobno posiekaj słoninę. Połącz ją z ostudzoną kaszą, mięsem mielonym, jajkami, solą i pieprzem. Uformuj małe, płaskie kotleciki i obtocz w kaszy mannie.",
+            "Smaż hreczanyki na rozgrzanym oleju po 3–4 minuty z każdej strony, aż będą rumiane. Przełóż na talerz.",
+            "Na patelni wymieszaj koncentrat z 200 ml wody. Dodaj starte jabłko, posiekany czosnek i chili, cukier, kawę i sól. Gotuj 5 minut. Włóż kotleciki i duś pod przykryciem 7–10 minut, aż środek osiągnie 74°C."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Hreczanyki z sosem pomidorowym",
+          "publisher": "Klopotenko.com",
+          "url": "https://klopotenko.com/oruginalni-grechanyky-z-tomatnym-sousom/",
+          "usedFor": [
+            "Dobór produktów i technika przygotowania."
+          ],
+          "accessDate": "2026-12-23"
+        },
+        {
+          "title": "Safe Minimum Internal Temperature Chart",
+          "publisher": "FoodSafety.gov",
+          "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+          "accessDate": "2026-12-23",
+          "usedFor": [
+            "Temperatura wewnętrzna potrawy."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ua30-20",
+      "title": "Zupa drobiowa z hałuszkami",
+      "category": "Zupy",
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 20,
+        "cooking": 65
+      },
+      "ingredients": [
+        {
+          "name": "Filet z uda kurczaka",
+          "quantity": 500,
+          "unit": "g"
+        },
+        {
+          "name": "Woda",
+          "quantity": 2000,
+          "unit": "ml"
+        },
+        {
+          "name": "Cebula",
+          "quantity": 75,
+          "unit": "g"
+        },
+        {
+          "name": "Marchew",
+          "quantity": 80,
+          "unit": "g"
+        },
+        {
+          "name": "Ziemniaki",
+          "quantity": 450,
+          "unit": "g"
+        },
+        {
+          "name": "Mąka pszenna",
+          "quantity": 130,
+          "unit": "g"
+        },
+        {
+          "name": "Jajko",
+          "quantity": 1,
+          "unit": "szt."
+        },
+        {
+          "name": "Olej",
+          "quantity": 15,
+          "unit": "ml"
+        },
+        {
+          "name": "Liść laurowy",
+          "quantity": 2,
+          "unit": "szt."
+        },
+        {
+          "name": "Ziele angielskie",
+          "quantity": 3,
+          "unit": "szt."
+        },
+        {
+          "name": "Natka pietruszki",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "name": "Sól",
+          "quantity": 6,
+          "unit": "g"
+        },
+        {
+          "name": "Woda do ciasta",
+          "quantity": 45,
+          "unit": "ml"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 405,
+        "basis": "Szacunek z ilości białka, tłuszczu i węglowodanów w porcji.",
+        "status": "Wartość orientacyjna."
+      },
+      "variants": [
+        {
+          "id": "pot",
+          "device": "Garnek",
+          "timeMinutes": {
+            "min": 65,
+            "max": 65
+          },
+          "verification": "Hałuszki powinny być miękkie i ugotowane w środku; wkładaj małe porcje ciasta.",
+          "stepTimersMinutes": {
+            "1": 40,
+            "2": 20,
+            "4": 5
+          },
+          "steps": [
+            "Włóż kurczaka do garnka, zalej 2 l wody i dodaj połowę cebuli, połowę marchewki, liście laurowe oraz ziele angielskie. Powoli zagotuj, zbierz pianę i gotuj łagodnie 40 minut, aż kurczak osiągnie w środku 74°C.",
+            "Wyjmij mięso i warzywa. Pokrój ziemniaki w kostkę, resztę marchewki i cebuli drobno posiekaj. Dodaj do wywaru i gotuj około 20 minut, aż ziemniaki zmiękną.",
+            "W misce wymieszaj mąkę, jajko, sól, 45 ml wody i olej na gęste, kleiste ciasto. Podziel kurczaka na kawałki i włóż z powrotem do zupy.",
+            "Małą łyżeczką odrywaj porcje ciasta i zsuwaj do lekko gotującej się zupy. Gotuj 5 minut, aż hałuszki wypłyną i będą ugotowane. Posyp natką i podawaj."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Lekka zupa na kurzym bulionie z hałuszkami",
+          "publisher": "Klopotenko.com",
+          "url": "https://klopotenko.com/na-kuryachomu-buljoni-legkyj-sup-z-galushkamy-vid-yevgena-klopotenka/",
+          "usedFor": [
+            "Dobór produktów i technika przygotowania."
+          ],
+          "accessDate": "2026-12-23"
+        },
+        {
+          "title": "Safe Minimum Internal Temperature Chart",
+          "publisher": "FoodSafety.gov",
+          "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+          "accessDate": "2026-12-23",
+          "usedFor": [
+            "Temperatura wewnętrzna potrawy."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ua30-21",
+      "title": "Kutia pszenna z makiem, miodem i orzechami",
+      "category": "Desery",
+      "servings": 8,
+      "sourceTimesMinutes": {
+        "preparation": 60,
+        "cooking": 50
+      },
+      "ingredients": [
+        {
+          "name": "Pszenica na kutię",
+          "quantity": 300,
+          "unit": "g",
+          "preparation": "obłuszczona, do gotowania bez namaczania"
+        },
+        {
+          "name": "Woda do gotowania",
+          "quantity": 1000,
+          "unit": "ml"
+        },
+        {
+          "name": "Mak",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Miód",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Orzechy włoskie",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Rodzynki",
+          "quantity": 80,
+          "unit": "g"
+        },
+        {
+          "name": "Suszone morele",
+          "quantity": 80,
+          "unit": "g"
+        },
+        {
+          "name": "Imbir świeży",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "name": "Cytryna",
+          "quantity": 0.5,
+          "unit": "szt."
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 361,
+        "basis": "Szacunek z ilości białka, tłuszczu i węglowodanów w porcji.",
+        "status": "Wartość orientacyjna."
+      },
+      "variants": [
+        {
+          "id": "pot",
+          "device": "Garnek",
+          "temperatureCelsius": null,
+          "timeMinutes": {
+            "min": 50,
+            "max": 50
+          },
+          "verification": "Czasy orientacyjne; sprawdź gotowość przed podaniem.",
+          "stepTimersMinutes": {
+            "1": 50,
+            "2": 20,
+            "3": 5,
+            "4": 30
+          },
+          "steps": [
+            "Przepłucz 300 g pszenicy. Zalej w garnku 1 l wody, zagotuj i gotuj na małym ogniu 40–50 minut, aż ziarna będą miękkie, ale zachowają kształt. Odcedź, jeśli pozostała woda, i ostudź.",
+            "Zalej 100 g maku wrzątkiem na 20 minut. Odcedź dokładnie i utrzyj w malakserze lub moździerzu, aż puści mleczko. Dodaj do przestudzonej pszenicy.",
+            "Posiekaj orzechy. Zalej rodzynki i morele gorącą wodą na 5 minut. Odsącz i pokrój morele. Umyj cytrynę, zetrzyj żółtą część skórki i wyciśnij sok. Drobno posiekaj imbir.",
+            "Wymieszaj wystudzoną pszenicę z makiem, dodaj bakalie, orzechy, imbir, skórkę i sok z cytryny. Dodaj miód do smaku i odstaw na 30 minut."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Kutia pszenna z makiem, miodem i orzechami",
+          "publisher": "Klopotenko.com",
+          "url": "https://klopotenko.com/kutya-z-pshenitsi/",
+          "usedFor": [
+            "Dobór produktów i technika przygotowania."
+          ],
+          "accessDate": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "ua30-22",
+      "title": "Uzwar z suszonych owoców i miodu",
+      "category": "Napoje",
+      "servings": 8,
+      "sourceTimesMinutes": {
+        "preparation": 90,
+        "cooking": 30
+      },
+      "ingredients": [
+        {
+          "name": "Mieszanka suszonych owoców",
+          "quantity": 350,
+          "unit": "g",
+          "preparation": "jabłka, gruszki, śliwki i morele"
+        },
+        {
+          "name": "Woda",
+          "quantity": 3000,
+          "unit": "ml"
+        },
+        {
+          "name": "Miód",
+          "quantity": 120,
+          "unit": "g"
+        },
+        {
+          "name": "Goździki całe",
+          "quantity": 3,
+          "unit": "szt."
+        },
+        {
+          "name": "Mak",
+          "quantity": 10,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 159,
+        "basis": "Szacunek dla napoju z owocami. Po przecedzeniu wartość będzie mniejsza.",
+        "status": "Wartość orientacyjna."
+      },
+      "variants": [
+        {
+          "id": "pot",
+          "device": "Garnek",
+          "temperatureCelsius": null,
+          "timeMinutes": {
+            "min": 30,
+            "max": 30
+          },
+          "verification": "Czasy orientacyjne; sprawdź gotowość przed podaniem.",
+          "stepTimersMinutes": {
+            "2": 30,
+            "3": 30
+          },
+          "steps": [
+            "Wsyp 350 g suszonych jabłek, gruszek, śliwek i moreli do durszlaka, dokładnie wypłucz pod zimną wodą.",
+            "Przełóż owoce do garnka, zalej 3 l wody i zagotuj. Zmniejsz ogień, przykryj i gotuj łagodnie przez 30 minut.",
+            "Wyłącz palnik, dodaj goździki i mak. Przykryj i zostaw do naciągnięcia na 30 minut. Wyjmij goździki.",
+            "Do letniego napoju dodaj miód i wymieszaj. Wystudź, schłódź w lodówce i podawaj z owocami."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Uzwar z suszonych owoców i miodu",
+          "publisher": "Klopotenko.com",
+          "url": "https://klopotenko.com/uzvar-iz-suhofruktiv-reczept-tradyczijnogo-ukrayinskogo-napoyu/",
+          "usedFor": [
+            "Dobór produktów i technika przygotowania."
+          ],
+          "accessDate": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "ua30-23",
+      "title": "Lwowski sernik z ziemniakami i rodzynkami",
+      "category": "Desery",
+      "servings": 8,
+      "sourceTimesMinutes": {
+        "preparation": 110,
+        "cooking": 60
+      },
+      "ingredients": [
+        {
+          "name": "Twaróg tłusty",
+          "quantity": 500,
+          "unit": "g"
+        },
+        {
+          "name": "Ziemniaki ugotowane",
+          "quantity": 200,
+          "unit": "g",
+          "preparation": "po obraniu, ostudzone"
+        },
+        {
+          "name": "Masło",
+          "quantity": 50,
+          "unit": "g"
+        },
+        {
+          "name": "Cukier",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "Jajka",
+          "quantity": 3,
+          "unit": "szt."
+        },
+        {
+          "name": "Skórka cytrynowa",
+          "quantity": 1,
+          "unit": "szt."
+        },
+        {
+          "name": "Skórka pomarańczowa",
+          "quantity": 1,
+          "unit": "szt."
+        },
+        {
+          "name": "Orzechy włoskie",
+          "quantity": 50,
+          "unit": "g"
+        },
+        {
+          "name": "Cukier wanilinowy",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "name": "Rodzynki",
+          "quantity": 50,
+          "unit": "g"
+        },
+        {
+          "name": "Mąka",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "name": "Czekolada gorzka",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Śmietanka 33%",
+          "quantity": 80,
+          "unit": "ml"
+        },
+        {
+          "name": "Sól",
+          "quantity": 1,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 420,
+        "basis": "Szacunek z ilości białka, tłuszczu i węglowodanów w porcji.",
+        "status": "Wartość orientacyjna."
+      },
+      "variants": [
+        {
+          "id": "oven",
+          "device": "Piekarnik",
+          "temperatureCelsius": 180,
+          "timeMinutes": {
+            "min": 60,
+            "max": 60
+          },
+          "verification": "Czasy orientacyjne; sprawdź gotowość przed podaniem.",
+          "stepTimersMinutes": {
+            "4": 60
+          },
+          "steps": [
+            "Rozgrzej piekarnik do 180°C. Wyłóż tortownicę o średnicy 20 cm papierem do pieczenia. Utrzyj miękkie masło z cukrem, cukrem wanilinowym, solą i obiema skórkami.",
+            "Oddziel żółtka od białek. Dodawaj żółtka po jednym do masła. Zetrzyj drobno ugotowane ziemniaki, przetrzyj twaróg przez sito i wmieszaj oba składniki z mąką i rodzynkami.",
+            "Ubij białka na sztywną pianę i delikatnie połącz z masą serową. Przełóż do przygotowanej formy, wyrównaj i posyp posiekanymi orzechami.",
+            "Piecz w 180°C około 60 minut, aż brzegi się zetną, a środek będzie lekko sprężysty. Wystudź. Rozpuść czekoladę ze śmietanką w kąpieli wodnej i polej sernik."
+          ],
+          "program": "Góra i dół"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Lwowski sernik z ziemniakami i rodzynkami",
+          "publisher": "Klopotenko.com",
+          "url": "https://klopotenko.com/en/lviv-cheesecake-2/",
+          "usedFor": [
+            "Dobór produktów i technika przygotowania."
+          ],
+          "accessDate": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "ua30-24",
+      "title": "Tort kijowski z bezą orzechową",
+      "category": "Desery",
+      "servings": 10,
+      "sourceTimesMinutes": {
+        "preparation": 165,
+        "cooking": 150
+      },
+      "ingredients": [
+        {
+          "name": "Białka",
+          "quantity": 4,
+          "unit": "szt."
+        },
+        {
+          "name": "Cukier puder",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Cukier",
+          "quantity": 50,
+          "unit": "g"
+        },
+        {
+          "name": "Orzechy laskowe",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "Mąka pszenna",
+          "quantity": 15,
+          "unit": "g"
+        },
+        {
+          "name": "Masło",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "name": "Jajka",
+          "quantity": 2,
+          "unit": "szt."
+        },
+        {
+          "name": "Cukier do kremu",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Cukier wanilinowy",
+          "quantity": 10,
+          "unit": "g",
+          "preparation": "do kremu"
+        },
+        {
+          "name": "Mleko",
+          "quantity": 100,
+          "unit": "ml"
+        },
+        {
+          "name": "Kakao",
+          "quantity": 8,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 378,
+        "basis": "Szacunek z ilości białka, tłuszczu i węglowodanów w porcji.",
+        "status": "Wartość orientacyjna."
+      },
+      "variants": [
+        {
+          "id": "oven",
+          "device": "Piekarnik",
+          "temperatureCelsius": 120,
+          "timeMinutes": {
+            "min": 150,
+            "max": 150
+          },
+          "verification": "Czasy orientacyjne; sprawdź gotowość przed podaniem.",
+          "stepTimersMinutes": {
+            "1": 5,
+            "3": 150
+          },
+          "steps": [
+            "Nagrzej piekarnik do 120°C. Praż orzechy laskowe na suchej patelni przez 5 minut, ostudź i posiekaj. Jedną trzecią zostaw do dekoracji. Na papierze do pieczenia odrysuj dwa koła o średnicy 20 cm.",
+            "Ubij białka na sztywno, stopniowo dodając cukier puder. Wmieszaj zwykły cukier, orzechy do bezy i mąkę.",
+            "Rozprowadź masę na papierze w obrębie kół. Susz blaty bezowe w 120°C przez 120–150 minut, aż będą suche i łatwo odkleją się od papieru. Wyłącz piekarnik i pozostaw w nim blaty do wystudzenia.",
+            "Roztrzep całe jajka z mlekiem i oboma cukrami do kremu. Mieszając, ogrzej do 71°C, aż krem zgęstnieje. Ostudź. Utrzyj masło i porcjami dodaj krem. Połowę wymieszaj z kakao. Przełóż i pokryj tort kremami. Posyp orzechami."
+          ],
+          "program": "Góra i dół"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Tort kijowski z bezą orzechową",
+          "publisher": "Klopotenko.com",
+          "url": "https://klopotenko.com/symvol-ukrayinskoyi-stolyczi-yak-prygotuvaty-kyyivskyj-tort-v-domashnih-umovah/",
+          "usedFor": [
+            "Dobór produktów i technika przygotowania."
+          ],
+          "accessDate": "2026-12-23"
+        },
+        {
+          "title": "Safe Minimum Internal Temperature Chart",
+          "publisher": "FoodSafety.gov",
+          "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+          "accessDate": "2026-12-23",
+          "usedFor": [
+            "Temperatura wewnętrzna potrawy."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ua30-25",
+      "title": "Klasyczna paska drożdżowa",
+      "category": "Wypieki",
+      "servings": 8,
+      "sourceTimesMinutes": {
+        "preparation": 135,
+        "cooking": 40
+      },
+      "ingredients": [
+        {
+          "name": "Mąka pszenna",
+          "quantity": 600,
+          "unit": "g"
+        },
+        {
+          "name": "Mleko",
+          "quantity": 250,
+          "unit": "ml"
+        },
+        {
+          "name": "Drożdże piekarskie świeże",
+          "quantity": 25,
+          "unit": "g"
+        },
+        {
+          "name": "Cukier",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "Jajka",
+          "quantity": 3,
+          "unit": "szt."
+        },
+        {
+          "name": "Masło",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Śmietana 18%",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Rodzynki",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Cukier wanilinowy",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "name": "Sól",
+          "quantity": 4,
+          "unit": "g"
+        },
+        {
+          "name": "Cukier puder",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Sok z cytryny",
+          "quantity": 18,
+          "unit": "ml"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 591,
+        "basis": "Szacunek z ilości białka, tłuszczu i węglowodanów w porcji.",
+        "status": "Wartość orientacyjna."
+      },
+      "variants": [
+        {
+          "id": "oven",
+          "device": "Piekarnik",
+          "temperatureCelsius": 180,
+          "timeMinutes": {
+            "min": 40,
+            "max": 40
+          },
+          "verification": "Czasy orientacyjne; sprawdź gotowość przed podaniem.",
+          "stepTimersMinutes": {
+            "1": 15,
+            "2": 8,
+            "3": 60,
+            "4": 40
+          },
+          "steps": [
+            "Rozkrusz drożdże do letniego mleka. Dodaj odrobinę cukru i mąki z odważonych porcji. Wymieszaj i odstaw na 15 minut, aż zaczyn się spieni.",
+            "Utrzyj jajka z pozostałym cukrem i cukrem wanilinowym. Dodaj zaczyn, śmietanę, sól i stopniowo mąkę. Wyrabiaj 8 minut. Wgnieć miękkie masło i osuszone po opłukaniu rodzynki.",
+            "Przykryj i odstaw w ciepłe miejsce na około 60 minut, aż ciasto podwoi objętość. Przełóż do wysokich foremek wyłożonych papierem, napełniając je do połowy. Odstaw na 25 minut. Rozgrzej piekarnik do 180°C.",
+            "Piecz w 180°C około 40 minut, aż wierzch będzie rumiany, a patyczek suchy. Ostudź na kratce przed wyjęciem z formy. Utrzyj cukier puder z sokiem z cytryny na lukier i polej wystudzoną paskę."
+          ],
+          "program": "Góra i dół"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Klasyczna paska drożdżowa",
+          "publisher": "Klopotenko.com",
+          "url": "https://klopotenko.com/klassichna-paska/",
+          "usedFor": [
+            "Dobór produktów i technika przygotowania."
+          ],
+          "accessDate": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "ua30-26",
+      "title": "Medivnyk ze śmietanowym kremem",
+      "category": "Desery",
+      "servings": 12,
+      "sourceTimesMinutes": {
+        "preparation": 420,
+        "cooking": 45
+      },
+      "ingredients": [
+        {
+          "name": "Mąka pszenna",
+          "quantity": 500,
+          "unit": "g"
+        },
+        {
+          "name": "Miód",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "Cukier",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "Masło",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Jajka",
+          "quantity": 3,
+          "unit": "szt."
+        },
+        {
+          "name": "Soda oczyszczona",
+          "quantity": 8,
+          "unit": "g"
+        },
+        {
+          "name": "Śmietanka 30%",
+          "quantity": 500,
+          "unit": "ml"
+        },
+        {
+          "name": "Śmietana kwaśna 18%",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "name": "Cukier puder",
+          "quantity": 120,
+          "unit": "g"
+        },
+        {
+          "name": "Orzechy włoskie",
+          "quantity": 100,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 582,
+        "basis": "Szacunek z ilości białka, tłuszczu i węglowodanów w porcji.",
+        "status": "Wartość orientacyjna."
+      },
+      "variants": [
+        {
+          "id": "oven",
+          "device": "Piekarnik",
+          "temperatureCelsius": 180,
+          "timeMinutes": {
+            "min": 45,
+            "max": 45
+          },
+          "verification": "Czasy orientacyjne; sprawdź gotowość przed podaniem.",
+          "stepTimersMinutes": {
+            "2": 6,
+            "4": 360
+          },
+          "steps": [
+            "W rondlu podgrzej miód, cukier i masło, mieszając do rozpuszczenia. Zdejmij z ognia, przestudź do letniej temperatury i energicznie wmieszaj roztrzepane jajka.",
+            "Zagnieć z mąką i sodą. Rozgrzej piekarnik do 180°C. Rozwałkuj na papierze cienkie krążki średnicy 20 cm. Nakłuj widelcem i piecz każdy blat 5–6 minut. Upiecz również skrawki. Ostudź.",
+            "Ubij zimną śmietankę z cukrem pudrem na gęsty krem. Ostrożnie wmieszaj kwaśną śmietanę. Posiekaj orzechy.",
+            "Przełóż blaty kremem, posmaruj także wierzch i boki. Posyp pokruszonymi skrawkami i orzechami. Schłódź w lodówce przez co najmniej 360 minut, aż blaty zmiękną."
+          ],
+          "program": "Góra i dół"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Medivnyk ze śmietanowym kremem",
+          "publisher": "Klopotenko.com",
+          "url": "https://klopotenko.com/idealnyj-domashnij-tort-medivnyk-vid-yevgena-klopotenka/",
+          "usedFor": [
+            "Dobór produktów i technika przygotowania."
+          ],
+          "accessDate": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "ua30-27",
+      "title": "Pampuszki czosnkowe",
+      "category": "Wypieki",
+      "servings": 8,
+      "sourceTimesMinutes": {
+        "preparation": 105,
+        "cooking": 25
+      },
+      "ingredients": [
+        {
+          "name": "Mąka pszenna",
+          "quantity": 450,
+          "unit": "g"
+        },
+        {
+          "name": "Drożdże suszone",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "name": "Cukier",
+          "quantity": 12,
+          "unit": "g"
+        },
+        {
+          "name": "Sól",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "name": "Mleko",
+          "quantity": 250,
+          "unit": "ml"
+        },
+        {
+          "name": "Masło",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Czosnek",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "name": "Olej",
+          "quantity": 30,
+          "unit": "ml"
+        },
+        {
+          "name": "Koperek",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "name": "Woda",
+          "quantity": 20,
+          "unit": "ml"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 346,
+        "basis": "Szacunek z ilości białka, tłuszczu i węglowodanów w porcji.",
+        "status": "Wartość orientacyjna."
+      },
+      "variants": [
+        {
+          "id": "oven",
+          "device": "Piekarnik",
+          "temperatureCelsius": 180,
+          "timeMinutes": {
+            "min": 25,
+            "max": 25
+          },
+          "verification": "Czasy orientacyjne; sprawdź gotowość przed podaniem.",
+          "stepTimersMinutes": {
+            "1": 8,
+            "2": 60,
+            "3": 25
+          },
+          "steps": [
+            "Zostaw odrobinę soli do sosu. Wymieszaj mąkę z drożdżami, cukrem i resztą soli. Wlej letnie mleko i dodaj miękkie masło. Wyrabiaj 8 minut, aż ciasto będzie gładkie i elastyczne.",
+            "Przykryj ciasto i odstaw na 60 minut w ciepłe miejsce, aż podwoi objętość. Podziel na kawałki wielkości małej mandarynki i uformuj kulki.",
+            "Ułóż kulki ciasno w formie wyłożonej papierem do pieczenia. Przykryj i odstaw na 20 minut. Nagrzej piekarnik do 180°C i piecz pampuszki przez 25 minut, aż będą rumiane.",
+            "Utrzyj 20 g czosnku z 30 ml oleju, 20 ml wody, koperkiem i szczyptą soli. Posmaruj gorące pampuszki sosem i podawaj."
+          ],
+          "program": "Góra i dół"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Pampuszki czosnkowe",
+          "publisher": "Klopotenko.com",
+          "url": "https://klopotenko.com/pampushky-z-chasnykom/",
+          "usedFor": [
+            "Dobór produktów i technika przygotowania."
+          ],
+          "accessDate": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "ua30-28",
+      "title": "Szuliki, czyli łamańce z makiem",
+      "category": "Desery",
+      "servings": 8,
+      "sourceTimesMinutes": {
+        "preparation": 25,
+        "cooking": 25
+      },
+      "ingredients": [
+        {
+          "name": "Mąka pszenna",
+          "quantity": 250,
+          "unit": "g"
+        },
+        {
+          "name": "Masło",
+          "quantity": 75,
+          "unit": "g"
+        },
+        {
+          "name": "Cukier",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Jajko",
+          "quantity": 1,
+          "unit": "szt."
+        },
+        {
+          "name": "Śmietana 18%",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Proszek do pieczenia",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "name": "Mak do ciasta",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "name": "Kminek",
+          "quantity": 0.5,
+          "unit": "g"
+        },
+        {
+          "name": "Sól",
+          "quantity": 1,
+          "unit": "g"
+        },
+        {
+          "name": "Mak na sos",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Mleko",
+          "quantity": 250,
+          "unit": "ml"
+        },
+        {
+          "name": "Miód",
+          "quantity": 40,
+          "unit": "g"
+        },
+        {
+          "name": "Cynamon",
+          "quantity": 2,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 360,
+        "basis": "Szacunek z ilości białka, tłuszczu i węglowodanów w porcji.",
+        "status": "Wartość orientacyjna."
+      },
+      "variants": [
+        {
+          "id": "oven",
+          "device": "Piekarnik",
+          "temperatureCelsius": 185,
+          "timeMinutes": {
+            "min": 25,
+            "max": 25
+          },
+          "verification": "Czasy orientacyjne; sprawdź gotowość przed podaniem.",
+          "stepTimersMinutes": {
+            "3": 15,
+            "4": 10
+          },
+          "steps": [
+            "Wymieszaj mąkę, proszek do pieczenia, cukier, mak do ciasta, kminek i sól. Rozetrzyj z zimnym masłem na kruszonkę. Dodaj jajko oraz śmietanę i zagnieć zwarte ciasto.",
+            "Nagrzej piekarnik do 185°C. Rozwałkuj ciasto między arkuszami papieru do pieczenia na grubość 3 mm. Zdejmij górny arkusz, nakłuj placek widelcem i przenieś na blachę.",
+            "Piecz w 185°C około 15 minut, aż placek się zezłoci. Ostudź i połam na nieregularne kawałki.",
+            "W rondelku wymieszaj mak na sos z mlekiem, miodem i cynamonem. Podgrzewaj na małym ogniu przez 7–10 minut, mieszając. Polej łamańce gorącym sosem tuż przed podaniem."
+          ],
+          "program": "Góra i dół"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Klopotenko.com",
+          "title": "Szuliki, czyli łamańce z makiem",
+          "url": "https://klopotenko.com/hrustke-tisto-ta-makovyj-sous-reczept-tradyczijnyh-lamancziv/",
+          "accessDate": "2026-12-23",
+          "usedFor": [
+            "Dobór produktów i technika przygotowania."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ua30-29",
+      "title": "Nalysnyky z twarogiem pieczone w śmietanie",
+      "category": "Desery",
+      "servings": 8,
+      "sourceTimesMinutes": {
+        "preparation": 45,
+        "cooking": 55
+      },
+      "ingredients": [
+        {
+          "name": "Mąka pszenna",
+          "quantity": 250,
+          "unit": "g"
+        },
+        {
+          "name": "Mleko do ciasta",
+          "quantity": 650,
+          "unit": "ml"
+        },
+        {
+          "name": "Jajka do ciasta",
+          "quantity": 3,
+          "unit": "szt."
+        },
+        {
+          "name": "Cukier do ciasta",
+          "quantity": 25,
+          "unit": "g"
+        },
+        {
+          "name": "Olej",
+          "quantity": 50,
+          "unit": "ml"
+        },
+        {
+          "name": "Twaróg",
+          "quantity": 400,
+          "unit": "g"
+        },
+        {
+          "name": "Rodzynki",
+          "quantity": 50,
+          "unit": "g"
+        },
+        {
+          "name": "Jajko do farszu",
+          "quantity": 1,
+          "unit": "szt."
+        },
+        {
+          "name": "Cukier do farszu",
+          "quantity": 25,
+          "unit": "g"
+        },
+        {
+          "name": "Masło",
+          "quantity": 60,
+          "unit": "g"
+        },
+        {
+          "name": "Śmietana 18%",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Sól",
+          "quantity": 1,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 426,
+        "basis": "Szacunek z ilości białka, tłuszczu i węglowodanów w porcji.",
+        "status": "Wartość orientacyjna."
+      },
+      "variants": [
+        {
+          "id": "oven",
+          "device": "Piekarnik",
+          "temperatureCelsius": 170,
+          "timeMinutes": {
+            "min": 55,
+            "max": 55
+          },
+          "verification": "Czasy orientacyjne; sprawdź gotowość przed podaniem.",
+          "stepTimersMinutes": {
+            "1": 15,
+            "4": 30
+          },
+          "steps": [
+            "Roztrzep jajka do ciasta z cukrem do ciasta i solą. Dodaj połowę mleka i mąkę, wymieszaj bez grudek, po czym dolej resztę mleka i olej. Odstaw na 15 minut.",
+            "Smaż cienkie naleśniki na rozgrzanej patelni po około 1 minucie z każdej strony. Wymieszaj twaróg z cukrem do farszu, jajkiem do farszu i sparzonymi rodzynkami.",
+            "Nałóż farsz na naleśniki, zawiń boki i zwiń w rulon. Ułóż ciasno w posmarowanym masłem naczyniu żaroodpornym.",
+            "Posmaruj śmietaną i pozostałym roztopionym masłem. Przykryj. Wstaw do piekarnika nagrzanego do 170°C i zapiekaj około 30 minut, aż farsz osiągnie 74°C. Podawaj na ciepło."
+          ],
+          "program": "Góra i dół"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Nalysnyky z twarogiem pieczone w śmietanie",
+          "publisher": "Klopotenko.com",
+          "url": "https://klopotenko.com/ukrayinska-lyubov-nalysnyky-z-syrom-vid-yevgena-klopotenka/",
+          "usedFor": [
+            "Dobór produktów i technika przygotowania."
+          ],
+          "accessDate": "2026-12-23"
+        },
+        {
+          "title": "Safe Minimum Internal Temperature Chart",
+          "publisher": "FoodSafety.gov",
+          "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+          "accessDate": "2026-12-23",
+          "usedFor": [
+            "Temperatura wewnętrzna potrawy."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ua30-30",
+      "title": "Kisiel wiśniowy",
+      "category": "Desery",
+      "servings": 6,
+      "sourceTimesMinutes": {
+        "preparation": 10,
+        "cooking": 15
+      },
+      "ingredients": [
+        {
+          "name": "Wiśnie mrożone bez pestek",
+          "quantity": 500,
+          "unit": "g"
+        },
+        {
+          "name": "Woda",
+          "quantity": 2000,
+          "unit": "ml"
+        },
+        {
+          "name": "Cukier",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "Skrobia ziemniaczana",
+          "quantity": 70,
+          "unit": "g"
+        },
+        {
+          "name": "Woda do skrobi",
+          "quantity": 100,
+          "unit": "ml"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 180,
+        "basis": "Szacunek z ilości białka, tłuszczu i węglowodanów w porcji.",
+        "status": "Wartość orientacyjna."
+      },
+      "variants": [
+        {
+          "id": "pot",
+          "device": "Garnek",
+          "temperatureCelsius": null,
+          "timeMinutes": {
+            "min": 15,
+            "max": 15
+          },
+          "verification": "Czasy orientacyjne; sprawdź gotowość przed podaniem.",
+          "stepTimersMinutes": {
+            "1": 10,
+            "3": 2
+          },
+          "steps": [
+            "Wsyp 500 g wiśni do garnka i zalej 2 l wody. Dodaj 150 g cukru, zagotuj i gotuj 10 minut, aż owoce zmiękną.",
+            "Wymieszaj 70 g skrobi ziemniaczanej ze 100 ml zimnej wody, aż nie będzie grudek.",
+            "Wlewaj zawiesinę cienkim strumieniem do gotujących się wiśni, stale mieszając. Gotuj jeszcze 1–2 minuty, aż kisiel zgęstnieje i stanie się klarowny.",
+            "Rozlej do pucharków i podawaj na ciepło lub po ostudzeniu."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Kisiel wiśniowy",
+          "publisher": "Klopotenko.com",
+          "url": "https://klopotenko.com/kysil-z-vyshen-za-reczeptom-yevgena-klopotenka/",
+          "usedFor": [
+            "Dobór produktów i technika przygotowania."
+          ],
+          "accessDate": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

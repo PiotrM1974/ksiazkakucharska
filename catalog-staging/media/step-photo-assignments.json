@@ -204,6 +204,12 @@
         "stepIndex": 3,
         "deviceKind": "PAN",
         "match": "Dodaj drobno posiekany czosnek i wędzoną paprykę, wymieszaj i smaż minutę, pilnując, aby mielona papryka nie przypaliła się na dnie."
+      },
+      {
+        "recipeId": "ua30-05",
+        "stepIndex": 1,
+        "deviceKind": "NO_COOKING",
+        "match": "Obierz czosnek i posiekaj koperek. Zmiel sało z czosnkiem w malakserze krótkimi pulsami, aż powstanie pasta."
       }
     ]
   },
@@ -1600,6 +1606,12 @@
         "stepIndex": 0,
         "deviceKind": "OVEN",
         "match": "Nagrzej piekarnik do 170°C i wyłóż blachę papierem. Oddziel 4 białka od żółtek. Użyj czystej, suchej miski."
+      },
+      {
+        "recipeId": "ua30-23",
+        "stepIndex": 1,
+        "deviceKind": "OVEN",
+        "match": "Oddziel żółtka od białek. Dodawaj żółtka po jednym do masła. Zetrzyj drobno ugotowane ziemniaki, przetrzyj twaróg przez sito i wmieszaj oba składniki z mąką i rodzynkami."
       }
     ]
   },
@@ -2631,6 +2643,12 @@
         "stepIndex": 2,
         "deviceKind": "POT",
         "match": "Ubij białka na miękką, sztywną pianę i delikatnie wmieszaj ją szpatułką. Masa pozostanie klejąca; nie dosypuj automatycznie kolejnej mąki."
+      },
+      {
+        "recipeId": "ua30-23",
+        "stepIndex": 2,
+        "deviceKind": "OVEN",
+        "match": "Ubij białka na sztywną pianę i delikatnie połącz z masą serową. Przełóż do przygotowanej formy, wyrównaj i posyp posiekanymi orzechami."
       }
     ]
   },
@@ -4710,6 +4728,12 @@
         "stepIndex": 1,
         "deviceKind": "POT",
         "match": "Włóż czekoladę do suchej miski ustawionej nad rondlem z delikatnie gotującą się wodą. Dno miski nie powinno dotykać wody. Mieszaj, aż czekolada się rozpuści."
+      },
+      {
+        "recipeId": "ua30-23",
+        "stepIndex": 3,
+        "deviceKind": "OVEN",
+        "match": "Piecz w 180°C około 60 minut, aż brzegi się zetną, a środek będzie lekko sprężysty. Wystudź. Rozpuść czekoladę ze śmietanką w kąpieli wodnej i polej sernik."
       }
     ]
   },
@@ -5617,6 +5641,12 @@
         "stepIndex": 2,
         "deviceKind": "POT",
         "match": "Zmiel albo przeciśnij przez praskę jeszcze ciepłe ziemniaki gotowane. Połącz z masą surową i skrobią. Odlej wodę z miski po odciskaniu, zbierz osiadłą skrobię i również dodaj do ciasta. Dopraw i wymieszaj."
+      },
+      {
+        "recipeId": "ua30-06",
+        "stepIndex": 0,
+        "deviceKind": "PAN",
+        "match": "Ugotuj ziemniaki w mundurkach przez 20 minut, aż będą miękkie. Odcedź, ostudź na tyle, by dało się je obrać, i przeciśnij przez praskę."
       }
     ]
   },
@@ -8330,6 +8360,12 @@
         "stepIndex": 2,
         "deviceKind": "PAN",
         "match": "Dodaj suchy makaron, słupki marchwi i kapustę. Gotuj 4–6 minut, zgodnie z grubością makaronu, aż makaron będzie miękki, a warzywa ugotowane, ale nie rozgotowane."
+      },
+      {
+        "recipeId": "ua30-12",
+        "stepIndex": 0,
+        "deviceKind": "POT",
+        "match": "Poszatkuj świeżą kapustę. Kiszoną lekko odciśnij i skróć długie włókna. Obierz cebulę, połowę posiekaj i zostaw do skwarek."
       }
     ]
   },
@@ -13127,6 +13163,12 @@
         "stepIndex": 3,
         "deviceKind": "PAN",
         "match": "Wlej bulion i doprowadź do lekkiego wrzenia. Rozprowadź skrobię w łyżce zimnej wody, wlej do sosu i mieszaj, aż zacznie gęstnieć."
+      },
+      {
+        "recipeId": "ua30-30",
+        "stepIndex": 1,
+        "deviceKind": "POT",
+        "match": "Wymieszaj 70 g skrobi ziemniaczanej ze 100 ml zimnej wody, aż nie będzie grudek."
       }
     ]
   },
@@ -16559,6 +16601,12 @@
         "stepIndex": 3,
         "deviceKind": "OVEN",
         "match": "Rozkrusz kostkę bulionową do sosu i wlej 250 ml wody. Doprowadź do łagodnego simmeru, dodaj mięso i warzywa, musztardę, tymianek oraz pieprz. Przykryj i duś 15–20 minut na małym ogniu, mieszając co jakiś czas, aż kurczak będzie miękki. Rozdziel go na kęsy dwoma widelcami. Całkowicie ostudź nadzienie, jeśli przygotowujesz je z wyprzedzeniem."
+      },
+      {
+        "recipeId": "ua30-20",
+        "stepIndex": 2,
+        "deviceKind": "POT",
+        "match": "W misce wymieszaj mąkę, jajko, sól, 45 ml wody i olej na gęste, kleiste ciasto. Podziel kurczaka na kawałki i włóż z powrotem do zupy."
       }
     ]
   },
@@ -17810,6 +17858,12 @@
         "stepIndex": 4,
         "deviceKind": "OVEN",
         "match": "Wmieszaj żółtka pojedynczo, następnie starty cheddar. Dopraw i odstaw bazę do przestygnięcia, by nie ścięła białek."
+      },
+      {
+        "recipeId": "ua30-23",
+        "stepIndex": 1,
+        "deviceKind": "OVEN",
+        "match": "Oddziel żółtka od białek. Dodawaj żółtka po jednym do masła. Zetrzyj drobno ugotowane ziemniaki, przetrzyj twaróg przez sito i wmieszaj oba składniki z mąką i rodzynkami."
       }
     ]
   },
@@ -22328,6 +22382,12 @@
         "stepIndex": 2,
         "deviceKind": "POT",
         "match": "Przełóż mięso do garnka, dodaj gorący bulion i zagotuj. Duś pod przykryciem około 45 minut. Drobno poszatkuj świeżą kapustę bez głąba, dodaj do mięsa i duś około 30 minut. Następnie dodaj grzyby z wodą z moczenia, odciśniętą kapustę kiszoną, posiekane śliwki oraz przyprawy; gotuj kolejne 30 minut."
+      },
+      {
+        "recipeId": "ua30-12",
+        "stepIndex": 3,
+        "deviceKind": "POT",
+        "match": "Do wywaru dodaj obie kapusty oraz rozgniecione ziemniaki. Wlej sok pomidorowy, wymieszaj i gotuj łagodnie około 30 minut, aż kapusta i kasza będą miękkie."
       }
     ]
   },
@@ -31442,6 +31502,12 @@
         "stepIndex": 2,
         "deviceKind": "POT",
         "match": "Wyjmij fasolkę łyżką cedzakową i od razu zanurz w misce z lodowatą wodą, aby zachowała kolor. Gotuj ziemniaki kolejne około 5 minut, do miękkości, odcedź i przestudź."
+      },
+      {
+        "recipeId": "ua30-07",
+        "stepIndex": 0,
+        "deviceKind": "POT",
+        "match": "Wyszoruj ziemniaki, włóż do osolonej wody i gotuj 18–22 minuty, aż będą miękkie. Odcedź i lekko spłaszcz każdy ziemniak."
       }
     ]
   },
@@ -32978,6 +33044,12 @@
         "stepIndex": 3,
         "deviceKind": "PAN",
         "match": "Podziel ciasto na 6 równych porcji i przykryj ściereczką. Każdą rozwałkuj na lekko natłuszczonym blacie w prostokąt około 10 × 25 cm."
+      },
+      {
+        "recipeId": "ua30-28",
+        "stepIndex": 1,
+        "deviceKind": "OVEN",
+        "match": "Nagrzej piekarnik do 185°C. Rozwałkuj ciasto między arkuszami papieru do pieczenia na grubość 3 mm. Zdejmij górny arkusz, nakłuj placek widelcem i przenieś na blachę."
       }
     ]
   },
@@ -34088,6 +34160,12 @@
         "stepIndex": 0,
         "deviceKind": "OVEN",
         "match": "Obierz ziemniaki lub wyszoruj skórkę. Pokrój na równe kawałki około 4 cm. Włóż do osolonej, wrzącej wody i podgotuj około 8–10 minut, aż zewnętrzna warstwa zmięknie, ale środek pozostanie twardawy."
+      },
+      {
+        "recipeId": "ua30-18",
+        "stepIndex": 0,
+        "deviceKind": "OVEN",
+        "match": "Rozgrzej piekarnik do 180°C. Pokrój karkówkę w duże kawałki, ziemniaki na połówki lub ćwiartki, seler w kostkę, marchew w krążki, cebulę w piórka."
       }
     ]
   },
@@ -34792,6 +34870,12 @@
         "stepIndex": 4,
         "deviceKind": "OVEN",
         "match": "Utrzyj miękkie masło z cukrem pudrem na gładko. Dodawaj serek kremowy w kilku porcjach, miksując krótko po każdej; dodanie stopniowe ogranicza ryzyko rozwarstwienia kremu."
+      },
+      {
+        "recipeId": "ua30-23",
+        "stepIndex": 0,
+        "deviceKind": "OVEN",
+        "match": "Rozgrzej piekarnik do 180°C. Wyłóż tortownicę o średnicy 20 cm papierem do pieczenia. Utrzyj miękkie masło z cukrem, cukrem wanilinowym, solą i obiema skórkami."
       }
     ]
   },
@@ -42505,6 +42589,12 @@
         "stepIndex": 0,
         "deviceKind": "PAN",
         "match": "Ugotuj ziemniaki w osolonej wodzie do pełnej miękkości. Odcedź, ostudź i obierz, jeśli gotowały się w skórce. Zetrzyj drobno lub rozgnieć na gładko, bez dużych grudek."
+      },
+      {
+        "recipeId": "ua30-12",
+        "stepIndex": 2,
+        "deviceKind": "POT",
+        "match": "Obierz ziemniaki, pokrój w kostkę i ugotuj osobno do miękkości, około 25 minut. Odcedź i rozgnieć tłuczkiem na gładką, gęstą masę."
       }
     ]
   },
@@ -46097,6 +46187,18 @@
         "stepIndex": 1,
         "deviceKind": "PAN",
         "match": "Włóż guanciale na patelnię i wytapiaj na średniej mocy, aż tłuszcz się uwolni, a mięso będzie złote. Nie przesuszaj go."
+      },
+      {
+        "recipeId": "ua30-07",
+        "stepIndex": 1,
+        "deviceKind": "POT",
+        "match": "Pokrój gotowe solone sało w kostkę i wytapiaj na patelni 6–8 minut, aż powstaną złote skwarki. Używaj produktu gotowego do spożycia."
+      },
+      {
+        "recipeId": "ua30-18",
+        "stepIndex": 2,
+        "deviceKind": "OVEN",
+        "match": "Pokrój słoninę w kostkę i wytop ją na patelni. Dodaj cebulę, marchew i seler, smaż 6–8 minut, aż zmiękną. Włóż mięso z powrotem do garnka i dodaj warzywa ze słoniną."
       }
     ]
   },
@@ -50607,6 +50709,12 @@
         "stepIndex": 0,
         "deviceKind": "PAN",
         "match": "Odetnij gruby fragment tłuszczu z krawędzi kotleta. Włóż mięso między dwa arkusze papieru do pieczenia i rozbij tłuczkiem lub wałkiem do grubości około 1 cm. Następnie rękoma uformuj kotlet z powrotem w równą grubość, aby nie wysuszył się przy smażeniu."
+      },
+      {
+        "recipeId": "ua30-16",
+        "stepIndex": 0,
+        "deviceKind": "OVEN",
+        "match": "Pokrój polędwiczkę na plastry grubości około 2 cm i rozbij cienko między arkuszami papieru. Oprósz z obu stron solą i pieprzem."
       }
     ]
   },
@@ -54566,6 +54674,12 @@
         "deviceKind": "PAN",
         "stepIndex": 0,
         "match": "Pokrój bakłażana i cukinię w kawałki, paprykę w kostkę. Sparz pomidory i obierz ze skórki."
+      },
+      {
+        "recipeId": "ua30-03",
+        "stepIndex": 0,
+        "deviceKind": "PAN",
+        "match": "Bakłażana pokrój w kostkę 2 cm, posól i odstaw na 10 minut. Paprykę oczyść i pokrój w paski, czosnek posiekaj, pietruszkę drobno poszatkuj."
       }
     ]
   },
@@ -54585,6 +54699,12 @@
         "stepIndex": 1,
         "deviceKind": "PAN",
         "match": "Dodaj cebulę, cukinię i bakłażan. Smaż 5–10 minut, mieszając regularnie, aż warzywa zaczną mięknąć i nabiorą koloru. Jeśli dno wysycha, dolej odrobinę oliwy zamiast zwiększać ogień."
+      },
+      {
+        "recipeId": "ua30-03",
+        "stepIndex": 1,
+        "deviceKind": "PAN",
+        "match": "Osusz bakłażana. Rozgrzej połowę oleju i smaż go partiami 6–8 minut, aż zmięknie i lekko się zarumieni; przełóż do miski."
       }
     ]
   },
@@ -59055,6 +59175,12 @@
         "deviceKind": "POT",
         "stepIndex": 0,
         "match": "Obierz buraki i marchew. Zetrzyj buraki na dużych oczkach tarki."
+      },
+      {
+        "recipeId": "ua30-04",
+        "stepIndex": 0,
+        "deviceKind": "POT",
+        "match": "Ugotuj buraki w jednym garnku 35–45 minut, a ziemniaki i marchew w drugim 20–25 minut, do miękkości. Ostudź i obierz."
       }
     ]
   },
@@ -65801,6 +65927,12 @@
         "stepIndex": 2,
         "deviceKind": "POT",
         "match": "Doprowadź do wrzenia, potem od razu zmniejsz ogień do spokojnego, ciągłego, ale łagodnego gotowania. Zbieraj szumowiny łyżką. Gotuj około 30 minut, obracając tuszkę raz w połowie czasu."
+      },
+      {
+        "recipeId": "ua30-20",
+        "stepIndex": 0,
+        "deviceKind": "POT",
+        "match": "Włóż kurczaka do garnka, zalej 2 l wody i dodaj połowę cebuli, połowę marchewki, liście laurowe oraz ziele angielskie. Powoli zagotuj, zbierz pianę i gotuj łagodnie 40 minut, aż kurczak osiągnie w środku 74°C."
       }
     ]
   },
@@ -65997,6 +66129,12 @@
         "stepIndex": 0,
         "deviceKind": "OVEN",
         "match": "Rozwałkuj ciasto na lekko podsypanym blacie do grubości około 3 mm i wytnij koło średnicy 24 cm. Nakłuj widelcem, ułóż na blasze i wstaw pod przykryciem do zamrażarki podczas przygotowywania jabłek."
+      },
+      {
+        "recipeId": "ua30-28",
+        "stepIndex": 1,
+        "deviceKind": "OVEN",
+        "match": "Nagrzej piekarnik do 185°C. Rozwałkuj ciasto między arkuszami papieru do pieczenia na grubość 3 mm. Zdejmij górny arkusz, nakłuj placek widelcem i przenieś na blachę."
       }
     ]
   },
@@ -68739,6 +68877,18 @@
         "stepIndex": 0,
         "deviceKind": "POT",
         "match": "Ugotuj ziemniaki i marchew w mundurkach do miękkości, buraki ugotuj osobno. Jajka gotuj 9–10 minut. Ostudź wszystkie składniki, obierz warzywa i jajka."
+      },
+      {
+        "recipeId": "ua30-02",
+        "stepIndex": 0,
+        "deviceKind": "POT",
+        "match": "Ugotuj jajka na twardo przez 9 minut od zagotowania, ostudź i obierz. Śledzia oczyść z ości, jabłko obierz, usuń gniazdo nasienne, cebulę obierz."
+      },
+      {
+        "recipeId": "ua30-13",
+        "stepIndex": 2,
+        "deviceKind": "POT",
+        "match": "W osobnym rondelku ugotuj jajka na twardo przez 9–10 minut, schłodź i obierz. Szczaw umyj, usuń twarde ogonki, osusz i posiekaj razem z koperkiem."
       }
     ]
   },
@@ -69062,6 +69212,12 @@
         "stepIndex": 0,
         "deviceKind": "POT",
         "match": "Włóż jajka do garnka i zalej wodą tak, by je przykryła. Gotuj na małym ogniu przez 10 minut od zagotowania. Schłodź w zimnej wodzie, obierz i drobno posiekaj."
+      },
+      {
+        "recipeId": "ua30-02",
+        "stepIndex": 1,
+        "deviceKind": "POT",
+        "match": "Jabłko i cebulę pokrój w kostkę, jajka posiekaj. Śledzia drobno posiekaj nożem lub krótko pulsacyjnie zmiksuj."
       }
     ]
   },
@@ -69290,6 +69446,12 @@
         "stepIndex": 0,
         "deviceKind": "PAN",
         "match": "Ugotowane, obrane buraki zetrzyj na drobnych oczkach. Zachowaj sok, który zbierze się na dnie naczynia. Cebulę drobno posiekaj."
+      },
+      {
+        "recipeId": "ua30-09",
+        "stepIndex": 0,
+        "deviceKind": "PAN",
+        "match": "Obierz ugotowane buraki i zetrzyj na grubych oczkach. Cebulę posiekaj drobno, orzechy posiekaj, czosnek przeciśnij przez praskę."
       }
     ]
   },
@@ -69309,6 +69471,12 @@
         "stepIndex": 1,
         "deviceKind": "PAN",
         "match": "Na patelni rozpuść masło i zeszklij cebulę. Wsyp mąkę i mieszaj, aż połączy się z tłuszczem. Dodaj buraki z sokiem oraz wodę. Zasmażaj przez 5 minut na małym ogniu, często mieszając."
+      },
+      {
+        "recipeId": "ua30-09",
+        "stepIndex": 1,
+        "deviceKind": "PAN",
+        "match": "Rozgrzej olej na patelni i smaż cebulę przez 5 minut. Dodaj buraki i duś bez przykrycia 8–10 minut, mieszając, aż odparują."
       }
     ]
   },
@@ -69480,6 +69648,12 @@
         "stepIndex": 0,
         "deviceKind": "OVEN",
         "match": "Wymieszaj mąkę z proszkiem do pieczenia, solą i 80 g cukru pudru. Rozetrzyj z pokrojonym masłem na okruchy. Dodaj jajko i szybko zagnieć ciasto. Podziel ciasto w proporcji 2 do 1. Spłaszcz i owiń każdą część osobno. Na 30 minut włóż większą do lodówki, a mniejszą do zamrażarki."
+      },
+      {
+        "recipeId": "ua30-28",
+        "stepIndex": 0,
+        "deviceKind": "OVEN",
+        "match": "Wymieszaj mąkę, proszek do pieczenia, cukier, mak do ciasta, kminek i sól. Rozetrzyj z zimnym masłem na kruszonkę. Dodaj jajko oraz śmietanę i zagnieć zwarte ciasto."
       }
     ]
   },
@@ -70665,6 +70839,12 @@
         "stepIndex": 0,
         "deviceKind": "STEAMER",
         "match": "Rozetrzyj drożdże z 40 g mąki, cukrem i 125 ml letniego mleka. Przykryj i odstaw na 20 minut, aż rozczyn się spieni."
+      },
+      {
+        "recipeId": "ua30-25",
+        "stepIndex": 0,
+        "deviceKind": "OVEN",
+        "match": "Rozkrusz drożdże do letniego mleka. Dodaj odrobinę cukru i mąki z odważonych porcji. Wymieszaj i odstaw na 15 minut, aż zaczyn się spieni."
       }
     ]
   },
@@ -71355,6 +71535,18 @@
         "stepIndex": 0,
         "deviceKind": "POT",
         "match": "Umyj ziemniaki i gotuj w mundurkach w osolonej wodzie przez 20–25 minut, aż będą miękkie. Ostudź."
+      },
+      {
+        "recipeId": "ua30-04",
+        "stepIndex": 0,
+        "deviceKind": "POT",
+        "match": "Ugotuj buraki w jednym garnku 35–45 minut, a ziemniaki i marchew w drugim 20–25 minut, do miękkości. Ostudź i obierz."
+      },
+      {
+        "recipeId": "ua30-06",
+        "stepIndex": 0,
+        "deviceKind": "PAN",
+        "match": "Ugotuj ziemniaki w mundurkach przez 20 minut, aż będą miękkie. Odcedź, ostudź na tyle, by dało się je obrać, i przeciśnij przez praskę."
       }
     ]
   },
@@ -72495,6 +72687,12 @@
         "stepIndex": 0,
         "deviceKind": "POT",
         "match": "Rozetrzyj drożdże z cukrem, mąką i częścią letniego mleka. Odstaw 10 minut."
+      },
+      {
+        "recipeId": "ua30-25",
+        "stepIndex": 0,
+        "deviceKind": "OVEN",
+        "match": "Rozkrusz drożdże do letniego mleka. Dodaj odrobinę cukru i mąki z odważonych porcji. Wymieszaj i odstaw na 15 minut, aż zaczyn się spieni."
       }
     ]
   },
@@ -73470,6 +73668,12 @@
         "stepIndex": 0,
         "deviceKind": "POT",
         "match": "Roztrzep jajko z mąką i szczyptą soli na gładkie, gęste ciasto bez grudek."
+      },
+      {
+        "recipeId": "ua30-20",
+        "stepIndex": 2,
+        "deviceKind": "POT",
+        "match": "W misce wymieszaj mąkę, jajko, sól, 45 ml wody i olej na gęste, kleiste ciasto. Podziel kurczaka na kawałki i włóż z powrotem do zupy."
       }
     ]
   },
@@ -73489,6 +73693,12 @@
         "stepIndex": 0,
         "deviceKind": "POT",
         "match": "Roztrzep jajko z mąką i szczyptą soli na gładkie, gęste ciasto bez grudek."
+      },
+      {
+        "recipeId": "ua30-20",
+        "stepIndex": 2,
+        "deviceKind": "POT",
+        "match": "W misce wymieszaj mąkę, jajko, sól, 45 ml wody i olej na gęste, kleiste ciasto. Podziel kurczaka na kawałki i włóż z powrotem do zupy."
       }
     ]
   },
@@ -75961,6 +76171,12 @@
         "stepIndex": 1,
         "deviceKind": "OVEN",
         "match": "Smaż cebulę na oleju 5 minut, pod koniec dodaj czosnek. Roztrzep 2 jajka do masy. Wymieszaj z mięsem, bułką tartą, chrzanem, majerankiem, solą, pieprzem i cebulą."
+      },
+      {
+        "recipeId": "ua30-09",
+        "stepIndex": 1,
+        "deviceKind": "PAN",
+        "match": "Rozgrzej olej na patelni i smaż cebulę przez 5 minut. Dodaj buraki i duś bez przykrycia 8–10 minut, mieszając, aż odparują."
       }
     ]
   },
@@ -76531,6 +76747,12 @@
         "stepIndex": 3,
         "deviceKind": "PAN",
         "match": "Rozgrzej masło klarowane na patelni. Smaż kotlety partiami po 4–5 minut z każdej strony, aż będą równomiernie rumiane."
+      },
+      {
+        "recipeId": "ua30-06",
+        "stepIndex": 2,
+        "deviceKind": "PAN",
+        "match": "Uformuj owalne, lekko spłaszczone knysze. Smaż na oleju na średnim ogniu po 3–4 minuty z każdej strony, aż będą złote. Podawaj gorące."
       }
     ]
   },
@@ -78051,6 +78273,12 @@
         "stepIndex": 0,
         "deviceKind": "OVEN",
         "match": "Zagnieć mąkę, 100 g zimnego masła, 40 g cukru i 2 żółtka. Uformuj płaski placek, zawiń i schłódź 30 minut. Nagrzej piekarnik do 180°C."
+      },
+      {
+        "recipeId": "ua30-28",
+        "stepIndex": 0,
+        "deviceKind": "OVEN",
+        "match": "Wymieszaj mąkę, proszek do pieczenia, cukier, mak do ciasta, kminek i sól. Rozetrzyj z zimnym masłem na kruszonkę. Dodaj jajko oraz śmietanę i zagnieć zwarte ciasto."
       }
     ]
   },
@@ -79862,6 +80090,2699 @@
         "stepIndex": 3,
         "deviceKind": "PAN",
         "match": "Odsącz na ręczniku papierowym, oprósz cukrem pudrem i podawaj ciepłe."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-01-1",
+    "path": "media/images/ua30-01-1.jpg",
+    "source": "https://klopotenko.com/syrnyky-z-polunyczeyu-za-reczeptom-yevgena-klopotenka/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "2A58627EFF4E8356C48692C8287A3E9ABA2C7918E5BDF0070985DE466C8984CA",
+    "usage": "Syrnyky z truskawkowym nadzieniem · Osusz twaróg i rozgnieć widelcem",
+    "label": "Syrnyky z truskawkowym nadzieniem · Osusz twaróg i rozgnieć widelcem",
+    "dimensions": "800x533",
+    "assignments": [
+      {
+        "recipeId": "ua30-01",
+        "stepIndex": 0,
+        "deviceKind": "PAN",
+        "match": "Osusz twaróg i rozgnieć widelcem. Dodaj jajko, cukier, cukier wanilinowy, sól i 50 g mąki; wymieszaj. Truskawki umyj, osusz i pokrój w małą kostkę."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-01-1a",
+    "path": "media/images/ua30-01-1a.jpg",
+    "source": "https://klopotenko.com/syrnyky-z-polunyczeyu-za-reczeptom-yevgena-klopotenka/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "9B61B45F7663584C001EEDD075FABFE0725D095BBEEB606D7BAC6B0BA0B6314B",
+    "usage": "Syrnyky z truskawkowym nadzieniem · Osusz twaróg i rozgnieć widelcem",
+    "label": "Syrnyky z truskawkowym nadzieniem · Osusz twaróg i rozgnieć widelcem",
+    "dimensions": "800x533",
+    "assignments": [
+      {
+        "recipeId": "ua30-01",
+        "stepIndex": 0,
+        "deviceKind": "PAN",
+        "match": "Osusz twaróg i rozgnieć widelcem. Dodaj jajko, cukier, cukier wanilinowy, sól i 50 g mąki; wymieszaj. Truskawki umyj, osusz i pokrój w małą kostkę."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-01-2",
+    "path": "media/images/ua30-01-2.jpg",
+    "source": "https://klopotenko.com/syrnyky-z-polunyczeyu-za-reczeptom-yevgena-klopotenka/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "115B7CEADAEB251DF69C1F276998915A6600DDCB2AAB2174EB84CC08B6E5C420",
+    "usage": "Syrnyky z truskawkowym nadzieniem · Podziel masę na porcje wielkości mandarynki",
+    "label": "Syrnyky z truskawkowym nadzieniem · Podziel masę na porcje wielkości mandarynki",
+    "dimensions": "800x533",
+    "assignments": [
+      {
+        "recipeId": "ua30-01",
+        "stepIndex": 1,
+        "deviceKind": "PAN",
+        "match": "Podziel masę na porcje wielkości mandarynki. Każdą spłaszcz na dłoni oprószonej mąką, połóż łyżeczkę truskawek, zamknij farsz i uformuj gruby krążek. Obtocz w pozostałej mące."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-01-2a",
+    "path": "media/images/ua30-01-2a.jpg",
+    "source": "https://klopotenko.com/syrnyky-z-polunyczeyu-za-reczeptom-yevgena-klopotenka/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "5E687C31DCAF873EC410261429A9BEAB26B32F5CD29ED0DFEDCA34FAE04C8AC8",
+    "usage": "Syrnyky z truskawkowym nadzieniem · Podziel masę na porcje wielkości mandarynki",
+    "label": "Syrnyky z truskawkowym nadzieniem · Podziel masę na porcje wielkości mandarynki",
+    "dimensions": "800x533",
+    "assignments": [
+      {
+        "recipeId": "ua30-01",
+        "stepIndex": 1,
+        "deviceKind": "PAN",
+        "match": "Podziel masę na porcje wielkości mandarynki. Każdą spłaszcz na dłoni oprószonej mąką, połóż łyżeczkę truskawek, zamknij farsz i uformuj gruby krążek. Obtocz w pozostałej mące."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-01-2b",
+    "path": "media/images/ua30-01-2b.jpg",
+    "source": "https://klopotenko.com/syrnyky-z-polunyczeyu-za-reczeptom-yevgena-klopotenka/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "0DC5B6D1C9357E5DB07B80FD04F97B82DD92E2EB47A9D114905B2B091FE43B19",
+    "usage": "Syrnyky z truskawkowym nadzieniem · Podziel masę na porcje wielkości mandarynki",
+    "label": "Syrnyky z truskawkowym nadzieniem · Podziel masę na porcje wielkości mandarynki",
+    "dimensions": "800x533",
+    "assignments": [
+      {
+        "recipeId": "ua30-01",
+        "stepIndex": 1,
+        "deviceKind": "PAN",
+        "match": "Podziel masę na porcje wielkości mandarynki. Każdą spłaszcz na dłoni oprószonej mąką, połóż łyżeczkę truskawek, zamknij farsz i uformuj gruby krążek. Obtocz w pozostałej mące."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-01-3a",
+    "path": "media/images/ua30-01-3a.jpg",
+    "source": "https://klopotenko.com/syrnyky-z-polunyczeyu-za-reczeptom-yevgena-klopotenka/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "3308996399B1E84CEC931E86EDFD612A5673BF6830D3475D492FB8E6140AC6A2",
+    "usage": "Syrnyky z truskawkowym nadzieniem · Smaż na średnio małym ogniu na oleju po 3–4 minuty z każdej strony",
+    "label": "Syrnyky z truskawkowym nadzieniem · Smaż na średnio małym ogniu na oleju po 3–4 minuty z każdej strony",
+    "dimensions": "800x533",
+    "assignments": [
+      {
+        "recipeId": "ua30-01",
+        "stepIndex": 2,
+        "deviceKind": "PAN",
+        "match": "Smaż na średnio małym ogniu na oleju po 3–4 minuty z każdej strony. Zmniejsz ogień, przykryj i dosmaż 2 minuty; przekrój jeden placek, by sprawdzić, czy środek jest gorący, a masa ścięta."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-01-3",
+    "path": "media/images/ua30-01-3.jpg",
+    "source": "https://klopotenko.com/syrnyky-z-polunyczeyu-za-reczeptom-yevgena-klopotenka/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "F150CD91C807F7DCA499DDC8032248441D660C36263DD24CEBA20A197F08AFD4",
+    "usage": "Syrnyky z truskawkowym nadzieniem · gotowa potrawa",
+    "label": "Syrnyky z truskawkowym nadzieniem · gotowa potrawa",
+    "dimensions": "1000x671",
+    "assignments": [
+      {
+        "recipeId": "ua30-01",
+        "stepIndex": 2,
+        "deviceKind": "PAN",
+        "match": "Smaż na średnio małym ogniu na oleju po 3–4 minuty z każdej strony. Zmniejsz ogień, przykryj i dosmaż 2 minuty; przekrój jeden placek, by sprawdzić, czy środek jest gorący, a masa ścięta."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-02-2",
+    "path": "media/images/ua30-02-2.jpg",
+    "source": "https://aniagotuje.pl/przepis/salatka-sledziowa",
+    "author": "AniaGotuje.pl",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "D821A16D58091AB5CA7C72DED3B8A4E3A50EA991FCCB12895C6EB17E2BD121C2",
+    "usage": "Forszmak odeski z jabłkiem · Jabłko i cebulę pokrój w kostkę, jajka posiekaj",
+    "label": "Forszmak odeski z jabłkiem · Jabłko i cebulę pokrój w kostkę, jajka posiekaj",
+    "dimensions": "780x1100",
+    "assignments": [
+      {
+        "recipeId": "ua30-02",
+        "stepIndex": 1,
+        "deviceKind": "POT",
+        "match": "Jabłko i cebulę pokrój w kostkę, jajka posiekaj. Śledzia drobno posiekaj nożem lub krótko pulsacyjnie zmiksuj."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-02-3",
+    "path": "media/images/ua30-02-3.jpg",
+    "source": "https://tsn.ua/lady/kukhnya/recepty/odeskyy-forshmak-retsept-vid-savvy-libkina-2893076.html",
+    "author": "TSN; przepis Savvy Libkina",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "C25FDA6EB854678F9C4074B67AAF9D2938E1FCCEA3C9A94FC6CACC540B5458B4",
+    "usage": "Forszmak odeski z jabłkiem · gotowa potrawa",
+    "label": "Forszmak odeski z jabłkiem · gotowa potrawa",
+    "dimensions": "1100x578",
+    "assignments": [
+      {
+        "recipeId": "ua30-02",
+        "stepIndex": 2,
+        "deviceKind": "POT",
+        "match": "Wymieszaj śledzia z jajkami, jabłkiem, cebulą i miękkim masłem. Dopraw pieprzem i sokiem z cytryny; schłodź 15 minut i podawaj jako pastę."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-03-3",
+    "path": "media/images/ua30-03-3.jpg",
+    "source": "https://yummybook.ru/recept/baklazhany-po-odesski",
+    "author": "YummyBook; autor zdjęcia oznaczony OVIMU2007",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "8EAA30BD8EB24DEB6A530F89B30ECD1166248DE557FFBB7C9B50F946C3A84ECC",
+    "usage": "Bakłażan po odesku z czosnkiem i papryką · gotowa potrawa",
+    "label": "Bakłażan po odesku z czosnkiem i papryką · gotowa potrawa",
+    "dimensions": "622x414",
+    "assignments": [
+      {
+        "recipeId": "ua30-03",
+        "stepIndex": 2,
+        "deviceKind": "PAN",
+        "match": "Na reszcie oleju smaż paprykę 8 minut. Dodaj czosnek na ostatnią minutę, po czym wymieszaj z bakłażanem, octem i pietruszką. Dopraw i odstaw na 10 minut przed podaniem."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-04-2",
+    "path": "media/images/ua30-04-2.jpg",
+    "source": "https://aniagotuje.pl/przepis/salatka-jarzynowa",
+    "author": "AniaGotuje.pl",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "E9D854DD40946DAA6F6F523ADDE239AF2A76BA7775A7934FE38AE0C14C33C51C",
+    "usage": "Winegret ukraiński z fasolą · Pokrój warzywa i ogórki w kostkę około 1 cm",
+    "label": "Winegret ukraiński z fasolą · Pokrój warzywa i ogórki w kostkę około 1 cm",
+    "dimensions": "757x1100",
+    "assignments": [
+      {
+        "recipeId": "ua30-04",
+        "stepIndex": 1,
+        "deviceKind": "POT",
+        "match": "Pokrój warzywa i ogórki w kostkę około 1 cm. Kapustę odciśnij i skróć długie włókna nożem."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-04-2a",
+    "path": "media/images/ua30-04-2a.jpg",
+    "source": "https://aniagotuje.pl/przepis/salatka-jarzynowa",
+    "author": "AniaGotuje.pl",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "D259224C06A5826B440C9AA33C499AF5AFC860AD456705576950F8428402B041",
+    "usage": "Winegret ukraiński z fasolą · Pokrój warzywa i ogórki w kostkę około 1 cm",
+    "label": "Winegret ukraiński z fasolą · Pokrój warzywa i ogórki w kostkę około 1 cm",
+    "dimensions": "907x1100",
+    "assignments": [
+      {
+        "recipeId": "ua30-04",
+        "stepIndex": 1,
+        "deviceKind": "POT",
+        "match": "Pokrój warzywa i ogórki w kostkę około 1 cm. Kapustę odciśnij i skróć długie włókna nożem."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-04-3",
+    "path": "media/images/ua30-04-3.jpg",
+    "source": "https://klopotenko.com/klasychnyj-reczept-vinegretu-gotuyemo-z-kvasoleyu-ta-zapravkoyu-z-vynnogo-ocztu/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "D0911064876824F9C770B5F09F34EC1C77A84CCAF6183C8A9AD4D36B2F69FED5",
+    "usage": "Winegret ukraiński z fasolą · gotowa potrawa",
+    "label": "Winegret ukraiński z fasolą · gotowa potrawa",
+    "dimensions": "1000x667",
+    "assignments": [
+      {
+        "recipeId": "ua30-04",
+        "stepIndex": 2,
+        "deviceKind": "POT",
+        "match": "Wymieszaj olej z octem, musztardą i solą. Buraki osobno połącz z łyżką sosu, potem wymieszaj z pozostałymi warzywami, fasolą i resztą sosu. Schłodź 15 minut."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-05-1",
+    "path": "media/images/ua30-05-1.jpg",
+    "source": "https://aniagotuje.pl/przepis/domowy-smalec",
+    "author": "AniaGotuje.pl",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "6F07FBDB49F967E8A0C3D72D935CB66056CFFEAFD9A6A38E47F341FDC7270670",
+    "usage": "Smarowidło z solonego sała z czosnkiem · Użyj solonego sała bez skóry, oznaczonego jako gotowe do jedzenia",
+    "label": "Smarowidło z solonego sała z czosnkiem · Użyj solonego sała bez skóry, oznaczonego jako gotowe do jedzenia",
+    "dimensions": "798x1100",
+    "assignments": [
+      {
+        "recipeId": "ua30-05",
+        "stepIndex": 0,
+        "deviceKind": "NO_COOKING",
+        "match": "Użyj solonego sała bez skóry, oznaczonego jako gotowe do jedzenia. Schłodź przez 10 minut i pokrój w kostkę."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-05-3",
+    "path": "media/images/ua30-05-3.jpg",
+    "source": "https://kashevar.com/recipes/salo-spread-garlic",
+    "author": "Kashevar",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "BB862566DFCCD98BC66437D8F9E2AB51D35A8C33419475DA8BE4B4A4765A2BC4",
+    "usage": "Smarowidło z solonego sała z czosnkiem · gotowa potrawa",
+    "label": "Smarowidło z solonego sała z czosnkiem · gotowa potrawa",
+    "dimensions": "746x560",
+    "assignments": [
+      {
+        "recipeId": "ua30-05",
+        "stepIndex": 2,
+        "deviceKind": "NO_COOKING",
+        "match": "Wymieszaj z koperkiem, papryką i pieprzem. Przełóż do zamykanego pojemnika i schłodź 20 minut; podawaj jako smarowidło."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-06-2",
+    "path": "media/images/ua30-06-2.jpg",
+    "source": "https://aniagotuje.pl/przepis/krokiety-ziemniaczane",
+    "author": "AniaGotuje.pl",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "ED4C0FBB8E4105DFE2519F70FE018104A11AA849C025A82C5BAB0E60EB6FEF95",
+    "usage": "Huculskie knysze ziemniaczane z bryndzą · Dodaj rozkruszoną bryndzę, jajko, mąkę i sól",
+    "label": "Huculskie knysze ziemniaczane z bryndzą · Dodaj rozkruszoną bryndzę, jajko, mąkę i sól",
+    "dimensions": "854x1100",
+    "assignments": [
+      {
+        "recipeId": "ua30-06",
+        "stepIndex": 1,
+        "deviceKind": "PAN",
+        "match": "Dodaj rozkruszoną bryndzę, jajko, mąkę i sól. Zagnieć miękką masę; uformuj wałek i podziel na równe kawałki."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-06-2a",
+    "path": "media/images/ua30-06-2a.jpg",
+    "source": "https://aniagotuje.pl/przepis/krokiety-ziemniaczane",
+    "author": "AniaGotuje.pl",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "8A0EFFDFD7932241938033DA258865A4C476B7488A135BB59E111DDB2FD24DB2",
+    "usage": "Huculskie knysze ziemniaczane z bryndzą · Dodaj rozkruszoną bryndzę, jajko, mąkę i sól",
+    "label": "Huculskie knysze ziemniaczane z bryndzą · Dodaj rozkruszoną bryndzę, jajko, mąkę i sól",
+    "dimensions": "895x1100",
+    "assignments": [
+      {
+        "recipeId": "ua30-06",
+        "stepIndex": 1,
+        "deviceKind": "PAN",
+        "match": "Dodaj rozkruszoną bryndzę, jajko, mąkę i sól. Zagnieć miękką masę; uformuj wałek i podziel na równe kawałki."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-06-3",
+    "path": "media/images/ua30-06-3.jpg",
+    "source": "https://cookpad.com/ua/recipes/16552978",
+    "author": "Олена (@olena_igorivna)",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "939DB2BE31547EA61D001600B939037C47BC8379BA675969D1A82CBF8FD8AEB8",
+    "usage": "Huculskie knysze ziemniaczane z bryndzą · gotowa potrawa",
+    "label": "Huculskie knysze ziemniaczane z bryndzą · gotowa potrawa",
+    "dimensions": "1100x578",
+    "assignments": [
+      {
+        "recipeId": "ua30-06",
+        "stepIndex": 2,
+        "deviceKind": "PAN",
+        "match": "Uformuj owalne, lekko spłaszczone knysze. Smaż na oleju na średnim ogniu po 3–4 minuty z każdej strony, aż będą złote. Podawaj gorące."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-07-3",
+    "path": "media/images/ua30-07-3.jpg",
+    "source": "https://goodwine.ua/recipes/kartoplya-z-brynzoyu/",
+    "author": "Goodwine; przepis Bohdana Shevlyugi",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "740A61A64668C22EA8541FFCA3D774BA2A96A40620F198EE9921191A77A369A2",
+    "usage": "Młode ziemniaki z bryndzą i skwarkami · gotowa potrawa",
+    "label": "Młode ziemniaki z bryndzą i skwarkami · gotowa potrawa",
+    "dimensions": "734x1100",
+    "assignments": [
+      {
+        "recipeId": "ua30-07",
+        "stepIndex": 2,
+        "deviceKind": "POT",
+        "match": "Ułóż ziemniaki na półmisku, polej odrobiną wytopionego tłuszczu i posyp skwarkami, pokruszoną bryndzą oraz natką pietruszki. Podawaj gorące."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-08-1",
+    "path": "media/images/ua30-08-1.jpg",
+    "source": "https://aniagotuje.pl/przepis/parowki-w-ciescie-francuskim",
+    "author": "AniaGotuje.pl",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "C4DC5125BD911240DB5A73CE65571F83CFEE89C14488BD700BCE6289EA412EBC",
+    "usage": "Perepiczka kijowska w wersji pieczonej · Użyj schłodzonego ciasta francuskiego i kiełbasek parzonych",
+    "label": "Perepiczka kijowska w wersji pieczonej · Użyj schłodzonego ciasta francuskiego i kiełbasek parzonych",
+    "dimensions": "903x1100",
+    "assignments": [
+      {
+        "recipeId": "ua30-08",
+        "stepIndex": 0,
+        "deviceKind": "OVEN",
+        "match": "Użyj schłodzonego ciasta francuskiego i kiełbasek parzonych. Nagrzej piekarnik do 180°C i wyłóż blachę papierem do pieczenia."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-08-2",
+    "path": "media/images/ua30-08-2.jpg",
+    "source": "https://aniagotuje.pl/przepis/parowki-w-ciescie-francuskim",
+    "author": "AniaGotuje.pl",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "612B41A56FF7B5819C193ECDD7FCCD6EC522DDDDC8DD13C4FBF2B7C5C7E17472",
+    "usage": "Perepiczka kijowska w wersji pieczonej · Rozwałkuj ciasto na lekko podsypanym mąką blacie i pokrój w tyle pasków, ile masz kiełbasek",
+    "label": "Perepiczka kijowska w wersji pieczonej · Rozwałkuj ciasto na lekko podsypanym mąką blacie i pokrój w tyle pasków, ile masz kiełbasek",
+    "dimensions": "875x1100",
+    "assignments": [
+      {
+        "recipeId": "ua30-08",
+        "stepIndex": 1,
+        "deviceKind": "OVEN",
+        "match": "Rozwałkuj ciasto na lekko podsypanym mąką blacie i pokrój w tyle pasków, ile masz kiełbasek. Zdejmij osłonki z kiełbasek i owiń każdą paskiem ciasta spiralnie."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-08-3a",
+    "path": "media/images/ua30-08-3a.jpg",
+    "source": "https://aniagotuje.pl/przepis/parowki-w-ciescie-francuskim",
+    "author": "AniaGotuje.pl",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "457A6BEF76038EDDBA5204E83580191270D19729CC7E8F582B6817BC4BD88867",
+    "usage": "Perepiczka kijowska w wersji pieczonej · Ułóż kiełbaski na blasze",
+    "label": "Perepiczka kijowska w wersji pieczonej · Ułóż kiełbaski na blasze",
+    "dimensions": "826x1100",
+    "assignments": [
+      {
+        "recipeId": "ua30-08",
+        "stepIndex": 2,
+        "deviceKind": "OVEN",
+        "match": "Ułóż kiełbaski na blasze. Roztrzep jajko, posmaruj ciasto i posyp sezamem. Piecz 15–20 minut, aż ciasto wyraźnie urośnie i się zarumieni."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-08-3",
+    "path": "media/images/ua30-08-3.jpg",
+    "source": "https://kulinario.me/uk/r/1027",
+    "author": "Даша Малахова",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "82CEBD9B5688673C7F266A7A3EB75504C44FE90FA8D2FA27D90152F7D4C19DF0",
+    "usage": "Perepiczka kijowska w wersji pieczonej · gotowa potrawa",
+    "label": "Perepiczka kijowska w wersji pieczonej · gotowa potrawa",
+    "dimensions": "699x426",
+    "assignments": [
+      {
+        "recipeId": "ua30-08",
+        "stepIndex": 2,
+        "deviceKind": "OVEN",
+        "match": "Ułóż kiełbaski na blasze. Roztrzep jajko, posmaruj ciasto i posyp sezamem. Piecz 15–20 minut, aż ciasto wyraźnie urośnie i się zarumieni."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-09-3",
+    "path": "media/images/ua30-09-3.jpg",
+    "source": "https://klopotenko.com/dlya-kanapok-ta-zakusok-prosta-buryakova-ikra-za-reczeptom-yevgena-klopotenka/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "D32F59DCABD014EA18B60A82D15D14946CF155A79C8DA73B8C0EBA0E08FC6A73",
+    "usage": "Buraczana ikra z orzechami · gotowa potrawa",
+    "label": "Buraczana ikra z orzechami · gotowa potrawa",
+    "dimensions": "1000x665",
+    "assignments": [
+      {
+        "recipeId": "ua30-09",
+        "stepIndex": 2,
+        "deviceKind": "PAN",
+        "match": "Zdejmij z ognia, dodaj czosnek, orzechy, ocet, sól i pieprz. Wymieszaj i ostudź; podawaj jako pastę do pieczywa lub przekąska."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-10-1",
+    "path": "media/images/ua30-10-1.jpg",
+    "source": "https://www.kuhari.com.ua/recept-kapustyani-oladki.html",
+    "author": "Кухарі; autor zdjęcia niepodany",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "AFE51D04C159B99E72362C032EBB713764F343B69F3578A5CB00B925910CD24D",
+    "usage": "Wytrawne placki z kapusty · Poszatkuj kapustę cienko",
+    "label": "Wytrawne placki z kapusty · Poszatkuj kapustę cienko",
+    "dimensions": "800x533",
+    "assignments": [
+      {
+        "recipeId": "ua30-10",
+        "stepIndex": 0,
+        "deviceKind": "PAN",
+        "match": "Poszatkuj kapustę cienko. Wrzuć do wrzącej wody na 5–6 minut, odcedź i dokładnie odciśnij. Cebulę zetrzyj lub drobno posiekaj."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-10-1a",
+    "path": "media/images/ua30-10-1a.jpg",
+    "source": "https://www.kuhari.com.ua/recept-kapustyani-oladki.html",
+    "author": "Кухарі; autor zdjęcia niepodany",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "F28C89F92F12682FE1D7C2C087DA80B3C56BCC901444715837E064E3BD402FC2",
+    "usage": "Wytrawne placki z kapusty · Poszatkuj kapustę cienko",
+    "label": "Wytrawne placki z kapusty · Poszatkuj kapustę cienko",
+    "dimensions": "800x533",
+    "assignments": [
+      {
+        "recipeId": "ua30-10",
+        "stepIndex": 0,
+        "deviceKind": "PAN",
+        "match": "Poszatkuj kapustę cienko. Wrzuć do wrzącej wody na 5–6 minut, odcedź i dokładnie odciśnij. Cebulę zetrzyj lub drobno posiekaj."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-10-2",
+    "path": "media/images/ua30-10-2.jpg",
+    "source": "https://www.kuhari.com.ua/recept-kapustyani-oladki.html",
+    "author": "Кухарі; autor zdjęcia niepodany",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "82BCE20959D166376519414A74F958737B3D0292F75E7472E8E7DDE5DDBDCB61",
+    "usage": "Wytrawne placki z kapusty · Wymieszaj kefir z jajkami, mąką, solą i pieprzem",
+    "label": "Wytrawne placki z kapusty · Wymieszaj kefir z jajkami, mąką, solą i pieprzem",
+    "dimensions": "800x533",
+    "assignments": [
+      {
+        "recipeId": "ua30-10",
+        "stepIndex": 1,
+        "deviceKind": "PAN",
+        "match": "Wymieszaj kefir z jajkami, mąką, solą i pieprzem. Dodaj kapustę i cebulę; ciasto powinno być gęste i utrzymywać się na łyżce."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-10-2a",
+    "path": "media/images/ua30-10-2a.jpg",
+    "source": "https://www.kuhari.com.ua/recept-kapustyani-oladki.html",
+    "author": "Кухарі; autor zdjęcia niepodany",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "B95B4733919E9CEAB24C3C44505BD37E3399BCACBE8976E37E5CE3CC5DF4D538",
+    "usage": "Wytrawne placki z kapusty · Wymieszaj kefir z jajkami, mąką, solą i pieprzem",
+    "label": "Wytrawne placki z kapusty · Wymieszaj kefir z jajkami, mąką, solą i pieprzem",
+    "dimensions": "800x533",
+    "assignments": [
+      {
+        "recipeId": "ua30-10",
+        "stepIndex": 1,
+        "deviceKind": "PAN",
+        "match": "Wymieszaj kefir z jajkami, mąką, solą i pieprzem. Dodaj kapustę i cebulę; ciasto powinno być gęste i utrzymywać się na łyżce."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-10-3a",
+    "path": "media/images/ua30-10-3a.jpg",
+    "source": "https://www.kuhari.com.ua/recept-kapustyani-oladki.html",
+    "author": "Кухарі; autor zdjęcia niepodany",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "536DA741BCAEDF870679A72E5782F17C601A7EF0D9BEB24B3F356DFDC5576BD7",
+    "usage": "Wytrawne placki z kapusty · Rozgrzej cienką warstwę oleju na patelni",
+    "label": "Wytrawne placki z kapusty · Rozgrzej cienką warstwę oleju na patelni",
+    "dimensions": "800x533",
+    "assignments": [
+      {
+        "recipeId": "ua30-10",
+        "stepIndex": 2,
+        "deviceKind": "PAN",
+        "match": "Rozgrzej cienką warstwę oleju na patelni. Nakładaj porcje ciasta, lekko spłaszczaj i smaż na średnim ogniu po 3–4 minuty z każdej strony. Odsącz i podawaj na ciepło."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-10-3",
+    "path": "media/images/ua30-10-3.jpg",
+    "source": "https://www.kuhari.com.ua/recept-kapustyani-oladki.html",
+    "author": "Кухарі; autor zdjęcia niepodany",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "448047389A2985A1075167370EEF47D8FB617A5941F9BB5F40DB06314A71278A",
+    "usage": "Wytrawne placki z kapusty · gotowa potrawa",
+    "label": "Wytrawne placki z kapusty · gotowa potrawa",
+    "dimensions": "800x497",
+    "assignments": [
+      {
+        "recipeId": "ua30-10",
+        "stepIndex": 2,
+        "deviceKind": "PAN",
+        "match": "Rozgrzej cienką warstwę oleju na patelni. Nakładaj porcje ciasta, lekko spłaszczaj i smaż na średnim ogniu po 3–4 minuty z każdej strony. Odsącz i podawaj na ciepło."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-11-1",
+    "path": "media/images/ua30-11-1.jpg",
+    "source": "https://klopotenko.com/banosh/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "E1BEFD8113F39B4569871E190A593FEAF9DED3B3CD650827FDABD5A2279402E0",
+    "usage": "Banosz z boczniakami, serem i marynowaną cebulą · Pokrój cebulę w cienkie półplasterki",
+    "label": "Banosz z boczniakami, serem i marynowaną cebulą · Pokrój cebulę w cienkie półplasterki",
+    "dimensions": "800x600",
+    "assignments": [
+      {
+        "recipeId": "ua30-11",
+        "stepIndex": 0,
+        "deviceKind": "POT",
+        "match": "Pokrój cebulę w cienkie półplasterki. Zalej octem wymieszanym z wodą i szczyptą soli; odstaw na 30 minut, potem odcedź."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-11-2",
+    "path": "media/images/ua30-11-2.jpg",
+    "source": "https://klopotenko.com/banosh/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "69F94E4EE489E0DE075B83CED77D691F643A36658CE7B9A87FDD0A28C4810ADB",
+    "usage": "Banosz z boczniakami, serem i marynowaną cebulą · Oczyść boczniaki i porwij lub pokrój w paski",
+    "label": "Banosz z boczniakami, serem i marynowaną cebulą · Oczyść boczniaki i porwij lub pokrój w paski",
+    "dimensions": "800x600",
+    "assignments": [
+      {
+        "recipeId": "ua30-11",
+        "stepIndex": 1,
+        "deviceKind": "POT",
+        "match": "Oczyść boczniaki i porwij lub pokrój w paski. Rozgrzej masło z olejem na patelni, smaż grzyby 5–7 minut, aż odparują i lekko się zrumienią. Dopraw pieprzem."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-11-2a",
+    "path": "media/images/ua30-11-2a.jpg",
+    "source": "https://klopotenko.com/banosh/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "9963FB44EC9D751AC1AB37C3CF9994BBD6221B401F5053D974ECE31539EBA882",
+    "usage": "Banosz z boczniakami, serem i marynowaną cebulą · Oczyść boczniaki i porwij lub pokrój w paski",
+    "label": "Banosz z boczniakami, serem i marynowaną cebulą · Oczyść boczniaki i porwij lub pokrój w paski",
+    "dimensions": "800x600",
+    "assignments": [
+      {
+        "recipeId": "ua30-11",
+        "stepIndex": 1,
+        "deviceKind": "POT",
+        "match": "Oczyść boczniaki i porwij lub pokrój w paski. Rozgrzej masło z olejem na patelni, smaż grzyby 5–7 minut, aż odparują i lekko się zrumienią. Dopraw pieprzem."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-11-3",
+    "path": "media/images/ua30-11-3.jpg",
+    "source": "https://klopotenko.com/banosh/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "826E92C3F34C9DA78FA72FE6741B470F171B4B467CBC6CDECCE745F5C4704E2E",
+    "usage": "Banosz z boczniakami, serem i marynowaną cebulą · Wsyp kaszę do rondla, wlej mleko, dodaj sól i doprowadź do lekkiego wrzenia",
+    "label": "Banosz z boczniakami, serem i marynowaną cebulą · Wsyp kaszę do rondla, wlej mleko, dodaj sól i doprowadź do lekkiego wrzenia",
+    "dimensions": "800x600",
+    "assignments": [
+      {
+        "recipeId": "ua30-11",
+        "stepIndex": 2,
+        "deviceKind": "POT",
+        "match": "Wsyp kaszę do rondla, wlej mleko, dodaj sól i doprowadź do lekkiego wrzenia. Gotuj na małym ogniu, cały czas mieszając, 10–15 minut albo według czasu z opakowania. Gdy zgęstnieje, wmieszaj śmietanę."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-11-3a",
+    "path": "media/images/ua30-11-3a.jpg",
+    "source": "https://klopotenko.com/banosh/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "27082B3E31F7DDA922CC0B1E64656FED2DF4548530C77FB0A7590D575F539F88",
+    "usage": "Banosz z boczniakami, serem i marynowaną cebulą · Wsyp kaszę do rondla, wlej mleko, dodaj sól i doprowadź do lekkiego wrzenia",
+    "label": "Banosz z boczniakami, serem i marynowaną cebulą · Wsyp kaszę do rondla, wlej mleko, dodaj sól i doprowadź do lekkiego wrzenia",
+    "dimensions": "800x600",
+    "assignments": [
+      {
+        "recipeId": "ua30-11",
+        "stepIndex": 2,
+        "deviceKind": "POT",
+        "match": "Wsyp kaszę do rondla, wlej mleko, dodaj sól i doprowadź do lekkiego wrzenia. Gotuj na małym ogniu, cały czas mieszając, 10–15 minut albo według czasu z opakowania. Gdy zgęstnieje, wmieszaj śmietanę."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-11-4a",
+    "path": "media/images/ua30-11-4a.jpg",
+    "source": "https://klopotenko.com/banosh/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "B9138F5FF25294AD2B748D0D3D74076C5019C01A543A06529BA8DD9B0F8BCE2B",
+    "usage": "Banosz z boczniakami, serem i marynowaną cebulą · Nałóż gorący banosz do misek, dodaj pokruszoną bryndzę i podsmażone boczniaki",
+    "label": "Banosz z boczniakami, serem i marynowaną cebulą · Nałóż gorący banosz do misek, dodaj pokruszoną bryndzę i podsmażone boczniaki",
+    "dimensions": "800x600",
+    "assignments": [
+      {
+        "recipeId": "ua30-11",
+        "stepIndex": 3,
+        "deviceKind": "POT",
+        "match": "Nałóż gorący banosz do misek, dodaj pokruszoną bryndzę i podsmażone boczniaki. Na wierzchu rozłóż odcedzoną cebulę i podawaj od razu."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-11-4b",
+    "path": "media/images/ua30-11-4b.jpg",
+    "source": "https://klopotenko.com/banosh/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "9BAC7A36E724BA5CD0A4E1FB80E53C5DF64406F8E38D90920582DCDF9091C1BD",
+    "usage": "Banosz z boczniakami, serem i marynowaną cebulą · Nałóż gorący banosz do misek, dodaj pokruszoną bryndzę i podsmażone boczniaki",
+    "label": "Banosz z boczniakami, serem i marynowaną cebulą · Nałóż gorący banosz do misek, dodaj pokruszoną bryndzę i podsmażone boczniaki",
+    "dimensions": "800x600",
+    "assignments": [
+      {
+        "recipeId": "ua30-11",
+        "stepIndex": 3,
+        "deviceKind": "POT",
+        "match": "Nałóż gorący banosz do misek, dodaj pokruszoną bryndzę i podsmażone boczniaki. Na wierzchu rozłóż odcedzoną cebulę i podawaj od razu."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-11-4",
+    "path": "media/images/ua30-11-4.jpg",
+    "source": "https://klopotenko.com/banosh/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "5F7C393CADEA052F49A095F305E61F175B7E2CC7D86EC05719086F5741B069A2",
+    "usage": "Banosz z boczniakami, serem i marynowaną cebulą · gotowa potrawa",
+    "label": "Banosz z boczniakami, serem i marynowaną cebulą · gotowa potrawa",
+    "dimensions": "1000x667",
+    "assignments": [
+      {
+        "recipeId": "ua30-11",
+        "stepIndex": 3,
+        "deviceKind": "POT",
+        "match": "Nałóż gorący banosz do misek, dodaj pokruszoną bryndzę i podsmażone boczniaki. Na wierzchu rozłóż odcedzoną cebulę i podawaj od razu."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-12-2",
+    "path": "media/images/ua30-12-2.jpg",
+    "source": "https://aniagotuje.pl/przepis/kapusniak",
+    "author": "AniaGotuje.pl",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "AD65A051893D5CCCEEDB5F4135446E317C932E693446A01D2CC02CD852D411AC",
+    "usage": "Kapuśniak czerkaski z żeberkami i kaszą jaglaną · Włóż pokrojone żeberka do dużego garnka, dodaj pozostałą cebulę i zalej 2,8 l wody",
+    "label": "Kapuśniak czerkaski z żeberkami i kaszą jaglaną · Włóż pokrojone żeberka do dużego garnka, dodaj pozostałą cebulę i zalej 2,8 l wody",
+    "dimensions": "805x1100",
+    "assignments": [
+      {
+        "recipeId": "ua30-12",
+        "stepIndex": 1,
+        "deviceKind": "POT",
+        "match": "Włóż pokrojone żeberka do dużego garnka, dodaj pozostałą cebulę i zalej 2,8 l wody. Doprowadź do wrzenia, zbierz pianę i gotuj na małym ogniu około 35 minut. Kaszę jaglaną przepłucz gorącą wodą i dodaj do wywaru."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-12-2a",
+    "path": "media/images/ua30-12-2a.jpg",
+    "source": "https://aniagotuje.pl/przepis/kapusniak",
+    "author": "AniaGotuje.pl",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "F3298C1B2174B0832EF21F864CE9D700D33584AC25B5EC6AEA6AB331BBA9BF67",
+    "usage": "Kapuśniak czerkaski z żeberkami i kaszą jaglaną · Włóż pokrojone żeberka do dużego garnka, dodaj pozostałą cebulę i zalej 2,8 l wody",
+    "label": "Kapuśniak czerkaski z żeberkami i kaszą jaglaną · Włóż pokrojone żeberka do dużego garnka, dodaj pozostałą cebulę i zalej 2,8 l wody",
+    "dimensions": "871x1100",
+    "assignments": [
+      {
+        "recipeId": "ua30-12",
+        "stepIndex": 1,
+        "deviceKind": "POT",
+        "match": "Włóż pokrojone żeberka do dużego garnka, dodaj pozostałą cebulę i zalej 2,8 l wody. Doprowadź do wrzenia, zbierz pianę i gotuj na małym ogniu około 35 minut. Kaszę jaglaną przepłucz gorącą wodą i dodaj do wywaru."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-12-5a",
+    "path": "media/images/ua30-12-5a.jpg",
+    "source": "https://aniagotuje.pl/przepis/domowy-smalec",
+    "author": "AniaGotuje.pl",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "8B5191677F302D354BDE05586320064FA73FB6B4BC4C6A576BF355A700928718",
+    "usage": "Kapuśniak czerkaski z żeberkami i kaszą jaglaną · Pokrój słoninę i wytop na patelni",
+    "label": "Kapuśniak czerkaski z żeberkami i kaszą jaglaną · Pokrój słoninę i wytop na patelni",
+    "dimensions": "876x1100",
+    "assignments": [
+      {
+        "recipeId": "ua30-12",
+        "stepIndex": 4,
+        "deviceKind": "POT",
+        "match": "Pokrój słoninę i wytop na patelni. Dodaj posiekaną cebulę, smaż 5–8 minut i przełóż skwarki z cebulą do zupy. Dopraw pieprzem i w razie potrzeby solą. Odstaw pod przykryciem na 10 minut."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-12-5",
+    "path": "media/images/ua30-12-5.jpg",
+    "source": "https://aniagotuje.pl/przepis/kapusniak",
+    "author": "AniaGotuje.pl",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "B6F727273DE6AB7A5D2A0E8A139D57EB6906CEF59CB9C4749D182DEEA9B480FA",
+    "usage": "Kapuśniak czerkaski z żeberkami i kaszą jaglaną · gotowa potrawa",
+    "label": "Kapuśniak czerkaski z żeberkami i kaszą jaglaną · gotowa potrawa",
+    "dimensions": "824x1100",
+    "assignments": [
+      {
+        "recipeId": "ua30-12",
+        "stepIndex": 4,
+        "deviceKind": "POT",
+        "match": "Pokrój słoninę i wytop na patelni. Dodaj posiekaną cebulę, smaż 5–8 minut i przełóż skwarki z cebulą do zupy. Dopraw pieprzem i w razie potrzeby solą. Odstaw pod przykryciem na 10 minut."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-13-1",
+    "path": "media/images/ua30-13-1.jpg",
+    "source": "https://klopotenko.com/zelenyj-borshh-klasychnyj-reczept-vid-yevgena-klopotenka/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "C3FA346E3435E0F5F3212B5D5A67C953B03E653676F032AACE44397A00610ABC",
+    "usage": "Zielony barszcz ze szczawiem i jajkiem · Pokrój wieprzowinę na kawałki",
+    "label": "Zielony barszcz ze szczawiem i jajkiem · Pokrój wieprzowinę na kawałki",
+    "dimensions": "800x533",
+    "assignments": [
+      {
+        "recipeId": "ua30-13",
+        "stepIndex": 0,
+        "deviceKind": "POT",
+        "match": "Pokrój wieprzowinę na kawałki. Zalej wodą w garnku, zagotuj powoli i zbierz pianę. Dodaj liście laurowe i ziarna pieprzu; gotuj na małym ogniu 30–35 minut."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-13-1a",
+    "path": "media/images/ua30-13-1a.jpg",
+    "source": "https://klopotenko.com/zelenyj-borshh-klasychnyj-reczept-vid-yevgena-klopotenka/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "E19CC338C75B28A4B4FDC28921C5C1C39FB21E9D63AED458BD67EC206080CBDA",
+    "usage": "Zielony barszcz ze szczawiem i jajkiem · Pokrój wieprzowinę na kawałki",
+    "label": "Zielony barszcz ze szczawiem i jajkiem · Pokrój wieprzowinę na kawałki",
+    "dimensions": "800x533",
+    "assignments": [
+      {
+        "recipeId": "ua30-13",
+        "stepIndex": 0,
+        "deviceKind": "POT",
+        "match": "Pokrój wieprzowinę na kawałki. Zalej wodą w garnku, zagotuj powoli i zbierz pianę. Dodaj liście laurowe i ziarna pieprzu; gotuj na małym ogniu 30–35 minut."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-13-2",
+    "path": "media/images/ua30-13-2.jpg",
+    "source": "https://klopotenko.com/zelenyj-borshh-klasychnyj-reczept-vid-yevgena-klopotenka/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "B2C2843986F3B62F70BAB720959FEB6AA5F5F7E4B0CCB3031E265CD698D18B04",
+    "usage": "Zielony barszcz ze szczawiem i jajkiem · Pokrój cebulę i marchew w drobną kostkę",
+    "label": "Zielony barszcz ze szczawiem i jajkiem · Pokrój cebulę i marchew w drobną kostkę",
+    "dimensions": "800x533",
+    "assignments": [
+      {
+        "recipeId": "ua30-13",
+        "stepIndex": 1,
+        "deviceKind": "POT",
+        "match": "Pokrój cebulę i marchew w drobną kostkę. Dodaj do wywaru i gotuj 10 minut. Ziemniaki obierz, pokrój w kostkę i włóż do garnka; gotuj około 15 minut, do miękkości."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-13-2a",
+    "path": "media/images/ua30-13-2a.jpg",
+    "source": "https://klopotenko.com/zelenyj-borshh-klasychnyj-reczept-vid-yevgena-klopotenka/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "EC4B6A64065257BC8865E4CBBC9FF03A329D7F6D0487D8175751990EE4962D87",
+    "usage": "Zielony barszcz ze szczawiem i jajkiem · Pokrój cebulę i marchew w drobną kostkę",
+    "label": "Zielony barszcz ze szczawiem i jajkiem · Pokrój cebulę i marchew w drobną kostkę",
+    "dimensions": "800x533",
+    "assignments": [
+      {
+        "recipeId": "ua30-13",
+        "stepIndex": 1,
+        "deviceKind": "POT",
+        "match": "Pokrój cebulę i marchew w drobną kostkę. Dodaj do wywaru i gotuj 10 minut. Ziemniaki obierz, pokrój w kostkę i włóż do garnka; gotuj około 15 minut, do miękkości."
+      },
+      {
+        "recipeId": "ua30-20",
+        "stepIndex": 1,
+        "deviceKind": "POT",
+        "match": "Wyjmij mięso i warzywa. Pokrój ziemniaki w kostkę, resztę marchewki i cebuli drobno posiekaj. Dodaj do wywaru i gotuj około 20 minut, aż ziemniaki zmiękną.",
+        "label": "Zupa drobiowa z hałuszkami · Wyjmij mięso i warzywa"
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-13-3a",
+    "path": "media/images/ua30-13-3a.jpg",
+    "source": "https://klopotenko.com/zelenyj-borshh-klasychnyj-reczept-vid-yevgena-klopotenka/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "7C0DC18CE931D863BFD07CEDA6704D2D9F7302D6F1C0B291A6BE085472C5996A",
+    "usage": "Zielony barszcz ze szczawiem i jajkiem · W osobnym rondelku ugotuj jajka na twardo przez 9–10 minut, schłodź i obierz",
+    "label": "Zielony barszcz ze szczawiem i jajkiem · W osobnym rondelku ugotuj jajka na twardo przez 9–10 minut, schłodź i obierz",
+    "dimensions": "800x533",
+    "assignments": [
+      {
+        "recipeId": "ua30-13",
+        "stepIndex": 2,
+        "deviceKind": "POT",
+        "match": "W osobnym rondelku ugotuj jajka na twardo przez 9–10 minut, schłodź i obierz. Szczaw umyj, usuń twarde ogonki, osusz i posiekaj razem z koperkiem."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-13-4",
+    "path": "media/images/ua30-13-4.jpg",
+    "source": "https://klopotenko.com/zelenyj-borshh-klasychnyj-reczept-vid-yevgena-klopotenka/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "9E9FF0CED55EEB7311D2315273FC8B5F5A65D9B930181110012AAC25C9FF251E",
+    "usage": "Zielony barszcz ze szczawiem i jajkiem · Wsyp szczaw i koperek do zupy 2–3 minuty przed końcem gotowania",
+    "label": "Zielony barszcz ze szczawiem i jajkiem · Wsyp szczaw i koperek do zupy 2–3 minuty przed końcem gotowania",
+    "dimensions": "800x533",
+    "assignments": [
+      {
+        "recipeId": "ua30-13",
+        "stepIndex": 3,
+        "deviceKind": "POT",
+        "match": "Wsyp szczaw i koperek do zupy 2–3 minuty przed końcem gotowania. Spróbuj, dopraw solą i zdejmij garnek z ognia."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-13-5",
+    "path": "media/images/ua30-13-5.jpg",
+    "source": "https://klopotenko.com/zelenyj-borshh-klasychnyj-reczept-vid-yevgena-klopotenka/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "EC722892CA67C55D4E9B95232F4D5B61FFC32311C91299847FE9875EC83427DE",
+    "usage": "Zielony barszcz ze szczawiem i jajkiem · gotowa potrawa",
+    "label": "Zielony barszcz ze szczawiem i jajkiem · gotowa potrawa",
+    "dimensions": "1000x667",
+    "assignments": [
+      {
+        "recipeId": "ua30-13",
+        "stepIndex": 4,
+        "deviceKind": "POT",
+        "match": "Odstaw barszcz pod przykryciem na 30 minut, by smaki się połączyły. Podawaj z połówką jajka i łyżką śmietany w każdej misce."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-14-1",
+    "path": "media/images/ua30-14-1.jpg",
+    "source": "https://klopotenko.com/kulish-z-kurkoyu-vid-yevgena-klopotenka/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "20C9677A7075F3EA742259B13353AC6A54E39C77452FCDDA9E72F8BD220DD560",
+    "usage": "Kozacki kulisz z kurczakiem i prosem · Pokrój mięso z uda kurczaka w kostkę wielkości kęsa",
+    "label": "Kozacki kulisz z kurczakiem i prosem · Pokrój mięso z uda kurczaka w kostkę wielkości kęsa",
+    "dimensions": "800x533",
+    "assignments": [
+      {
+        "recipeId": "ua30-14",
+        "stepIndex": 0,
+        "deviceKind": "POT",
+        "match": "Pokrój mięso z uda kurczaka w kostkę wielkości kęsa. Opłucz proso na sicie gorącą wodą, aż woda będzie prawie klarowna; odsącz."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-14-1a",
+    "path": "media/images/ua30-14-1a.jpg",
+    "source": "https://klopotenko.com/kulish-z-kurkoyu-vid-yevgena-klopotenka/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "A1D42E0216C02663996A3CBFDE82092A7DE73AF052D20E0FFABBCFCDB823DF2D",
+    "usage": "Kozacki kulisz z kurczakiem i prosem · Pokrój mięso z uda kurczaka w kostkę wielkości kęsa",
+    "label": "Kozacki kulisz z kurczakiem i prosem · Pokrój mięso z uda kurczaka w kostkę wielkości kęsa",
+    "dimensions": "800x533",
+    "assignments": [
+      {
+        "recipeId": "ua30-14",
+        "stepIndex": 0,
+        "deviceKind": "POT",
+        "match": "Pokrój mięso z uda kurczaka w kostkę wielkości kęsa. Opłucz proso na sicie gorącą wodą, aż woda będzie prawie klarowna; odsącz."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-14-2",
+    "path": "media/images/ua30-14-2.jpg",
+    "source": "https://klopotenko.com/kulish-z-kurkoyu-vid-yevgena-klopotenka/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "11E8D8278D443BC1C5CEC41E2D0B6E05F22B727C6F013C91A82B1DACA60AA540",
+    "usage": "Kozacki kulisz z kurczakiem i prosem · Rozgrzej olej w ciężkim garnku i smaż kurczaka przez 5 minut, mieszając, aż lekko się zrumieni",
+    "label": "Kozacki kulisz z kurczakiem i prosem · Rozgrzej olej w ciężkim garnku i smaż kurczaka przez 5 minut, mieszając, aż lekko się zrumieni",
+    "dimensions": "800x533",
+    "assignments": [
+      {
+        "recipeId": "ua30-14",
+        "stepIndex": 1,
+        "deviceKind": "POT",
+        "match": "Rozgrzej olej w ciężkim garnku i smaż kurczaka przez 5 minut, mieszając, aż lekko się zrumieni."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-14-3",
+    "path": "media/images/ua30-14-3.jpg",
+    "source": "https://klopotenko.com/kulish-z-kurkoyu-vid-yevgena-klopotenka/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "304643A5394EEA3A4ED6D8A92B85B94F2440F451CE1A342E9CC8230EC76568B2",
+    "usage": "Kozacki kulisz z kurczakiem i prosem · Pokrój cebulę i marchew w kostkę, czosnek posiekaj",
+    "label": "Kozacki kulisz z kurczakiem i prosem · Pokrój cebulę i marchew w kostkę, czosnek posiekaj",
+    "dimensions": "800x533",
+    "assignments": [
+      {
+        "recipeId": "ua30-14",
+        "stepIndex": 2,
+        "deviceKind": "POT",
+        "match": "Pokrój cebulę i marchew w kostkę, czosnek posiekaj. Dodaj warzywa do kurczaka i smaż razem 5 minut, aż cebula zmięknie."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-14-4",
+    "path": "media/images/ua30-14-4.jpg",
+    "source": "https://klopotenko.com/kulish-z-kurkoyu-vid-yevgena-klopotenka/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "801CEB82F8C0CCF34170D43E36E299E5C304478DEAC58963683648FD9C98D02A",
+    "usage": "Kozacki kulisz z kurczakiem i prosem · Wsyp odsączone proso, wlej bulion, dopraw solą i pieprzem",
+    "label": "Kozacki kulisz z kurczakiem i prosem · Wsyp odsączone proso, wlej bulion, dopraw solą i pieprzem",
+    "dimensions": "800x533",
+    "assignments": [
+      {
+        "recipeId": "ua30-14",
+        "stepIndex": 3,
+        "deviceKind": "POT",
+        "match": "Wsyp odsączone proso, wlej bulion, dopraw solą i pieprzem. Przykryj i gotuj na małym ogniu około 20 minut, mieszając raz lub dwa, aż ziarna zmiękną."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-14-5a",
+    "path": "media/images/ua30-14-5a.jpg",
+    "source": "https://klopotenko.com/kulish-z-kurkoyu-vid-yevgena-klopotenka/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "064EF2891A12264E052F9402694DA938B292877B928F0C954C5EED710169820D",
+    "usage": "Kozacki kulisz z kurczakiem i prosem · Wlej śmietankę, wymieszaj i gotuj jeszcze 3–5 minut, aż środek kurczaka osiągnie 74°C",
+    "label": "Kozacki kulisz z kurczakiem i prosem · Wlej śmietankę, wymieszaj i gotuj jeszcze 3–5 minut, aż środek kurczaka osiągnie 74°C",
+    "dimensions": "800x533",
+    "assignments": [
+      {
+        "recipeId": "ua30-14",
+        "stepIndex": 4,
+        "deviceKind": "POT",
+        "match": "Wlej śmietankę, wymieszaj i gotuj jeszcze 3–5 minut, aż środek kurczaka osiągnie 74°C. Zdejmij z ognia, odstaw na chwilę pod przykryciem i podawaj gorące."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-14-5",
+    "path": "media/images/ua30-14-5.jpg",
+    "source": "https://klopotenko.com/kulish-z-kurkoyu-vid-yevgena-klopotenka/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "E36C0453C6F609F0AACFEC8F877C88AE5994430ACBA168C9600669D0A23E0924",
+    "usage": "Kozacki kulisz z kurczakiem i prosem · gotowa potrawa",
+    "label": "Kozacki kulisz z kurczakiem i prosem · gotowa potrawa",
+    "dimensions": "1000x667",
+    "assignments": [
+      {
+        "recipeId": "ua30-14",
+        "stepIndex": 4,
+        "deviceKind": "POT",
+        "match": "Wlej śmietankę, wymieszaj i gotuj jeszcze 3–5 minut, aż środek kurczaka osiągnie 74°C. Zdejmij z ognia, odstaw na chwilę pod przykryciem i podawaj gorące."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-15-1",
+    "path": "media/images/ua30-15-1.jpg",
+    "source": "https://klopotenko.com/shpundra/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "A36C39ED80BB128CE5C3E669CFA1B7CFAC7F96C0D9D2F0B6ABE2FF83E4365C3D",
+    "usage": "Szpundra wieprzowa z burakami · Nagrzej piekarnik do 180°C",
+    "label": "Szpundra wieprzowa z burakami · Nagrzej piekarnik do 180°C",
+    "dimensions": "800x533",
+    "assignments": [
+      {
+        "recipeId": "ua30-15",
+        "stepIndex": 0,
+        "deviceKind": "OVEN",
+        "match": "Nagrzej piekarnik do 180°C. Pokrój łopatkę w kostkę 3 cm. Wymieszaj z musztardą, połową oleju, solą i pieprzem. Ułóż w naczyniu żaroodpornym z połową cebuli pokrojoną w piórka i rozgniecionym czosnkiem."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-15-1a",
+    "path": "media/images/ua30-15-1a.jpg",
+    "source": "https://klopotenko.com/shpundra/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "239BD55BFA139E7FBD6B2F4BE1060B3D1F91802BCDF14B5A22DE38EB09DE4FE9",
+    "usage": "Szpundra wieprzowa z burakami · Nagrzej piekarnik do 180°C",
+    "label": "Szpundra wieprzowa z burakami · Nagrzej piekarnik do 180°C",
+    "dimensions": "800x533",
+    "assignments": [
+      {
+        "recipeId": "ua30-15",
+        "stepIndex": 0,
+        "deviceKind": "OVEN",
+        "match": "Nagrzej piekarnik do 180°C. Pokrój łopatkę w kostkę 3 cm. Wymieszaj z musztardą, połową oleju, solą i pieprzem. Ułóż w naczyniu żaroodpornym z połową cebuli pokrojoną w piórka i rozgniecionym czosnkiem."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-15-2",
+    "path": "media/images/ua30-15-2.jpg",
+    "source": "https://klopotenko.com/shpundra/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "5DE0873C19EE31D629D52DA24E7478A22478175F9E15076762465D68115FFE85",
+    "usage": "Szpundra wieprzowa z burakami · Umyj buraki, zawiń w folię i piecz razem z mięsem w 180°C; mięso wyjmij po około 40 minutach, buraki dopiekaj do miękkości, łącznie około 60 minut",
+    "label": "Szpundra wieprzowa z burakami · Umyj buraki, zawiń w folię i piecz razem z mięsem w 180°C; mięso wyjmij po około 40 minutach, buraki dopiekaj do miękkości, łącznie około 60 minut",
+    "dimensions": "800x533",
+    "assignments": [
+      {
+        "recipeId": "ua30-15",
+        "stepIndex": 1,
+        "deviceKind": "OVEN",
+        "match": "Umyj buraki, zawiń w folię i piecz razem z mięsem w 180°C; mięso wyjmij po około 40 minutach, buraki dopiekaj do miękkości, łącznie około 60 minut. Ostudź buraki, obierz, pokrój w półplasterki i zalej octem z 50 ml wody na 10 minut."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-15-2a",
+    "path": "media/images/ua30-15-2a.jpg",
+    "source": "https://klopotenko.com/shpundra/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "9FE48F9D27F5FEC4B092AF0D512CB413204E7EAEC94AB960B20B8BC90107A2E9",
+    "usage": "Szpundra wieprzowa z burakami · Umyj buraki, zawiń w folię i piecz razem z mięsem w 180°C; mięso wyjmij po około 40 minutach, buraki dopiekaj do miękkości, łącznie około 60 minut",
+    "label": "Szpundra wieprzowa z burakami · Umyj buraki, zawiń w folię i piecz razem z mięsem w 180°C; mięso wyjmij po około 40 minutach, buraki dopiekaj do miękkości, łącznie około 60 minut",
+    "dimensions": "800x533",
+    "assignments": [
+      {
+        "recipeId": "ua30-15",
+        "stepIndex": 1,
+        "deviceKind": "OVEN",
+        "match": "Umyj buraki, zawiń w folię i piecz razem z mięsem w 180°C; mięso wyjmij po około 40 minutach, buraki dopiekaj do miękkości, łącznie około 60 minut. Ostudź buraki, obierz, pokrój w półplasterki i zalej octem z 50 ml wody na 10 minut."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-15-3",
+    "path": "media/images/ua30-15-3.jpg",
+    "source": "https://klopotenko.com/shpundra/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "D086220448313AC27867F3E8E4424A6ABBCE48453B90DA2522603752519586CB",
+    "usage": "Szpundra wieprzowa z burakami · Posiekaj pozostałą cebulę, smaż na reszcie oleju przez 5 minut",
+    "label": "Szpundra wieprzowa z burakami · Posiekaj pozostałą cebulę, smaż na reszcie oleju przez 5 minut",
+    "dimensions": "800x533",
+    "assignments": [
+      {
+        "recipeId": "ua30-15",
+        "stepIndex": 2,
+        "deviceKind": "OVEN",
+        "match": "Posiekaj pozostałą cebulę, smaż na reszcie oleju przez 5 minut. Dodaj masło, wsyp mąkę i mieszaj minutę. Dodaj starte pomidory, duś 5 minut i wmieszaj upieczone mięso z cebulą."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-15-3a",
+    "path": "media/images/ua30-15-3a.jpg",
+    "source": "https://klopotenko.com/shpundra/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "C82FED14E5221E364ED905483F6A91B9829913F4FB422B3904F8F8847C58C418",
+    "usage": "Szpundra wieprzowa z burakami · Posiekaj pozostałą cebulę, smaż na reszcie oleju przez 5 minut",
+    "label": "Szpundra wieprzowa z burakami · Posiekaj pozostałą cebulę, smaż na reszcie oleju przez 5 minut",
+    "dimensions": "800x533",
+    "assignments": [
+      {
+        "recipeId": "ua30-15",
+        "stepIndex": 2,
+        "deviceKind": "OVEN",
+        "match": "Posiekaj pozostałą cebulę, smaż na reszcie oleju przez 5 minut. Dodaj masło, wsyp mąkę i mieszaj minutę. Dodaj starte pomidory, duś 5 minut i wmieszaj upieczone mięso z cebulą."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-15-4a",
+    "path": "media/images/ua30-15-4a.jpg",
+    "source": "https://klopotenko.com/shpundra/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "933E2CC4170362AD064A710F94A679EDE3917C50CAA84411084F74058B853DBC",
+    "usage": "Szpundra wieprzowa z burakami · Dodaj odsączone buraki",
+    "label": "Szpundra wieprzowa z burakami · Dodaj odsączone buraki",
+    "dimensions": "800x533",
+    "assignments": [
+      {
+        "recipeId": "ua30-15",
+        "stepIndex": 3,
+        "deviceKind": "OVEN",
+        "match": "Dodaj odsączone buraki. Wymieszaj śmietanę z 50 ml wody i wlej na patelnię; duś razem 5–10 minut, aż mięso będzie miękkie. Podawaj z tartym chrzanem i tymiankiem."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-15-4",
+    "path": "media/images/ua30-15-4.jpg",
+    "source": "https://klopotenko.com/shpundra/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "EC6163E2EDC3F299C821D0D41A8FEFC53D508E045BF075928499057C8C07C8B5",
+    "usage": "Szpundra wieprzowa z burakami · gotowa potrawa",
+    "label": "Szpundra wieprzowa z burakami · gotowa potrawa",
+    "dimensions": "1000x667",
+    "assignments": [
+      {
+        "recipeId": "ua30-15",
+        "stepIndex": 3,
+        "deviceKind": "OVEN",
+        "match": "Dodaj odsączone buraki. Wymieszaj śmietanę z 50 ml wody i wlej na patelnię; duś razem 5–10 minut, aż mięso będzie miękkie. Podawaj z tartym chrzanem i tymiankiem."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-16-2",
+    "path": "media/images/ua30-16-2.jpg",
+    "source": "https://aniagotuje.pl/przepis/devolay",
+    "author": "AniaGotuje.pl",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "FACA4DEB76AB944D7E00A7B8A9FF4C3ECD0BEC5C3D2BCD846A787E36F85EBF68",
+    "usage": "Kruczenyki wieprzowe z koperkiem i słoniną · Zmiksuj słoninę z czosnkiem, koperkiem i tymiankiem na gęstą pastę",
+    "label": "Kruczenyki wieprzowe z koperkiem i słoniną · Zmiksuj słoninę z czosnkiem, koperkiem i tymiankiem na gęstą pastę",
+    "dimensions": "876x1100",
+    "assignments": [
+      {
+        "recipeId": "ua30-16",
+        "stepIndex": 1,
+        "deviceKind": "OVEN",
+        "match": "Zmiksuj słoninę z czosnkiem, koperkiem i tymiankiem na gęstą pastę. Nałóż po łyżeczce farszu na każdy plaster mięsa."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-16-2a",
+    "path": "media/images/ua30-16-2a.jpg",
+    "source": "https://aniagotuje.pl/przepis/devolay",
+    "author": "AniaGotuje.pl",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "550B78B5464C81628BAD2C9236E4C5696D691553BDD55BA06F97789FA08BD140",
+    "usage": "Kruczenyki wieprzowe z koperkiem i słoniną · Zmiksuj słoninę z czosnkiem, koperkiem i tymiankiem na gęstą pastę",
+    "label": "Kruczenyki wieprzowe z koperkiem i słoniną · Zmiksuj słoninę z czosnkiem, koperkiem i tymiankiem na gęstą pastę",
+    "dimensions": "811x1100",
+    "assignments": [
+      {
+        "recipeId": "ua30-16",
+        "stepIndex": 1,
+        "deviceKind": "OVEN",
+        "match": "Zmiksuj słoninę z czosnkiem, koperkiem i tymiankiem na gęstą pastę. Nałóż po łyżeczce farszu na każdy plaster mięsa."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-16-3",
+    "path": "media/images/ua30-16-3.jpg",
+    "source": "https://aniagotuje.pl/przepis/devolay",
+    "author": "AniaGotuje.pl",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "0455110C6A6F37DB3D30CF8483C7DFA7B472B66EDB9DB5906056B8BD5AC9D5F8",
+    "usage": "Kruczenyki wieprzowe z koperkiem i słoniną · Zwiń ciasno mięso wokół farszu, podwiń boki i zabezpiecz wykałaczką",
+    "label": "Kruczenyki wieprzowe z koperkiem i słoniną · Zwiń ciasno mięso wokół farszu, podwiń boki i zabezpiecz wykałaczką",
+    "dimensions": "852x1100",
+    "assignments": [
+      {
+        "recipeId": "ua30-16",
+        "stepIndex": 2,
+        "deviceKind": "OVEN",
+        "match": "Zwiń ciasno mięso wokół farszu, podwiń boki i zabezpiecz wykałaczką. Nagrzej piekarnik do 180°C. Roztrzep jajko."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-16-4",
+    "path": "media/images/ua30-16-4.jpg",
+    "source": "https://aniagotuje.pl/przepis/devolay",
+    "author": "AniaGotuje.pl",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "CD9511BBE2847B321B4C2C2088B2B930A5F9DB9CCD1C8DD3F9943D7EF05DBAC9",
+    "usage": "Kruczenyki wieprzowe z koperkiem i słoniną · Obtocz roladki kolejno w mące, jajku i kaszy mannie",
+    "label": "Kruczenyki wieprzowe z koperkiem i słoniną · Obtocz roladki kolejno w mące, jajku i kaszy mannie",
+    "dimensions": "708x1100",
+    "assignments": [
+      {
+        "recipeId": "ua30-16",
+        "stepIndex": 3,
+        "deviceKind": "OVEN",
+        "match": "Obtocz roladki kolejno w mące, jajku i kaszy mannie. Obsmaż na rozgrzanym oleju, obracając, aż będą złote ze wszystkich stron, około 6–8 minut."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-16-4a",
+    "path": "media/images/ua30-16-4a.jpg",
+    "source": "https://aniagotuje.pl/przepis/devolay",
+    "author": "AniaGotuje.pl",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "325B73B253C979C32AB0DA0083C79C99FA0159BEB98A1789F5C6BB89DCE9CE80",
+    "usage": "Kruczenyki wieprzowe z koperkiem i słoniną · Obtocz roladki kolejno w mące, jajku i kaszy mannie",
+    "label": "Kruczenyki wieprzowe z koperkiem i słoniną · Obtocz roladki kolejno w mące, jajku i kaszy mannie",
+    "dimensions": "887x1100",
+    "assignments": [
+      {
+        "recipeId": "ua30-16",
+        "stepIndex": 3,
+        "deviceKind": "OVEN",
+        "match": "Obtocz roladki kolejno w mące, jajku i kaszy mannie. Obsmaż na rozgrzanym oleju, obracając, aż będą złote ze wszystkich stron, około 6–8 minut."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-16-5",
+    "path": "media/images/ua30-16-5.jpg",
+    "source": "https://klopotenko.com/iz-salom-i-chasnykom-smachnyj-i-prostyj-reczept-kruchenykiv-iz-zolotystoyu-skorynkoyu/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "4955789F713F09082FEC95B13973E16285489443649526F76A83402EFC4CECE5",
+    "usage": "Kruczenyki wieprzowe z koperkiem i słoniną · gotowa potrawa",
+    "label": "Kruczenyki wieprzowe z koperkiem i słoniną · gotowa potrawa",
+    "dimensions": "1000x667",
+    "assignments": [
+      {
+        "recipeId": "ua30-16",
+        "stepIndex": 4,
+        "deviceKind": "OVEN",
+        "match": "Przenieś do naczynia lub na blachę i dopiekaj w 180°C około 15 minut, aż nadzienie osiągnie 74°C. Usuń wykałaczki i podawaj gorące."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-17-1",
+    "path": "media/images/ua30-17-1.jpg",
+    "source": "https://klopotenko.com/spravzhni-poltavski-galushky-vid-inny-popershnyuk/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "1BC624018062FFCA9BCDCB7A431C87D355C1A3E9FFAB83032936BB09EBF85B5D",
+    "usage": "Hałuszki połtawskie z rwanym kurczakiem · Natrzyj mięso z uda kurczaka musztardą, suszonym czosnkiem i przyprawą",
+    "label": "Hałuszki połtawskie z rwanym kurczakiem · Natrzyj mięso z uda kurczaka musztardą, suszonym czosnkiem i przyprawą",
+    "dimensions": "800x533",
+    "assignments": [
+      {
+        "recipeId": "ua30-17",
+        "stepIndex": 0,
+        "deviceKind": "OVEN",
+        "match": "Natrzyj mięso z uda kurczaka musztardą, suszonym czosnkiem i przyprawą. Ułóż w natłuszczonym naczyniu, przykryj folią i piecz w piekarniku nagrzanym do 160°C około 90 minut, aż będzie miękkie i osiągnie 74°C w środku."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-17-2",
+    "path": "media/images/ua30-17-2.jpg",
+    "source": "https://klopotenko.com/spravzhni-poltavski-galushky-vid-inny-popershnyuk/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "7B13E2AA5F31DDAC6666BFEBE83F878505F47E5C17D1399114E73235113BC412",
+    "usage": "Hałuszki połtawskie z rwanym kurczakiem · Wymieszaj mąkę, suche drożdże, cukier i sól",
+    "label": "Hałuszki połtawskie z rwanym kurczakiem · Wymieszaj mąkę, suche drożdże, cukier i sól",
+    "dimensions": "800x533",
+    "assignments": [
+      {
+        "recipeId": "ua30-17",
+        "stepIndex": 1,
+        "deviceKind": "OVEN",
+        "match": "Wymieszaj mąkę, suche drożdże, cukier i sól. Wlej ciepłą wodę, dodaj 10 ml oleju i wyrabiaj 7–8 minut na sprężyste ciasto."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-17-3",
+    "path": "media/images/ua30-17-3.jpg",
+    "source": "https://klopotenko.com/spravzhni-poltavski-galushky-vid-inny-popershnyuk/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "DB23C6605991E5FE31E5D17F802487654EB625BBB700EDB905B45CCC37944069",
+    "usage": "Hałuszki połtawskie z rwanym kurczakiem · Przykryj ciasto i odstaw w ciepłe miejsce na 30 minut",
+    "label": "Hałuszki połtawskie z rwanym kurczakiem · Przykryj ciasto i odstaw w ciepłe miejsce na 30 minut",
+    "dimensions": "800x533",
+    "assignments": [
+      {
+        "recipeId": "ua30-17",
+        "stepIndex": 2,
+        "deviceKind": "OVEN",
+        "match": "Przykryj ciasto i odstaw w ciepłe miejsce na 30 minut. Podziel na kawałki wielkości mandarynki, uformuj kulki i posmaruj wierzchy resztą oleju."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-17-3a",
+    "path": "media/images/ua30-17-3a.jpg",
+    "source": "https://klopotenko.com/spravzhni-poltavski-galushky-vid-inny-popershnyuk/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "08821461FCC691F8F186548A0E4A2881BBD71676DC336ADE2544EDAFD76BCB83",
+    "usage": "Hałuszki połtawskie z rwanym kurczakiem · Przykryj ciasto i odstaw w ciepłe miejsce na 30 minut",
+    "label": "Hałuszki połtawskie z rwanym kurczakiem · Przykryj ciasto i odstaw w ciepłe miejsce na 30 minut",
+    "dimensions": "800x533",
+    "assignments": [
+      {
+        "recipeId": "ua30-17",
+        "stepIndex": 2,
+        "deviceKind": "OVEN",
+        "match": "Przykryj ciasto i odstaw w ciepłe miejsce na 30 minut. Podziel na kawałki wielkości mandarynki, uformuj kulki i posmaruj wierzchy resztą oleju."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-17-4",
+    "path": "media/images/ua30-17-4.jpg",
+    "source": "https://klopotenko.com/spravzhni-poltavski-galushky-vid-inny-popershnyuk/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "D8C75895617C90ADDE266BD21A497B6668F35956D173BA587AB8DB16C139EAF6",
+    "usage": "Hałuszki połtawskie z rwanym kurczakiem · Ułóż kulki w parowarze z odstępem",
+    "label": "Hałuszki połtawskie z rwanym kurczakiem · Ułóż kulki w parowarze z odstępem",
+    "dimensions": "800x533",
+    "assignments": [
+      {
+        "recipeId": "ua30-17",
+        "stepIndex": 3,
+        "deviceKind": "OVEN",
+        "match": "Ułóż kulki w parowarze z odstępem. Gotuj na parze 15 minut, nie podnosząc pokrywki w trakcie."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-17-5a",
+    "path": "media/images/ua30-17-5a.jpg",
+    "source": "https://klopotenko.com/spravzhni-poltavski-galushky-vid-inny-popershnyuk/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "57321C7C4EDB1716356A93223A0199F4744B294788DDEF30ADB7D1FC46ED28F1",
+    "usage": "Hałuszki połtawskie z rwanym kurczakiem · Rozdziel miękkie mięso na włókna widelcami",
+    "label": "Hałuszki połtawskie z rwanym kurczakiem · Rozdziel miękkie mięso na włókna widelcami",
+    "dimensions": "800x533",
+    "assignments": [
+      {
+        "recipeId": "ua30-17",
+        "stepIndex": 4,
+        "deviceKind": "OVEN",
+        "match": "Rozdziel miękkie mięso na włókna widelcami. Podawaj je obok ciepłych hałuszek, ze śmietaną."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-17-5",
+    "path": "media/images/ua30-17-5.jpg",
+    "source": "https://klopotenko.com/spravzhni-poltavski-galushky-vid-inny-popershnyuk/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "70CD887089076632BBB85B511198EDD7A1CAFF379DFE282177B2D884F3C35A21",
+    "usage": "Hałuszki połtawskie z rwanym kurczakiem · gotowa potrawa",
+    "label": "Hałuszki połtawskie z rwanym kurczakiem · gotowa potrawa",
+    "dimensions": "1000x600",
+    "assignments": [
+      {
+        "recipeId": "ua30-17",
+        "stepIndex": 4,
+        "deviceKind": "OVEN",
+        "match": "Rozdziel miękkie mięso na włókna widelcami. Podawaj je obok ciepłych hałuszek, ze śmietaną."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-18-1",
+    "path": "media/images/ua30-18-1.jpg",
+    "source": "https://aniagotuje.pl/przepis/gulasz-wieprzowy",
+    "author": "AniaGotuje.pl",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "E868BC0C0CB732B7FC28FFDD3F2DBA42046C608EF7D66430B785D1E9847A982E",
+    "usage": "Ukraińska pieczeń z ziemniakami i karkówką · Rozgrzej piekarnik do 180°C",
+    "label": "Ukraińska pieczeń z ziemniakami i karkówką · Rozgrzej piekarnik do 180°C",
+    "dimensions": "833x1100",
+    "assignments": [
+      {
+        "recipeId": "ua30-18",
+        "stepIndex": 0,
+        "deviceKind": "OVEN",
+        "match": "Rozgrzej piekarnik do 180°C. Pokrój karkówkę w duże kawałki, ziemniaki na połówki lub ćwiartki, seler w kostkę, marchew w krążki, cebulę w piórka."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-18-2",
+    "path": "media/images/ua30-18-2.jpg",
+    "source": "https://aniagotuje.pl/przepis/gulasz-wieprzowy",
+    "author": "AniaGotuje.pl",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "3AD5BB6DD939E17923BDE4B3B7E5DC16561F800F27B107A5EEB1023540CAFE18",
+    "usage": "Ukraińska pieczeń z ziemniakami i karkówką · Rozgrzej olej w żaroodpornym garnku",
+    "label": "Ukraińska pieczeń z ziemniakami i karkówką · Rozgrzej olej w żaroodpornym garnku",
+    "dimensions": "837x1100",
+    "assignments": [
+      {
+        "recipeId": "ua30-18",
+        "stepIndex": 1,
+        "deviceKind": "OVEN",
+        "match": "Rozgrzej olej w żaroodpornym garnku. Obsmaż mięso ze wszystkich stron do zrumienienia, około 8–10 minut; przełóż na talerz."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-18-3a",
+    "path": "media/images/ua30-18-3a.jpg",
+    "source": "https://aniagotuje.pl/przepis/gulasz-wieprzowy",
+    "author": "AniaGotuje.pl",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "0CB083A5DDFAB0866AB2D49F042DA370A9E59B74D37EC61EFAA281D187A7210F",
+    "usage": "Ukraińska pieczeń z ziemniakami i karkówką · Pokrój słoninę w kostkę i wytop ją na patelni",
+    "label": "Ukraińska pieczeń z ziemniakami i karkówką · Pokrój słoninę w kostkę i wytop ją na patelni",
+    "dimensions": "828x1100",
+    "assignments": [
+      {
+        "recipeId": "ua30-18",
+        "stepIndex": 2,
+        "deviceKind": "OVEN",
+        "match": "Pokrój słoninę w kostkę i wytop ją na patelni. Dodaj cebulę, marchew i seler, smaż 6–8 minut, aż zmiękną. Włóż mięso z powrotem do garnka i dodaj warzywa ze słoniną."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-18-4",
+    "path": "media/images/ua30-18-4.jpg",
+    "source": "https://aniagotuje.pl/przepis/kapusniak",
+    "author": "AniaGotuje.pl",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "574DA5F7D1B41F450537CC31819A3B5A9C0BD61CD8B41E03579076377F63D7EA",
+    "usage": "Ukraińska pieczeń z ziemniakami i karkówką · Dodaj ziemniaki, sól, pieprz i 500 ml wody",
+    "label": "Ukraińska pieczeń z ziemniakami i karkówką · Dodaj ziemniaki, sól, pieprz i 500 ml wody",
+    "dimensions": "858x1100",
+    "assignments": [
+      {
+        "recipeId": "ua30-18",
+        "stepIndex": 3,
+        "deviceKind": "OVEN",
+        "match": "Dodaj ziemniaki, sól, pieprz i 500 ml wody. Przykryj i piecz 40 minut."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-18-5",
+    "path": "media/images/ua30-18-5.jpg",
+    "source": "https://klopotenko.com/gotuyemo-v-kazanku-reczept-pecheni-zi-svynynoyu-ta-salom/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "25513602CB6D607616E71DBF6B699E45995C3D3A9F61929A4457CB33CD8F6BF7",
+    "usage": "Ukraińska pieczeń z ziemniakami i karkówką · gotowa potrawa",
+    "label": "Ukraińska pieczeń z ziemniakami i karkówką · gotowa potrawa",
+    "dimensions": "1000x667",
+    "assignments": [
+      {
+        "recipeId": "ua30-18",
+        "stepIndex": 4,
+        "deviceKind": "OVEN",
+        "match": "Wymieszaj czerwone wino z koncentratem pomidorowym. Wlej do garnka bez mieszania warstw i piecz pod przykryciem dalsze 30 minut, aż mięso będzie miękkie. Posyp natką i podawaj."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-19-1",
+    "path": "media/images/ua30-19-1.jpg",
+    "source": "https://aniagotuje.pl/przepis/kotlety-z-kaszy-gryczanej",
+    "author": "AniaGotuje.pl",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "9D82BFF22D6C770FC52E4152BC7A8E387CD419EDD961751F3FE4C3E8DECCC990",
+    "usage": "Hreczanyki z kurczakiem w sosie pomidorowym · Przepłucz kaszę, zalej 250 ml wody, lekko posól i gotuj pod przykryciem około 15 minut",
+    "label": "Hreczanyki z kurczakiem w sosie pomidorowym · Przepłucz kaszę, zalej 250 ml wody, lekko posól i gotuj pod przykryciem około 15 minut",
+    "dimensions": "830x1100",
+    "assignments": [
+      {
+        "recipeId": "ua30-19",
+        "stepIndex": 0,
+        "deviceKind": "PAN",
+        "match": "Przepłucz kaszę, zalej 250 ml wody, lekko posól i gotuj pod przykryciem około 15 minut. Odstaw do całkowitego przestudzenia."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-19-2",
+    "path": "media/images/ua30-19-2.jpg",
+    "source": "https://aniagotuje.pl/przepis/kotlety-z-kaszy-gryczanej",
+    "author": "AniaGotuje.pl",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "4A2031F3E57F1DAD85699EB1AD7C3ADFD522748CD8C9BE6D7C65D6C0B8F806F2",
+    "usage": "Hreczanyki z kurczakiem w sosie pomidorowym · Drobno posiekaj słoninę",
+    "label": "Hreczanyki z kurczakiem w sosie pomidorowym · Drobno posiekaj słoninę",
+    "dimensions": "843x1100",
+    "assignments": [
+      {
+        "recipeId": "ua30-19",
+        "stepIndex": 1,
+        "deviceKind": "PAN",
+        "match": "Drobno posiekaj słoninę. Połącz ją z ostudzoną kaszą, mięsem mielonym, jajkami, solą i pieprzem. Uformuj małe, płaskie kotleciki i obtocz w kaszy mannie."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-19-2a",
+    "path": "media/images/ua30-19-2a.jpg",
+    "source": "https://aniagotuje.pl/przepis/kotlety-z-kaszy-gryczanej",
+    "author": "AniaGotuje.pl",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "DEA0C9CFA337A9B0AE3D73467FB8DC5A67D2A14F7E7EBFB66F368C091D90AD28",
+    "usage": "Hreczanyki z kurczakiem w sosie pomidorowym · Drobno posiekaj słoninę",
+    "label": "Hreczanyki z kurczakiem w sosie pomidorowym · Drobno posiekaj słoninę",
+    "dimensions": "820x1100",
+    "assignments": [
+      {
+        "recipeId": "ua30-19",
+        "stepIndex": 1,
+        "deviceKind": "PAN",
+        "match": "Drobno posiekaj słoninę. Połącz ją z ostudzoną kaszą, mięsem mielonym, jajkami, solą i pieprzem. Uformuj małe, płaskie kotleciki i obtocz w kaszy mannie."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-19-3",
+    "path": "media/images/ua30-19-3.jpg",
+    "source": "https://aniagotuje.pl/przepis/kotlety-z-kaszy-gryczanej",
+    "author": "AniaGotuje.pl",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "6980D08F5AAC47C91E419661F6D05EC374674B355D2D814E7D71FD19786A511A",
+    "usage": "Hreczanyki z kurczakiem w sosie pomidorowym · Smaż hreczanyki na rozgrzanym oleju po 3–4 minuty z każdej strony, aż będą rumiane",
+    "label": "Hreczanyki z kurczakiem w sosie pomidorowym · Smaż hreczanyki na rozgrzanym oleju po 3–4 minuty z każdej strony, aż będą rumiane",
+    "dimensions": "874x1100",
+    "assignments": [
+      {
+        "recipeId": "ua30-19",
+        "stepIndex": 2,
+        "deviceKind": "PAN",
+        "match": "Smaż hreczanyki na rozgrzanym oleju po 3–4 minuty z każdej strony, aż będą rumiane. Przełóż na talerz."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-19-4",
+    "path": "media/images/ua30-19-4.jpg",
+    "source": "https://klopotenko.com/oruginalni-grechanyky-z-tomatnym-sousom/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "5A9F05155F8ABADEFD9490E66D31445D5398C31CA05FF6F0523976558DC2BEFB",
+    "usage": "Hreczanyki z kurczakiem w sosie pomidorowym · gotowa potrawa",
+    "label": "Hreczanyki z kurczakiem w sosie pomidorowym · gotowa potrawa",
+    "dimensions": "768x512",
+    "assignments": [
+      {
+        "recipeId": "ua30-19",
+        "stepIndex": 3,
+        "deviceKind": "PAN",
+        "match": "Na patelni wymieszaj koncentrat z 200 ml wody. Dodaj starte jabłko, posiekany czosnek i chili, cukier, kawę i sól. Gotuj 5 minut. Włóż kotleciki i duś pod przykryciem 7–10 minut, aż środek osiągnie 74°C."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-20-4",
+    "path": "media/images/ua30-20-4.jpg",
+    "source": "https://klopotenko.com/na-kuryachomu-buljoni-legkyj-sup-z-galushkamy-vid-yevgena-klopotenka/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "14BBE2077746131DC328E408BB5526E54F5AE4EEBFDD15036ACC300F01CC7A57",
+    "usage": "Zupa drobiowa z hałuszkami · gotowa potrawa",
+    "label": "Zupa drobiowa z hałuszkami · gotowa potrawa",
+    "dimensions": "1000x667",
+    "assignments": [
+      {
+        "recipeId": "ua30-20",
+        "stepIndex": 3,
+        "deviceKind": "POT",
+        "match": "Małą łyżeczką odrywaj porcje ciasta i zsuwaj do lekko gotującej się zupy. Gotuj 5 minut, aż hałuszki wypłyną i będą ugotowane. Posyp natką i podawaj."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-21-1",
+    "path": "media/images/ua30-21-1.jpg",
+    "source": "https://klopotenko.com/kutya-z-pshenitsi/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "29094A145AFC5C339C34E2B5FA045E4D40DFD3B13C151D2787CD3D7050417D22",
+    "usage": "Kutia pszenna z makiem, miodem i orzechami · Przepłucz 300 g pszenicy",
+    "label": "Kutia pszenna z makiem, miodem i orzechami · Przepłucz 300 g pszenicy",
+    "dimensions": "800x600",
+    "assignments": [
+      {
+        "recipeId": "ua30-21",
+        "stepIndex": 0,
+        "deviceKind": "POT",
+        "match": "Przepłucz 300 g pszenicy. Zalej w garnku 1 l wody, zagotuj i gotuj na małym ogniu 40–50 minut, aż ziarna będą miękkie, ale zachowają kształt. Odcedź, jeśli pozostała woda, i ostudź."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-21-2",
+    "path": "media/images/ua30-21-2.jpg",
+    "source": "https://klopotenko.com/kutya-z-pshenitsi/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "EFC5BB7CE9FD12C22B7232897F2E0EB3DCA827EE67614A9DF5C0958B3415A168",
+    "usage": "Kutia pszenna z makiem, miodem i orzechami · Zalej 100 g maku wrzątkiem na 20 minut",
+    "label": "Kutia pszenna z makiem, miodem i orzechami · Zalej 100 g maku wrzątkiem na 20 minut",
+    "dimensions": "800x600",
+    "assignments": [
+      {
+        "recipeId": "ua30-21",
+        "stepIndex": 1,
+        "deviceKind": "POT",
+        "match": "Zalej 100 g maku wrzątkiem na 20 minut. Odcedź dokładnie i utrzyj w malakserze lub moździerzu, aż puści mleczko. Dodaj do przestudzonej pszenicy."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-21-3",
+    "path": "media/images/ua30-21-3.jpg",
+    "source": "https://klopotenko.com/kutya-z-pshenitsi/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "D8EE3B96A8389F607FD3B508F047ED53281BAD34198D60626E5361CFD3F5C9A0",
+    "usage": "Kutia pszenna z makiem, miodem i orzechami · Posiekaj orzechy",
+    "label": "Kutia pszenna z makiem, miodem i orzechami · Posiekaj orzechy",
+    "dimensions": "800x600",
+    "assignments": [
+      {
+        "recipeId": "ua30-21",
+        "stepIndex": 2,
+        "deviceKind": "POT",
+        "match": "Posiekaj orzechy. Zalej rodzynki i morele gorącą wodą na 5 minut. Odsącz i pokrój morele. Umyj cytrynę, zetrzyj żółtą część skórki i wyciśnij sok. Drobno posiekaj imbir."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-21-3a",
+    "path": "media/images/ua30-21-3a.jpg",
+    "source": "https://klopotenko.com/kutya-z-pshenitsi/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "502E884F9CE11AE68A929AA7C2C3947601A7CE75DC5FDB28EE102F6102A8EF7E",
+    "usage": "Kutia pszenna z makiem, miodem i orzechami · Posiekaj orzechy",
+    "label": "Kutia pszenna z makiem, miodem i orzechami · Posiekaj orzechy",
+    "dimensions": "800x600",
+    "assignments": [
+      {
+        "recipeId": "ua30-21",
+        "stepIndex": 2,
+        "deviceKind": "POT",
+        "match": "Posiekaj orzechy. Zalej rodzynki i morele gorącą wodą na 5 minut. Odsącz i pokrój morele. Umyj cytrynę, zetrzyj żółtą część skórki i wyciśnij sok. Drobno posiekaj imbir."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-21-4a",
+    "path": "media/images/ua30-21-4a.jpg",
+    "source": "https://klopotenko.com/kutya-z-pshenitsi/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "51722A700DC37746E1F9D72C00AB688D4B3FCA33ED98A1B7C6862F4F93DDF21D",
+    "usage": "Kutia pszenna z makiem, miodem i orzechami · Wymieszaj wystudzoną pszenicę z makiem, dodaj bakalie, orzechy, imbir, skórkę i sok z cytryny",
+    "label": "Kutia pszenna z makiem, miodem i orzechami · Wymieszaj wystudzoną pszenicę z makiem, dodaj bakalie, orzechy, imbir, skórkę i sok z cytryny",
+    "dimensions": "800x600",
+    "assignments": [
+      {
+        "recipeId": "ua30-21",
+        "stepIndex": 3,
+        "deviceKind": "POT",
+        "match": "Wymieszaj wystudzoną pszenicę z makiem, dodaj bakalie, orzechy, imbir, skórkę i sok z cytryny. Dodaj miód do smaku i odstaw na 30 minut."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-21-4",
+    "path": "media/images/ua30-21-4.jpg",
+    "source": "https://klopotenko.com/kutya-z-pshenitsi/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "F8FF7BE455980B1DBEC8512433A9393EC56B91243AD290B58E82FB71FACF5897",
+    "usage": "Kutia pszenna z makiem, miodem i orzechami · gotowa potrawa",
+    "label": "Kutia pszenna z makiem, miodem i orzechami · gotowa potrawa",
+    "dimensions": "1000x667",
+    "assignments": [
+      {
+        "recipeId": "ua30-21",
+        "stepIndex": 3,
+        "deviceKind": "POT",
+        "match": "Wymieszaj wystudzoną pszenicę z makiem, dodaj bakalie, orzechy, imbir, skórkę i sok z cytryny. Dodaj miód do smaku i odstaw na 30 minut."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-22-1",
+    "path": "media/images/ua30-22-1.jpg",
+    "source": "https://aniagotuje.pl/przepis/kompot-z-suszu",
+    "author": "AniaGotuje.pl",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "A28EF8E052CEA6C818AF02D6A33AA77A51841DF119F613820CC20DFCD932F35A",
+    "usage": "Uzwar z suszonych owoców i miodu · Wsyp 350 g suszonych jabłek, gruszek, śliwek i moreli do durszlaka, dokładnie wypłucz pod zimną wodą",
+    "label": "Uzwar z suszonych owoców i miodu · Wsyp 350 g suszonych jabłek, gruszek, śliwek i moreli do durszlaka, dokładnie wypłucz pod zimną wodą",
+    "dimensions": "835x1100",
+    "assignments": [
+      {
+        "recipeId": "ua30-22",
+        "stepIndex": 0,
+        "deviceKind": "POT",
+        "match": "Wsyp 350 g suszonych jabłek, gruszek, śliwek i moreli do durszlaka, dokładnie wypłucz pod zimną wodą."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-22-2",
+    "path": "media/images/ua30-22-2.jpg",
+    "source": "https://aniagotuje.pl/przepis/kompot-z-suszu",
+    "author": "AniaGotuje.pl",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "46940B16BB427EBD02CA6C6CC57C0A3C9BB6AA2620FA4B0BCB153712C20BFDDB",
+    "usage": "Uzwar z suszonych owoców i miodu · Przełóż owoce do garnka, zalej 3 l wody i zagotuj",
+    "label": "Uzwar z suszonych owoców i miodu · Przełóż owoce do garnka, zalej 3 l wody i zagotuj",
+    "dimensions": "750x1100",
+    "assignments": [
+      {
+        "recipeId": "ua30-22",
+        "stepIndex": 1,
+        "deviceKind": "POT",
+        "match": "Przełóż owoce do garnka, zalej 3 l wody i zagotuj. Zmniejsz ogień, przykryj i gotuj łagodnie przez 30 minut."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-22-2a",
+    "path": "media/images/ua30-22-2a.jpg",
+    "source": "https://aniagotuje.pl/przepis/kompot-z-suszu",
+    "author": "AniaGotuje.pl",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "ED0FD8EA14C4C926828405C64B2F2C91D134E540329F675D09638E027A66613B",
+    "usage": "Uzwar z suszonych owoców i miodu · Przełóż owoce do garnka, zalej 3 l wody i zagotuj",
+    "label": "Uzwar z suszonych owoców i miodu · Przełóż owoce do garnka, zalej 3 l wody i zagotuj",
+    "dimensions": "715x1100",
+    "assignments": [
+      {
+        "recipeId": "ua30-22",
+        "stepIndex": 1,
+        "deviceKind": "POT",
+        "match": "Przełóż owoce do garnka, zalej 3 l wody i zagotuj. Zmniejsz ogień, przykryj i gotuj łagodnie przez 30 minut."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-22-3",
+    "path": "media/images/ua30-22-3.jpg",
+    "source": "https://aniagotuje.pl/przepis/kompot-z-suszu",
+    "author": "AniaGotuje.pl",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "94005578FC41663E56E76F4833D6B21CCE9942282809ECD56E0836D5D616105F",
+    "usage": "Uzwar z suszonych owoców i miodu · Wyłącz palnik, dodaj goździki i mak",
+    "label": "Uzwar z suszonych owoców i miodu · Wyłącz palnik, dodaj goździki i mak",
+    "dimensions": "887x1100",
+    "assignments": [
+      {
+        "recipeId": "ua30-22",
+        "stepIndex": 2,
+        "deviceKind": "POT",
+        "match": "Wyłącz palnik, dodaj goździki i mak. Przykryj i zostaw do naciągnięcia na 30 minut. Wyjmij goździki."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-22-4",
+    "path": "media/images/ua30-22-4.jpg",
+    "source": "https://klopotenko.com/uzvar-iz-suhofruktiv-reczept-tradyczijnogo-ukrayinskogo-napoyu/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "2998A8E39BE9A98BEFE94DED9DB8F4BFE10F011D4AA8107BC5B597C6FA6B83CF",
+    "usage": "Uzwar z suszonych owoców i miodu · gotowa potrawa",
+    "label": "Uzwar z suszonych owoców i miodu · gotowa potrawa",
+    "dimensions": "1000x667",
+    "assignments": [
+      {
+        "recipeId": "ua30-22",
+        "stepIndex": 3,
+        "deviceKind": "POT",
+        "match": "Do letniego napoju dodaj miód i wymieszaj. Wystudź, schłódź w lodówce i podawaj z owocami."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-23-4",
+    "path": "media/images/ua30-23-4.jpg",
+    "source": "https://klopotenko.com/en/lviv-cheesecake-2/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "E12C2DEE0A76EAF72842B527CABA16F1F1AB26DD58C78E2954B9D1D59289AF54",
+    "usage": "Lwowski sernik z ziemniakami i rodzynkami · gotowa potrawa",
+    "label": "Lwowski sernik z ziemniakami i rodzynkami · gotowa potrawa",
+    "dimensions": "1000x667",
+    "assignments": [
+      {
+        "recipeId": "ua30-23",
+        "stepIndex": 3,
+        "deviceKind": "OVEN",
+        "match": "Piecz w 180°C około 60 minut, aż brzegi się zetną, a środek będzie lekko sprężysty. Wystudź. Rozpuść czekoladę ze śmietanką w kąpieli wodnej i polej sernik."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-24-1",
+    "path": "media/images/ua30-24-1.jpg",
+    "source": "https://klopotenko.com/symvol-ukrayinskoyi-stolyczi-yak-prygotuvaty-kyyivskyj-tort-v-domashnih-umovah/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "810D025A4795CD74F7429710E13DC413BE85FE89751FF050B1A25D90779DF9ED",
+    "usage": "Tort kijowski z bezą orzechową · Nagrzej piekarnik do 120°C",
+    "label": "Tort kijowski z bezą orzechową · Nagrzej piekarnik do 120°C",
+    "dimensions": "800x533",
+    "assignments": [
+      {
+        "recipeId": "ua30-24",
+        "stepIndex": 0,
+        "deviceKind": "OVEN",
+        "match": "Nagrzej piekarnik do 120°C. Praż orzechy laskowe na suchej patelni przez 5 minut, ostudź i posiekaj. Jedną trzecią zostaw do dekoracji. Na papierze do pieczenia odrysuj dwa koła o średnicy 20 cm."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-24-2",
+    "path": "media/images/ua30-24-2.jpg",
+    "source": "https://klopotenko.com/symvol-ukrayinskoyi-stolyczi-yak-prygotuvaty-kyyivskyj-tort-v-domashnih-umovah/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "01BF445892E4B5E3DB2C841A20652898D85D2B68C3833DB779FC3A7447C76332",
+    "usage": "Tort kijowski z bezą orzechową · Ubij białka na sztywno, stopniowo dodając cukier puder",
+    "label": "Tort kijowski z bezą orzechową · Ubij białka na sztywno, stopniowo dodając cukier puder",
+    "dimensions": "800x533",
+    "assignments": [
+      {
+        "recipeId": "ua30-24",
+        "stepIndex": 1,
+        "deviceKind": "OVEN",
+        "match": "Ubij białka na sztywno, stopniowo dodając cukier puder. Wmieszaj zwykły cukier, orzechy do bezy i mąkę."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-24-2a",
+    "path": "media/images/ua30-24-2a.jpg",
+    "source": "https://klopotenko.com/symvol-ukrayinskoyi-stolyczi-yak-prygotuvaty-kyyivskyj-tort-v-domashnih-umovah/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "228C833127068DD52035263827373C559E453B197243AC7E99EF7F7771F043F2",
+    "usage": "Tort kijowski z bezą orzechową · Ubij białka na sztywno, stopniowo dodając cukier puder",
+    "label": "Tort kijowski z bezą orzechową · Ubij białka na sztywno, stopniowo dodając cukier puder",
+    "dimensions": "800x533",
+    "assignments": [
+      {
+        "recipeId": "ua30-24",
+        "stepIndex": 1,
+        "deviceKind": "OVEN",
+        "match": "Ubij białka na sztywno, stopniowo dodając cukier puder. Wmieszaj zwykły cukier, orzechy do bezy i mąkę."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-24-3",
+    "path": "media/images/ua30-24-3.jpg",
+    "source": "https://klopotenko.com/symvol-ukrayinskoyi-stolyczi-yak-prygotuvaty-kyyivskyj-tort-v-domashnih-umovah/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "20246A55946330F01116E37114720783727B6C16533301533D29C59688573B90",
+    "usage": "Tort kijowski z bezą orzechową · Rozprowadź masę na papierze w obrębie kół",
+    "label": "Tort kijowski z bezą orzechową · Rozprowadź masę na papierze w obrębie kół",
+    "dimensions": "800x533",
+    "assignments": [
+      {
+        "recipeId": "ua30-24",
+        "stepIndex": 2,
+        "deviceKind": "OVEN",
+        "match": "Rozprowadź masę na papierze w obrębie kół. Susz blaty bezowe w 120°C przez 120–150 minut, aż będą suche i łatwo odkleją się od papieru. Wyłącz piekarnik i pozostaw w nim blaty do wystudzenia."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-24-4a",
+    "path": "media/images/ua30-24-4a.jpg",
+    "source": "https://klopotenko.com/symvol-ukrayinskoyi-stolyczi-yak-prygotuvaty-kyyivskyj-tort-v-domashnih-umovah/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "6443826E10C6A38F6508A3751D7807CDE563B1574D798324BAACD1BFE6A93F90",
+    "usage": "Tort kijowski z bezą orzechową · Roztrzep całe jajka z mlekiem i oboma cukrami do kremu",
+    "label": "Tort kijowski z bezą orzechową · Roztrzep całe jajka z mlekiem i oboma cukrami do kremu",
+    "dimensions": "800x533",
+    "assignments": [
+      {
+        "recipeId": "ua30-24",
+        "stepIndex": 3,
+        "deviceKind": "OVEN",
+        "match": "Roztrzep całe jajka z mlekiem i oboma cukrami do kremu. Mieszając, ogrzej do 71°C, aż krem zgęstnieje. Ostudź. Utrzyj masło i porcjami dodaj krem. Połowę wymieszaj z kakao. Przełóż i pokryj tort kremami. Posyp orzechami."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-24-4b",
+    "path": "media/images/ua30-24-4b.jpg",
+    "source": "https://klopotenko.com/symvol-ukrayinskoyi-stolyczi-yak-prygotuvaty-kyyivskyj-tort-v-domashnih-umovah/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "358B6D10DE084C0EF6EF07573B10864DF9F112951787FBD3EF84264572ABA1B4",
+    "usage": "Tort kijowski z bezą orzechową · Roztrzep całe jajka z mlekiem i oboma cukrami do kremu",
+    "label": "Tort kijowski z bezą orzechową · Roztrzep całe jajka z mlekiem i oboma cukrami do kremu",
+    "dimensions": "800x533",
+    "assignments": [
+      {
+        "recipeId": "ua30-24",
+        "stepIndex": 3,
+        "deviceKind": "OVEN",
+        "match": "Roztrzep całe jajka z mlekiem i oboma cukrami do kremu. Mieszając, ogrzej do 71°C, aż krem zgęstnieje. Ostudź. Utrzyj masło i porcjami dodaj krem. Połowę wymieszaj z kakao. Przełóż i pokryj tort kremami. Posyp orzechami."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-24-4",
+    "path": "media/images/ua30-24-4.jpg",
+    "source": "https://klopotenko.com/symvol-ukrayinskoyi-stolyczi-yak-prygotuvaty-kyyivskyj-tort-v-domashnih-umovah/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "3BA5D1CA54CFD797CE4F9E0182879098BF1491B6E24B15D04A6E2BC844A0BF58",
+    "usage": "Tort kijowski z bezą orzechową · gotowa potrawa",
+    "label": "Tort kijowski z bezą orzechową · gotowa potrawa",
+    "dimensions": "1000x667",
+    "assignments": [
+      {
+        "recipeId": "ua30-24",
+        "stepIndex": 3,
+        "deviceKind": "OVEN",
+        "match": "Roztrzep całe jajka z mlekiem i oboma cukrami do kremu. Mieszając, ogrzej do 71°C, aż krem zgęstnieje. Ostudź. Utrzyj masło i porcjami dodaj krem. Połowę wymieszaj z kakao. Przełóż i pokryj tort kremami. Posyp orzechami."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-25-2",
+    "path": "media/images/ua30-25-2.jpg",
+    "source": "https://klopotenko.com/klassichna-paska/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "1FB054DABED69644823B3131C49B40296DCC8944F96D4CD9BBE48C517EE48273",
+    "usage": "Klasyczna paska drożdżowa · Utrzyj jajka z pozostałym cukrem i cukrem wanilinowym",
+    "label": "Klasyczna paska drożdżowa · Utrzyj jajka z pozostałym cukrem i cukrem wanilinowym",
+    "dimensions": "800x600",
+    "assignments": [
+      {
+        "recipeId": "ua30-25",
+        "stepIndex": 1,
+        "deviceKind": "OVEN",
+        "match": "Utrzyj jajka z pozostałym cukrem i cukrem wanilinowym. Dodaj zaczyn, śmietanę, sól i stopniowo mąkę. Wyrabiaj 8 minut. Wgnieć miękkie masło i osuszone po opłukaniu rodzynki."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-25-2a",
+    "path": "media/images/ua30-25-2a.jpg",
+    "source": "https://klopotenko.com/klassichna-paska/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "36B5CED222771E77AAC3EFAA962C1D89151EF6B87C78BE90482351073E7F83D4",
+    "usage": "Klasyczna paska drożdżowa · Utrzyj jajka z pozostałym cukrem i cukrem wanilinowym",
+    "label": "Klasyczna paska drożdżowa · Utrzyj jajka z pozostałym cukrem i cukrem wanilinowym",
+    "dimensions": "800x600",
+    "assignments": [
+      {
+        "recipeId": "ua30-25",
+        "stepIndex": 1,
+        "deviceKind": "OVEN",
+        "match": "Utrzyj jajka z pozostałym cukrem i cukrem wanilinowym. Dodaj zaczyn, śmietanę, sól i stopniowo mąkę. Wyrabiaj 8 minut. Wgnieć miękkie masło i osuszone po opłukaniu rodzynki."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-25-3",
+    "path": "media/images/ua30-25-3.jpg",
+    "source": "https://klopotenko.com/klassichna-paska/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "F6459D471CF81DE6230888B4609EA35D199218938754C36A71BD95B5D910A5E5",
+    "usage": "Klasyczna paska drożdżowa · Przykryj i odstaw w ciepłe miejsce na około 60 minut, aż ciasto podwoi objętość",
+    "label": "Klasyczna paska drożdżowa · Przykryj i odstaw w ciepłe miejsce na około 60 minut, aż ciasto podwoi objętość",
+    "dimensions": "800x600",
+    "assignments": [
+      {
+        "recipeId": "ua30-25",
+        "stepIndex": 2,
+        "deviceKind": "OVEN",
+        "match": "Przykryj i odstaw w ciepłe miejsce na około 60 minut, aż ciasto podwoi objętość. Przełóż do wysokich foremek wyłożonych papierem, napełniając je do połowy. Odstaw na 25 minut. Rozgrzej piekarnik do 180°C."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-25-3a",
+    "path": "media/images/ua30-25-3a.jpg",
+    "source": "https://klopotenko.com/klassichna-paska/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "A7CFB08C98C357D6AD1BF676D40D78B5AE5E3AF46ECCF7D9F07417D5FFD2F271",
+    "usage": "Klasyczna paska drożdżowa · Przykryj i odstaw w ciepłe miejsce na około 60 minut, aż ciasto podwoi objętość",
+    "label": "Klasyczna paska drożdżowa · Przykryj i odstaw w ciepłe miejsce na około 60 minut, aż ciasto podwoi objętość",
+    "dimensions": "800x600",
+    "assignments": [
+      {
+        "recipeId": "ua30-25",
+        "stepIndex": 2,
+        "deviceKind": "OVEN",
+        "match": "Przykryj i odstaw w ciepłe miejsce na około 60 minut, aż ciasto podwoi objętość. Przełóż do wysokich foremek wyłożonych papierem, napełniając je do połowy. Odstaw na 25 minut. Rozgrzej piekarnik do 180°C."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-25-4a",
+    "path": "media/images/ua30-25-4a.jpg",
+    "source": "https://klopotenko.com/klassichna-paska/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "90C49AA031B66AD6ABC459FB43E53C64B40EC28F3FE4CEAA70DED3BD207CA5FB",
+    "usage": "Klasyczna paska drożdżowa · Piecz w 180°C około 40 minut, aż wierzch będzie rumiany, a patyczek suchy",
+    "label": "Klasyczna paska drożdżowa · Piecz w 180°C około 40 minut, aż wierzch będzie rumiany, a patyczek suchy",
+    "dimensions": "800x600",
+    "assignments": [
+      {
+        "recipeId": "ua30-25",
+        "stepIndex": 3,
+        "deviceKind": "OVEN",
+        "match": "Piecz w 180°C około 40 minut, aż wierzch będzie rumiany, a patyczek suchy. Ostudź na kratce przed wyjęciem z formy. Utrzyj cukier puder z sokiem z cytryny na lukier i polej wystudzoną paskę."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-25-4",
+    "path": "media/images/ua30-25-4.jpg",
+    "source": "https://klopotenko.com/klassichna-paska/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "7687176D96E0B65169FE9818475D041CD593ED3CF1E57D6633AD5D7E28171286",
+    "usage": "Klasyczna paska drożdżowa · gotowa potrawa",
+    "label": "Klasyczna paska drożdżowa · gotowa potrawa",
+    "dimensions": "1000x667",
+    "assignments": [
+      {
+        "recipeId": "ua30-25",
+        "stepIndex": 3,
+        "deviceKind": "OVEN",
+        "match": "Piecz w 180°C około 40 minut, aż wierzch będzie rumiany, a patyczek suchy. Ostudź na kratce przed wyjęciem z formy. Utrzyj cukier puder z sokiem z cytryny na lukier i polej wystudzoną paskę."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-26-1",
+    "path": "media/images/ua30-26-1.jpg",
+    "source": "https://klopotenko.com/idealnyj-domashnij-tort-medivnyk-vid-yevgena-klopotenka/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "878DDEF6F9D749E563D0E98D80CAAA5E6F51A725183A73B21BC207652A7EF605",
+    "usage": "Medivnyk ze śmietanowym kremem · W rondlu podgrzej miód, cukier i masło, mieszając do rozpuszczenia",
+    "label": "Medivnyk ze śmietanowym kremem · W rondlu podgrzej miód, cukier i masło, mieszając do rozpuszczenia",
+    "dimensions": "800x533",
+    "assignments": [
+      {
+        "recipeId": "ua30-26",
+        "stepIndex": 0,
+        "deviceKind": "OVEN",
+        "match": "W rondlu podgrzej miód, cukier i masło, mieszając do rozpuszczenia. Zdejmij z ognia, przestudź do letniej temperatury i energicznie wmieszaj roztrzepane jajka."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-26-1a",
+    "path": "media/images/ua30-26-1a.jpg",
+    "source": "https://klopotenko.com/idealnyj-domashnij-tort-medivnyk-vid-yevgena-klopotenka/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "DAED5175B8C2067223217947B049963191EFC980684E4319F9F775B06934C4A5",
+    "usage": "Medivnyk ze śmietanowym kremem · W rondlu podgrzej miód, cukier i masło, mieszając do rozpuszczenia",
+    "label": "Medivnyk ze śmietanowym kremem · W rondlu podgrzej miód, cukier i masło, mieszając do rozpuszczenia",
+    "dimensions": "800x533",
+    "assignments": [
+      {
+        "recipeId": "ua30-26",
+        "stepIndex": 0,
+        "deviceKind": "OVEN",
+        "match": "W rondlu podgrzej miód, cukier i masło, mieszając do rozpuszczenia. Zdejmij z ognia, przestudź do letniej temperatury i energicznie wmieszaj roztrzepane jajka."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-26-2",
+    "path": "media/images/ua30-26-2.jpg",
+    "source": "https://klopotenko.com/idealnyj-domashnij-tort-medivnyk-vid-yevgena-klopotenka/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "AC09C92BA78BC40972D155490E05A8AE5BB6D44810EAB8743CA8E114F06582A3",
+    "usage": "Medivnyk ze śmietanowym kremem · Zagnieć z mąką i sodą",
+    "label": "Medivnyk ze śmietanowym kremem · Zagnieć z mąką i sodą",
+    "dimensions": "800x533",
+    "assignments": [
+      {
+        "recipeId": "ua30-26",
+        "stepIndex": 1,
+        "deviceKind": "OVEN",
+        "match": "Zagnieć z mąką i sodą. Rozgrzej piekarnik do 180°C. Rozwałkuj na papierze cienkie krążki średnicy 20 cm. Nakłuj widelcem i piecz każdy blat 5–6 minut. Upiecz również skrawki. Ostudź."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-26-2a",
+    "path": "media/images/ua30-26-2a.jpg",
+    "source": "https://klopotenko.com/idealnyj-domashnij-tort-medivnyk-vid-yevgena-klopotenka/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "0F2A45D2F44817A366B383A187C35A267BD127F9B72E3B0956C9198709B0B5D7",
+    "usage": "Medivnyk ze śmietanowym kremem · Zagnieć z mąką i sodą",
+    "label": "Medivnyk ze śmietanowym kremem · Zagnieć z mąką i sodą",
+    "dimensions": "800x533",
+    "assignments": [
+      {
+        "recipeId": "ua30-26",
+        "stepIndex": 1,
+        "deviceKind": "OVEN",
+        "match": "Zagnieć z mąką i sodą. Rozgrzej piekarnik do 180°C. Rozwałkuj na papierze cienkie krążki średnicy 20 cm. Nakłuj widelcem i piecz każdy blat 5–6 minut. Upiecz również skrawki. Ostudź."
+      },
+      {
+        "recipeId": "ua30-28",
+        "stepIndex": 2,
+        "deviceKind": "OVEN",
+        "match": "Piecz w 185°C około 15 minut, aż placek się zezłoci. Ostudź i połam na nieregularne kawałki.",
+        "label": "Szuliki, czyli łamańce z makiem · Piecz w 185°C około 15 minut, aż placek się zezłoci"
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-26-3",
+    "path": "media/images/ua30-26-3.jpg",
+    "source": "https://klopotenko.com/idealnyj-domashnij-tort-medivnyk-vid-yevgena-klopotenka/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "0DB30880A7E125648E3C1D229D56368BAF00090D84799EF7633D2D6A0440F5B5",
+    "usage": "Medivnyk ze śmietanowym kremem · Ubij zimną śmietankę z cukrem pudrem na gęsty krem",
+    "label": "Medivnyk ze śmietanowym kremem · Ubij zimną śmietankę z cukrem pudrem na gęsty krem",
+    "dimensions": "800x533",
+    "assignments": [
+      {
+        "recipeId": "ua30-26",
+        "stepIndex": 2,
+        "deviceKind": "OVEN",
+        "match": "Ubij zimną śmietankę z cukrem pudrem na gęsty krem. Ostrożnie wmieszaj kwaśną śmietanę. Posiekaj orzechy."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-26-4a",
+    "path": "media/images/ua30-26-4a.jpg",
+    "source": "https://klopotenko.com/idealnyj-domashnij-tort-medivnyk-vid-yevgena-klopotenka/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "4D0D821D117ED026D4E330CD0FD4A88AD02A863E8A2CFE001948D5068E863EB3",
+    "usage": "Medivnyk ze śmietanowym kremem · Przełóż blaty kremem, posmaruj także wierzch i boki",
+    "label": "Medivnyk ze śmietanowym kremem · Przełóż blaty kremem, posmaruj także wierzch i boki",
+    "dimensions": "800x533",
+    "assignments": [
+      {
+        "recipeId": "ua30-26",
+        "stepIndex": 3,
+        "deviceKind": "OVEN",
+        "match": "Przełóż blaty kremem, posmaruj także wierzch i boki. Posyp pokruszonymi skrawkami i orzechami. Schłódź w lodówce przez co najmniej 360 minut, aż blaty zmiękną."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-26-4b",
+    "path": "media/images/ua30-26-4b.jpg",
+    "source": "https://klopotenko.com/idealnyj-domashnij-tort-medivnyk-vid-yevgena-klopotenka/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "F738AAAF98741EA854942085D49B5F88DD48ABE4265E88742E6FEEA9C8DCEF6F",
+    "usage": "Medivnyk ze śmietanowym kremem · Przełóż blaty kremem, posmaruj także wierzch i boki",
+    "label": "Medivnyk ze śmietanowym kremem · Przełóż blaty kremem, posmaruj także wierzch i boki",
+    "dimensions": "800x533",
+    "assignments": [
+      {
+        "recipeId": "ua30-26",
+        "stepIndex": 3,
+        "deviceKind": "OVEN",
+        "match": "Przełóż blaty kremem, posmaruj także wierzch i boki. Posyp pokruszonymi skrawkami i orzechami. Schłódź w lodówce przez co najmniej 360 minut, aż blaty zmiękną."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-26-4",
+    "path": "media/images/ua30-26-4.jpg",
+    "source": "https://klopotenko.com/idealnyj-domashnij-tort-medivnyk-vid-yevgena-klopotenka/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "0BB5DC29D10A981F66B24D74CC2DFF918620D3796E33FB3A5C3D7570AD8546C7",
+    "usage": "Medivnyk ze śmietanowym kremem · gotowa potrawa",
+    "label": "Medivnyk ze śmietanowym kremem · gotowa potrawa",
+    "dimensions": "1000x667",
+    "assignments": [
+      {
+        "recipeId": "ua30-26",
+        "stepIndex": 3,
+        "deviceKind": "OVEN",
+        "match": "Przełóż blaty kremem, posmaruj także wierzch i boki. Posyp pokruszonymi skrawkami i orzechami. Schłódź w lodówce przez co najmniej 360 minut, aż blaty zmiękną."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-27-1",
+    "path": "media/images/ua30-27-1.jpg",
+    "source": "https://klopotenko.com/pampushky-z-chasnykom/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "3872622C3EEFCA9B437E917D5F90289965EFA0E65B910E97ABEE8A77DE187F55",
+    "usage": "Pampuszki czosnkowe · Zostaw odrobinę soli do sosu",
+    "label": "Pampuszki czosnkowe · Zostaw odrobinę soli do sosu",
+    "dimensions": "800x600",
+    "assignments": [
+      {
+        "recipeId": "ua30-27",
+        "stepIndex": 0,
+        "deviceKind": "OVEN",
+        "match": "Zostaw odrobinę soli do sosu. Wymieszaj mąkę z drożdżami, cukrem i resztą soli. Wlej letnie mleko i dodaj miękkie masło. Wyrabiaj 8 minut, aż ciasto będzie gładkie i elastyczne."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-27-2",
+    "path": "media/images/ua30-27-2.jpg",
+    "source": "https://klopotenko.com/pampushky-z-chasnykom/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "3C29AAE34B16C83D7F2B271BDE2CE170B65BE40FDAEC29452197B850F7CA3B0C",
+    "usage": "Pampuszki czosnkowe · Przykryj ciasto i odstaw na 60 minut w ciepłe miejsce, aż podwoi objętość",
+    "label": "Pampuszki czosnkowe · Przykryj ciasto i odstaw na 60 minut w ciepłe miejsce, aż podwoi objętość",
+    "dimensions": "800x600",
+    "assignments": [
+      {
+        "recipeId": "ua30-27",
+        "stepIndex": 1,
+        "deviceKind": "OVEN",
+        "match": "Przykryj ciasto i odstaw na 60 minut w ciepłe miejsce, aż podwoi objętość. Podziel na kawałki wielkości małej mandarynki i uformuj kulki."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-27-3",
+    "path": "media/images/ua30-27-3.jpg",
+    "source": "https://klopotenko.com/pampushky-z-chasnykom/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "DA8B932FE403E88F45C407BA5E9FDC8E86EF324CE1837C1BA7D7564C38D79173",
+    "usage": "Pampuszki czosnkowe · Ułóż kulki ciasno w formie wyłożonej papierem do pieczenia",
+    "label": "Pampuszki czosnkowe · Ułóż kulki ciasno w formie wyłożonej papierem do pieczenia",
+    "dimensions": "800x600",
+    "assignments": [
+      {
+        "recipeId": "ua30-27",
+        "stepIndex": 2,
+        "deviceKind": "OVEN",
+        "match": "Ułóż kulki ciasno w formie wyłożonej papierem do pieczenia. Przykryj i odstaw na 20 minut. Nagrzej piekarnik do 180°C i piecz pampuszki przez 25 minut, aż będą rumiane."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-27-3a",
+    "path": "media/images/ua30-27-3a.jpg",
+    "source": "https://klopotenko.com/pampushky-z-chasnykom/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "7843DE679E26404E13ED717D11FE429DAD8BAEE487BC931480AC8756C6C6F4BA",
+    "usage": "Pampuszki czosnkowe · Ułóż kulki ciasno w formie wyłożonej papierem do pieczenia",
+    "label": "Pampuszki czosnkowe · Ułóż kulki ciasno w formie wyłożonej papierem do pieczenia",
+    "dimensions": "800x600",
+    "assignments": [
+      {
+        "recipeId": "ua30-27",
+        "stepIndex": 2,
+        "deviceKind": "OVEN",
+        "match": "Ułóż kulki ciasno w formie wyłożonej papierem do pieczenia. Przykryj i odstaw na 20 minut. Nagrzej piekarnik do 180°C i piecz pampuszki przez 25 minut, aż będą rumiane."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-27-4a",
+    "path": "media/images/ua30-27-4a.jpg",
+    "source": "https://klopotenko.com/pampushky-z-chasnykom/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "C6C8906F20511B193D50D95499F8FF501837CB381AD64A10748F9290F9595AD6",
+    "usage": "Pampuszki czosnkowe · Utrzyj 20 g czosnku z 30 ml oleju, 20 ml wody, koperkiem i szczyptą soli",
+    "label": "Pampuszki czosnkowe · Utrzyj 20 g czosnku z 30 ml oleju, 20 ml wody, koperkiem i szczyptą soli",
+    "dimensions": "800x600",
+    "assignments": [
+      {
+        "recipeId": "ua30-27",
+        "stepIndex": 3,
+        "deviceKind": "OVEN",
+        "match": "Utrzyj 20 g czosnku z 30 ml oleju, 20 ml wody, koperkiem i szczyptą soli. Posmaruj gorące pampuszki sosem i podawaj."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-27-4b",
+    "path": "media/images/ua30-27-4b.jpg",
+    "source": "https://klopotenko.com/pampushky-z-chasnykom/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "A8FE306CE0F40CF59A02DD5CFD03653FF563AA3D918315B859EF5E6C35AA1EF7",
+    "usage": "Pampuszki czosnkowe · Utrzyj 20 g czosnku z 30 ml oleju, 20 ml wody, koperkiem i szczyptą soli",
+    "label": "Pampuszki czosnkowe · Utrzyj 20 g czosnku z 30 ml oleju, 20 ml wody, koperkiem i szczyptą soli",
+    "dimensions": "800x600",
+    "assignments": [
+      {
+        "recipeId": "ua30-27",
+        "stepIndex": 3,
+        "deviceKind": "OVEN",
+        "match": "Utrzyj 20 g czosnku z 30 ml oleju, 20 ml wody, koperkiem i szczyptą soli. Posmaruj gorące pampuszki sosem i podawaj."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-27-4",
+    "path": "media/images/ua30-27-4.jpg",
+    "source": "https://klopotenko.com/pampushky-z-chasnykom/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "CC853CABEA920B112CCBEDE53B27FAAE725BE8EF7804366398E04187AE701696",
+    "usage": "Pampuszki czosnkowe · gotowa potrawa",
+    "label": "Pampuszki czosnkowe · gotowa potrawa",
+    "dimensions": "1000x667",
+    "assignments": [
+      {
+        "recipeId": "ua30-27",
+        "stepIndex": 3,
+        "deviceKind": "OVEN",
+        "match": "Utrzyj 20 g czosnku z 30 ml oleju, 20 ml wody, koperkiem i szczyptą soli. Posmaruj gorące pampuszki sosem i podawaj."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-28-4",
+    "path": "media/images/ua30-28-4.jpg",
+    "source": "https://klopotenko.com/hrustke-tisto-ta-makovyj-sous-reczept-tradyczijnyh-lamancziv/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "13C13AA8EB108E97F79AC9DE4DE3F9B9FDD0F0E424C943E38D615CBE3EE11123",
+    "usage": "Szuliki, czyli łamańce z makiem · gotowa potrawa",
+    "label": "Szuliki, czyli łamańce z makiem · gotowa potrawa",
+    "dimensions": "1000x667",
+    "assignments": [
+      {
+        "recipeId": "ua30-28",
+        "stepIndex": 3,
+        "deviceKind": "OVEN",
+        "match": "W rondelku wymieszaj mak na sos z mlekiem, miodem i cynamonem. Podgrzewaj na małym ogniu przez 7–10 minut, mieszając. Polej łamańce gorącym sosem tuż przed podaniem."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-29-1",
+    "path": "media/images/ua30-29-1.jpg",
+    "source": "https://klopotenko.com/ukrayinska-lyubov-nalysnyky-z-syrom-vid-yevgena-klopotenka/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "F4945D167038C7B58DB3AEAB5FCED7ECF9B79DE535B89DD2AEF1C30936395C6E",
+    "usage": "Nalysnyky z twarogiem pieczone w śmietanie · Roztrzep jajka do ciasta z cukrem do ciasta i solą",
+    "label": "Nalysnyky z twarogiem pieczone w śmietanie · Roztrzep jajka do ciasta z cukrem do ciasta i solą",
+    "dimensions": "800x533",
+    "assignments": [
+      {
+        "recipeId": "ua30-29",
+        "stepIndex": 0,
+        "deviceKind": "OVEN",
+        "match": "Roztrzep jajka do ciasta z cukrem do ciasta i solą. Dodaj połowę mleka i mąkę, wymieszaj bez grudek, po czym dolej resztę mleka i olej. Odstaw na 15 minut."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-29-1a",
+    "path": "media/images/ua30-29-1a.jpg",
+    "source": "https://klopotenko.com/ukrayinska-lyubov-nalysnyky-z-syrom-vid-yevgena-klopotenka/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "9462CDBD6CB651D5A05877DEA3A8209C68FA9428F3FC7CFAA4E5D2C6F825EB63",
+    "usage": "Nalysnyky z twarogiem pieczone w śmietanie · Roztrzep jajka do ciasta z cukrem do ciasta i solą",
+    "label": "Nalysnyky z twarogiem pieczone w śmietanie · Roztrzep jajka do ciasta z cukrem do ciasta i solą",
+    "dimensions": "800x533",
+    "assignments": [
+      {
+        "recipeId": "ua30-29",
+        "stepIndex": 0,
+        "deviceKind": "OVEN",
+        "match": "Roztrzep jajka do ciasta z cukrem do ciasta i solą. Dodaj połowę mleka i mąkę, wymieszaj bez grudek, po czym dolej resztę mleka i olej. Odstaw na 15 minut."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-29-2",
+    "path": "media/images/ua30-29-2.jpg",
+    "source": "https://klopotenko.com/ukrayinska-lyubov-nalysnyky-z-syrom-vid-yevgena-klopotenka/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "AF35C7F1D99D89EF47C845C2A8C88DECA32E3E675D92A533EA2A40B0D98D22B5",
+    "usage": "Nalysnyky z twarogiem pieczone w śmietanie · Smaż cienkie naleśniki na rozgrzanej patelni po około 1 minucie z każdej strony",
+    "label": "Nalysnyky z twarogiem pieczone w śmietanie · Smaż cienkie naleśniki na rozgrzanej patelni po około 1 minucie z każdej strony",
+    "dimensions": "800x533",
+    "assignments": [
+      {
+        "recipeId": "ua30-29",
+        "stepIndex": 1,
+        "deviceKind": "OVEN",
+        "match": "Smaż cienkie naleśniki na rozgrzanej patelni po około 1 minucie z każdej strony. Wymieszaj twaróg z cukrem do farszu, jajkiem do farszu i sparzonymi rodzynkami."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-29-2a",
+    "path": "media/images/ua30-29-2a.jpg",
+    "source": "https://klopotenko.com/ukrayinska-lyubov-nalysnyky-z-syrom-vid-yevgena-klopotenka/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "66E16BCDCEC7AEB1FBD393342654E57441C021AB0B75BBD520837D460968FBCF",
+    "usage": "Nalysnyky z twarogiem pieczone w śmietanie · Smaż cienkie naleśniki na rozgrzanej patelni po około 1 minucie z każdej strony",
+    "label": "Nalysnyky z twarogiem pieczone w śmietanie · Smaż cienkie naleśniki na rozgrzanej patelni po około 1 minucie z każdej strony",
+    "dimensions": "800x533",
+    "assignments": [
+      {
+        "recipeId": "ua30-29",
+        "stepIndex": 1,
+        "deviceKind": "OVEN",
+        "match": "Smaż cienkie naleśniki na rozgrzanej patelni po około 1 minucie z każdej strony. Wymieszaj twaróg z cukrem do farszu, jajkiem do farszu i sparzonymi rodzynkami."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-29-3",
+    "path": "media/images/ua30-29-3.jpg",
+    "source": "https://klopotenko.com/ukrayinska-lyubov-nalysnyky-z-syrom-vid-yevgena-klopotenka/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "84B3E6A52A212E2D160167D3D5BD7D140F553513C60BEBFC78130B657218A2ED",
+    "usage": "Nalysnyky z twarogiem pieczone w śmietanie · Nałóż farsz na naleśniki, zawiń boki i zwiń w rulon",
+    "label": "Nalysnyky z twarogiem pieczone w śmietanie · Nałóż farsz na naleśniki, zawiń boki i zwiń w rulon",
+    "dimensions": "800x533",
+    "assignments": [
+      {
+        "recipeId": "ua30-29",
+        "stepIndex": 2,
+        "deviceKind": "OVEN",
+        "match": "Nałóż farsz na naleśniki, zawiń boki i zwiń w rulon. Ułóż ciasno w posmarowanym masłem naczyniu żaroodpornym."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-29-3a",
+    "path": "media/images/ua30-29-3a.jpg",
+    "source": "https://klopotenko.com/ukrayinska-lyubov-nalysnyky-z-syrom-vid-yevgena-klopotenka/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "E3BCE76A7CC33426AA4894827239CF91E384552E53E32A90E2D8DDD42EBD6A1B",
+    "usage": "Nalysnyky z twarogiem pieczone w śmietanie · Nałóż farsz na naleśniki, zawiń boki i zwiń w rulon",
+    "label": "Nalysnyky z twarogiem pieczone w śmietanie · Nałóż farsz na naleśniki, zawiń boki i zwiń w rulon",
+    "dimensions": "800x533",
+    "assignments": [
+      {
+        "recipeId": "ua30-29",
+        "stepIndex": 2,
+        "deviceKind": "OVEN",
+        "match": "Nałóż farsz na naleśniki, zawiń boki i zwiń w rulon. Ułóż ciasno w posmarowanym masłem naczyniu żaroodpornym."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-29-4a",
+    "path": "media/images/ua30-29-4a.jpg",
+    "source": "https://klopotenko.com/ukrayinska-lyubov-nalysnyky-z-syrom-vid-yevgena-klopotenka/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "F3DF4F7D06E9E11C3FAE744E3083E833FC078F63FF939F0BE59CB075455CCB38",
+    "usage": "Nalysnyky z twarogiem pieczone w śmietanie · Posmaruj śmietaną i pozostałym roztopionym masłem",
+    "label": "Nalysnyky z twarogiem pieczone w śmietanie · Posmaruj śmietaną i pozostałym roztopionym masłem",
+    "dimensions": "800x533",
+    "assignments": [
+      {
+        "recipeId": "ua30-29",
+        "stepIndex": 3,
+        "deviceKind": "OVEN",
+        "match": "Posmaruj śmietaną i pozostałym roztopionym masłem. Przykryj. Wstaw do piekarnika nagrzanego do 170°C i zapiekaj około 30 minut, aż farsz osiągnie 74°C. Podawaj na ciepło."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-29-4",
+    "path": "media/images/ua30-29-4.jpg",
+    "source": "https://klopotenko.com/ukrayinska-lyubov-nalysnyky-z-syrom-vid-yevgena-klopotenka/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "FCB4158058ECAD2B34C16CA3C429FEB95E2076E9536AD5E53E86AACAC96E617E",
+    "usage": "Nalysnyky z twarogiem pieczone w śmietanie · gotowa potrawa",
+    "label": "Nalysnyky z twarogiem pieczone w śmietanie · gotowa potrawa",
+    "dimensions": "1000x667",
+    "assignments": [
+      {
+        "recipeId": "ua30-29",
+        "stepIndex": 3,
+        "deviceKind": "OVEN",
+        "match": "Posmaruj śmietaną i pozostałym roztopionym masłem. Przykryj. Wstaw do piekarnika nagrzanego do 170°C i zapiekaj około 30 minut, aż farsz osiągnie 74°C. Podawaj na ciepło."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-30-1",
+    "path": "media/images/ua30-30-1.jpg",
+    "source": "https://aniagotuje.pl/przepis/dzem-z-wisni",
+    "author": "AniaGotuje.pl",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "6EA01B2E5862C33087827F19907725D06D5D1582557D255E9A78CB2C61C693CB",
+    "usage": "Kisiel wiśniowy · Wsyp 500 g wiśni do garnka i zalej 2 l wody",
+    "label": "Kisiel wiśniowy · Wsyp 500 g wiśni do garnka i zalej 2 l wody",
+    "dimensions": "846x1100",
+    "assignments": [
+      {
+        "recipeId": "ua30-30",
+        "stepIndex": 0,
+        "deviceKind": "POT",
+        "match": "Wsyp 500 g wiśni do garnka i zalej 2 l wody. Dodaj 150 g cukru, zagotuj i gotuj 10 minut, aż owoce zmiękną."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-30-1a",
+    "path": "media/images/ua30-30-1a.jpg",
+    "source": "https://aniagotuje.pl/przepis/fruzelina-wisniowa",
+    "author": "AniaGotuje.pl",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "A0E400365F04FE129B2F090C5A0BD05C3B5201E231F168FE8136D6FD76A202F3",
+    "usage": "Kisiel wiśniowy · Wsyp 500 g wiśni do garnka i zalej 2 l wody",
+    "label": "Kisiel wiśniowy · Wsyp 500 g wiśni do garnka i zalej 2 l wody",
+    "dimensions": "1080x1080",
+    "assignments": [
+      {
+        "recipeId": "ua30-30",
+        "stepIndex": 0,
+        "deviceKind": "POT",
+        "match": "Wsyp 500 g wiśni do garnka i zalej 2 l wody. Dodaj 150 g cukru, zagotuj i gotuj 10 minut, aż owoce zmiękną."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-30-3",
+    "path": "media/images/ua30-30-3.jpg",
+    "source": "https://aniagotuje.pl/przepis/fruzelina-wisniowa",
+    "author": "AniaGotuje.pl",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "E924A891CB9DB72709712D70A2AB84780FA518AF9CC9B3978310226405B8386A",
+    "usage": "Kisiel wiśniowy · Wlewaj zawiesinę cienkim strumieniem do gotujących się wiśni, stale mieszając",
+    "label": "Kisiel wiśniowy · Wlewaj zawiesinę cienkim strumieniem do gotujących się wiśni, stale mieszając",
+    "dimensions": "1080x1080",
+    "assignments": [
+      {
+        "recipeId": "ua30-30",
+        "stepIndex": 2,
+        "deviceKind": "POT",
+        "match": "Wlewaj zawiesinę cienkim strumieniem do gotujących się wiśni, stale mieszając. Gotuj jeszcze 1–2 minuty, aż kisiel zgęstnieje i stanie się klarowny."
+      }
+    ]
+  },
+  {
+    "assetId": "ua30-30-4",
+    "path": "media/images/ua30-30-4.jpg",
+    "source": "https://klopotenko.com/kysil-z-vyshen-za-reczeptom-yevgena-klopotenka/",
+    "author": "Klopotenko.com",
+    "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+    "sha256": "13C1FD5C69B0EEDE1AB17F21E746AD20840D67C7E3A295B1357020B2D41DC5E7",
+    "usage": "Kisiel wiśniowy · gotowa potrawa",
+    "label": "Kisiel wiśniowy · gotowa potrawa",
+    "dimensions": "1000x667",
+    "assignments": [
+      {
+        "recipeId": "ua30-30",
+        "stepIndex": 3,
+        "deviceKind": "POT",
+        "match": "Rozlej do pucharków i podawaj na ciepło lub po ostudzeniu."
       }
     ]
   }

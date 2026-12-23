@@ -5902,5 +5902,395 @@
       "permissionStatus": "UNVERIFIED",
       "status": "Przypisano"
     }
+  },
+  {
+    "recipeId": "ua30-01",
+    "photo": {
+      "path": "media/images/ua30-01-3.jpg",
+      "source": "https://klopotenko.com/syrnyky-z-polunyczeyu-za-reczeptom-yevgena-klopotenka/",
+      "author": "Klopotenko.com",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "F150CD91C807F7DCA499DDC8032248441D660C36263DD24CEBA20A197F08AFD4",
+      "usage": "Syrnyky z truskawkowym nadzieniem · gotowa potrawa",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "ua30-02",
+    "photo": {
+      "path": "media/images/ua30-02-3.jpg",
+      "source": "https://tsn.ua/lady/kukhnya/recepty/odeskyy-forshmak-retsept-vid-savvy-libkina-2893076.html",
+      "author": "TSN; przepis Savvy Libkina",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "C25FDA6EB854678F9C4074B67AAF9D2938E1FCCEA3C9A94FC6CACC540B5458B4",
+      "usage": "Forszmak odeski z jabłkiem · gotowa potrawa",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "ua30-03",
+    "photo": {
+      "path": "media/images/ua30-03-3.jpg",
+      "source": "https://yummybook.ru/recept/baklazhany-po-odesski",
+      "author": "YummyBook; autor zdjęcia oznaczony OVIMU2007",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "8EAA30BD8EB24DEB6A530F89B30ECD1166248DE557FFBB7C9B50F946C3A84ECC",
+      "usage": "Bakłażan po odesku z czosnkiem i papryką · gotowa potrawa",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "ua30-04",
+    "photo": {
+      "path": "media/images/ua30-04-3.jpg",
+      "source": "https://klopotenko.com/klasychnyj-reczept-vinegretu-gotuyemo-z-kvasoleyu-ta-zapravkoyu-z-vynnogo-ocztu/",
+      "author": "Klopotenko.com",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "D0911064876824F9C770B5F09F34EC1C77A84CCAF6183C8A9AD4D36B2F69FED5",
+      "usage": "Winegret ukraiński z fasolą · gotowa potrawa",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "ua30-05",
+    "photo": {
+      "path": "media/images/ua30-05-3.jpg",
+      "source": "https://kashevar.com/recipes/salo-spread-garlic",
+      "author": "Kashevar",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "BB862566DFCCD98BC66437D8F9E2AB51D35A8C33419475DA8BE4B4A4765A2BC4",
+      "usage": "Smarowidło z solonego sała z czosnkiem · gotowa potrawa",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "ua30-06",
+    "photo": {
+      "path": "media/images/ua30-06-3.jpg",
+      "source": "https://cookpad.com/ua/recipes/16552978",
+      "author": "Олена (@olena_igorivna)",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "939DB2BE31547EA61D001600B939037C47BC8379BA675969D1A82CBF8FD8AEB8",
+      "usage": "Huculskie knysze ziemniaczane z bryndzą · gotowa potrawa",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "ua30-07",
+    "photo": {
+      "path": "media/images/ua30-07-3.jpg",
+      "source": "https://goodwine.ua/recipes/kartoplya-z-brynzoyu/",
+      "author": "Goodwine; przepis Bohdana Shevlyugi",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "740A61A64668C22EA8541FFCA3D774BA2A96A40620F198EE9921191A77A369A2",
+      "usage": "Młode ziemniaki z bryndzą i skwarkami · gotowa potrawa",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "ua30-08",
+    "photo": {
+      "path": "media/images/ua30-08-3.jpg",
+      "source": "https://kulinario.me/uk/r/1027",
+      "author": "Даша Малахова",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "82CEBD9B5688673C7F266A7A3EB75504C44FE90FA8D2FA27D90152F7D4C19DF0",
+      "usage": "Perepiczka kijowska w wersji pieczonej · gotowa potrawa",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "ua30-09",
+    "photo": {
+      "path": "media/images/ua30-09-3.jpg",
+      "source": "https://klopotenko.com/dlya-kanapok-ta-zakusok-prosta-buryakova-ikra-za-reczeptom-yevgena-klopotenka/",
+      "author": "Klopotenko.com",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "D32F59DCABD014EA18B60A82D15D14946CF155A79C8DA73B8C0EBA0E08FC6A73",
+      "usage": "Buraczana ikra z orzechami · gotowa potrawa",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "ua30-10",
+    "photo": {
+      "path": "media/images/ua30-10-3.jpg",
+      "source": "https://www.kuhari.com.ua/recept-kapustyani-oladki.html",
+      "author": "Кухарі; autor zdjęcia niepodany",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "448047389A2985A1075167370EEF47D8FB617A5941F9BB5F40DB06314A71278A",
+      "usage": "Wytrawne placki z kapusty · gotowa potrawa",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "ua30-11",
+    "photo": {
+      "path": "media/images/ua30-11-4.jpg",
+      "source": "https://klopotenko.com/banosh/",
+      "author": "Klopotenko.com",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "5F7C393CADEA052F49A095F305E61F175B7E2CC7D86EC05719086F5741B069A2",
+      "usage": "Banosz z boczniakami, serem i marynowaną cebulą · gotowa potrawa",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "ua30-12",
+    "photo": {
+      "path": "media/images/ua30-12-5.jpg",
+      "source": "https://aniagotuje.pl/przepis/kapusniak",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "B6F727273DE6AB7A5D2A0E8A139D57EB6906CEF59CB9C4749D182DEEA9B480FA",
+      "usage": "Kapuśniak czerkaski z żeberkami i kaszą jaglaną · gotowa potrawa",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "ua30-13",
+    "photo": {
+      "path": "media/images/ua30-13-5.jpg",
+      "source": "https://klopotenko.com/zelenyj-borshh-klasychnyj-reczept-vid-yevgena-klopotenka/",
+      "author": "Klopotenko.com",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "EC722892CA67C55D4E9B95232F4D5B61FFC32311C91299847FE9875EC83427DE",
+      "usage": "Zielony barszcz ze szczawiem i jajkiem · gotowa potrawa",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "ua30-14",
+    "photo": {
+      "path": "media/images/ua30-14-5.jpg",
+      "source": "https://klopotenko.com/kulish-z-kurkoyu-vid-yevgena-klopotenka/",
+      "author": "Klopotenko.com",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "E36C0453C6F609F0AACFEC8F877C88AE5994430ACBA168C9600669D0A23E0924",
+      "usage": "Kozacki kulisz z kurczakiem i prosem · gotowa potrawa",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "ua30-15",
+    "photo": {
+      "path": "media/images/ua30-15-4.jpg",
+      "source": "https://klopotenko.com/shpundra/",
+      "author": "Klopotenko.com",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "EC6163E2EDC3F299C821D0D41A8FEFC53D508E045BF075928499057C8C07C8B5",
+      "usage": "Szpundra wieprzowa z burakami · gotowa potrawa",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "ua30-16",
+    "photo": {
+      "path": "media/images/ua30-16-5.jpg",
+      "source": "https://klopotenko.com/iz-salom-i-chasnykom-smachnyj-i-prostyj-reczept-kruchenykiv-iz-zolotystoyu-skorynkoyu/",
+      "author": "Klopotenko.com",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "4955789F713F09082FEC95B13973E16285489443649526F76A83402EFC4CECE5",
+      "usage": "Kruczenyki wieprzowe z koperkiem i słoniną · gotowa potrawa",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "ua30-17",
+    "photo": {
+      "path": "media/images/ua30-17-5.jpg",
+      "source": "https://klopotenko.com/spravzhni-poltavski-galushky-vid-inny-popershnyuk/",
+      "author": "Klopotenko.com",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "70CD887089076632BBB85B511198EDD7A1CAFF379DFE282177B2D884F3C35A21",
+      "usage": "Hałuszki połtawskie z rwanym kurczakiem · gotowa potrawa",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "ua30-18",
+    "photo": {
+      "path": "media/images/ua30-18-5.jpg",
+      "source": "https://klopotenko.com/gotuyemo-v-kazanku-reczept-pecheni-zi-svynynoyu-ta-salom/",
+      "author": "Klopotenko.com",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "25513602CB6D607616E71DBF6B699E45995C3D3A9F61929A4457CB33CD8F6BF7",
+      "usage": "Ukraińska pieczeń z ziemniakami i karkówką · gotowa potrawa",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "ua30-19",
+    "photo": {
+      "path": "media/images/ua30-19-4.jpg",
+      "source": "https://klopotenko.com/oruginalni-grechanyky-z-tomatnym-sousom/",
+      "author": "Klopotenko.com",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "5A9F05155F8ABADEFD9490E66D31445D5398C31CA05FF6F0523976558DC2BEFB",
+      "usage": "Hreczanyki z kurczakiem w sosie pomidorowym · gotowa potrawa",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "ua30-20",
+    "photo": {
+      "path": "media/images/ua30-20-4.jpg",
+      "source": "https://klopotenko.com/na-kuryachomu-buljoni-legkyj-sup-z-galushkamy-vid-yevgena-klopotenka/",
+      "author": "Klopotenko.com",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "14BBE2077746131DC328E408BB5526E54F5AE4EEBFDD15036ACC300F01CC7A57",
+      "usage": "Zupa drobiowa z hałuszkami · gotowa potrawa",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "ua30-21",
+    "photo": {
+      "path": "media/images/ua30-21-4.jpg",
+      "source": "https://klopotenko.com/kutya-z-pshenitsi/",
+      "author": "Klopotenko.com",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "F8FF7BE455980B1DBEC8512433A9393EC56B91243AD290B58E82FB71FACF5897",
+      "usage": "Kutia pszenna z makiem, miodem i orzechami · gotowa potrawa",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "ua30-22",
+    "photo": {
+      "path": "media/images/ua30-22-4.jpg",
+      "source": "https://klopotenko.com/uzvar-iz-suhofruktiv-reczept-tradyczijnogo-ukrayinskogo-napoyu/",
+      "author": "Klopotenko.com",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "2998A8E39BE9A98BEFE94DED9DB8F4BFE10F011D4AA8107BC5B597C6FA6B83CF",
+      "usage": "Uzwar z suszonych owoców i miodu · gotowa potrawa",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "ua30-23",
+    "photo": {
+      "path": "media/images/ua30-23-4.jpg",
+      "source": "https://klopotenko.com/en/lviv-cheesecake-2/",
+      "author": "Klopotenko.com",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "E12C2DEE0A76EAF72842B527CABA16F1F1AB26DD58C78E2954B9D1D59289AF54",
+      "usage": "Lwowski sernik z ziemniakami i rodzynkami · gotowa potrawa",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "ua30-24",
+    "photo": {
+      "path": "media/images/ua30-24-4.jpg",
+      "source": "https://klopotenko.com/symvol-ukrayinskoyi-stolyczi-yak-prygotuvaty-kyyivskyj-tort-v-domashnih-umovah/",
+      "author": "Klopotenko.com",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "3BA5D1CA54CFD797CE4F9E0182879098BF1491B6E24B15D04A6E2BC844A0BF58",
+      "usage": "Tort kijowski z bezą orzechową · gotowa potrawa",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "ua30-25",
+    "photo": {
+      "path": "media/images/ua30-25-4.jpg",
+      "source": "https://klopotenko.com/klassichna-paska/",
+      "author": "Klopotenko.com",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "7687176D96E0B65169FE9818475D041CD593ED3CF1E57D6633AD5D7E28171286",
+      "usage": "Klasyczna paska drożdżowa · gotowa potrawa",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "ua30-26",
+    "photo": {
+      "path": "media/images/ua30-26-4.jpg",
+      "source": "https://klopotenko.com/idealnyj-domashnij-tort-medivnyk-vid-yevgena-klopotenka/",
+      "author": "Klopotenko.com",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "0BB5DC29D10A981F66B24D74CC2DFF918620D3796E33FB3A5C3D7570AD8546C7",
+      "usage": "Medivnyk ze śmietanowym kremem · gotowa potrawa",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "ua30-27",
+    "photo": {
+      "path": "media/images/ua30-27-4.jpg",
+      "source": "https://klopotenko.com/pampushky-z-chasnykom/",
+      "author": "Klopotenko.com",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "CC853CABEA920B112CCBEDE53B27FAAE725BE8EF7804366398E04187AE701696",
+      "usage": "Pampuszki czosnkowe · gotowa potrawa",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "ua30-28",
+    "photo": {
+      "path": "media/images/ua30-28-4.jpg",
+      "source": "https://klopotenko.com/hrustke-tisto-ta-makovyj-sous-reczept-tradyczijnyh-lamancziv/",
+      "author": "Klopotenko.com",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "13C13AA8EB108E97F79AC9DE4DE3F9B9FDD0F0E424C943E38D615CBE3EE11123",
+      "usage": "Szuliki, czyli łamańce z makiem · gotowa potrawa",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "ua30-29",
+    "photo": {
+      "path": "media/images/ua30-29-4.jpg",
+      "source": "https://klopotenko.com/ukrayinska-lyubov-nalysnyky-z-syrom-vid-yevgena-klopotenka/",
+      "author": "Klopotenko.com",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "FCB4158058ECAD2B34C16CA3C429FEB95E2076E9536AD5E53E86AACAC96E617E",
+      "usage": "Nalysnyky z twarogiem pieczone w śmietanie · gotowa potrawa",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "ua30-30",
+    "photo": {
+      "path": "media/images/ua30-30-4.jpg",
+      "source": "https://klopotenko.com/kysil-z-vyshen-za-reczeptom-yevgena-klopotenka/",
+      "author": "Klopotenko.com",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "13C1FD5C69B0EEDE1AB17F21E746AD20840D67C7E3A295B1357020B2D41DC5E7",
+      "usage": "Kisiel wiśniowy · gotowa potrawa",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
   }
 ]
