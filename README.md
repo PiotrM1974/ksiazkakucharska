@@ -4,6 +4,8 @@ Natywna, polskojęzyczna aplikacja Android dla tabletu Samsung Galaxy Tab A9/A9+
 
 ## Obecny stan
 
+Katalog zawiera 491 przepisów, w tym 180 z kuchni polskiej. [Zobacz 80 nowych dań ze zdjęciami](web-preview/polska80.md) – po 20 śniadań, obiadów, kolacji i deserów. Ta aktualizacja katalogu działa z aplikacją 0.3.2 i nie wymaga ponownej instalacji.
+
 Od wersji 0.3.0 tablet sprawdza aktualizacje przez Wi-Fi raz dziennie. Android dobiera porę. Aplikacja czeka z automatycznym zastosowaniem zmian na co najmniej dwie minuty bezczynności na stronie głównej. W ustawieniach można sprawdzić zmiany od razu, wyłączyć automat i zezwolić na instalowanie aktualizacji. Android może poprosić o potwierdzenie. Gotowanie i dane domowe pozostają lokalne.
 
 ### Ochrona danych domowych

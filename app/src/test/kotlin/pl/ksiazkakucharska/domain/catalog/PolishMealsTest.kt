@@ -25,6 +25,14 @@ class PolishMealsTest {
     }
 
     @Test fun mealNamesWorkBothAsCategoriesAndSearchTerms() {
+        checkPolishMeals("pl50-", 10, includeSnacks = true)
+    }
+
+    @Test fun polishBatchOfEightyWorksWithMealDeviceAndTimeFilters() {
+        checkPolishMeals("pl80-", 20, includeSnacks = false)
+    }
+
+    private fun checkPolishMeals(prefix: String, count: Int, includeSnacks: Boolean) {
         val categories = mapOf(
             RecipeCategory.BREAKFAST to "sniadanie",
             RecipeCategory.MAIN to "obiad",
@@ -33,13 +41,14 @@ class PolishMealsTest {
             RecipeCategory.DESSERT to "deser",
         )
         val index = CatalogIndex(catalog)
-        assertTrue(index.find(polish, "").size >= 100)
-        val added = index.find(polish, "").filter { it.id.startsWith("pl50-") }
-        assertEquals(50, added.map { it.title }.distinct().size)
+        assertTrue(index.find(polish, "").size >= 180)
+        val added = index.find(polish, "").filter { it.id.startsWith(prefix) }
+        assertEquals(count * (if (includeSnacks) 5 else 4), added.map { it.title }.distinct().size)
         for ((category, term) in categories) {
             val filter = polish.copy(category = category)
-            val group = index.find(filter, term).filter { it.id.startsWith("pl50-") }
-            assertEquals(category.label, 10, group.size)
+            val group = index.find(filter, term).filter { it.id.startsWith(prefix) }
+            val expected = if (category == RecipeCategory.SNACK && !includeSnacks) 0 else count
+            assertEquals(category.label, expected, group.size)
             for (r in group) {
                 val method = r.preparationVariants.single()
                 val minutes = r.preparationMinutes + r.cookingMinutes
@@ -65,12 +74,13 @@ class PolishMealsTest {
     }
 
     @Test fun illustrationsFollowTheParsedDeviceOfEachStep() {
+        fun inBatch(id: String) = id.startsWith("pl50-") || id.startsWith("pl80-")
         val raw = JSONArray(File("src/main/assets/step-photo-assignments.json").readText())
         val rows = (0 until raw.length()).map { raw.getJSONObject(it) }
-            .filter { it.getString("recipeId").startsWith("pl50-") }
+            .filter { inBatch(it.getString("recipeId")) }
             .groupBy { Triple(it.getString("recipeId"), it.getString("deviceKind"), it.getInt("stepIndex")) }
-        val added = catalog.filter { it.id.startsWith("pl50-") }
-        assertEquals(50, added.size)
+        val added = catalog.filter { inBatch(it.id) }
+        assertEquals(130, added.size)
         assertEquals(added.sumOf { it.preparationVariants.single().steps.size }, rows.size)
         for (r in added) {
             val method = r.preparationVariants.single()

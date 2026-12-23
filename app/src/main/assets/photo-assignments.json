@@ -4862,5 +4862,1045 @@
       "permissionStatus": "UNVERIFIED",
       "status": "Przypisano"
     }
+  },
+  {
+    "recipeId": "pl80-01",
+    "photo": {
+      "path": "media/images/pl80-01-3.jpg",
+      "source": "https://aniagotuje.pl/przepis/chalka",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "3EA6C64471E0ED1679BD3C2157081CCB8414E308DC6E30A5E6F1D694D4152B03",
+      "usage": "Chałka z kruszonką",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-02",
+    "photo": {
+      "path": "media/images/pl80-02-3.jpg",
+      "source": "https://aniagotuje.pl/przepis/chleb-na-zakwasie",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "A910DE0ED295D37E1790807B31E1893B91185427D7FC53A2847A5F86F89D63A8",
+      "usage": "Chleb na zakwasie",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-03",
+    "photo": {
+      "path": "media/images/pl80-03-3.jpg",
+      "source": "https://aniagotuje.pl/przepis/pasta-z-tunczyka",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "739666EA9E3E2EDFCCBD9A46E92CEA99D7B7EA6C87A1CAFC2776D57A3CB03DE3",
+      "usage": "Pasta z tuńczyka",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-04",
+    "photo": {
+      "path": "media/images/pl80-04-3.jpg",
+      "source": "https://aniagotuje.pl/przepis/jak-ugotowac-jajko-na-miekko",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "57971B94E462B3565889457AD14F014D7CE48F9787A89C611801B77E3018BF43",
+      "usage": "Jajka na miękko",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-05",
+    "photo": {
+      "path": "media/images/pl80-05-3.jpg",
+      "source": "https://aniagotuje.pl/przepis/jajko-w-koszulce",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "D282F958AFF67602CBC7B6A3885BB572A40152F73C0AB4C7CEC51C6C376F1A60",
+      "usage": "Jajko w koszulce na grzance",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-06",
+    "photo": {
+      "path": "media/images/pl80-06-3.jpg",
+      "source": "https://aniagotuje.pl/przepis/pasta-z-awokado",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "8B5FDD01AD53E04F83232F8E6D819D107AF50D9A00028EF2673FED9941AF15D5",
+      "usage": "Pasta z awokado i jajka",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-07",
+    "photo": {
+      "path": "media/images/pl80-07-3.jpg",
+      "source": "https://aniagotuje.pl/przepis/chlebek-bananowy",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "918AA0672CF3C6DF134A4C8D1EC9D8E700D9A10C2F9FB1D2A598A0C2B818281F",
+      "usage": "Chlebek bananowy",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-08",
+    "photo": {
+      "path": "media/images/pl80-08-3.jpg",
+      "source": "https://aniagotuje.pl/przepis/omlet-z-szynka",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "9966DD64659CC66DC0A2436B5684A3E8F72EFB6921904A37112BDB4E92243345",
+      "usage": "Omlet z szynką",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-09",
+    "photo": {
+      "path": "media/images/pl80-09-3.jpg",
+      "source": "https://aniagotuje.pl/przepis/jagodzianki",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "5B5BAD5C60A4789090DBCCF9840BED83FDAC8CABF32976E92F9CCD5556F6AC27",
+      "usage": "Jagodzianki",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-10",
+    "photo": {
+      "path": "media/images/pl80-10-3.jpg",
+      "source": "https://aniagotuje.pl/przepis/kaszanka-z-grilla",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "F00D38F99489E559C94D4C8AB7F69A39C23355ED87F69A43FBE8AB6F5E5A23FB",
+      "usage": "Kaszanka smażona z cebulą",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-11",
+    "photo": {
+      "path": "media/images/pl80-11-3.jpg",
+      "source": "https://aniagotuje.pl/przepis/jajecznica-z-pomidorami",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "75F23C75D8621AD751621546DB9C06C3B5AC99A2B7433CFDDA98EDD4D9332C00",
+      "usage": "Jajecznica z pomidorami",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-12",
+    "photo": {
+      "path": "media/images/pl80-12-3.jpg",
+      "source": "https://aniagotuje.pl/przepis/zupa-mleczna",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "9C2523D041B3026A8C5C4AAE3518861A4057B3BA42AD5F778212FC26769679E0",
+      "usage": "Zupa mleczna z kluskami lanymi",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-13",
+    "photo": {
+      "path": "media/images/pl80-13-3.jpg",
+      "source": "https://aniagotuje.pl/przepis/kanapeczki",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "4324515A7AB2B06509F81F04F5F054423F380782E72A62C08604751A79D5AAF8",
+      "usage": "Kolorowe kanapki śniadaniowe",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-14",
+    "photo": {
+      "path": "media/images/pl80-14-3.jpg",
+      "source": "https://aniagotuje.pl/przepis/jajko-sadzone-w-papryce",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "BD7D2348A2A1CCA290774CA7B8FFA032D27D069497ECD34451DF4475C6342C10",
+      "usage": "Jajko sadzone w papryce",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-15",
+    "photo": {
+      "path": "media/images/pl80-15-3.jpg",
+      "source": "https://aniagotuje.pl/przepis/buleczki-drozdzowe-z-dzemem",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "51D67FF8558599FEEB2270299385E2423E24D7ECCD07796E1468BDA1E7C37D33",
+      "usage": "Bułeczki drożdżowe z dżemem",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-16",
+    "photo": {
+      "path": "media/images/pl80-16-3.jpg",
+      "source": "https://aniagotuje.pl/przepis/bulki-z-ziemniakami",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "5F0C2CFD1928FD822F0242D0CA2950FD3BA25F888DBE7927A29171ABA01C1EEA",
+      "usage": "Bułki ziemniaczane",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-17",
+    "photo": {
+      "path": "media/images/pl80-17-3.jpg",
+      "source": "https://aniagotuje.pl/przepis/placuszki-bananowe",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "1A97DCB0C554AD071381D0C679A4BD95732109D543AD4243ABD2D1621878A369",
+      "usage": "Placuszki bananowe",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-18",
+    "photo": {
+      "path": "media/images/pl80-18-3.jpg",
+      "source": "https://aniagotuje.pl/przepis/bulki-na-jogurcie",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "61359561CA9B24B97525FB247189361D956179CDFA1414BACC3A729F7C8650E3",
+      "usage": "Bułeczki jogurtowe",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-19",
+    "photo": {
+      "path": "media/images/pl80-19-3.jpg",
+      "source": "https://aniagotuje.pl/przepis/placki-ze-sliwkami",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "EC6B5F3E903E1318CB171B2F7BB255C5606DCBF86D057280602A6387F3CCCB65",
+      "usage": "Placki ze śliwkami",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-20",
+    "photo": {
+      "path": "media/images/pl80-20-3.jpg",
+      "source": "https://aniagotuje.pl/przepis/rogale",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "2325195C1A3E9BE9C11AFA0BFB24674B2342C35C0B71C2918DAC1E5E3CA6914C",
+      "usage": "Rogale śniadaniowe",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-21",
+    "photo": {
+      "path": "media/images/pl80-21-4.jpg",
+      "source": "https://aniagotuje.pl/przepis/schab-duszony",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "EA9DCF338EBAA6A4288EDA5024C87ECA3DFAB6F983573E0528169C82C3310D99",
+      "usage": "Schab duszony z pieczarkami i marchewką",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-22",
+    "photo": {
+      "path": "media/images/pl80-22-4.jpg",
+      "source": "https://aniagotuje.pl/przepis/pulpety-z-lososia",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "C1945C3D1D0275BDC858B49776CBDFAB24D61B8F18AE6C2227F61D40996366E8",
+      "usage": "Pulpety rybne w sosie pomidorowym",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-23",
+    "photo": {
+      "path": "media/images/pl80-23-4.jpg",
+      "source": "https://aniagotuje.pl/przepis/kaczka-pieczona",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "BF1C173871AAF9364715F2A8A09198ED11C5DCFCEC60F6B1FAE2443790428052",
+      "usage": "Kaczka pieczona z jabłkami i żurawiną",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-24",
+    "photo": {
+      "path": "media/images/pl80-24-4.jpg",
+      "source": "https://aniagotuje.pl/przepis/bitki-wolowe",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "0CB0870B4EEABBB6DCD983EF2EA6C9324D6F6A9F5A34227022E314FB1B79B341",
+      "usage": "Bitki wołowe w ciemnym sosie",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-25",
+    "photo": {
+      "path": "media/images/pl80-25-4.jpg",
+      "source": "https://aniagotuje.pl/przepis/gulasz-wolowy",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "17C9AC2C10C95C1F4EBFCBE4AC72B1B78DEE8E8A552F01C38F093E835C989E70",
+      "usage": "Gulasz wołowy z papryką",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-26",
+    "photo": {
+      "path": "media/images/pl80-26-4.jpg",
+      "source": "https://aniagotuje.pl/przepis/bogracz",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "C54F8C646760A34C3705C8BCADCDA9A891EAA79F74FD82A717720B8B185F23F6",
+      "usage": "Bogracz z wołowiną i ziemniakami",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-27",
+    "photo": {
+      "path": "media/images/pl80-27-4.jpg",
+      "source": "https://aniagotuje.pl/przepis/strogonow",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "DDE8A70FDFA045D2095730AAC485B0ED1C8CE3EA12CDE8A57D32C68EF70B35BF",
+      "usage": "Strogonow wołowy z pieczarkami",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-28",
+    "photo": {
+      "path": "media/images/pl80-28-4.jpg",
+      "source": "https://aniagotuje.pl/przepis/schab-pieczony",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "2AAFC01CBEAB6E87CE7ADC666FF5CD5B1C527CEA3AB1524B4694377D234B6707",
+      "usage": "Schab pieczony z czosnkiem i majerankiem",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-29",
+    "photo": {
+      "path": "media/images/pl80-29-4.jpg",
+      "source": "https://aniagotuje.pl/przepis/leczo-z-kielbasa-i-cukinia",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "59A68A57F98D3D7F51B7FD530912838846165032215377C828B2C8549B2AF1BB",
+      "usage": "Leczo z kiełbasą i cukinią",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-30",
+    "photo": {
+      "path": "media/images/pl80-30-4.jpg",
+      "source": "https://aniagotuje.pl/przepis/papryka-faszerowana",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "0ECB00B65C775C2D892F8E6A1793D19FF6B53D70E7121569957C3A7AE2E60B37",
+      "usage": "Papryka faszerowana mięsem i ryżem",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-31",
+    "photo": {
+      "path": "media/images/pl80-31-4.jpg",
+      "source": "https://aniagotuje.pl/przepis/kartacze",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "0ACCC692B844908FC6240DEC1A4171AE00BDC8DF8806455D1751B8A26B185101",
+      "usage": "Kartacze z mięsem i okrasą",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-32",
+    "photo": {
+      "path": "media/images/pl80-32-4.jpg",
+      "source": "https://aniagotuje.pl/przepis/szare-kluski",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "5956231D2F3D3372D14569B280A6B986C616E76D80AD2E726D678608BB35DBD4",
+      "usage": "Kluski szare z boczkiem i cebulą",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-33",
+    "photo": {
+      "path": "media/images/pl80-33-4.jpg",
+      "source": "https://aniagotuje.pl/przepis/karp-smazony",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "6C9984C5CC8B3098EC9FDD8DCD871CCAEAA17BA6F6CC32CF1EB39C31FE4F5EAE",
+      "usage": "Karp smażony w lekkiej panierce",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-34",
+    "photo": {
+      "path": "media/images/pl80-34-4.jpg",
+      "source": "https://aniagotuje.pl/przepis/pierogi-z-miesem",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "EFF47DFF64650F3E0F99DAFD02A0E78804707726DE96D225186736CDFE3730CA",
+      "usage": "Pierogi z mięsem i cebulką",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-35",
+    "photo": {
+      "path": "media/images/pl80-35-4.jpg",
+      "source": "https://aniagotuje.pl/przepis/cukinia-faszerowana",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "F046CA7A5F50B6BF19867D521854120C4E1E049E79BA6AC02A28F0D4E6BFE296",
+      "usage": "Cukinia faszerowana mięsem i mozzarellą",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-36",
+    "photo": {
+      "path": "media/images/pl80-36-4.jpg",
+      "source": "https://aniagotuje.pl/przepis/kurczak-z-ryzem",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "089473F2925486DA31AD420CDBE8F27FC38728A167288A093DBC185DF2BF8F63",
+      "usage": "Kurczak z ryżem i warzywami z jednego garnka",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-37",
+    "photo": {
+      "path": "media/images/pl80-37-4.jpg",
+      "source": "https://aniagotuje.pl/przepis/karp-pieczony",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "D49B7A1AFB77EA84304D016F2E2CB519237C49506C1A3A39C025C5EB724A2255",
+      "usage": "Karp pieczony z cytryną",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-38",
+    "photo": {
+      "path": "media/images/pl80-38-4.jpg",
+      "source": "https://aniagotuje.pl/przepis/nalesniki-z-miesem",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "15689AF3B0EEB067DD2C3B9FFB5213F8C8A0E07B80382FF4E48B9374E91CC078",
+      "usage": "Naleśniki z mięsem i kiszoną kapustą",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-39",
+    "photo": {
+      "path": "media/images/pl80-39-4.jpg",
+      "source": "https://aniagotuje.pl/przepis/pieczen-rzymska-z-jajkiem",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "5C0657AB243D9D7AEE9EE46797D1FDA789E2645712F6A10E5D421DD9C93BEF85",
+      "usage": "Pieczeń rzymska z jajkiem",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-40",
+    "photo": {
+      "path": "media/images/pl80-40-4.jpg",
+      "source": "https://aniagotuje.pl/przepis/bitki-wieprzowe",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "F556191ED95319ACF8B11155F31647C006B30842438A3146F117CF4A5B84B2C7",
+      "usage": "Bitki wieprzowe w sosie własnym",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-41",
+    "photo": {
+      "path": "media/images/pl80-41-4.jpg",
+      "source": "https://aniagotuje.pl/przepis/babka-ziemniaczana",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "6F4F95808F2BE15A2DFE70DD369610766D4D07FF4DFBE0AD982E73868D41F294",
+      "usage": "Upieczona babka ze skwarkami",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-42",
+    "photo": {
+      "path": "media/images/pl80-42-5.jpg",
+      "source": "https://aniagotuje.pl/przepis/galaretka-drobiowa",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "38F502F1C8F27C60EF63CED8C3DBB90DF5DADCD692129F2CD068A3DDBE085279",
+      "usage": "Schłodzona galaretka drobiowa",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-43",
+    "photo": {
+      "path": "media/images/pl80-43-4.jpg",
+      "source": "https://aniagotuje.pl/przepis/kotlety-z-kalafiora",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "2F3AF75FADBC5F8E7965DAB5D32D7063C1501136AC557025EC149E62F224A4BA",
+      "usage": "Chrupiące kotlety z kalafiora",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-44",
+    "photo": {
+      "path": "media/images/pl80-44-4.jpg",
+      "source": "https://aniagotuje.pl/przepis/kotlety-z-kaszy-gryczanej",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "D3BA6D97D6BB0C853086F8DF7535A8DDD4B2CB443ECEA0FA61EDFFCF1C6E4DB9",
+      "usage": "Kotlety z kaszy gryczanej i twarogu",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-45",
+    "photo": {
+      "path": "media/images/pl80-45-5.jpg",
+      "source": "https://aniagotuje.pl/przepis/kotlety-ziemniaczane",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "80D6C02CD1FD3D6E52DEA26EA9FD6566E77FFA1EB2C4AFFB30DCB41F31E7D3C9",
+      "usage": "Rumiane kotlety z ziemniaków",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-46",
+    "photo": {
+      "path": "media/images/pl80-46-5.jpg",
+      "source": "https://aniagotuje.pl/przepis/krokiety-z-pieczarkami",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "A240A79D7CA14DA869D8B35ABFE7B182E159767DD8D107649231D21279A42FA4",
+      "usage": "Panierowane krokiety z pieczarkami",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-47",
+    "photo": {
+      "path": "media/images/pl80-47-4.jpg",
+      "source": "https://aniagotuje.pl/przepis/pasztet-z-cukinii",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "9446343B1D4AEDF20285D55205BF5B944BC26E17323F2BB1488D674E2A4DD20A",
+      "usage": "Pasztet z cukinii i ziemniaków",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-48",
+    "photo": {
+      "path": "media/images/pl80-48-4.jpg",
+      "source": "https://aniagotuje.pl/przepis/pieczarki-faszerowane",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "615576D2A0A779AA62F3E77A4978FACB828EF3B39260EC8F7AA5D64F6E8AD46E",
+      "usage": "Pieczarki z nadzieniem i pomidorem",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-49",
+    "photo": {
+      "path": "media/images/pl80-49-4.jpg",
+      "source": "https://aniagotuje.pl/przepis/pierogi-pieczone-z-pieczarkami",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "598BC6ED19874C76FC251B0437D1A76F1E506A041DABA1508F88D5757EA29A8A",
+      "usage": "Pieczone pierogi z pieczarkami",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-50",
+    "photo": {
+      "path": "media/images/pl80-50-4.jpg",
+      "source": "https://aniagotuje.pl/przepis/placki-z-dyni-i-ziemniakow",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "872746EF6367C7A56926A6C8302C4FDF01A848D88EB5B397752D5B3EC11ECE5B",
+      "usage": "Placki dyniowo-ziemniaczane",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-51",
+    "photo": {
+      "path": "media/images/pl80-51-4.jpg",
+      "source": "https://aniagotuje.pl/przepis/salatka-drwala",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "609376C3B211CE15F997D50A99F79F5094CC016EEA134EE1E2008A62F7069D1E",
+      "usage": "Sałatka drwala z pomidorami i szczypiorkiem",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-52",
+    "photo": {
+      "path": "media/images/pl80-52-4.jpg",
+      "source": "https://aniagotuje.pl/przepis/salatka-warstwowa-z-tunczykiem",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "83C6B4CD052C69906459CA6FF47435878CCB633EC39E95ED87D265AE8B04E8AA",
+      "usage": "Warstwowa sałatka z tuńczykiem",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-53",
+    "photo": {
+      "path": "media/images/pl80-53-4.jpg",
+      "source": "https://aniagotuje.pl/przepis/salatka-z-biala-kielbasa",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "BBDFA8C1F1A36150592D2FC99FCC9C01A4D3CBE3CE1E1A28FC11CDA3793688AD",
+      "usage": "Sałatka z rzodkiewkami, kiełbasą i jajkiem",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-54",
+    "photo": {
+      "path": "media/images/pl80-54-4.jpg",
+      "source": "https://aniagotuje.pl/przepis/salatka-z-brokulem-i-jajkiem",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "CB1F5FAF898A972530E92A0A6E1E5B0D9CF17F9ACD95A889486BE6640A791FF5",
+      "usage": "Brokuły z jajkami i kukurydzą",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-55",
+    "photo": {
+      "path": "media/images/pl80-55-4.jpg",
+      "source": "https://aniagotuje.pl/przepis/salatka-z-makaronem-i-szynka",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "6EE1FD144E3B8A6AADB7EA140DAA5D0B5755284D739C501827DA815992311D85",
+      "usage": "Sałatka makaronowa z szynką",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-56",
+    "photo": {
+      "path": "media/images/pl80-56-4.jpg",
+      "source": "https://aniagotuje.pl/przepis/salatka-z-wedzonym-kurczakiem",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "3DBE904720851569B66C2E20AC1D5AABFECE3432DC1CB1799F673A35EA987CEF",
+      "usage": "Sałatka z kurczakiem i ananasem",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-57",
+    "photo": {
+      "path": "media/images/pl80-57-4.jpg",
+      "source": "https://aniagotuje.pl/przepis/salatka-ze-szparagami",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "29822A52DB05556F09282FC1EBF7348E4E4A490E4D25C01A03EBBC6786E0B416",
+      "usage": "Szparagi z jajkami, pomidorami i białym serem",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-58",
+    "photo": {
+      "path": "media/images/pl80-58-4.jpg",
+      "source": "https://aniagotuje.pl/przepis/sledzie-po-kaszubsku",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "3C580F9FD2565569E170C2C2AE0CFC3189219F3982A740550642D4BD38157802",
+      "usage": "Śledzie po kaszubsku w sosie pomidorowym",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-59",
+    "photo": {
+      "path": "media/images/pl80-59-5.jpg",
+      "source": "https://aniagotuje.pl/przepis/sledzie-pod-pierzynka",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "A15B5F8A6D537B7A0AB311CFFBEE5880BD80494921EDCE90D6832132F974FCCF",
+      "usage": "Śledzie pod pierzynką z serem i zieleniną",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-60",
+    "photo": {
+      "path": "media/images/pl80-60-5.jpg",
+      "source": "https://aniagotuje.pl/przepis/ziemniaki-faszerowane",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "101A4E995B180D4CB2E2C81CBCA4E87949BC6C1871AEFB1942C36224300CB79B",
+      "usage": "Ziemniaki z mięsem, śmietaną i pomidorem",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-61",
+    "photo": {
+      "path": "media/images/pl80-61-4.jpg",
+      "source": "https://aniagotuje.pl/przepis/placek-ze-sliwkami",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "F0CC6D75A14342148C24D8DBC3421B880DD5904E6EC9B379ED14C0A0A877ED0C",
+      "usage": "Placek ze śliwkami",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-62",
+    "photo": {
+      "path": "media/images/pl80-62-4.jpg",
+      "source": "https://aniagotuje.pl/przepis/sernik-na-zimno-z-borowkami",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "48A3C5721665C6F947E2CF1254D6B9AF82756AC6D1EF00551E225202F0EAE28D",
+      "usage": "Sernik na zimno z borówkami",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-63",
+    "photo": {
+      "path": "media/images/pl80-63-4.jpg",
+      "source": "https://aniagotuje.pl/przepis/miodownik",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "B9512DE0624BE27C38D1E78424AB7A02E0C6D7F7B98811F5FFCCF3DF45A4F35B",
+      "usage": "Miodownik z kremem budyniowym",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-64",
+    "photo": {
+      "path": "media/images/pl80-64-4.jpg",
+      "source": "https://aniagotuje.pl/przepis/mazurek-kajmakowy-z-bezami",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "C0768411E405BEBA72004C717CEBDD88BD4D166BE83DDF2FCDBA2CE05E6CC931",
+      "usage": "Mazurek kajmakowy",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-65",
+    "photo": {
+      "path": "media/images/pl80-65-4.jpg",
+      "source": "https://aniagotuje.pl/przepis/ciasto-zebra",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "FF310CB28E1AFC58BA88608E8D354A19529D9A41E8BF8C1C917F9EB20C9DD929",
+      "usage": "Ciasto zebra",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-66",
+    "photo": {
+      "path": "media/images/pl80-66-4.jpg",
+      "source": "https://aniagotuje.pl/przepis/piernik",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "EE7155739BEA330DCAD36FCC966D98C3956FFA4AE99DCDC33C6926F00578E554",
+      "usage": "Piernik przekładany powidłami",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-67",
+    "photo": {
+      "path": "media/images/pl80-67-4.jpg",
+      "source": "https://aniagotuje.pl/przepis/metrowiec",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "154DB08265AB1CF6AF23B888B930AC63BBBD7078BF9B3B9C8BB0F5A69F526235",
+      "usage": "Metrowiec",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-68",
+    "photo": {
+      "path": "media/images/pl80-68-4.jpg",
+      "source": "https://aniagotuje.pl/przepis/plesniak",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "F518BA3F969332887AEA8CD1CCC58370EE4DA5556BEF04858A24240760DD5BA3",
+      "usage": "Pleśniak z porzeczką",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-69",
+    "photo": {
+      "path": "media/images/pl80-69-4.jpg",
+      "source": "https://aniagotuje.pl/przepis/ciasto-marchewkowe",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "DB3CB039DFAEFC0BBA65AE767C760BB0793BDA8306B2D04FA95161C9AD178B6D",
+      "usage": "Ciasto marchewkowe z kremem i orzechami",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-70",
+    "photo": {
+      "path": "media/images/pl80-70-4.jpg",
+      "source": "https://aniagotuje.pl/przepis/biszkopt-z-truskawkami",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "356716A8AE06856E272A51665C7442C8800CB2B2EA530FDC47310A92F1E15D08",
+      "usage": "Biszkopt z truskawkami",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-71",
+    "photo": {
+      "path": "media/images/pl80-71-4.jpg",
+      "source": "https://aniagotuje.pl/przepis/ciasto-drozdzowe-ze-sliwkami",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "6955D32D2A0C46A8E2AED0108067316C263561897EFAE8090FCEB3E262062500",
+      "usage": "Drożdżowe ze śliwkami i kruszonką",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-72",
+    "photo": {
+      "path": "media/images/pl80-72-4.jpg",
+      "source": "https://aniagotuje.pl/przepis/babka-jogurtowa",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "CB9FC2A827D8F9F8C4DF51515DA697D348FF62AA33DFB6C31319CDBF1EEFFFC7",
+      "usage": "Babka jogurtowa",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-73",
+    "photo": {
+      "path": "media/images/pl80-73-4.jpg",
+      "source": "https://aniagotuje.pl/przepis/szarlotka-krolewska",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "107896D6701B324703EEEA9B9D8C528E5DF5BCA3E65D07F4A7201178907BA4B6",
+      "usage": "Szarlotka królewska",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-74",
+    "photo": {
+      "path": "media/images/pl80-74-4.jpg",
+      "source": "https://aniagotuje.pl/przepis/beza-pavlova",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "7FC88ADF8EE5F331E26B1B1AB4F720EBA648D0C489FE3FB76E4FB91AA0A50C21",
+      "usage": "Tort bezowy z owocami",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-75",
+    "photo": {
+      "path": "media/images/pl80-75-4.jpg",
+      "source": "https://aniagotuje.pl/przepis/kokosanki",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "F531FAB9CD920F260AF3757EBE9D6FE26270752A44FE420D3649C772EC6D2941",
+      "usage": "Kokosanki",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-76",
+    "photo": {
+      "path": "media/images/pl80-76-4.jpg",
+      "source": "https://aniagotuje.pl/przepis/napoleonka",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "110A198BFDC689237407773ACA22F1D95C28687CBF9118ACB2883D631FF2EBD1",
+      "usage": "Napoleonka",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-77",
+    "photo": {
+      "path": "media/images/pl80-77-4.jpg",
+      "source": "https://aniagotuje.pl/przepis/ciasto-czekoladowe-z-wisniami",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "2AD37E4E46C85980427C6A9E60C6180266CDA0171D87E61008F3A948E7D7D158",
+      "usage": "Ciasto czekoladowe z wiśniami",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-78",
+    "photo": {
+      "path": "media/images/pl80-78-4.jpg",
+      "source": "https://aniagotuje.pl/przepis/makowiec-japonski",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "1B8ACD245B78F6344FF5A8108FD67FB691F5DDD9437E64D6A77301708680DE5B",
+      "usage": "Makowiec japoński",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-79",
+    "photo": {
+      "path": "media/images/pl80-79-4.jpg",
+      "source": "https://aniagotuje.pl/przepis/rolada-biszkoptowa",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "1B0ED9274BA37F0518F8AE71E87B5AAED9797CE94C118B2B14C24A4F63CFE01E",
+      "usage": "Rolada biszkoptowa z kremem",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pl80-80",
+    "photo": {
+      "path": "media/images/pl80-80-4.jpg",
+      "source": "https://aniagotuje.pl/przepis/placki-z-serem",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "B34B15A2004D3BD9F9CC66908AE0672D72ED26C2EFD5DB3EF5944CBF1119A6BE",
+      "usage": "Placki twarogowe",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
   }
 ]

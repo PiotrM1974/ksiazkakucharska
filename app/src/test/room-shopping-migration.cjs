@@ -13,7 +13,8 @@ const update = table => [generated("RecipeDao"), generated("UserDataDao")].join(
   .match(new RegExp('return "(UPDATE `' + table + '` [^"]+)"'))[1];
 const sql = source => [...source.matchAll(/SQLite\.execSQL\(connection, "([^"]+)"\)/g)].map(m => m[1]);
 
-test("Room • powtórna aktualizacja katalogu zachowuje jeden wpis na danie, ulubione i plan zakupów", () => {
+for (const [prefix, size] of [["pl50-", 50], ["pl80-", 80]])
+test(`Room • dodanie ${size} dań dwa razy zachowuje jeden wpis na danie, ulubione i plan zakupów`, () => {
   const db = new DatabaseSync(":memory:");
   try {
     db.exec("PRAGMA foreign_keys = ON");
@@ -24,7 +25,7 @@ test("Room • powtórna aktualizacja katalogu zachowuje jeden wpis na danie, ul
     const change = db.prepare(update("recipes"));
     const all = [...require("../../../web-preview/data/recipes.json"),
       ...require("../main/assets/staged-recipes.json").recipes];
-    const old = all.filter(r => !r.id.startsWith("pl50-"));
+    const old = all.filter(r => !r.id.startsWith(prefix));
     const applyCatalog = list => {
       db.exec("BEGIN");
       const personal = new Set(db.prepare("SELECT id FROM recipes WHERE isUserCreated = 1").all().map(row => row.id));
@@ -56,7 +57,7 @@ test("Room • powtórna aktualizacja katalogu zachowuje jeden wpis na danie, ul
       db.prepare("SELECT * FROM recipes WHERE isUserCreated = 1").all()
     ];
     const saved = snapshot();
-    assert.equal(all.length - old.length, 50);
+    assert.equal(all.length - old.length, size);
     for (let pass = 0; pass < 2; pass++) {
       applyCatalog([...all, {id:"user-local", title:"Kolizja z katalogiem"}]);
       assert.deepEqual(snapshot(), saved);
