@@ -1,7 +1,7 @@
 {
   "scope": "All current staging and non-staging steps. Status is visual-review evidence, not technical image coverage. Historical narrative reviews are not automatically accepted. Fingerprint changes invalidate prior review.",
   "counts": {
-    "verified": 2681
+    "verified": 2754
   },
   "steps": [
     {
@@ -63182,6 +63182,1558 @@
       "fingerprint": "6a760a96530e5989a734f6fe8e969e43d070a1fdd25d087ff40d5083bc3ce7be",
       "status": "verified",
       "observation": "Kisiel wiśniowy · gotowa potrawa"
+    },
+    {
+      "key": "pla20-01|AIR_FRYER|0",
+      "recipeId": "pla20-01",
+      "title": "Skrzydełka kurczaka z miodem i musztardą",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 0,
+      "text": "Wymieszaj miód z musztardą. Odłóż połowę do czystej miseczki na glazurę. Do reszty dodaj olej, starty czosnek, paprykę, sól i pieprz. Osusz skrzydełka i wymieszaj je z marynatą.",
+      "gallery": [
+        {
+          "assetId": "pla20-01-1",
+          "path": "media/images/pla20-01-1.jpg",
+          "sha256": "a62c5df27783bbd32f14b765bd5d2bfdf8dd994d4ac30b293af48c06361d4915"
+        },
+        {
+          "assetId": "pla20-01-1a",
+          "path": "media/images/pla20-01-1a.jpg",
+          "sha256": "180827a432a11c4362654738c909c170b9c2052d3dec7ff427e56d8f01d544b9"
+        }
+      ],
+      "fingerprint": "6a0823bf41b5e7d75da592c824ce33bd7b812031451e934325c0981caa7af166",
+      "status": "verified",
+      "observation": "Skrzydełka kurczaka z miodem i musztardą · Wymieszaj miód z musztardą Skrzydełka kurczaka z miodem i musztardą · Wymieszaj miód z musztardą"
+    },
+    {
+      "key": "pla20-01|AIR_FRYER|1",
+      "recipeId": "pla20-01",
+      "title": "Skrzydełka kurczaka z miodem i musztardą",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 1,
+      "text": "Ułóż skrzydełka w jednej warstwie w koszu. Piecz w 190°C przez 20 minut. Obróć w połowie czasu.",
+      "gallery": [
+        {
+          "assetId": "pla20-01-2",
+          "path": "media/images/pla20-01-2.jpg",
+          "sha256": "9bd8026393f02b2223990dcc3c56194b19ac9d88b69b8f1a0f02e683798fe888"
+        }
+      ],
+      "fingerprint": "ef64ede511bd6effc0ef59345ca106bf658ddbe7b82871ae0981f44d2e172988",
+      "status": "verified",
+      "observation": "Skrzydełka kurczaka z miodem i musztardą · Ułóż skrzydełka w jednej warstwie w koszu"
+    },
+    {
+      "key": "pla20-01|AIR_FRYER|2",
+      "recipeId": "pla20-01",
+      "title": "Skrzydełka kurczaka z miodem i musztardą",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 2,
+      "text": "Posmaruj skrzydełka odłożoną glazurą, używając czystego pędzelka. Piecz jeszcze 2–4 minuty w 190°C, aż się zarumienią.",
+      "gallery": [
+        {
+          "assetId": "pla20-01-3",
+          "path": "media/images/pla20-01-3.jpg",
+          "sha256": "c6dbc9a9c074b3fb11b9ee276ff5c3e4045d782735b554321fb2d8c403f3b12f"
+        }
+      ],
+      "fingerprint": "6716ceaf9e93ec0d9b1dd4a5946a8f8e0bbdb5ff62a0273f60b090fd0fb05dfb",
+      "status": "verified",
+      "observation": "Skrzydełka kurczaka z miodem i musztardą · Posmaruj skrzydełka odłożoną glazurą, używając czystego pędzelka"
+    },
+    {
+      "key": "pla20-01|AIR_FRYER|3",
+      "recipeId": "pla20-01",
+      "title": "Skrzydełka kurczaka z miodem i musztardą",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 3,
+      "text": "Sprawdź termometrem najgrubszą część skrzydełka, nie dotykając kości. Mięso powinno osiągnąć co najmniej 74°C. Jeśli trzeba, dopiekaj po 2 minuty i sprawdzaj ponownie. Podaj na gorąco.",
+      "gallery": [
+        {
+          "assetId": "pla20-01-4",
+          "path": "media/images/pla20-01-4.jpg",
+          "sha256": "e9c41762a50d6253b52940d18fb9278aed4441c22ab12d99894367ab741ca4cc"
+        }
+      ],
+      "fingerprint": "301f86b872f543d5c6ac96339941615b20000935644895c761674b0b3c62cd8b",
+      "status": "verified",
+      "observation": "Skrzydełka kurczaka z miodem i musztardą · gotowa potrawa"
+    },
+    {
+      "key": "pla20-02|AIR_FRYER|0",
+      "recipeId": "pla20-02",
+      "title": "Filety z pstrąga z koperkiem i cytryną",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 0,
+      "text": "Osusz filety. Posmaruj mięso olejem, dopraw solą, pieprzem i drobno startym czosnkiem. Posyp częścią posiekanego koperku. Umyj cytrynę i pokrój w cienkie plasterki.",
+      "gallery": [
+        {
+          "assetId": "pla20-02-1",
+          "path": "media/images/pla20-02-1.jpg",
+          "sha256": "dd220053033c042e377afbd37763d2485374739db09f77d741c68da053acb2ce"
+        }
+      ],
+      "fingerprint": "71261b787c6122d0cd23da0e7eda189fb668041a840aa6277d73b8b378650dc3",
+      "status": "verified",
+      "observation": "Filety z pstrąga z koperkiem i cytryną · Osusz filety"
+    },
+    {
+      "key": "pla20-02|AIR_FRYER|1",
+      "recipeId": "pla20-02",
+      "title": "Filety z pstrąga z koperkiem i cytryną",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 1,
+      "text": "Ułóż filety skórą w dół w koszu, a na nich połóż plasterki cytryny. Piecz w 190°C przez 8–10 minut, zależnie od grubości filetów.",
+      "gallery": [
+        {
+          "assetId": "pla20-02-2",
+          "path": "media/images/pla20-02-2.jpg",
+          "sha256": "4387d9df4c750c216f8121f5afeafcac64d700b7321a22f2c88b6f18ed0986de"
+        }
+      ],
+      "fingerprint": "2e78f8e5072958b25f16ac6ddb3c2070ac4f840d22db603df39a8bd91051ab8b",
+      "status": "verified",
+      "observation": "Filety z pstrąga z koperkiem i cytryną · Ułóż filety skórą w dół w koszu, a na nich połóż plasterki cytryny"
+    },
+    {
+      "key": "pla20-02|AIR_FRYER|2",
+      "recipeId": "pla20-02",
+      "title": "Filety z pstrąga z koperkiem i cytryną",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 2,
+      "text": "Sprawdź, czy mięso łatwo dzieli się widelcem i osiągnęło 63°C w najgrubszym miejscu. W razie potrzeby dopiekaj po 2 minuty i sprawdzaj ponownie. Posyp resztą koperku i podawaj.",
+      "gallery": [
+        {
+          "assetId": "pla20-02-3",
+          "path": "media/images/pla20-02-3.jpg",
+          "sha256": "48839a512d06b911d849bc22aefbd748cfe4373a7c6f522fc1db6050468ca30c"
+        }
+      ],
+      "fingerprint": "050940d1234066ae4edec7219bc216adedadd29238dd0877828aca33bee268d6",
+      "status": "verified",
+      "observation": "Filety z pstrąga z koperkiem i cytryną · gotowa potrawa"
+    },
+    {
+      "key": "pla20-03|AIR_FRYER|0",
+      "recipeId": "pla20-03",
+      "title": "Żeberka wieprzowe z majerankiem, czosnkiem i kminkiem",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 0,
+      "text": "Podziel żeberka na porcje po 2–3 kości i dokładnie osusz. Wymieszaj olej z roztartym czosnkiem, majerankiem, kminkiem, papryką, solą i pieprzem, po czym natrzyj mięso.",
+      "gallery": [
+        {
+          "assetId": "pla20-03-1",
+          "path": "media/images/pla20-03-1.jpg",
+          "sha256": "2b6e261c6690f40bcbb6da46017e3373af5766c273da9218add1db43ac174c86"
+        },
+        {
+          "assetId": "pla20-03-1a",
+          "path": "media/images/pla20-03-1a.jpg",
+          "sha256": "d6f51e209162ba939d908a172c3a32f62a050555e5c04182168ff42f5cfee57d"
+        }
+      ],
+      "fingerprint": "9f91491416da15cd4fd3c5add5689a61c84e2d488242b2059f168e37479c7c87",
+      "status": "verified",
+      "observation": "Żeberka wieprzowe z majerankiem, czosnkiem i kminkiem · Podziel żeberka na porcje po 2–3 kości i dokładnie osusz Żeberka wieprzowe z majerankiem, czosnkiem i kminkiem · Podziel żeberka na porcje po 2–3 kości i dokładnie osusz"
+    },
+    {
+      "key": "pla20-03|AIR_FRYER|1",
+      "recipeId": "pla20-03",
+      "title": "Żeberka wieprzowe z majerankiem, czosnkiem i kminkiem",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 1,
+      "text": "Ułóż żeberka w koszu bez ścisku. Piecz w 160°C przez 30 minut. Obróć w połowie czasu.",
+      "gallery": [
+        {
+          "assetId": "pla20-03-2",
+          "path": "media/images/pla20-03-2.jpg",
+          "sha256": "92669dbc34e00a300cdfd366f537bc5896b4eda10d62ca89b0b8e2b006a2831a"
+        }
+      ],
+      "fingerprint": "59fea440e9592977c232b2c311938ea9cda2fab7fcffc9121905d977aa16d2f8",
+      "status": "verified",
+      "observation": "Żeberka wieprzowe z majerankiem, czosnkiem i kminkiem · Ułóż żeberka w koszu bez ścisku"
+    },
+    {
+      "key": "pla20-03|AIR_FRYER|2",
+      "recipeId": "pla20-03",
+      "title": "Żeberka wieprzowe z majerankiem, czosnkiem i kminkiem",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 2,
+      "text": "Zwiększ temperaturę do 180°C i piecz kolejne 10–15 minut, obracając raz, aż powierzchnia się zrumieni.",
+      "gallery": [
+        {
+          "assetId": "pla20-03-3",
+          "path": "media/images/pla20-03-3.jpg",
+          "sha256": "b465dabcafaf3990bc9f0e9ec48c0e9fa7ed44a81cef20ec043f1ddefe5aa173"
+        }
+      ],
+      "fingerprint": "98b49457e242cb5b327f8da5c0ef039164f5e9cdd24daf26390c565f54342583",
+      "status": "verified",
+      "observation": "Żeberka wieprzowe z majerankiem, czosnkiem i kminkiem · Zwiększ temperaturę do 180°C i piecz kolejne 10–15 minut, obracając raz, aż powierzchnia się zrumieni"
+    },
+    {
+      "key": "pla20-03|AIR_FRYER|3",
+      "recipeId": "pla20-03",
+      "title": "Żeberka wieprzowe z majerankiem, czosnkiem i kminkiem",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 3,
+      "text": "Mięso powinno łatwo odchodzić od kości. Zmierz temperaturę z dala od kości, celując w około 90°C dla miękkości. W razie potrzeby dopiekaj po 5 minut. Odstaw na 5 minut przed podaniem.",
+      "gallery": [
+        {
+          "assetId": "pla20-03-4",
+          "path": "media/images/pla20-03-4.jpg",
+          "sha256": "19fa9bcfb1151cfdb0b097b4911235127b4ee69cb6d7fca74b47d0a52a9b57dd"
+        }
+      ],
+      "fingerprint": "7a6de0b866860e3f6088a55ecee492566daeb233ea6ca84acbac353522ae7b8c",
+      "status": "verified",
+      "observation": "Żeberka wieprzowe z majerankiem, czosnkiem i kminkiem · gotowa potrawa"
+    },
+    {
+      "key": "pla20-04|AIR_FRYER|0",
+      "recipeId": "pla20-04",
+      "title": "Pierś kaczki z majerankiem i śliwkami",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 0,
+      "text": "Osusz pierś i natnij skórę w kratkę, nie przecinając mięsa. Natrzyj solą, pieprzem i majerankiem. Na czystej desce przekrój śliwki na pół i usuń pestki.",
+      "gallery": [
+        {
+          "assetId": "pla20-04-1",
+          "path": "media/images/pla20-04-1.jpg",
+          "sha256": "6efdb95ca3de60c8634625021a65272190a1c0180499f516a50f38030849af07"
+        },
+        {
+          "assetId": "pla20-04-1a",
+          "path": "media/images/pla20-04-1a.jpg",
+          "sha256": "aeb0eb378c236caffd6ed09d28d97d3b194a915728d490c27ba89ec9d45a1bf4"
+        }
+      ],
+      "fingerprint": "14fc6eeaec1231a29c073e8594b6f9adc41b428bc32358fe2a8c9301e386d5d9",
+      "status": "verified",
+      "observation": "Pierś kaczki z majerankiem i śliwkami · Osusz pierś i natnij skórę w kratkę, nie przecinając mięsa Pierś kaczki z majerankiem i śliwkami · Osusz pierś i natnij skórę w kratkę, nie przecinając mięsa"
+    },
+    {
+      "key": "pla20-04|AIR_FRYER|1",
+      "recipeId": "pla20-04",
+      "title": "Pierś kaczki z majerankiem i śliwkami",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 1,
+      "text": "Ułóż pierś skórą do góry w koszu Airfryera. Piecz w 200°C przez 8 minut, aż skórka się zrumieni.",
+      "gallery": [
+        {
+          "assetId": "pla20-04-2",
+          "path": "media/images/pla20-04-2.jpg",
+          "sha256": "4500655594cafe42a1ef363d902308c952b55a3d3e4302c6150e5d0231466677"
+        }
+      ],
+      "fingerprint": "4293d91f20c2e615cd82636583f4a09e4536c041b1fe9e8de7b57cdb1162b703",
+      "status": "verified",
+      "observation": "Pierś kaczki z majerankiem i śliwkami · Ułóż pierś skórą do góry w koszu Airfryera"
+    },
+    {
+      "key": "pla20-04|AIR_FRYER|2",
+      "recipeId": "pla20-04",
+      "title": "Pierś kaczki z majerankiem i śliwkami",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 2,
+      "text": "Zmniejsz temperaturę do 160°C. Ułóż śliwki obok mięsa, rozcięciem do góry. Piecz 10–15 minut. Sprawdź, czy środek piersi osiągnął 74°C. W razie potrzeby dopiekaj po 2 minuty i sprawdzaj ponownie.",
+      "gallery": [
+        {
+          "assetId": "pla20-04-3",
+          "path": "media/images/pla20-04-3.jpg",
+          "sha256": "2abd1e4ae845aad53b27e6c3965c70c849c0ac0c657769ec445054a4d8e934f5"
+        }
+      ],
+      "fingerprint": "224626674578a5ead8f529a62fb82e9eddcd10edc7486682b2fa0669276897f6",
+      "status": "verified",
+      "observation": "Pierś kaczki z majerankiem i śliwkami · Zmniejsz temperaturę do 160°C"
+    },
+    {
+      "key": "pla20-04|AIR_FRYER|3",
+      "recipeId": "pla20-04",
+      "title": "Pierś kaczki z majerankiem i śliwkami",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 3,
+      "text": "Przełóż kaczkę na czystą deskę i odstaw na 5 minut. Pokrój w poprzek włókien i podawaj ze śliwkami.",
+      "gallery": [
+        {
+          "assetId": "pla20-04-4",
+          "path": "media/images/pla20-04-4.jpg",
+          "sha256": "bd8ca0d18f2b0330040ff23d17bb7f89fc6f1dd62417a221899296738bf2d4a1"
+        }
+      ],
+      "fingerprint": "5194be3732798994f837950618044ef8755570813e94c4dd67302b6524f5c4d4",
+      "status": "verified",
+      "observation": "Pierś kaczki z majerankiem i śliwkami · gotowa potrawa"
+    },
+    {
+      "key": "pla20-05|AIR_FRYER|0",
+      "recipeId": "pla20-05",
+      "title": "Polędwiczka wieprzowa z sosem chrzanowym",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 0,
+      "text": "Oczyść polędwiczkę z błon. Wymieszaj olej, musztardę, przeciśnięty czosnek, tymianek, rozmaryn, sól i pieprz. Natrzyj mięso.",
+      "gallery": [
+        {
+          "assetId": "pla20-05-1",
+          "path": "media/images/pla20-05-1.jpg",
+          "sha256": "62e5ab1989a6a49ebc1bcc1b40968dfbe0591cb5e4148b7bc0786f1d01290f33"
+        }
+      ],
+      "fingerprint": "43e0957436ab07a5d18b2841afa863ebb8a0c0e589b1decb9d84d624659df88a",
+      "status": "verified",
+      "observation": "Polędwiczka wieprzowa z sosem chrzanowym · Oczyść polędwiczkę z błon"
+    },
+    {
+      "key": "pla20-05|AIR_FRYER|1",
+      "recipeId": "pla20-05",
+      "title": "Polędwiczka wieprzowa z sosem chrzanowym",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 1,
+      "text": "Ułóż polędwiczkę w koszu i piecz w 190°C przez 18 minut. Obróć w połowie czasu.",
+      "gallery": [
+        {
+          "assetId": "pla20-05-2",
+          "path": "media/images/pla20-05-2.jpg",
+          "sha256": "daf075c153c292d91c1b7cb82c61cb88f88e65239f35c6a164f72d27ddd81591"
+        }
+      ],
+      "fingerprint": "534a3a098dc1ccbc6166d4aeb9ca136a1828313d9316114215fe5edad825e62b",
+      "status": "verified",
+      "observation": "Polędwiczka wieprzowa z sosem chrzanowym · Ułóż polędwiczkę w koszu i piecz w 190°C przez 18 minut"
+    },
+    {
+      "key": "pla20-05|AIR_FRYER|2",
+      "recipeId": "pla20-05",
+      "title": "Polędwiczka wieprzowa z sosem chrzanowym",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 2,
+      "text": "Wbij termometr w najgrubszą część mięsa. Jeśli temperatura jest niższa niż 63°C, dopiekaj po 2 minuty i sprawdzaj ponownie. Gdy osiągnie 63°C, wyjmij mięso i odstaw na co najmniej 3 minuty.",
+      "gallery": [
+        {
+          "assetId": "pla20-05-3",
+          "path": "media/images/pla20-05-3.jpg",
+          "sha256": "f4e596c9a571a3af5c92c96d7725d076086a93ee599002dd8494a9f9b2aaab00"
+        }
+      ],
+      "fingerprint": "d99551234c62823f17683c6fef275e9d95e5274ba52247abbf5b6deeb02ad477",
+      "status": "verified",
+      "observation": "Polędwiczka wieprzowa z sosem chrzanowym · Wbij termometr w najgrubszą część mięsa"
+    },
+    {
+      "key": "pla20-05|AIR_FRYER|3",
+      "recipeId": "pla20-05",
+      "title": "Polędwiczka wieprzowa z sosem chrzanowym",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 3,
+      "text": "Wymieszaj jogurt, chrzan i sok z cytryny. Pokrój odpoczętą polędwiczkę i podaj z zimnym sosem.",
+      "gallery": [
+        {
+          "assetId": "pla20-05-4",
+          "path": "media/images/pla20-05-4.jpg",
+          "sha256": "b4933d1c2e962e651551a83a7d12f9b6f35017c1969856c4744f075b32c2064f"
+        }
+      ],
+      "fingerprint": "543ca5cede97819e4509f14c7eb0206a7d536e4f4a5a98cb56211afb9699f857",
+      "status": "verified",
+      "observation": "Polędwiczka wieprzowa z sosem chrzanowym · gotowa potrawa"
+    },
+    {
+      "key": "pla20-06|AIR_FRYER|0",
+      "recipeId": "pla20-06",
+      "title": "Udziec z indyka z czosnkiem i ziołami",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 0,
+      "text": "Osusz udziec. Natrzyj olejem, startym czosnkiem, tymiankiem, majerankiem, solą i pieprzem.",
+      "gallery": [
+        {
+          "assetId": "pla20-06-1",
+          "path": "media/images/pla20-06-1.jpg",
+          "sha256": "9b087cd5689cff5c11f46ce7f73428a075c22ad0404faa498c84779d4b7030cd"
+        }
+      ],
+      "fingerprint": "0aaacab17f547e73a59a8e8934769e8b3f40b10087868c19f984a4ff1901b3ab",
+      "status": "verified",
+      "observation": "Udziec z indyka z czosnkiem i ziołami · Osusz udziec"
+    },
+    {
+      "key": "pla20-06|AIR_FRYER|1",
+      "recipeId": "pla20-06",
+      "title": "Udziec z indyka z czosnkiem i ziołami",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 1,
+      "text": "Ułóż skórą do góry w koszu i piecz w 180°C przez 35 minut.",
+      "gallery": [
+        {
+          "assetId": "pla20-06-2",
+          "path": "media/images/pla20-06-2.jpg",
+          "sha256": "3533a1566dd54e5e6aa4f123de8dbc978a7e0cae1315ffc20579cdd10dcb8e2c"
+        }
+      ],
+      "fingerprint": "c762c36855a7f0a56b4c7523b93edaa20110728633c1f168a37ef1629a86b59d",
+      "status": "verified",
+      "observation": "Udziec z indyka z czosnkiem i ziołami · Ułóż skórą do góry w koszu i piecz w 180°C przez 35 minut"
+    },
+    {
+      "key": "pla20-06|AIR_FRYER|2",
+      "recipeId": "pla20-06",
+      "title": "Udziec z indyka z czosnkiem i ziołami",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 2,
+      "text": "Sprawdź temperaturę w najgrubszym miejscu, z dala od kości. Jeżeli jest niższa niż 74°C, dopiekaj po 5 minut, za każdym razem ponownie mierząc.",
+      "gallery": [
+        {
+          "assetId": "pla20-06-3",
+          "path": "media/images/pla20-06-3.jpg",
+          "sha256": "cebb1dd5c5b853af82c28841f0558e0241ff05dccaaaab8c30e45a64513ab07d"
+        }
+      ],
+      "fingerprint": "c38813111940e519a34c98a773b514ee2bc0790bab5b18cc5e996cf1c2000ffd",
+      "status": "verified",
+      "observation": "Udziec z indyka z czosnkiem i ziołami · Sprawdź temperaturę w najgrubszym miejscu, z dala od kości"
+    },
+    {
+      "key": "pla20-06|AIR_FRYER|3",
+      "recipeId": "pla20-06",
+      "title": "Udziec z indyka z czosnkiem i ziołami",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 3,
+      "text": "Odstaw mięso na 5 minut, następnie oddziel od kości i pokrój w plastry.",
+      "gallery": [
+        {
+          "assetId": "pla20-06-4",
+          "path": "media/images/pla20-06-4.jpg",
+          "sha256": "468277fbe0b00ce112c80fd0c2a358d8db39ee7116b033f18105004697fd8f9b"
+        }
+      ],
+      "fingerprint": "96bdf0e47d2c049eb662e88df09bada345d09cce7147272f7b3dbcb0f03c2516",
+      "status": "verified",
+      "observation": "Udziec z indyka z czosnkiem i ziołami · gotowa potrawa"
+    },
+    {
+      "key": "pla20-07|AIR_FRYER|0",
+      "recipeId": "pla20-07",
+      "title": "Kotleciki z łososia z koperkiem",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 0,
+      "text": "Posiekaj łososia drobno nożem. Wymieszaj z jajkiem, bułką tartą, drobno posiekaną cebulą, koperkiem, musztardą, solą i pieprzem. Uformuj małe kotleciki o grubości około 2 cm.",
+      "gallery": [
+        {
+          "assetId": "pla20-07-1",
+          "path": "media/images/pla20-07-1.jpg",
+          "sha256": "f90c61a1f6bb007eaf7309686b5e5166e19e2ef1df74a39f6f19d6966e92b1d0"
+        },
+        {
+          "assetId": "pla20-07-1a",
+          "path": "media/images/pla20-07-1a.jpg",
+          "sha256": "479e82d16750b41f2bc89f47ecf0831d607816703dca891b9023c7d9ec1e7609"
+        }
+      ],
+      "fingerprint": "b840efe407254fbf45d05d8b31ccda0a2b088c6e26eb44628fc17310196137e0",
+      "status": "verified",
+      "observation": "Kotleciki z łososia z koperkiem · Posiekaj łososia drobno nożem Kotleciki z łososia z koperkiem · Posiekaj łososia drobno nożem"
+    },
+    {
+      "key": "pla20-07|AIR_FRYER|1",
+      "recipeId": "pla20-07",
+      "title": "Kotleciki z łososia z koperkiem",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 1,
+      "text": "Schłodź kotleciki 15 minut, aby stężały. Lekko posmaruj je olejem.",
+      "gallery": [
+        {
+          "assetId": "pla20-07-2",
+          "path": "media/images/pla20-07-2.jpg",
+          "sha256": "55961e83f4581ee01a9f6cd18228579d545e533c18205383ce397aac4d62344d"
+        }
+      ],
+      "fingerprint": "80d333dde4e239395e668f7764fdef1f96ebd07f13cde9c0f9fec3fcc5969a5f",
+      "status": "verified",
+      "observation": "Kotleciki z łososia z koperkiem · Schłodź kotleciki 15 minut, aby stężały"
+    },
+    {
+      "key": "pla20-07|AIR_FRYER|2",
+      "recipeId": "pla20-07",
+      "title": "Kotleciki z łososia z koperkiem",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 2,
+      "text": "Ułóż w jednej warstwie w koszu. Piecz w 190°C przez 10–12 minut, obracając delikatnie w połowie.",
+      "gallery": [
+        {
+          "assetId": "pla20-07-3",
+          "path": "media/images/pla20-07-3.jpg",
+          "sha256": "f67c4d802f2821bf9c9bb1f398b486de948de9533e4a7324ad06476e6fc6463f"
+        }
+      ],
+      "fingerprint": "1f53eb5386e15be42e9d54788f92378c6fa26f2098fed2b2ad13ac3022ef3928",
+      "status": "verified",
+      "observation": "Kotleciki z łososia z koperkiem · Ułóż w jednej warstwie w koszu"
+    },
+    {
+      "key": "pla20-07|AIR_FRYER|3",
+      "recipeId": "pla20-07",
+      "title": "Kotleciki z łososia z koperkiem",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 3,
+      "text": "Zmierz temperaturę w środku najgrubszego kotlecika. Gdy osiągnie 74°C, wyjmij kotleciki. W razie potrzeby dopiekaj po 2 minuty, za każdym razem kontrolując temperaturę. Podawaj na gorąco.",
+      "gallery": [
+        {
+          "assetId": "pla20-07-4",
+          "path": "media/images/pla20-07-4.jpg",
+          "sha256": "3f3ad154734ffa49b7a3adb28cba5b475a302076c9e1d1d7fff42ee68a0f00c4"
+        }
+      ],
+      "fingerprint": "0cdca887d95ac8168aa9d4189f5a572862812ceab83feb8c0041f153319350ce",
+      "status": "verified",
+      "observation": "Kotleciki z łososia z koperkiem · gotowa potrawa"
+    },
+    {
+      "key": "pla20-08|AIR_FRYER|0",
+      "recipeId": "pla20-08",
+      "title": "Oscypek w boczku z żurawiną",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 0,
+      "text": "Pokrój oscypek na kawałki grubości około 1,5 cm. Przygotuj po jednym cienkim plastrze wędzonego boczku na każdy kawałek sera.",
+      "gallery": [
+        {
+          "assetId": "pla20-08-1",
+          "path": "media/images/pla20-08-1.jpg",
+          "sha256": "3a314cf32aa54ca0be0d28d7b778f706105e4206d6b8c4c94695d4583587add7"
+        }
+      ],
+      "fingerprint": "7e054a3005680c5b28cecd4e20462a96bc68294e0ac53495279008c4a6216098",
+      "status": "verified",
+      "observation": "Oscypek w boczku z żurawiną · Pokrój oscypek na kawałki grubości około 1,5 cm"
+    },
+    {
+      "key": "pla20-08|AIR_FRYER|1",
+      "recipeId": "pla20-08",
+      "title": "Oscypek w boczku z żurawiną",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 1,
+      "text": "Owiń każdy kawałek sera boczkiem i podwiń końcówkę pod spód. Ułóż w jednej warstwie w płytkiej foremce do Airfryera.",
+      "gallery": [
+        {
+          "assetId": "pla20-08-2",
+          "path": "media/images/pla20-08-2.jpg",
+          "sha256": "69d51d20eed0f387c220181e6eeef3a18df76ea896f0fee637f2e41c993a93f9"
+        }
+      ],
+      "fingerprint": "79689cc4968cb2519ced5e359c7cb3322df08d6f176fdd2a36c4ae1d78616216",
+      "status": "verified",
+      "observation": "Oscypek w boczku z żurawiną · Owiń każdy kawałek sera boczkiem i podwiń końcówkę pod spód"
+    },
+    {
+      "key": "pla20-08|AIR_FRYER|2",
+      "recipeId": "pla20-08",
+      "title": "Oscypek w boczku z żurawiną",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 2,
+      "text": "Piecz w 200°C przez 6–8 minut, aż boczek będzie chrupiący, a ser miękki. Ostrożnie wyjmij i podaj z konfiturą żurawinową.",
+      "gallery": [
+        {
+          "assetId": "pla20-08-3",
+          "path": "media/images/pla20-08-3.jpg",
+          "sha256": "b94010b5d637dc981bd5db153896d2471e19bef0adb7cd5a6b3a4b8244ed6cd8"
+        }
+      ],
+      "fingerprint": "da42ea8c686048760dbc4ca577244649e6d5e6ea76dd2a7dbe7db525553075ab",
+      "status": "verified",
+      "observation": "Oscypek w boczku z żurawiną · gotowa potrawa"
+    },
+    {
+      "key": "pla20-09|AIR_FRYER|0",
+      "recipeId": "pla20-09",
+      "title": "Śliwki z camembertem zawinięte w boczek",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 0,
+      "text": "Pokrój camembert na tyle małych kawałków, ile masz śliwek. Przygotuj po połowie cienkiego plastra boczku na każdy owoc.",
+      "gallery": [
+        {
+          "assetId": "pla20-09-1",
+          "path": "media/images/pla20-09-1.jpg",
+          "sha256": "6093ee4249ea659609bb9640760dc52846c1968963156e0ff837226e24cb3d20"
+        }
+      ],
+      "fingerprint": "529054c6655eb63f734f1949870a9c5f34b926f99dd7ccecf859d6b15712607b",
+      "status": "verified",
+      "observation": "Śliwki z camembertem zawinięte w boczek · Pokrój camembert na tyle małych kawałków, ile masz śliwek"
+    },
+    {
+      "key": "pla20-09|AIR_FRYER|1",
+      "recipeId": "pla20-09",
+      "title": "Śliwki z camembertem zawinięte w boczek",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 1,
+      "text": "Natnij każdą śliwkę i wsuń do środka kawałek sera. Owiń boczkiem, w razie potrzeby zepnij drewnianą wykałaczką. Ułóż z odstępami, łączeniem do dołu.",
+      "gallery": [
+        {
+          "assetId": "pla20-09-2",
+          "path": "media/images/pla20-09-2.jpg",
+          "sha256": "72df9dc3a96e2ad94d70aa9759e7d8e5cbe632cd8fd96ce30a79032d2cdcc8a2"
+        }
+      ],
+      "fingerprint": "9a7cd7513e64b509a48dd917e6a3b47e478b65462912f2cc8d6265e27290cada",
+      "status": "verified",
+      "observation": "Śliwki z camembertem zawinięte w boczek · Natnij każdą śliwkę i wsuń do środka kawałek sera"
+    },
+    {
+      "key": "pla20-09|AIR_FRYER|2",
+      "recipeId": "pla20-09",
+      "title": "Śliwki z camembertem zawinięte w boczek",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 2,
+      "text": "Piecz w 190°C przez 10–12 minut, aż boczek się zarumieni, a ser zmięknie. Chwilę przestudź i usuń wszystkie wykałaczki.",
+      "gallery": [
+        {
+          "assetId": "pla20-09-3a",
+          "path": "media/images/pla20-09-3a.jpg",
+          "sha256": "0556d02f0b037b2810eae5ab0909a104188a8acff8b6a4c3e186148521252a23"
+        },
+        {
+          "assetId": "pla20-09-3",
+          "path": "media/images/pla20-09-3.jpg",
+          "sha256": "e41eb38b81f70c6d62b0c0aedead0242d08f05a5c67e9dbceb24732b81bf4e62"
+        }
+      ],
+      "fingerprint": "df6b289632393edc32ea6524e2ecaa91dd92790d187074aee58139219f6defd1",
+      "status": "verified",
+      "observation": "Śliwki z camembertem zawinięte w boczek · Piecz w 190°C przez 10–12 minut, aż boczek się zarumieni, a ser zmięknie Śliwki z camembertem zawinięte w boczek · gotowa potrawa"
+    },
+    {
+      "key": "pla20-10|AIR_FRYER|0",
+      "recipeId": "pla20-10",
+      "title": "Pieczone plastry kapusty z czosnkiem i koperkiem",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 0,
+      "text": "Odetnij końcówkę głąba, ale zostaw jego środek, żeby plastry trzymały się razem. Pokrój kapustę w plastry grubości około 2 cm.",
+      "gallery": [
+        {
+          "assetId": "pla20-10-1",
+          "path": "media/images/pla20-10-1.jpg",
+          "sha256": "4d91df0b089f0ed24bf3e23ec87fd10b3647b5b87d64ff6819de305eacae6831"
+        }
+      ],
+      "fingerprint": "443a2e5e10522b1cc26c248d9ba17805639e47feb8b13cf529ef7904c861fc1a",
+      "status": "verified",
+      "observation": "Pieczone plastry kapusty z czosnkiem i koperkiem · Odetnij końcówkę głąba, ale zostaw jego środek, żeby plastry trzymały się razem"
+    },
+    {
+      "key": "pla20-10|AIR_FRYER|1",
+      "recipeId": "pla20-10",
+      "title": "Pieczone plastry kapusty z czosnkiem i koperkiem",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 1,
+      "text": "Wymieszaj oliwę z czosnkiem, wędzoną papryką, solą i pieprzem. Posmaruj kapustę z obu stron i ułóż w jednej warstwie w koszu.",
+      "gallery": [
+        {
+          "assetId": "pla20-10-2",
+          "path": "media/images/pla20-10-2.jpg",
+          "sha256": "88c7a674c086b7f2ce5d7f85b2ec991f03270cc7973d5aaf32414e3a1a94efbd"
+        },
+        {
+          "assetId": "pla20-10-2a",
+          "path": "media/images/pla20-10-2a.jpg",
+          "sha256": "83a0ae82aab9397d2a9af92ca5934685ac1937cd1e2373dfc34443f55c2afa0b"
+        },
+        {
+          "assetId": "pla20-10-2b",
+          "path": "media/images/pla20-10-2b.jpg",
+          "sha256": "ac4579685ed6402fab8b1b05efdc2db07fa65f4bd0485491203ff938c6d9031f"
+        }
+      ],
+      "fingerprint": "8d40f61113e94a118f4fce0eaab5d73368526bb9d50c2c1bd20b805cb619deda",
+      "status": "verified",
+      "observation": "Pieczone plastry kapusty z czosnkiem i koperkiem · Wymieszaj oliwę z czosnkiem, wędzoną papryką, solą i pieprzem Pieczone plastry kapusty z czosnkiem i koperkiem · Wymieszaj oliwę z czosnkiem, wędzoną papryką, solą i pieprzem Pieczone plastry kapusty z czosnkiem i koperkiem · Wymieszaj oliwę z czosnkiem, wędzoną papryką, solą i pieprzem"
+    },
+    {
+      "key": "pla20-10|AIR_FRYER|2",
+      "recipeId": "pla20-10",
+      "title": "Pieczone plastry kapusty z czosnkiem i koperkiem",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 2,
+      "text": "Piecz w 195°C przez 12–15 minut. Obróć w połowie czasu. Gdy kapusta będzie miękka przy głąbie i rumiana na brzegach, posyp posiekanym koperkiem. W razie potrzeby piecz partiami.",
+      "gallery": [
+        {
+          "assetId": "pla20-10-3a",
+          "path": "media/images/pla20-10-3a.jpg",
+          "sha256": "95688b67adcaec069c85b0bc76f0d11d44b0280551df54d40d90519beb93ea13"
+        },
+        {
+          "assetId": "pla20-10-3b",
+          "path": "media/images/pla20-10-3b.jpg",
+          "sha256": "c1cf7faf0ea3e43bf4b1f98af98ddae7db1d06933379ac92c18bae9ff23903ba"
+        },
+        {
+          "assetId": "pla20-10-3",
+          "path": "media/images/pla20-10-3.jpg",
+          "sha256": "6c41c63f1f94ad64726fdd558d3f7e018cec0ec926bef39c13ede7e10fff65f9"
+        }
+      ],
+      "fingerprint": "9a410d8236053406d70d23b7997fc748e3241e1ded301df2e2faad01ddea0ee8",
+      "status": "verified",
+      "observation": "Pieczone plastry kapusty z czosnkiem i koperkiem · Piecz w 195°C przez 12–15 minut Pieczone plastry kapusty z czosnkiem i koperkiem · Piecz w 195°C przez 12–15 minut Pieczone plastry kapusty z czosnkiem i koperkiem · gotowa potrawa"
+    },
+    {
+      "key": "pla20-11|AIR_FRYER|0",
+      "recipeId": "pla20-11",
+      "title": "Biała kiełbasa z cebulą, jabłkiem i majerankiem",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 0,
+      "text": "Cebulę pokrój w grube piórka. Usuń gniazdo nasienne z jabłka i pokrój miąższ w ósemki. Osusz kiełbasę.",
+      "gallery": [
+        {
+          "assetId": "pla20-11-1",
+          "path": "media/images/pla20-11-1.jpg",
+          "sha256": "3d2e60aa76c742ac509a6cc708c5678776617cf445e0ea0f10ced6010cd73d4a"
+        }
+      ],
+      "fingerprint": "e0b43bb564d0b91b53af3abc39c86df979ed5ec22620ea4779035a36fb3e9b9f",
+      "status": "verified",
+      "observation": "Biała kiełbasa z cebulą, jabłkiem i majerankiem · Cebulę pokrój w grube piórka"
+    },
+    {
+      "key": "pla20-11|AIR_FRYER|1",
+      "recipeId": "pla20-11",
+      "title": "Biała kiełbasa z cebulą, jabłkiem i majerankiem",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 1,
+      "text": "Wymieszaj cebulę i jabłko z olejem, majerankiem i pieprzem. Rozłóż je w naczyniu żaroodpornym do Air Fryera, a kiełbasy ułóż na wierzchu.",
+      "gallery": [
+        {
+          "assetId": "pla20-11-2",
+          "path": "media/images/pla20-11-2.jpg",
+          "sha256": "d0552cafc1c12e7e832eea81dce08bde03f42ee63272dded1cb5458239e2d3ed"
+        }
+      ],
+      "fingerprint": "e5612fce7a6fe380d09d88e44731659d17d481483e7f87b85af19f5aaa66ec88",
+      "status": "verified",
+      "observation": "Biała kiełbasa z cebulą, jabłkiem i majerankiem · Wymieszaj cebulę i jabłko z olejem, majerankiem i pieprzem"
+    },
+    {
+      "key": "pla20-11|AIR_FRYER|2",
+      "recipeId": "pla20-11",
+      "title": "Biała kiełbasa z cebulą, jabłkiem i majerankiem",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 2,
+      "text": "Piecz w 190°C przez 18–24 minuty. Obróć kiełbasy i przemieszaj cebulę w połowie czasu. Zmierz temperaturę w środku kiełbasy. Jeśli jest niższa niż 71°C, dopiekaj po 2 minuty i sprawdzaj ponownie.",
+      "gallery": [
+        {
+          "assetId": "pla20-11-3",
+          "path": "media/images/pla20-11-3.jpg",
+          "sha256": "b062fba66782666702a20ba279ce4bfb553e7d649d0ec38d8377957a0a224088"
+        }
+      ],
+      "fingerprint": "a5f5275069d3061d2f6521b3005f7fa9f5aa91316ef77bc54a806cf794099c47",
+      "status": "verified",
+      "observation": "Biała kiełbasa z cebulą, jabłkiem i majerankiem · gotowa potrawa"
+    },
+    {
+      "key": "pla20-12|AIR_FRYER|0",
+      "recipeId": "pla20-12",
+      "title": "Frytki z kalarepy z tymiankiem",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 0,
+      "text": "Odetnij liście i twarde końce kalarepy. Obierz, pokrój w równe słupki grubości około 1 cm i osusz papierowym ręcznikiem.",
+      "gallery": [
+        {
+          "assetId": "pla20-12-1",
+          "path": "media/images/pla20-12-1.jpg",
+          "sha256": "cd5d4202c2bdb82a95b06b5dc60cc5535d5ac863e1e0b5e6613e2cfba5712fe7"
+        },
+        {
+          "assetId": "pla20-12-1a",
+          "path": "media/images/pla20-12-1a.jpg",
+          "sha256": "4cfd3e9c437f3c337d49d41bdbb3a37cca1b52db71727f26bca08c74f01a1310"
+        }
+      ],
+      "fingerprint": "f5d974f84a2b03d816a67bc5ebfcca320c6a459254f6243e935f887864f25bbf",
+      "status": "verified",
+      "observation": "Frytki z kalarepy z tymiankiem · Odetnij liście i twarde końce kalarepy Frytki z kalarepy z tymiankiem · Odetnij liście i twarde końce kalarepy"
+    },
+    {
+      "key": "pla20-12|AIR_FRYER|1",
+      "recipeId": "pla20-12",
+      "title": "Frytki z kalarepy z tymiankiem",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 1,
+      "text": "Wymieszaj kalarepę z oliwą, tymiankiem, solą i pieprzem. Ułóż w koszu luźną warstwą, w razie potrzeby piecz partiami.",
+      "gallery": [
+        {
+          "assetId": "pla20-12-2",
+          "path": "media/images/pla20-12-2.jpg",
+          "sha256": "24c4779fe393e2973c699bafdb8297a4d1600d68b9e44362735ff372388c31bd"
+        },
+        {
+          "assetId": "pla20-12-2a",
+          "path": "media/images/pla20-12-2a.jpg",
+          "sha256": "0901dea662f1fc2f12aae37fe74f4fdebbd42737a9d12256717832c2460bffb9"
+        }
+      ],
+      "fingerprint": "f776afa87be64fc5132992e3740a67965bf8b3ca9574b502a7cc5128d0c1527d",
+      "status": "verified",
+      "observation": "Frytki z kalarepy z tymiankiem · Wymieszaj kalarepę z oliwą, tymiankiem, solą i pieprzem Frytki z kalarepy z tymiankiem · Wymieszaj kalarepę z oliwą, tymiankiem, solą i pieprzem"
+    },
+    {
+      "key": "pla20-12|AIR_FRYER|2",
+      "recipeId": "pla20-12",
+      "title": "Frytki z kalarepy z tymiankiem",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 2,
+      "text": "Piecz w 200°C przez 15–20 minut. Potrząśnij koszem w połowie pieczenia. Kiedy słupki zmiękną i będą złociste, przełóż je na talerz i posyp parmezanem.",
+      "gallery": [
+        {
+          "assetId": "pla20-12-3",
+          "path": "media/images/pla20-12-3.jpg",
+          "sha256": "07ae83d26be811eb35fda10e20176073f2d40dfdc97b2dc4fdeef7322d4e548a"
+        }
+      ],
+      "fingerprint": "58c07fc919121170da164104175079dc36f7ec5c287a315ed40492a4d52727d5",
+      "status": "verified",
+      "observation": "Frytki z kalarepy z tymiankiem · gotowa potrawa"
+    },
+    {
+      "key": "pla20-13|AIR_FRYER|0",
+      "recipeId": "pla20-13",
+      "title": "Pęczki fasolki szparagowej owinięte boczkiem",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 0,
+      "text": "Umyj fasolkę i odetnij końcówki. Grube strąki obgotuj przez 3 minuty we wrzątku. Odcedź, dokładnie osusz i podziel na małe pęczki po kilka strąków.",
+      "gallery": [
+        {
+          "assetId": "pla20-13-1",
+          "path": "media/images/pla20-13-1.jpg",
+          "sha256": "bf0bcd13660fac794b6f3ce5bc2665815169d6e3873c0c38a07cf752877b002d"
+        },
+        {
+          "assetId": "pla20-13-1a",
+          "path": "media/images/pla20-13-1a.jpg",
+          "sha256": "4f64c5fde2593b02d076a345c867c22c96ed2511ad86214e4d7446dfb00ae4a3"
+        }
+      ],
+      "fingerprint": "49fc440cb350ed73d1542c4a9dc37febfce7875bfaab25b8520c6c1e7f0e8324",
+      "status": "verified",
+      "observation": "Pęczki fasolki szparagowej owinięte boczkiem · Umyj fasolkę i odetnij końcówki Pęczki fasolki szparagowej owinięte boczkiem · Umyj fasolkę i odetnij końcówki"
+    },
+    {
+      "key": "pla20-13|AIR_FRYER|1",
+      "recipeId": "pla20-13",
+      "title": "Pęczki fasolki szparagowej owinięte boczkiem",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 1,
+      "text": "Owiń każdy pęczek cienkim plastrem boczku. Rozpuść masło i wymieszaj z cukrem, czosnkiem oraz pieprzem. Posmaruj pęczki glazurą.",
+      "gallery": [
+        {
+          "assetId": "pla20-13-2",
+          "path": "media/images/pla20-13-2.jpg",
+          "sha256": "42d7c39503c8c58283cf14b74aa570a6bbbbcbb6188fe575e3b4dc87164fc9d8"
+        }
+      ],
+      "fingerprint": "d0e2c5607ff796fa5548c8506a57e40929bb969e790c7dfd496af251858c5d2a",
+      "status": "verified",
+      "observation": "Pęczki fasolki szparagowej owinięte boczkiem · Owiń każdy pęczek cienkim plastrem boczku"
+    },
+    {
+      "key": "pla20-13|AIR_FRYER|2",
+      "recipeId": "pla20-13",
+      "title": "Pęczki fasolki szparagowej owinięte boczkiem",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 2,
+      "text": "Ułóż pęczki łączeniem do dołu w jednej warstwie. Piecz w 190°C przez 12–15 minut, aż boczek się zarumieni, a fasolka będzie miękka. W razie potrzeby piecz partiami.",
+      "gallery": [
+        {
+          "assetId": "pla20-13-3a",
+          "path": "media/images/pla20-13-3a.jpg",
+          "sha256": "99478db36e638bd1cc12513060520605ed9d49ef705fd7e6ae9134eaa370f536"
+        },
+        {
+          "assetId": "pla20-13-3b",
+          "path": "media/images/pla20-13-3b.jpg",
+          "sha256": "63f946503c8887b9a93cbe10cd6799dc71a3c35c2bec880e44607f516e6178cf"
+        },
+        {
+          "assetId": "pla20-13-3",
+          "path": "media/images/pla20-13-3.jpg",
+          "sha256": "7afb0e33b7739f591226eff8d5302e92417300dd6d02ee88042d208ec600f503"
+        }
+      ],
+      "fingerprint": "5dafe0e0dd694b792d13ae432e56bbdd45d2fddc3fa582775804c0ce9023b3e9",
+      "status": "verified",
+      "observation": "Pęczki fasolki szparagowej owinięte boczkiem · Ułóż pęczki łączeniem do dołu w jednej warstwie Pęczki fasolki szparagowej owinięte boczkiem · Ułóż pęczki łączeniem do dołu w jednej warstwie Pęczki fasolki szparagowej owinięte boczkiem · gotowa potrawa"
+    },
+    {
+      "key": "pla20-14|AIR_FRYER|0",
+      "recipeId": "pla20-14",
+      "title": "Jajka zapiekane w bułkach",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 0,
+      "text": "Przekrój kajzerki poziomo na pół. Wydrąż część miękiszu w każdej połówce, pozostawiając szczelne dno. Ustaw połówki stabilnie w koszu.",
+      "gallery": [
+        {
+          "assetId": "pla20-14-1",
+          "path": "media/images/pla20-14-1.jpg",
+          "sha256": "6380c9215f694c0dd6bc94a52156531bd5967e3a5b275c11b34c750f785ae03c"
+        }
+      ],
+      "fingerprint": "031f655412d9aa64dabda65d52638143d9aa1c87dafb4c83d32e9fec824d30a3",
+      "status": "verified",
+      "observation": "Jajka zapiekane w bułkach · Przekrój kajzerki poziomo na pół"
+    },
+    {
+      "key": "pla20-14|AIR_FRYER|1",
+      "recipeId": "pla20-14",
+      "title": "Jajka zapiekane w bułkach",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 1,
+      "text": "Wyłóż zagłębienia cienkimi plasterkami szynki. Do każdej połówki wbij małe jajko. Posyp drobno pokrojonymi suszonymi pomidorami i pieprzem.",
+      "gallery": [
+        {
+          "assetId": "pla20-14-2",
+          "path": "media/images/pla20-14-2.jpg",
+          "sha256": "cd95595af39cbb8b7fa78559bf22d1b05b07ff9e1337a5561ebdd3f2dd6f5e3a"
+        },
+        {
+          "assetId": "pla20-14-2a",
+          "path": "media/images/pla20-14-2a.jpg",
+          "sha256": "81dea2ec3ba832b7da16aaf41c6b989d7b70fd8f7f15dfeb6143d60e3d39b9c3"
+        }
+      ],
+      "fingerprint": "d5e4f2576db69b67c87449aabfc9f316d230155f14bb66adb36d00ca05185b45",
+      "status": "verified",
+      "observation": "Jajka zapiekane w bułkach · Wyłóż zagłębienia cienkimi plasterkami szynki Jajka zapiekane w bułkach · Wyłóż zagłębienia cienkimi plasterkami szynki"
+    },
+    {
+      "key": "pla20-14|AIR_FRYER|2",
+      "recipeId": "pla20-14",
+      "title": "Jajka zapiekane w bułkach",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 2,
+      "text": "Piecz w 165°C przez 10–14 minut, aż białko i żółtko całkowicie się zetną. Jeśli trzeba, dopiekaj po 1 minucie. Posyp posiekanym szczypiorkiem i podawaj na gorąco.",
+      "gallery": [
+        {
+          "assetId": "pla20-14-3",
+          "path": "media/images/pla20-14-3.jpg",
+          "sha256": "c8b282a3ed17a9802813a84496c133e0b79aeee3d89061bacb979e16d2141109"
+        }
+      ],
+      "fingerprint": "54ba09f22c196975230f7331a73341d2b1cb34d26c0ede75e9fe1cfe84bed89d",
+      "status": "verified",
+      "observation": "Jajka zapiekane w bułkach · gotowa potrawa"
+    },
+    {
+      "key": "pla20-15|AIR_FRYER|0",
+      "recipeId": "pla20-15",
+      "title": "Kruche ciasteczka z nadzieniem wiśniowym",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 0,
+      "text": "Rozetrzyj mąkę z zimnym masłem i cukrem pudrem. Zagnieć z żółtkiem i śmietaną. Zawiń i schłodź przez 20 minut. Usuń pestki z wiśni, odsącz owoce i wymieszaj z cukrem oraz skrobią.",
+      "gallery": [
+        {
+          "assetId": "pla20-15-1",
+          "path": "media/images/pla20-15-1.jpg",
+          "sha256": "d700779f4a6959d52e5fb43b9bc7cc2a1413df3cf2c17fb548561f1e9d3ddd28"
+        },
+        {
+          "assetId": "pla20-15-1a",
+          "path": "media/images/pla20-15-1a.jpg",
+          "sha256": "8aef39c16b442c6b27eceaaab135cf65a597ab9246449a66f72d446d959b867b"
+        }
+      ],
+      "fingerprint": "2cb8635a4fbab21b420c8f8e6d78c443c262a28bdbd867a22a5c6979d34721d6",
+      "status": "verified",
+      "observation": "Kruche ciasteczka z nadzieniem wiśniowym · Rozetrzyj mąkę z zimnym masłem i cukrem pudrem Kruche ciasteczka z nadzieniem wiśniowym · Rozetrzyj mąkę z zimnym masłem i cukrem pudrem"
+    },
+    {
+      "key": "pla20-15|AIR_FRYER|1",
+      "recipeId": "pla20-15",
+      "title": "Kruche ciasteczka z nadzieniem wiśniowym",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 1,
+      "text": "Rozwałkuj ciasto na 3 mm i wytnij krążki średnicy 8 cm. Na połowie krążków ułóż po łyżeczce wiśni. Przykryj pozostałymi, dociśnij brzegi widelcem, natnij wierzch i posmaruj roztrzepanym jajkiem.",
+      "gallery": [
+        {
+          "assetId": "pla20-15-2",
+          "path": "media/images/pla20-15-2.jpg",
+          "sha256": "fbd42ac34dc4b515b26dce2dad90e61efad310ff375f3d9e81c189830610b36b"
+        },
+        {
+          "assetId": "pla20-15-2a",
+          "path": "media/images/pla20-15-2a.jpg",
+          "sha256": "bd7c4877ee066b127ed933c15aaa7ec25017a3b13e328076bb97da2a2e576e67"
+        },
+        {
+          "assetId": "pla20-15-2b",
+          "path": "media/images/pla20-15-2b.jpg",
+          "sha256": "ab46ee54b65ee1ec1d7dcf19b13ddfcef9e1b6bb502502c39c0d71e7a68cdb28"
+        }
+      ],
+      "fingerprint": "e5814e0227ae739f68699c5bc0feadd7a65137c2147208f38c3af4ae9dc198bf",
+      "status": "verified",
+      "observation": "Kruche ciasteczka z nadzieniem wiśniowym · Rozwałkuj ciasto na 3 mm i wytnij krążki średnicy 8 cm Kruche ciasteczka z nadzieniem wiśniowym · Rozwałkuj ciasto na 3 mm i wytnij krążki średnicy 8 cm Kruche ciasteczka z nadzieniem wiśniowym · Rozwałkuj ciasto na 3 mm i wytnij krążki średnicy 8 cm"
+    },
+    {
+      "key": "pla20-15|AIR_FRYER|2",
+      "recipeId": "pla20-15",
+      "title": "Kruche ciasteczka z nadzieniem wiśniowym",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 2,
+      "text": "Układaj ciastka partiami w jednej warstwie na nieprzywierającej wkładce do Airfryera. Zostaw odstępy. Piecz w 180°C przez 12 minut na partię, aż ciasto będzie złote i dopieczone.",
+      "gallery": [
+        {
+          "assetId": "pla20-15-3",
+          "path": "media/images/pla20-15-3.jpg",
+          "sha256": "d45048395e21266dc6887bf5341ec5f0293bac9a412c9d2f7a93435225350ff6"
+        },
+        {
+          "assetId": "pla20-15-3a",
+          "path": "media/images/pla20-15-3a.jpg",
+          "sha256": "379e4a6c591fbcfded126ba7527aa0b412ab6708d3bc8706e830866ed0f2669f"
+        }
+      ],
+      "fingerprint": "5833dce7d6d3c64f6448be971089b965a4409c8003b8612b84709ffb45186e50",
+      "status": "verified",
+      "observation": "Kruche ciasteczka z nadzieniem wiśniowym · Układaj ciastka partiami w jednej warstwie na nieprzywierającej wkładce do Airfryera Kruche ciasteczka z nadzieniem wiśniowym · Układaj ciastka partiami w jednej warstwie na nieprzywierającej wkładce do Airfryera"
+    },
+    {
+      "key": "pla20-15|AIR_FRYER|3",
+      "recipeId": "pla20-15",
+      "title": "Kruche ciasteczka z nadzieniem wiśniowym",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 3,
+      "text": "Przełóż na kratkę i odstaw na 10 minut. Przed podaniem sprawdź, czy nadzienie nie jest zbyt gorące.",
+      "gallery": [
+        {
+          "assetId": "pla20-15-4",
+          "path": "media/images/pla20-15-4.jpg",
+          "sha256": "d8282a0596377af8e2190a54d8c83ef90fb879538ef3682562cab09c448735fe"
+        }
+      ],
+      "fingerprint": "e596eda7f59bdb044a7dd441411da6340b3487f3a370c94a8d1eed5c88ad8d06",
+      "status": "verified",
+      "observation": "Kruche ciasteczka z nadzieniem wiśniowym · gotowa potrawa"
+    },
+    {
+      "key": "pla20-16|AIR_FRYER|0",
+      "recipeId": "pla20-16",
+      "title": "Jabłka faszerowane bakaliami",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 0,
+      "text": "Umyj jabłka. Od góry wydrąż łyżeczką gniazda nasienne i odrobinę miąższu. Zostaw nienaruszone dno, żeby nadzienie nie wypłynęło.",
+      "gallery": [
+        {
+          "assetId": "pla20-16-1",
+          "path": "media/images/pla20-16-1.jpg",
+          "sha256": "ede0d054d0bcd5705ba656e1204cab314e6b5177263127303f8bedc31feaa83a"
+        },
+        {
+          "assetId": "pla20-16-1a",
+          "path": "media/images/pla20-16-1a.jpg",
+          "sha256": "df8f8c2074e5d846ec845c67be526f464d6d47f2a9b49e3debc61b754fd68dfc"
+        }
+      ],
+      "fingerprint": "4c87e091a3b341f2c3ea8ed4875e2201254706dff35b924c98d175f9336b7966",
+      "status": "verified",
+      "observation": "Jabłka faszerowane bakaliami · Umyj jabłka Jabłka faszerowane bakaliami · Umyj jabłka"
+    },
+    {
+      "key": "pla20-16|AIR_FRYER|1",
+      "recipeId": "pla20-16",
+      "title": "Jabłka faszerowane bakaliami",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 1,
+      "text": "Posiekaj orzechy, wymieszaj z płatkami, rodzynkami, miodem i cynamonem. Napełnij jabłka, dociskając farsz. Na wierzchu połóż kawałek masła.",
+      "gallery": [
+        {
+          "assetId": "pla20-16-2",
+          "path": "media/images/pla20-16-2.jpg",
+          "sha256": "804d5d51b0b2911381431688a44e0708f5f71397055d1cc979de36fce73731dc"
+        },
+        {
+          "assetId": "pla20-16-2a",
+          "path": "media/images/pla20-16-2a.jpg",
+          "sha256": "538a98d30bbf70575f5df5d7fe10f4fab128d8d60346a92aff982f90d20bb55a"
+        }
+      ],
+      "fingerprint": "e2ec511737023a0ab3e428687bd2e715f73d9e41758949d780be739a6484a5d9",
+      "status": "verified",
+      "observation": "Jabłka faszerowane bakaliami · Posiekaj orzechy, wymieszaj z płatkami, rodzynkami, miodem i cynamonem Jabłka faszerowane bakaliami · Posiekaj orzechy, wymieszaj z płatkami, rodzynkami, miodem i cynamonem"
+    },
+    {
+      "key": "pla20-16|AIR_FRYER|2",
+      "recipeId": "pla20-16",
+      "title": "Jabłka faszerowane bakaliami",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 2,
+      "text": "Ustaw jabłka pionowo w koszu Airfryera. Piecz w 170°C przez 18–22 minuty, aż miąższ zmięknie i cienki nóż wejdzie w niego bez oporu.",
+      "gallery": [
+        {
+          "assetId": "pla20-16-3",
+          "path": "media/images/pla20-16-3.jpg",
+          "sha256": "c529fe210230267a3b692971db5fa22e788b3742d68ef17c2bcf81028e5f2a7d"
+        }
+      ],
+      "fingerprint": "f418c01a0dca40150609c31efbfa3f08bb27b0b5bd0a552ec7f94deeec1dd117",
+      "status": "verified",
+      "observation": "Jabłka faszerowane bakaliami · Ustaw jabłka pionowo w koszu Airfryera"
+    },
+    {
+      "key": "pla20-16|AIR_FRYER|3",
+      "recipeId": "pla20-16",
+      "title": "Jabłka faszerowane bakaliami",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 3,
+      "text": "Ostrożnie przełóż jabłka na talerze i odstaw na 5 minut. Podawaj ciepłe.",
+      "gallery": [
+        {
+          "assetId": "pla20-16-4",
+          "path": "media/images/pla20-16-4.jpg",
+          "sha256": "3847a1fcb2a14786a2307c197ad62301a6587f5628ca28190693b313583adcde"
+        }
+      ],
+      "fingerprint": "6bfbe68a82fc6fdb4f3feb572103c1dc67464b8a87fe69d89fb285a72232e4fe",
+      "status": "verified",
+      "observation": "Jabłka faszerowane bakaliami · gotowa potrawa"
+    },
+    {
+      "key": "pla20-17|AIR_FRYER|0",
+      "recipeId": "pla20-17",
+      "title": "Ciasteczka owsiane z rodzynkami",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 0,
+      "text": "Utrzyj miękkie masło z cukrem. Dodaj jajko i ekstrakt waniliowy. Osobno połącz mąkę, płatki, cynamon, proszek do pieczenia i sól. Wymieszaj z masą maślaną i rodzynkami.",
+      "gallery": [
+        {
+          "assetId": "pla20-17-1",
+          "path": "media/images/pla20-17-1.jpg",
+          "sha256": "6cc2b27e62cfeb790d961851ee14ccbebb47b6b60cebfa7ce1fca79723a56f0d"
+        },
+        {
+          "assetId": "pla20-17-1a",
+          "path": "media/images/pla20-17-1a.jpg",
+          "sha256": "0ff5ac22522eec387f598047bb084d50465aeaa6b451b045d1bbc19bfaaa6cec"
+        }
+      ],
+      "fingerprint": "51a10539cc85dee267a06b67742d26b84bbfd385a28a73a2b1e731a82eaa56ed",
+      "status": "verified",
+      "observation": "Ciasteczka owsiane z rodzynkami · Utrzyj miękkie masło z cukrem Ciasteczka owsiane z rodzynkami · Utrzyj miękkie masło z cukrem"
+    },
+    {
+      "key": "pla20-17|AIR_FRYER|1",
+      "recipeId": "pla20-17",
+      "title": "Ciasteczka owsiane z rodzynkami",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 1,
+      "text": "Schłodź masę przez 15 minut. Nabieraj ją po łyżce, formuj małe kulki i spłaszczaj do grubości około 1 cm.",
+      "gallery": [
+        {
+          "assetId": "pla20-17-2",
+          "path": "media/images/pla20-17-2.jpg",
+          "sha256": "1dc566cb070284f7ae8152644f1c66a2f4de7dff7f1099badf95a0fe5535a028"
+        }
+      ],
+      "fingerprint": "e61d31419bfcd7a472ab9cf3540e985a1f43ea607e79066727fbb335d820269c",
+      "status": "verified",
+      "observation": "Ciasteczka owsiane z rodzynkami · Schłodź masę przez 15 minut"
+    },
+    {
+      "key": "pla20-17|AIR_FRYER|2",
+      "recipeId": "pla20-17",
+      "title": "Ciasteczka owsiane z rodzynkami",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 2,
+      "text": "Układaj ciastka na nieprzywierającej wkładce do Airfryera z odstępem około 3 cm. Piecz partiami w 150°C przez 10–12 minut na partię, aż brzegi będą złote.",
+      "gallery": [
+        {
+          "assetId": "pla20-17-3",
+          "path": "media/images/pla20-17-3.jpg",
+          "sha256": "6edf0b63f538b9e335554a660780202dd1250ea186808238f4fac13225b8bddc"
+        }
+      ],
+      "fingerprint": "96683b5c3839cc63ed55934e4f3f27eb517a559baed846f3d7fbeb2621d1a677",
+      "status": "verified",
+      "observation": "Ciasteczka owsiane z rodzynkami · Układaj ciastka na nieprzywierającej wkładce do Airfryera z odstępem około 3 cm"
+    },
+    {
+      "key": "pla20-17|AIR_FRYER|3",
+      "recipeId": "pla20-17",
+      "title": "Ciasteczka owsiane z rodzynkami",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 3,
+      "text": "Zostaw w koszu 5 minut, potem przełóż na kratkę do całkowitego wystudzenia.",
+      "gallery": [
+        {
+          "assetId": "pla20-17-4a",
+          "path": "media/images/pla20-17-4a.jpg",
+          "sha256": "849cfbbd0beb82d81785118eadc77a81903cd23f51bdcdf136eac5b5e0f4d25d"
+        },
+        {
+          "assetId": "pla20-17-4",
+          "path": "media/images/pla20-17-4.jpg",
+          "sha256": "94bcf30abfda304829c5e63d75f18de50b58d04ac0d7e461f1a6113cd9c329da"
+        }
+      ],
+      "fingerprint": "a4ecfd1dd1c2bae7cd90cfbad3d2669bcb1825e6801425827d6e14f24783c22a",
+      "status": "verified",
+      "observation": "Ciasteczka owsiane z rodzynkami · Zostaw w koszu 5 minut, potem przełóż na kratkę do całkowitego wystudzenia Ciasteczka owsiane z rodzynkami · gotowa potrawa"
+    },
+    {
+      "key": "pla20-18|AIR_FRYER|0",
+      "recipeId": "pla20-18",
+      "title": "Pierniczki korzenne",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 0,
+      "text": "Podgrzej masło, cukier i miód do rozpuszczenia. Zdejmij i ostudź 10 minut.",
+      "gallery": [
+        {
+          "assetId": "pla20-18-1",
+          "path": "media/images/pla20-18-1.jpg",
+          "sha256": "7c23bec78986ff349866e66f4a7f12e10d343e927105ec0fdb9248475023ca64"
+        },
+        {
+          "assetId": "pla20-18-1a",
+          "path": "media/images/pla20-18-1a.jpg",
+          "sha256": "e8c0bdb62ba93f36b8e1d884a2da0b4bccd722e465a196eeea83568c80758f19"
+        }
+      ],
+      "fingerprint": "cae34a0bb6a7a39f6e514beeeb57dea46ff612e5f89c54e66b5af4c4e281bc08",
+      "status": "verified",
+      "observation": "Pierniczki korzenne · Podgrzej masło, cukier i miód do rozpuszczenia Pierniczki korzenne · Podgrzej masło, cukier i miód do rozpuszczenia"
+    },
+    {
+      "key": "pla20-18|AIR_FRYER|1",
+      "recipeId": "pla20-18",
+      "title": "Pierniczki korzenne",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 1,
+      "text": "Wymieszaj mąkę, imbir, cynamon i sodę. Wlej przestudzoną mieszaninę oraz mleko, zagnieć. Schłodź ciasto 30 minut.",
+      "gallery": [
+        {
+          "assetId": "pla20-18-2",
+          "path": "media/images/pla20-18-2.jpg",
+          "sha256": "d67382c6a9f7092f47ca3dd4d82366e67c08858260f6740da114ea705fd0bf96"
+        },
+        {
+          "assetId": "pla20-18-2a",
+          "path": "media/images/pla20-18-2a.jpg",
+          "sha256": "166814f10734fdbc1945c4402c2087f8e665a33a8d193db1f4e447aee087e245"
+        }
+      ],
+      "fingerprint": "32b6532d37cd5630d1f7a2358d7f440021f09cd545dee09839c90f53d408a4c0",
+      "status": "verified",
+      "observation": "Pierniczki korzenne · Wymieszaj mąkę, imbir, cynamon i sodę Pierniczki korzenne · Wymieszaj mąkę, imbir, cynamon i sodę"
+    },
+    {
+      "key": "pla20-18|AIR_FRYER|2",
+      "recipeId": "pla20-18",
+      "title": "Pierniczki korzenne",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 2,
+      "text": "Rozwałkuj ciasto na 4 mm i wytnij pierniczki. Układaj partiami w jednej warstwie na nieprzywierającej wkładce do Airfryera. Piecz w 160°C przez 7–8 minut na partię, aż brzegi lekko się zarumienią.",
+      "gallery": [
+        {
+          "assetId": "pla20-18-3",
+          "path": "media/images/pla20-18-3.jpg",
+          "sha256": "6f23452495d559259d056444d63ebb22c64c640e9867eb5b1243f030bae609f3"
+        },
+        {
+          "assetId": "pla20-18-3a",
+          "path": "media/images/pla20-18-3a.jpg",
+          "sha256": "3f45abb5d80036aaac581ee2bbe10ba3dc7444d1bc7898319cc971f6f4de866c"
+        },
+        {
+          "assetId": "pla20-18-3b",
+          "path": "media/images/pla20-18-3b.jpg",
+          "sha256": "4c0da1e4bbcb93763faa92db64460b1277c1143ad107492a75bae6faf8e33f6d"
+        }
+      ],
+      "fingerprint": "b12e702ba772efbc868733782fb72d124b0aa348b79fe0fa40b475c29f6e4bab",
+      "status": "verified",
+      "observation": "Pierniczki korzenne · Rozwałkuj ciasto na 4 mm i wytnij pierniczki Pierniczki korzenne · Rozwałkuj ciasto na 4 mm i wytnij pierniczki Pierniczki korzenne · Rozwałkuj ciasto na 4 mm i wytnij pierniczki"
+    },
+    {
+      "key": "pla20-18|AIR_FRYER|3",
+      "recipeId": "pla20-18",
+      "title": "Pierniczki korzenne",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 3,
+      "text": "Ostudź na kratce; po wystudzeniu przechowuj szczelnie zamknięte.",
+      "gallery": [
+        {
+          "assetId": "pla20-18-4a",
+          "path": "media/images/pla20-18-4a.jpg",
+          "sha256": "db904d158164c8a7256ea3897edd9915276d4cd825701043d6392d18d4ea9daf"
+        },
+        {
+          "assetId": "pla20-18-4",
+          "path": "media/images/pla20-18-4.jpg",
+          "sha256": "3db5256a5abc162e72d43ebe3577a79e79edcfe9be0920104db806880a436f67"
+        }
+      ],
+      "fingerprint": "17715a9f71faebd49cdbec8d13e59d86d9425167a162691c9bd83392f7bba145",
+      "status": "verified",
+      "observation": "Pierniczki korzenne · Ostudź na kratce; po wystudzeniu przechowuj szczelnie zamknięte Pierniczki korzenne · gotowa potrawa"
+    },
+    {
+      "key": "pla20-19|AIR_FRYER|0",
+      "recipeId": "pla20-19",
+      "title": "Mini serniczki z sosem malinowym",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 0,
+      "text": "Przygotuj małe żaroodporne foremki o pojemności około 150 ml, po jednej na porcję. Pokrusz herbatniki i połącz z roztopionym masłem. Rozdziel między foremki, dociśnij i podpiecz w 160°C przez 3 minuty.",
+      "gallery": [
+        {
+          "assetId": "pla20-19-1",
+          "path": "media/images/pla20-19-1.jpg",
+          "sha256": "9eb37c82c7e24a6d96283d9ef32f9554001af09d8acb49b15877b7c76ce706d2"
+        },
+        {
+          "assetId": "pla20-19-1a",
+          "path": "media/images/pla20-19-1a.jpg",
+          "sha256": "4d2dffa26caa58ab283922e86d9063effd8de9d7bd592f69ea3b7f742367e889"
+        }
+      ],
+      "fingerprint": "97aff80778c7a207a9f0aa55463cc4914272ff02565b3892193927f370d26762",
+      "status": "verified",
+      "observation": "Mini serniczki z sosem malinowym · Przygotuj małe żaroodporne foremki o pojemności około 150 ml, po jednej na porcję Mini serniczki z sosem malinowym · Przygotuj małe żaroodporne foremki o pojemności około 150 ml, po jednej na porcję"
+    },
+    {
+      "key": "pla20-19|AIR_FRYER|1",
+      "recipeId": "pla20-19",
+      "title": "Mini serniczki z sosem malinowym",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 1,
+      "text": "Wymieszaj twaróg z cukrem i skrobią, dodaj jajko oraz śmietanę i krótko połącz. Rozdziel masę do foremek, zostawiając wolne miejsce przy górnym brzegu.",
+      "gallery": [
+        {
+          "assetId": "pla20-19-2",
+          "path": "media/images/pla20-19-2.jpg",
+          "sha256": "967502560584e227501733f97827d1c61f45408cf7301d79f4433ffbc9f0265a"
+        },
+        {
+          "assetId": "pla20-19-2a",
+          "path": "media/images/pla20-19-2a.jpg",
+          "sha256": "7ffd5fcae7a5accac44465aaad65074f331cf8d7fb8b7c47cb921c1f9c5bd79c"
+        }
+      ],
+      "fingerprint": "20dd9204dc69060fd2a399e0231e4ebcb53c8f91dcf0d3c7aeebe449a5ed5cca",
+      "status": "verified",
+      "observation": "Mini serniczki z sosem malinowym · Wymieszaj twaróg z cukrem i skrobią, dodaj jajko oraz śmietanę i krótko połącz Mini serniczki z sosem malinowym · Wymieszaj twaróg z cukrem i skrobią, dodaj jajko oraz śmietanę i krótko połącz"
+    },
+    {
+      "key": "pla20-19|AIR_FRYER|2",
+      "recipeId": "pla20-19",
+      "title": "Mini serniczki z sosem malinowym",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 2,
+      "text": "Zmniejsz temperaturę do 150°C. Piecz przez 12 minut. Sprawdź, czy brzegi się ścięły, a środek osiągnął co najmniej 71°C. Jeżeli trzeba, dopiekaj po 2 minuty i sprawdzaj ponownie.",
+      "gallery": [
+        {
+          "assetId": "pla20-19-3",
+          "path": "media/images/pla20-19-3.jpg",
+          "sha256": "f361185dff9895ffa3d9e6aa37e0ebee11fec779c15a6e2a5f9bd13ca36bbe3e"
+        }
+      ],
+      "fingerprint": "da3d4cfc02de7f52fb89ffadf6585ce9ee962917fb9a84b4889bf8a0560e8022",
+      "status": "verified",
+      "observation": "Mini serniczki z sosem malinowym · Zmniejsz temperaturę do 150°C"
+    },
+    {
+      "key": "pla20-19|AIR_FRYER|3",
+      "recipeId": "pla20-19",
+      "title": "Mini serniczki z sosem malinowym",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 3,
+      "text": "Wyjmij foremki i odstaw na 20 minut do przestudzenia. Następnie schładzaj w lodówce przez co najmniej 120 minut.",
+      "gallery": [
+        {
+          "assetId": "pla20-19-4",
+          "path": "media/images/pla20-19-4.jpg",
+          "sha256": "aa0ee6431dfc1bb887f905d09fce1431edd583353c5e87326c0eb1eef652d782"
+        }
+      ],
+      "fingerprint": "05478445609883648e13b11514bf1d44525fbc667b1e71cef8b59e01163f117d",
+      "status": "verified",
+      "observation": "Mini serniczki z sosem malinowym · Wyjmij foremki i odstaw na 20 minut do przestudzenia"
+    },
+    {
+      "key": "pla20-19|AIR_FRYER|4",
+      "recipeId": "pla20-19",
+      "title": "Mini serniczki z sosem malinowym",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 4,
+      "text": "Podgrzewaj maliny z cukrem do sosu w rondelku przez 3–4 minuty. Rozgnieć i ostudź. Wyjmij schłodzone serniczki z foremek i podaj z sosem.",
+      "gallery": [
+        {
+          "assetId": "pla20-19-5a",
+          "path": "media/images/pla20-19-5a.jpg",
+          "sha256": "f8012610b943be61422eee22ec55a47816c380ca3c816231ff5855b3e3c73c09"
+        },
+        {
+          "assetId": "pla20-19-5",
+          "path": "media/images/pla20-19-5.jpg",
+          "sha256": "248d805b198295991df55cfd61918d512fe2e2ffdad3505ba15f13165b4ec1e5"
+        }
+      ],
+      "fingerprint": "a9e74213157ce579a79cc76f2672d6a2ce1aee1f343a8290390e002bb50d29b4",
+      "status": "verified",
+      "observation": "Mini serniczki z sosem malinowym · Podgrzewaj maliny z cukrem do sosu w rondelku przez 3–4 minuty Mini serniczki z sosem malinowym · gotowa potrawa"
+    },
+    {
+      "key": "pla20-20|AIR_FRYER|0",
+      "recipeId": "pla20-20",
+      "title": "Śliwki pod maślaną kruszonką",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 0,
+      "text": "Umyj śliwki, usuń pestki i pokrój miąższ w ćwiartki. Wymieszaj z białym cukrem i połową cynamonu. Przełóż do płytkiego naczynia żaroodpornego, które mieści się w koszu.",
+      "gallery": [
+        {
+          "assetId": "pla20-20-1",
+          "path": "media/images/pla20-20-1.jpg",
+          "sha256": "fcc37138070a9f7fd80c34dab7d21c9aea04e0048b2209bb069b872cee7f5312"
+        },
+        {
+          "assetId": "pla20-20-1a",
+          "path": "media/images/pla20-20-1a.jpg",
+          "sha256": "504e53326efc4b4a17bdc3a799e1a3b4d37b572385964429d4441fef2dd0a9fe"
+        }
+      ],
+      "fingerprint": "d1a766eac6ccde91d0c711aa2349c779001253cb65c318b46d21c8a0f52d08d2",
+      "status": "verified",
+      "observation": "Śliwki pod maślaną kruszonką · Umyj śliwki, usuń pestki i pokrój miąższ w ćwiartki Śliwki pod maślaną kruszonką · Umyj śliwki, usuń pestki i pokrój miąższ w ćwiartki"
+    },
+    {
+      "key": "pla20-20|AIR_FRYER|1",
+      "recipeId": "pla20-20",
+      "title": "Śliwki pod maślaną kruszonką",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 1,
+      "text": "Rozetrzyj palcami mąkę, płatki, zimne masło, cukier brązowy, resztę cynamonu i sól na kruszonkę.",
+      "gallery": [
+        {
+          "assetId": "pla20-20-2",
+          "path": "media/images/pla20-20-2.jpg",
+          "sha256": "ec5b57dfac492fc2e5582e7b7a86127015d2de582551e07fa4a206de8a906408"
+        },
+        {
+          "assetId": "pla20-20-2a",
+          "path": "media/images/pla20-20-2a.jpg",
+          "sha256": "872a6a7654116db1def1a5125ae7b0c3b07bbf57cdff800ebf133d54d7c35aaa"
+        }
+      ],
+      "fingerprint": "e50fa346792c253c9ad76b818fcd8964c0daec4bd8516028a5e28f57e088e783",
+      "status": "verified",
+      "observation": "Śliwki pod maślaną kruszonką · Rozetrzyj palcami mąkę, płatki, zimne masło, cukier brązowy, resztę cynamonu i sól na kruszonkę Śliwki pod maślaną kruszonką · Rozetrzyj palcami mąkę, płatki, zimne masło, cukier brązowy, resztę cynamonu i sól na kruszonkę"
+    },
+    {
+      "key": "pla20-20|AIR_FRYER|2",
+      "recipeId": "pla20-20",
+      "title": "Śliwki pod maślaną kruszonką",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 2,
+      "text": "Piecz same śliwki w 175°C przez 8 minut. Ostrożnie wyjmij naczynie i rozsyp kruszonkę równą warstwą.",
+      "gallery": [
+        {
+          "assetId": "pla20-20-3",
+          "path": "media/images/pla20-20-3.jpg",
+          "sha256": "56d84fcae691b3f4541e45885867f1b00adac0b98ef3ee0f137a720f60f48e38"
+        }
+      ],
+      "fingerprint": "618f063d211ad328a0218a1be43628561908ad60f31735b1115d59f37ace40bd",
+      "status": "verified",
+      "observation": "Śliwki pod maślaną kruszonką · Piecz same śliwki w 175°C przez 8 minut"
+    },
+    {
+      "key": "pla20-20|AIR_FRYER|3",
+      "recipeId": "pla20-20",
+      "title": "Śliwki pod maślaną kruszonką",
+      "cuisine": "Polska",
+      "deviceKind": "AIR_FRYER",
+      "stepIndex": 3,
+      "text": "Piecz dalej w 175°C przez 16 minut, aż owoce zmiękną i sok zacznie bulgotać, a kruszonka będzie rumiana. Odstaw na 10 minut.",
+      "gallery": [
+        {
+          "assetId": "pla20-20-4",
+          "path": "media/images/pla20-20-4.jpg",
+          "sha256": "66710bb8159d31b4fd8a7a3cd6e634e8f4952362af77efb6c83bb286e22f8b87"
+        }
+      ],
+      "fingerprint": "f72d3c6a882177a3bfbde5be7255a598da27717b0c1af34ab7ba208acbf04b97",
+      "status": "verified",
+      "observation": "Śliwki pod maślaną kruszonką · gotowa potrawa"
     }
   ]
 }

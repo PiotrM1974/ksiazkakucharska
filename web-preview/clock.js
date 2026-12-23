@@ -99,7 +99,7 @@ class KitchenClock {
     if (before.includes('schłodzić i pozostawić')) return 'Schłódź';
     if (before.includes('zwiększ ponownie') && after.includes('dopiec')) return 'Dopiecz';
     if (/program bake|do piekarnika/.test(before)) return 'Piecz';
-    const verb = before.match(/\b(piecz|dopiekaj|dopiecz|smaż|podsmaż|obsmaż|zasmażaj|praż|zapiekaj|gotuj|ugotuj|duś|odstaw|pozostaw|wyrabiaj|zagnieć|paruj|grilluj|wytapiaj|podgrzewaj|dociśnij|ubij|ubijaj|mieszaj|marynuj|schładzaj|schłódź|studź|ostudź|wystudź|chłodź|blanszuj|zblanszuj)(?!\p{L})/gu)?.at(-1);
+    const verb = before.match(/\b(piecz|podpiecz|dopiekaj|dopiecz|smaż|podsmaż|obsmaż|zasmażaj|praż|zapiekaj|gotuj|ugotuj|obgotuj|duś|odstaw|pozostaw|wyrabiaj|zagnieć|paruj|grilluj|wytapiaj|podgrzewaj|dociśnij|ubij|ubijaj|mieszaj|marynuj|schładzaj|schłodź|schłódź|studź|ostudź|wystudź|chłodź|blanszuj|zblanszuj)(?!\p{L})/gu)?.at(-1);
     return !verb ? 'Minutnik' : verb === 'dopiekaj' ? 'Dopiecz' : verb[0].toUpperCase()+verb.slice(1);
   }
 }

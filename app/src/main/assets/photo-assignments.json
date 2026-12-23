@@ -6292,5 +6292,265 @@
       "permissionStatus": "UNVERIFIED",
       "status": "Przypisano"
     }
+  },
+  {
+    "recipeId": "pla20-01",
+    "photo": {
+      "path": "media/images/pla20-01-4.jpg",
+      "source": "https://delicerecipes.com/air-fryer-honey-mustard-chicken-wings/",
+      "author": "delicerecipes.com",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "E9C41762A50D6253B52940D18FB9278AED4441C22AB12D99894367AB741CA4CC",
+      "usage": "Skrzydełka kurczaka z miodem i musztardą · gotowa potrawa",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pla20-02",
+    "photo": {
+      "path": "media/images/pla20-02-3.jpg",
+      "source": "https://www.foodbanjo.com/air-fryer-rainbow-trout/",
+      "author": "foodbanjo.com",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "48839A512D06B911D849BC22AEFBD748CFE4373A7C6F522FC1DB6050468CA30C",
+      "usage": "Filety z pstrąga z koperkiem i cytryną · gotowa potrawa",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pla20-03",
+    "photo": {
+      "path": "media/images/pla20-03-4.jpg",
+      "source": "https://www.windingcreekranch.org/air-fryer-spare-ribs/",
+      "author": "windingcreekranch.org",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "19FA9BCFB1151CFDB0B097B4911235127B4EE69CB6D7FCA74B47D0A52A9B57DD",
+      "usage": "Żeberka wieprzowe z majerankiem, czosnkiem i kminkiem · gotowa potrawa",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pla20-04",
+    "photo": {
+      "path": "media/images/pla20-04-4.jpg",
+      "source": "https://lovefoodnotcooking.com/recipes/air-fryer-duck-breast/",
+      "author": "Love Food Not Cooking",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "BD8CA0D18F2B0330040FF23D17BB7F89FC6F1DD62417A221899296738BF2D4A1",
+      "usage": "Pierś kaczki z majerankiem i śliwkami · gotowa potrawa",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pla20-05",
+    "photo": {
+      "path": "media/images/pla20-05-4.jpg",
+      "source": "https://amandascookin.com/air-fryer-pork-tenderloin/",
+      "author": "amandascookin.com",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "B4933D1C2E962E651551A83A7D12F9B6F35017C1969856C4744F075B32C2064F",
+      "usage": "Polędwiczka wieprzowa z sosem chrzanowym · gotowa potrawa",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pla20-06",
+    "photo": {
+      "path": "media/images/pla20-06-4.jpg",
+      "source": "https://savaskitchen.com/air-fryer-turkey-thighs/",
+      "author": "savaskitchen.com",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "468277FBE0B00CE112C80FD0C2A358D8DB39EE7116B033F18105004697FD8F9B",
+      "usage": "Udziec z indyka z czosnkiem i ziołami · gotowa potrawa",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pla20-07",
+    "photo": {
+      "path": "media/images/pla20-07-4.jpg",
+      "source": "https://www.sustainablecooks.com/air-fryer-salmon-patties/",
+      "author": "sustainablecooks.com",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "3F3AD154734FFA49B7A3ADB28CBA5B475A302076C9E1D1D7FFF42EE68A0F00C4",
+      "usage": "Kotleciki z łososia z koperkiem · gotowa potrawa",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pla20-08",
+    "photo": {
+      "path": "media/images/pla20-08-3.jpg",
+      "source": "https://www.duda.pl/przepisy/oscypek-z-zurawina-i-plastrami-boczku-z-air-fryera,przepis-864",
+      "author": "Duda (autor fotografii niepodany)",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "B94010B5D637DC981BD5DB153896D2471E19BEF0ADB7CD5A6B3A4B8244ED6CD8",
+      "usage": "Oscypek w boczku z żurawiną · gotowa potrawa",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pla20-09",
+    "photo": {
+      "path": "media/images/pla20-09-3.jpg",
+      "source": "https://www.tefal.pl/przepisy/detail/index/source/PRO/id/896518",
+      "author": "Tefal (autor fotografii niepodany)",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "E41EB38B81F70C6D62B0C0AEDEAD0242D08F05A5C67E9DBCEB24732B81BF4E62",
+      "usage": "Śliwki z camembertem zawinięte w boczek · gotowa potrawa",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pla20-10",
+    "photo": {
+      "path": "media/images/pla20-10-3.jpg",
+      "source": "https://www.simplyairfryer.com/air-fryer-cabbage-steaks/",
+      "author": "simplyairfryer.com",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "6C41C63F1F94AD64726FDD558D3F7E018CEC0EC926BEF39C13EDE7E10FFF65F9",
+      "usage": "Pieczone plastry kapusty z czosnkiem i koperkiem · gotowa potrawa",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pla20-11",
+    "photo": {
+      "path": "media/images/pla20-11-3.jpg",
+      "source": "https://aniagotuje.pl/przepis/biala-kielbasa-pieczona",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "B062FBA66782666702A20BA279CE4BFB553E7D649D0EC38D8377957A0A224088",
+      "usage": "Biała kiełbasa z cebulą, jabłkiem i majerankiem · gotowa potrawa",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pla20-12",
+    "photo": {
+      "path": "media/images/pla20-12-3.jpg",
+      "source": "https://thetopmeal.com/air-fryer-kohlrabi/",
+      "author": "thetopmeal.com",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "07AE83D26BE811EB35FDA10E20176073F2D40DFDC97B2DC4FDEEF7322D4E548A",
+      "usage": "Frytki z kalarepy z tymiankiem · gotowa potrawa",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pla20-13",
+    "photo": {
+      "path": "media/images/pla20-13-3.jpg",
+      "source": "https://www.simplyairfryer.com/air-fryer-bacon-wrapped-green-beans/",
+      "author": "simplyairfryer.com",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "7AFB0E33B7739F591226EFF8D5302E92417300DD6D02EE88042D208EC600F503",
+      "usage": "Pęczki fasolki szparagowej owinięte boczkiem · gotowa potrawa",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pla20-14",
+    "photo": {
+      "path": "media/images/pla20-14-3.jpg",
+      "source": "https://www.doradcasmaku.pl/przepis-zapiekane-jajko-w-bulce-320127",
+      "author": "Pyszota",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "C8B282A3ED17A9802813A84496C133E0B79AEEE3D89061BACB979E16D2141109",
+      "usage": "Jajka zapiekane w bułkach · gotowa potrawa",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pla20-15",
+    "photo": {
+      "path": "media/images/pla20-15-4.jpg",
+      "source": "https://www.familyfreshmeals.com/air-fryer-cherry-hand-pies/",
+      "author": "familyfreshmeals.com",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "D8282A0596377AF8E2190A54D8C83EF90FB879538EF3682562CAB09C448735FE",
+      "usage": "Kruche ciasteczka z nadzieniem wiśniowym · gotowa potrawa",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pla20-16",
+    "photo": {
+      "path": "media/images/pla20-16-4.jpg",
+      "source": "https://www.upstateramblings.com/air-fryer-baked-apples/",
+      "author": "upstateramblings.com",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "3847A1FCB2A14786A2307C197AD62301A6587F5628CA28190693B313583ADCDE",
+      "usage": "Jabłka faszerowane bakaliami · gotowa potrawa",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pla20-17",
+    "photo": {
+      "path": "media/images/pla20-17-4.jpg",
+      "source": "https://www.anediblemosaic.com/air-fryer-oatmeal-cookies/",
+      "author": "anediblemosaic.com",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "94BCF30ABFDA304829C5E63D75F18DE50B58D04AC0D7E461F1A6113CD9C329DA",
+      "usage": "Ciasteczka owsiane z rodzynkami · gotowa potrawa",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pla20-18",
+    "photo": {
+      "path": "media/images/pla20-18-4.jpg",
+      "source": "https://www.bbcgoodfood.com/recipes/air-fryer-gingerbread",
+      "author": "BBC Good Food",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "3DB5256A5ABC162E72D43EBE3577A79E79EDCFE9BE0920104DB806880A436F67",
+      "usage": "Pierniczki korzenne · gotowa potrawa",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pla20-19",
+    "photo": {
+      "path": "media/images/pla20-19-5.jpg",
+      "source": "https://aniagotuje.pl/przepis/mini-serniczki",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "248D805B198295991DF55CFD61918D512FE2E2FFDAD3505BA15F13165B4EC1E5",
+      "usage": "Mini serniczki z sosem malinowym · gotowa potrawa",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
+  },
+  {
+    "recipeId": "pla20-20",
+    "photo": {
+      "path": "media/images/pla20-20-4.jpg",
+      "source": "https://aniagotuje.pl/przepis/sliwki-pod-kruszonka",
+      "author": "AniaGotuje.pl",
+      "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+      "sha256": "66710BB8159D31B4FD8A7A3CD6E634E8F4952362AF77EFB6C83BB286E22F8B87",
+      "usage": "Śliwki pod maślaną kruszonką · gotowa potrawa",
+      "permissionStatus": "UNVERIFIED",
+      "status": "Przypisano"
+    }
   }
 ]

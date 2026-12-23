@@ -2,6 +2,13 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const Clock = require('../clock.js');
 
+test('minutnik rozpoznaje czynność po przygotowaniu składników', () => {
+  const clock = new Clock();
+  assert.equal(clock.options('Zagnieć ciasto. Schłodź przez 20 minut.')[0].action, 'Schłodź');
+  assert.equal(clock.options('Dociśnij i podpiecz w 160°C przez 3 minuty.')[0].action, 'Podpiecz');
+  assert.equal(clock.options('Strąki obgotuj przez 3 minuty.')[0].action, 'Obgotuj');
+});
+
 test('odliczanie pozostaje przy pierwotnym kroku po zmianie widoku', () => {
   const clock = new Clock();
   assert.ok(clock.start(2, 10, 1000));

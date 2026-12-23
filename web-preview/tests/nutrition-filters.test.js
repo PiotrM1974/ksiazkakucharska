@@ -85,3 +85,21 @@ test('catalog results respect active filters and source data', () => {
   for (const id of ['japanese-souffle-pancakes-01','bonus-airfryer-crispy-chickpeas']) assert.ok(!high.includes(id));
   assert.deepEqual(find({}),catalog.map(r=>r.id));
 });
+
+test('Polska • 20 nowych dań łączy filtr Airfryera z kategorią i pełnym makro', () => {
+  const dishes = catalog.filter(r => r.id.startsWith('pla20-'));
+  assert.equal(dishes.length, 20);
+  const polishAir = find({cuisine:'Polska',device:'Airfryer'});
+  const names = new Set(catalog.filter(r => !r.id.startsWith('pla20-')).map(r => env.ingredientKey(r.title)));
+  for (const r of dishes) {
+    const title = env.ingredientKey(r.title);
+    assert.ok(!names.has(title), r.title);
+    names.add(title);
+    assert.equal(polishAir.filter(id => id === r.id).length, 1, r.title);
+    assert.ok(env.recipeMatches(r, [], {cuisine:'Polska', category:r.category, device:'Airfryer'}), r.id);
+    assert.ok(!env.recipeMatches(r, [], {device:'Piekarnik'}), r.id);
+    const m = env.estimateMacros(r);
+    assert.ok(m && !m.missing && [m.protein,m.fat,m.carbs].every(v => Number.isFinite(v) && v >= 0), r.id);
+    assert.ok(r.kcalPerServing > 0 && r.servings > 0, r.title);
+  }
+});

@@ -88,8 +88,8 @@ internal fun timerOptions(text: String, duration: Int? = null): List<TimerOption
 internal fun timerRange(text: String) = timerOptions(text).firstOrNull()?.takeUnless { it.fixed || it.inSeconds }?.range
 
 private val actionPattern = Regex(
-    """\b(piecz|dopiekaj|dopiecz|smaż|podsmaż|obsmaż|zasmażaj|praż|zapiekaj|gotuj|ugotuj|duś|odstaw|pozostaw|wyrabiaj|""" +
-        """zagnieć|paruj|grilluj|wytapiaj|podgrzewaj|dociśnij|ubij|ubijaj|mieszaj|marynuj|schładzaj|schłódź|studź|ostudź|wystudź|chłodź|blanszuj|zblanszuj)(?!\p{L})"""
+    """\b(piecz|podpiecz|dopiekaj|dopiecz|smaż|podsmaż|obsmaż|zasmażaj|praż|zapiekaj|gotuj|ugotuj|obgotuj|duś|odstaw|pozostaw|wyrabiaj|""" +
+        """zagnieć|paruj|grilluj|wytapiaj|podgrzewaj|dociśnij|ubij|ubijaj|mieszaj|marynuj|schładzaj|schłodź|schłódź|studź|ostudź|wystudź|chłodź|blanszuj|zblanszuj)(?!\p{L})"""
 )
 
 private fun timerAction(before: String, after: String): String = when {

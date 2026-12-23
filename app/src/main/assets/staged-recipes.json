@@ -49282,6 +49282,2134 @@
       }
     },
     {
+      "id": "pla20-01",
+      "title": "Skrzydełka kurczaka z miodem i musztardą",
+      "category": "Dania główne",
+      "servings": 2,
+      "sourceTimesMinutes": {
+        "preparation": 10,
+        "cooking": 23
+      },
+      "ingredients": [
+        {
+          "name": "Skrzydełka kurczaka z kością",
+          "quantity": 700,
+          "unit": "g"
+        },
+        {
+          "name": "Musztarda",
+          "quantity": 25,
+          "unit": "g"
+        },
+        {
+          "name": "Miód",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "name": "Olej rzepakowy",
+          "quantity": 10,
+          "unit": "ml"
+        },
+        {
+          "name": "Czosnek",
+          "quantity": 1,
+          "unit": "ząbek"
+        },
+        {
+          "name": "Papryka słodka",
+          "quantity": 2,
+          "unit": "g"
+        },
+        {
+          "name": "Sól",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "name": "Pieprz",
+          "quantity": 1,
+          "unit": "g"
+        }
+      ],
+      "variants": [
+        {
+          "id": "air-fryer",
+          "device": "Air fryer",
+          "program": "Air Fry",
+          "temperatureCelsius": 190,
+          "timeMinutes": {
+            "min": 22,
+            "max": 24
+          },
+          "verification": "Czas zależy od wielkości skrzydełek i urządzenia. Drób musi osiągnąć co najmniej 74°C w najgrubszej części.",
+          "stepTimersMinutes": {
+            "2": 20,
+            "3": 4,
+            "4": 2
+          },
+          "steps": [
+            "Wymieszaj miód z musztardą. Odłóż połowę do czystej miseczki na glazurę. Do reszty dodaj olej, starty czosnek, paprykę, sól i pieprz. Osusz skrzydełka i wymieszaj je z marynatą.",
+            "Ułóż skrzydełka w jednej warstwie w koszu. Piecz w 190°C przez 20 minut. Obróć w połowie czasu.",
+            "Posmaruj skrzydełka odłożoną glazurą, używając czystego pędzelka. Piecz jeszcze 2–4 minuty w 190°C, aż się zarumienią.",
+            "Sprawdź termometrem najgrubszą część skrzydełka, nie dotykając kości. Mięso powinno osiągnąć co najmniej 74°C. Jeśli trzeba, dopiekaj po 2 minuty i sprawdzaj ponownie. Podaj na gorąco."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Air Fryer Honey Mustard Chicken Wings",
+          "publisher": "Delice Recipes",
+          "url": "https://delicerecipes.com/air-fryer-honey-mustard-chicken-wings/",
+          "usedFor": [
+            "Sposób przygotowania skrzydełek w air fryerze i użycie glazury miodowo-musztardowej."
+          ],
+          "accessDate": "2026-12-23"
+        },
+        {
+          "title": "Safe Minimum Internal Temperatures",
+          "publisher": "FoodSafety.gov",
+          "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+          "usedFor": [
+            "Minimalna temperatura drobiu."
+          ],
+          "accessDate": "2026-12-23"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 477,
+        "basis": "Szacunek na porcję. Dla 700 g mięsa z kością przyjęto około 420 g części jadalnej przed pieczeniem.",
+        "status": "Wartość orientacyjna."
+      },
+      "cuisine": "Polska",
+      "media": {
+        "dishPhoto": {
+          "path": "media/images/pla20-01-4.jpg",
+          "source": "https://delicerecipes.com/air-fryer-honey-mustard-chicken-wings/",
+          "author": "delicerecipes.com",
+          "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+          "sha256": "E9C41762A50D6253B52940D18FB9278AED4441C22AB12D99894367AB741CA4CC",
+          "usage": "Skrzydełka kurczaka z miodem i musztardą · gotowa potrawa",
+          "permissionStatus": "UNVERIFIED",
+          "status": "Przypisano"
+        }
+      }
+    },
+    {
+      "id": "pla20-02",
+      "title": "Filety z pstrąga z koperkiem i cytryną",
+      "category": "Dania główne",
+      "servings": 2,
+      "sourceTimesMinutes": {
+        "preparation": 8,
+        "cooking": 9
+      },
+      "ingredients": [
+        {
+          "name": "Filety z pstrąga ze skórą",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "name": "Olej rzepakowy",
+          "quantity": 10,
+          "unit": "ml"
+        },
+        {
+          "name": "Cytryna",
+          "quantity": 1,
+          "unit": "szt."
+        },
+        {
+          "name": "Koperek świeży",
+          "quantity": 8,
+          "unit": "g"
+        },
+        {
+          "name": "Czosnek",
+          "quantity": 1,
+          "unit": "ząbek"
+        },
+        {
+          "name": "Sól",
+          "quantity": 2,
+          "unit": "g"
+        },
+        {
+          "name": "Pieprz",
+          "quantity": 1,
+          "unit": "g"
+        }
+      ],
+      "variants": [
+        {
+          "id": "air-fryer",
+          "device": "Air fryer",
+          "program": "Air Fry",
+          "temperatureCelsius": 190,
+          "timeMinutes": {
+            "min": 8,
+            "max": 10
+          },
+          "verification": "Dostosuj czas do grubości filetów. Ryba powinna osiągnąć 63°C w środku i łatwo rozdzielać się widelcem.",
+          "stepTimersMinutes": {
+            "2": 10,
+            "3": 2
+          },
+          "steps": [
+            "Osusz filety. Posmaruj mięso olejem, dopraw solą, pieprzem i drobno startym czosnkiem. Posyp częścią posiekanego koperku. Umyj cytrynę i pokrój w cienkie plasterki.",
+            "Ułóż filety skórą w dół w koszu, a na nich połóż plasterki cytryny. Piecz w 190°C przez 8–10 minut, zależnie od grubości filetów.",
+            "Sprawdź, czy mięso łatwo dzieli się widelcem i osiągnęło 63°C w najgrubszym miejscu. W razie potrzeby dopiekaj po 2 minuty i sprawdzaj ponownie. Posyp resztą koperku i podawaj."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Air Fryer Rainbow Trout",
+          "publisher": "Food Banjo",
+          "url": "https://www.foodbanjo.com/air-fryer-rainbow-trout/",
+          "usedFor": [
+            "Pieczenie filetów z pstrąga z cytryną."
+          ],
+          "accessDate": "2026-12-23"
+        },
+        {
+          "title": "Safe Minimum Internal Temperatures",
+          "publisher": "FoodSafety.gov",
+          "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+          "usedFor": [
+            "Minimalna temperatura ryb."
+          ],
+          "accessDate": "2026-12-23"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 259,
+        "basis": "Szacunek z ilości białka, tłuszczu i węglowodanów w porcji.",
+        "status": "Wartość orientacyjna."
+      },
+      "cuisine": "Polska",
+      "media": {
+        "dishPhoto": {
+          "path": "media/images/pla20-02-3.jpg",
+          "source": "https://www.foodbanjo.com/air-fryer-rainbow-trout/",
+          "author": "foodbanjo.com",
+          "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+          "sha256": "48839A512D06B911D849BC22AEFBD748CFE4373A7C6F522FC1DB6050468CA30C",
+          "usage": "Filety z pstrąga z koperkiem i cytryną · gotowa potrawa",
+          "permissionStatus": "UNVERIFIED",
+          "status": "Przypisano"
+        }
+      }
+    },
+    {
+      "id": "pla20-03",
+      "title": "Żeberka wieprzowe z majerankiem, czosnkiem i kminkiem",
+      "category": "Dania główne",
+      "servings": 3,
+      "sourceTimesMinutes": {
+        "preparation": 20,
+        "cooking": 42
+      },
+      "ingredients": [
+        {
+          "name": "Żeberka wieprzowe z kością",
+          "quantity": 800,
+          "unit": "g"
+        },
+        {
+          "name": "Olej rzepakowy",
+          "quantity": 10,
+          "unit": "ml"
+        },
+        {
+          "name": "Czosnek",
+          "quantity": 3,
+          "unit": "ząbek"
+        },
+        {
+          "name": "Majeranek suszony",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "name": "Kminek mielony",
+          "quantity": 2,
+          "unit": "g"
+        },
+        {
+          "name": "Papryka słodka",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "name": "Sól",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "name": "Pieprz",
+          "quantity": 1,
+          "unit": "g"
+        }
+      ],
+      "variants": [
+        {
+          "id": "air-fryer",
+          "device": "Air fryer",
+          "program": "Air Fry",
+          "temperatureCelsius": 160,
+          "timeMinutes": {
+            "min": 40,
+            "max": 45
+          },
+          "verification": "Czas zależy od grubości żeberek. Dla miękkości gotuj do około 90°C wewnątrz mięsa, nie dotykając kości; nie układaj ciasno.",
+          "stepTimersMinutes": {
+            "2": 30,
+            "3": 15,
+            "4": 5
+          },
+          "steps": [
+            "Podziel żeberka na porcje po 2–3 kości i dokładnie osusz. Wymieszaj olej z roztartym czosnkiem, majerankiem, kminkiem, papryką, solą i pieprzem, po czym natrzyj mięso.",
+            "Ułóż żeberka w koszu bez ścisku. Piecz w 160°C przez 30 minut. Obróć w połowie czasu.",
+            "Zwiększ temperaturę do 180°C i piecz kolejne 10–15 minut, obracając raz, aż powierzchnia się zrumieni.",
+            "Mięso powinno łatwo odchodzić od kości. Zmierz temperaturę z dala od kości, celując w około 90°C dla miękkości. W razie potrzeby dopiekaj po 5 minut. Odstaw na 5 minut przed podaniem."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Air Fryer Spare Ribs",
+          "publisher": "Winding Creek Ranch",
+          "url": "https://www.windingcreekranch.org/air-fryer-spare-ribs/",
+          "usedFor": [
+            "Przygotowanie żeberek wieprzowych w koszu."
+          ],
+          "accessDate": "2026-12-23"
+        },
+        {
+          "title": "Safe Minimum Internal Temperature Chart",
+          "publisher": "FoodSafety.gov",
+          "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+          "usedFor": [
+            "Kontrola temperatury potrawy."
+          ],
+          "accessDate": "2026-12-23"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 510,
+        "basis": "Szacunek na porcję. Dla 800 g mięsa z kością przyjęto około 520 g części jadalnej przed pieczeniem.",
+        "status": "Wartość orientacyjna."
+      },
+      "cuisine": "Polska",
+      "media": {
+        "dishPhoto": {
+          "path": "media/images/pla20-03-4.jpg",
+          "source": "https://www.windingcreekranch.org/air-fryer-spare-ribs/",
+          "author": "windingcreekranch.org",
+          "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+          "sha256": "19FA9BCFB1151CFDB0B097B4911235127B4EE69CB6D7FCA74B47D0A52A9B57DD",
+          "usage": "Żeberka wieprzowe z majerankiem, czosnkiem i kminkiem · gotowa potrawa",
+          "permissionStatus": "UNVERIFIED",
+          "status": "Przypisano"
+        }
+      }
+    },
+    {
+      "id": "pla20-04",
+      "title": "Pierś kaczki z majerankiem i śliwkami",
+      "category": "Dania główne",
+      "servings": 2,
+      "sourceTimesMinutes": {
+        "preparation": 15,
+        "cooking": 20
+      },
+      "ingredients": [
+        {
+          "name": "Piersi kaczki ze skórą",
+          "quantity": 350,
+          "unit": "g"
+        },
+        {
+          "name": "Śliwki węgierki",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "Majeranek suszony",
+          "quantity": 2,
+          "unit": "g"
+        },
+        {
+          "name": "Sól",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "name": "Pieprz",
+          "quantity": 1,
+          "unit": "g"
+        }
+      ],
+      "variants": [
+        {
+          "id": "air-fryer",
+          "device": "Air fryer",
+          "program": "Air Fry",
+          "temperatureCelsius": 200,
+          "timeMinutes": {
+            "min": 18,
+            "max": 23
+          },
+          "verification": "Czas zależy od grubości piersi. Dla bezpiecznego podania drób powinien osiągnąć co najmniej 74°C w najgrubszej części.",
+          "stepTimersMinutes": {
+            "2": 8,
+            "3": 15,
+            "4": 5
+          },
+          "steps": [
+            "Osusz pierś i natnij skórę w kratkę, nie przecinając mięsa. Natrzyj solą, pieprzem i majerankiem. Na czystej desce przekrój śliwki na pół i usuń pestki.",
+            "Ułóż pierś skórą do góry w koszu Airfryera. Piecz w 200°C przez 8 minut, aż skórka się zrumieni.",
+            "Zmniejsz temperaturę do 160°C. Ułóż śliwki obok mięsa, rozcięciem do góry. Piecz 10–15 minut. Sprawdź, czy środek piersi osiągnął 74°C. W razie potrzeby dopiekaj po 2 minuty i sprawdzaj ponownie.",
+            "Przełóż kaczkę na czystą deskę i odstaw na 5 minut. Pokrój w poprzek włókien i podawaj ze śliwkami."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Crispy Air Fryer Duck Breast",
+          "publisher": "Love Food Not Cooking",
+          "url": "https://lovefoodnotcooking.com/recipes/air-fryer-duck-breast/",
+          "usedFor": [
+            "Nacinanie skóry i dwie temperatury pieczenia piersi kaczki w air fryerze."
+          ],
+          "accessDate": "2026-12-23"
+        },
+        {
+          "title": "Safe Minimum Internal Temperatures",
+          "publisher": "FoodSafety.gov",
+          "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+          "usedFor": [
+            "Minimalna temperatura drobiu."
+          ],
+          "accessDate": "2026-12-23"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 735,
+        "basis": "Szacunek z ilości białka, tłuszczu i węglowodanów w porcji.",
+        "status": "Wartość orientacyjna."
+      },
+      "cuisine": "Polska",
+      "media": {
+        "dishPhoto": {
+          "path": "media/images/pla20-04-4.jpg",
+          "source": "https://lovefoodnotcooking.com/recipes/air-fryer-duck-breast/",
+          "author": "Love Food Not Cooking",
+          "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+          "sha256": "BD8CA0D18F2B0330040FF23D17BB7F89FC6F1DD62417A221899296738BF2D4A1",
+          "usage": "Pierś kaczki z majerankiem i śliwkami · gotowa potrawa",
+          "permissionStatus": "UNVERIFIED",
+          "status": "Przypisano"
+        }
+      }
+    },
+    {
+      "id": "pla20-05",
+      "title": "Polędwiczka wieprzowa z sosem chrzanowym",
+      "category": "Dania główne",
+      "servings": 3,
+      "sourceTimesMinutes": {
+        "preparation": 18,
+        "cooking": 20
+      },
+      "ingredients": [
+        {
+          "name": "Polędwiczka wieprzowa",
+          "quantity": 500,
+          "unit": "g"
+        },
+        {
+          "name": "Olej rzepakowy",
+          "quantity": 10,
+          "unit": "ml"
+        },
+        {
+          "name": "Musztarda",
+          "quantity": 15,
+          "unit": "g"
+        },
+        {
+          "name": "Czosnek",
+          "quantity": 2,
+          "unit": "ząbek"
+        },
+        {
+          "name": "Tymianek suszony",
+          "quantity": 2,
+          "unit": "g"
+        },
+        {
+          "name": "Rozmaryn suszony",
+          "quantity": 1,
+          "unit": "g"
+        },
+        {
+          "name": "Sól",
+          "quantity": 4,
+          "unit": "g"
+        },
+        {
+          "name": "Pieprz",
+          "quantity": 1,
+          "unit": "g"
+        },
+        {
+          "name": "Jogurt naturalny",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Chrzan tarty",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "name": "Sok z cytryny",
+          "quantity": 5,
+          "unit": "ml"
+        }
+      ],
+      "variants": [
+        {
+          "id": "air-fryer",
+          "device": "Air fryer",
+          "program": "Air Fry",
+          "temperatureCelsius": 190,
+          "timeMinutes": {
+            "min": 18,
+            "max": 23
+          },
+          "verification": "Czas zależy od średnicy mięsa. Wieprzowina powinna osiągnąć co najmniej 63°C, a następnie odpoczywać 3 minuty.",
+          "stepTimersMinutes": {
+            "2": 18,
+            "3": 3
+          },
+          "steps": [
+            "Oczyść polędwiczkę z błon. Wymieszaj olej, musztardę, przeciśnięty czosnek, tymianek, rozmaryn, sól i pieprz. Natrzyj mięso.",
+            "Ułóż polędwiczkę w koszu i piecz w 190°C przez 18 minut. Obróć w połowie czasu.",
+            "Wbij termometr w najgrubszą część mięsa. Jeśli temperatura jest niższa niż 63°C, dopiekaj po 2 minuty i sprawdzaj ponownie. Gdy osiągnie 63°C, wyjmij mięso i odstaw na co najmniej 3 minuty.",
+            "Wymieszaj jogurt, chrzan i sok z cytryny. Pokrój odpoczętą polędwiczkę i podaj z zimnym sosem."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Air Fryer Pork Tenderloin",
+          "publisher": "The Stay at Home Chef",
+          "url": "https://thestayathomechef.com/air-fryer-pork-tenderloin/",
+          "usedFor": [
+            "Marynata z musztardą i pieczenie polędwiczki wieprzowej w air fryerze."
+          ],
+          "accessDate": "2026-12-23"
+        },
+        {
+          "title": "Safe Minimum Internal Temperatures",
+          "publisher": "FoodSafety.gov",
+          "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+          "usedFor": [
+            "Minimalna temperatura całych kawałków wieprzowiny oraz czas odpoczynku."
+          ],
+          "accessDate": "2026-12-23"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 287,
+        "basis": "Szacunek z ilości białka, tłuszczu i węglowodanów w porcji.",
+        "status": "Wartość orientacyjna."
+      },
+      "cuisine": "Polska",
+      "media": {
+        "dishPhoto": {
+          "path": "media/images/pla20-05-4.jpg",
+          "source": "https://amandascookin.com/air-fryer-pork-tenderloin/",
+          "author": "amandascookin.com",
+          "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+          "sha256": "B4933D1C2E962E651551A83A7D12F9B6F35017C1969856C4744F075B32C2064F",
+          "usage": "Polędwiczka wieprzowa z sosem chrzanowym · gotowa potrawa",
+          "permissionStatus": "UNVERIFIED",
+          "status": "Przypisano"
+        }
+      }
+    },
+    {
+      "id": "pla20-06",
+      "title": "Udziec z indyka z czosnkiem i ziołami",
+      "category": "Dania główne",
+      "servings": 2,
+      "sourceTimesMinutes": {
+        "preparation": 15,
+        "cooking": 40
+      },
+      "ingredients": [
+        {
+          "name": "Udziec z indyka ze skórą i kością",
+          "quantity": 700,
+          "unit": "g"
+        },
+        {
+          "name": "Olej rzepakowy",
+          "quantity": 10,
+          "unit": "ml"
+        },
+        {
+          "name": "Czosnek",
+          "quantity": 2,
+          "unit": "ząbek"
+        },
+        {
+          "name": "Tymianek suszony",
+          "quantity": 2,
+          "unit": "g"
+        },
+        {
+          "name": "Majeranek suszony",
+          "quantity": 2,
+          "unit": "g"
+        },
+        {
+          "name": "Sól",
+          "quantity": 4,
+          "unit": "g"
+        },
+        {
+          "name": "Pieprz",
+          "quantity": 1,
+          "unit": "g"
+        }
+      ],
+      "variants": [
+        {
+          "id": "air-fryer",
+          "device": "Air fryer",
+          "program": "Air Fry",
+          "temperatureCelsius": 180,
+          "timeMinutes": {
+            "min": 35,
+            "max": 45
+          },
+          "verification": "Czas zależy od wielkości udźca i urządzenia; indyk musi osiągnąć co najmniej 74°C w najgrubszym miejscu, nie dotykając kości.",
+          "stepTimersMinutes": {
+            "2": 35,
+            "3": 5,
+            "4": 5
+          },
+          "steps": [
+            "Osusz udziec. Natrzyj olejem, startym czosnkiem, tymiankiem, majerankiem, solą i pieprzem.",
+            "Ułóż skórą do góry w koszu i piecz w 180°C przez 35 minut.",
+            "Sprawdź temperaturę w najgrubszym miejscu, z dala od kości. Jeżeli jest niższa niż 74°C, dopiekaj po 5 minut, za każdym razem ponownie mierząc.",
+            "Odstaw mięso na 5 minut, następnie oddziel od kości i pokrój w plastry."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Air Fryer Turkey Thighs",
+          "publisher": "Savas Kitchen",
+          "url": "https://savaskitchen.com/air-fryer-turkey-thighs/",
+          "usedFor": [
+            "Przyprawienie i czas pieczenia udźca z indyka w air fryerze."
+          ],
+          "accessDate": "2026-12-23"
+        },
+        {
+          "title": "Safe Minimum Internal Temperatures",
+          "publisher": "FoodSafety.gov",
+          "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+          "usedFor": [
+            "Minimalna temperatura drobiu."
+          ],
+          "accessDate": "2026-12-23"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 498,
+        "basis": "Szacunek na porcję. Dla 700 g mięsa z kością przyjęto około 560 g części jadalnej przed pieczeniem.",
+        "status": "Wartość orientacyjna."
+      },
+      "cuisine": "Polska",
+      "media": {
+        "dishPhoto": {
+          "path": "media/images/pla20-06-4.jpg",
+          "source": "https://savaskitchen.com/air-fryer-turkey-thighs/",
+          "author": "savaskitchen.com",
+          "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+          "sha256": "468277FBE0B00CE112C80FD0C2A358D8DB39EE7116B033F18105004697FD8F9B",
+          "usage": "Udziec z indyka z czosnkiem i ziołami · gotowa potrawa",
+          "permissionStatus": "UNVERIFIED",
+          "status": "Przypisano"
+        }
+      }
+    },
+    {
+      "id": "pla20-07",
+      "title": "Kotleciki z łososia z koperkiem",
+      "category": "Dania główne",
+      "servings": 2,
+      "sourceTimesMinutes": {
+        "preparation": 30,
+        "cooking": 12
+      },
+      "ingredients": [
+        {
+          "name": "Filet z łososia bez skóry",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "name": "Jajko",
+          "quantity": 1,
+          "unit": "szt."
+        },
+        {
+          "name": "Bułka tarta",
+          "quantity": 35,
+          "unit": "g"
+        },
+        {
+          "name": "Koperek świeży",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "name": "Cebula",
+          "quantity": 40,
+          "unit": "g"
+        },
+        {
+          "name": "Musztarda",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "name": "Olej rzepakowy",
+          "quantity": 10,
+          "unit": "ml"
+        },
+        {
+          "name": "Sól",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "name": "Pieprz",
+          "quantity": 1,
+          "unit": "g"
+        }
+      ],
+      "variants": [
+        {
+          "id": "air-fryer",
+          "device": "Air fryer",
+          "program": "Air Fry",
+          "temperatureCelsius": 190,
+          "timeMinutes": {
+            "min": 10,
+            "max": 14
+          },
+          "verification": "Masa z ryby i jajka powinna się ściąć. Sprawdź termometrem, czy środek osiągnął 74°C.",
+          "stepTimersMinutes": {
+            "2": 15,
+            "3": 12,
+            "4": 2
+          },
+          "steps": [
+            "Posiekaj łososia drobno nożem. Wymieszaj z jajkiem, bułką tartą, drobno posiekaną cebulą, koperkiem, musztardą, solą i pieprzem. Uformuj małe kotleciki o grubości około 2 cm.",
+            "Schłodź kotleciki 15 minut, aby stężały. Lekko posmaruj je olejem.",
+            "Ułóż w jednej warstwie w koszu. Piecz w 190°C przez 10–12 minut, obracając delikatnie w połowie.",
+            "Zmierz temperaturę w środku najgrubszego kotlecika. Gdy osiągnie 74°C, wyjmij kotleciki. W razie potrzeby dopiekaj po 2 minuty, za każdym razem kontrolując temperaturę. Podawaj na gorąco."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Air Fryer Salmon Patties",
+          "publisher": "Sustainable Cooks",
+          "url": "https://www.sustainablecooks.com/air-fryer-salmon-patties/",
+          "usedFor": [
+            "Proporcje i technika formowania oraz pieczenia kotlecików rybnych w air fryerze."
+          ],
+          "accessDate": "2026-12-23"
+        },
+        {
+          "title": "Safe Minimum Internal Temperatures",
+          "publisher": "FoodSafety.gov",
+          "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+          "usedFor": [
+            "Minimalna temperatura ryb."
+          ],
+          "accessDate": "2026-12-23"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 456,
+        "basis": "Szacunek z ilości białka, tłuszczu i węglowodanów w porcji.",
+        "status": "Wartość orientacyjna."
+      },
+      "cuisine": "Polska",
+      "media": {
+        "dishPhoto": {
+          "path": "media/images/pla20-07-4.jpg",
+          "source": "https://www.sustainablecooks.com/air-fryer-salmon-patties/",
+          "author": "sustainablecooks.com",
+          "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+          "sha256": "3F3AD154734FFA49B7A3ADB28CBA5B475A302076C9E1D1D7FFF42EE68A0F00C4",
+          "usage": "Kotleciki z łososia z koperkiem · gotowa potrawa",
+          "permissionStatus": "UNVERIFIED",
+          "status": "Przypisano"
+        }
+      }
+    },
+    {
+      "id": "pla20-08",
+      "title": "Oscypek w boczku z żurawiną",
+      "category": "Przekąski",
+      "servings": 2,
+      "ingredients": [
+        {
+          "name": "Mały oscypek",
+          "quantity": 180,
+          "unit": "g"
+        },
+        {
+          "name": "Boczek wędzony w cienkich plastrach",
+          "quantity": 80,
+          "unit": "g"
+        },
+        {
+          "name": "Konfitura żurawinowa",
+          "quantity": 30,
+          "unit": "g"
+        }
+      ],
+      "variants": [
+        {
+          "id": "air-fryer",
+          "device": "Air fryer",
+          "program": "Air Fry",
+          "temperatureCelsius": 200,
+          "timeMinutes": {
+            "min": 6,
+            "max": 8
+          },
+          "steps": [
+            "Pokrój oscypek na kawałki grubości około 1,5 cm. Przygotuj po jednym cienkim plastrze wędzonego boczku na każdy kawałek sera.",
+            "Owiń każdy kawałek sera boczkiem i podwiń końcówkę pod spód. Ułóż w jednej warstwie w płytkiej foremce do Airfryera.",
+            "Piecz w 200°C przez 6–8 minut, aż boczek będzie chrupiący, a ser miękki. Ostrożnie wyjmij i podaj z konfiturą żurawinową."
+          ],
+          "stepTimersMinutes": {
+            "3": 8
+          },
+          "verification": "Wersja do próby w domu. Czas zależy od sprzętu i wielkości porcji."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Oscypek z żurawiną i boczkiem w Air Fryer",
+          "publisher": "Duda",
+          "url": "https://www.duda.pl/przepisy/oscypek-z-zurawina-i-plastrami-boczku-z-air-fryera,przepis-864",
+          "usedFor": [
+            "Skład, porcjowanie sera, pieczenie w Air Fryer i podanie."
+          ],
+          "accessDate": "2026-12-23"
+        }
+      ],
+      "sourceTimesMinutes": {
+        "preparation": 8,
+        "cooking": 7
+      },
+      "nutrition": {
+        "kcalPerServingEstimate": 495,
+        "basis": "Szacunek na porcję. Dla oscypka przyjęto wartości zbliżonego sera podpuszczkowego.",
+        "status": "Wartość orientacyjna."
+      },
+      "cuisine": "Polska",
+      "media": {
+        "dishPhoto": {
+          "path": "media/images/pla20-08-3.jpg",
+          "source": "https://www.duda.pl/przepisy/oscypek-z-zurawina-i-plastrami-boczku-z-air-fryera,przepis-864",
+          "author": "Duda (autor fotografii niepodany)",
+          "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+          "sha256": "B94010B5D637DC981BD5DB153896D2471E19BEF0ADB7CD5A6B3A4B8244ED6CD8",
+          "usage": "Oscypek w boczku z żurawiną · gotowa potrawa",
+          "permissionStatus": "UNVERIFIED",
+          "status": "Przypisano"
+        }
+      }
+    },
+    {
+      "id": "pla20-09",
+      "title": "Śliwki z camembertem zawinięte w boczek",
+      "category": "Przekąski",
+      "servings": 4,
+      "ingredients": [
+        {
+          "name": "Śliwki suszone bez pestek",
+          "quantity": 12,
+          "unit": "szt."
+        },
+        {
+          "name": "Boczek wędzony w cienkich plastrach",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Camembert",
+          "quantity": 60,
+          "unit": "g"
+        }
+      ],
+      "variants": [
+        {
+          "id": "air-fryer",
+          "device": "Air fryer",
+          "program": "Air Fry",
+          "temperatureCelsius": 190,
+          "timeMinutes": {
+            "min": 10,
+            "max": 12
+          },
+          "steps": [
+            "Pokrój camembert na tyle małych kawałków, ile masz śliwek. Przygotuj po połowie cienkiego plastra boczku na każdy owoc.",
+            "Natnij każdą śliwkę i wsuń do środka kawałek sera. Owiń boczkiem, w razie potrzeby zepnij drewnianą wykałaczką. Ułóż z odstępami, łączeniem do dołu.",
+            "Piecz w 190°C przez 10–12 minut, aż boczek się zarumieni, a ser zmięknie. Chwilę przestudź i usuń wszystkie wykałaczki."
+          ],
+          "stepTimersMinutes": {
+            "3": 12
+          },
+          "verification": "Wersja do próby w domu. Czas zależy od sprzętu i wielkości porcji."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Śliwki w boczku",
+          "publisher": "Tefal",
+          "url": "https://www.tefal.pl/przepisy/detail/index/source/PRO/id/896518",
+          "usedFor": [
+            "Połączenie śliwek, sera i boczku oraz temperatura i czas Air Fry."
+          ],
+          "accessDate": "2026-12-23"
+        }
+      ],
+      "sourceTimesMinutes": {
+        "preparation": 12,
+        "cooking": 11
+      },
+      "nutrition": {
+        "kcalPerServingEstimate": 210,
+        "basis": "Szacunek z ilości białka, tłuszczu i węglowodanów w porcji.",
+        "status": "Wartość orientacyjna."
+      },
+      "cuisine": "Polska",
+      "media": {
+        "dishPhoto": {
+          "path": "media/images/pla20-09-3.jpg",
+          "source": "https://www.tefal.pl/przepisy/detail/index/source/PRO/id/896518",
+          "author": "Tefal (autor fotografii niepodany)",
+          "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+          "sha256": "E41EB38B81F70C6D62B0C0AEDEAD0242D08F05A5C67E9DBCEB24732B81BF4E62",
+          "usage": "Śliwki z camembertem zawinięte w boczek · gotowa potrawa",
+          "permissionStatus": "UNVERIFIED",
+          "status": "Przypisano"
+        }
+      }
+    },
+    {
+      "id": "pla20-10",
+      "title": "Pieczone plastry kapusty z czosnkiem i koperkiem",
+      "category": "Dodatki",
+      "servings": 4,
+      "ingredients": [
+        {
+          "name": "Kapusta biała",
+          "quantity": 700,
+          "unit": "g"
+        },
+        {
+          "name": "Oliwa",
+          "quantity": 20,
+          "unit": "ml"
+        },
+        {
+          "name": "Czosnek granulowany",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "name": "Papryka wędzona",
+          "quantity": 2,
+          "unit": "g"
+        },
+        {
+          "name": "Koperek",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "name": "Sól",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "name": "Pieprz",
+          "quantity": 1,
+          "unit": "g"
+        }
+      ],
+      "variants": [
+        {
+          "id": "air-fryer",
+          "device": "Air fryer",
+          "program": "Air Fry",
+          "temperatureCelsius": 195,
+          "timeMinutes": {
+            "min": 12,
+            "max": 15
+          },
+          "steps": [
+            "Odetnij końcówkę głąba, ale zostaw jego środek, żeby plastry trzymały się razem. Pokrój kapustę w plastry grubości około 2 cm.",
+            "Wymieszaj oliwę z czosnkiem, wędzoną papryką, solą i pieprzem. Posmaruj kapustę z obu stron i ułóż w jednej warstwie w koszu.",
+            "Piecz w 195°C przez 12–15 minut. Obróć w połowie czasu. Gdy kapusta będzie miękka przy głąbie i rumiana na brzegach, posyp posiekanym koperkiem. W razie potrzeby piecz partiami."
+          ],
+          "stepTimersMinutes": {
+            "3": 15
+          },
+          "verification": "Wersja do próby w domu. Czas zależy od sprzętu i wielkości porcji."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Grilled Air Fryer Cabbage (Steaks or Wedges)",
+          "publisher": "Sustainable Cooks",
+          "url": "https://www.sustainablecooks.com/air-fryer-cabbage/",
+          "usedFor": [
+            "Krojenie i przyprawianie kapusty oraz metoda Air Fry."
+          ],
+          "accessDate": "2026-12-23"
+        }
+      ],
+      "sourceTimesMinutes": {
+        "preparation": 10,
+        "cooking": 13
+      },
+      "nutrition": {
+        "kcalPerServingEstimate": 79,
+        "basis": "Szacunek z ilości białka, tłuszczu i węglowodanów w porcji.",
+        "status": "Wartość orientacyjna."
+      },
+      "cuisine": "Polska",
+      "media": {
+        "dishPhoto": {
+          "path": "media/images/pla20-10-3.jpg",
+          "source": "https://www.simplyairfryer.com/air-fryer-cabbage-steaks/",
+          "author": "simplyairfryer.com",
+          "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+          "sha256": "6C41C63F1F94AD64726FDD558D3F7E018CEC0EC926BEF39C13EDE7E10FFF65F9",
+          "usage": "Pieczone plastry kapusty z czosnkiem i koperkiem · gotowa potrawa",
+          "permissionStatus": "UNVERIFIED",
+          "status": "Przypisano"
+        }
+      }
+    },
+    {
+      "id": "pla20-11",
+      "title": "Biała kiełbasa z cebulą, jabłkiem i majerankiem",
+      "category": "Kolacje",
+      "servings": 3,
+      "ingredients": [
+        {
+          "name": "Biała kiełbasa wieprzowa surowa",
+          "quantity": 450,
+          "unit": "g"
+        },
+        {
+          "name": "Cebula",
+          "quantity": 180,
+          "unit": "g"
+        },
+        {
+          "name": "Jabłko",
+          "quantity": 180,
+          "unit": "g"
+        },
+        {
+          "name": "Olej rzepakowy",
+          "quantity": 10,
+          "unit": "ml"
+        },
+        {
+          "name": "Majeranek suszony",
+          "quantity": 2,
+          "unit": "g"
+        },
+        {
+          "name": "Pieprz",
+          "quantity": 1,
+          "unit": "g"
+        }
+      ],
+      "variants": [
+        {
+          "id": "air-fryer",
+          "device": "Air fryer",
+          "program": "Air Fry",
+          "temperatureCelsius": 190,
+          "timeMinutes": {
+            "min": 18,
+            "max": 24
+          },
+          "steps": [
+            "Cebulę pokrój w grube piórka. Usuń gniazdo nasienne z jabłka i pokrój miąższ w ósemki. Osusz kiełbasę.",
+            "Wymieszaj cebulę i jabłko z olejem, majerankiem i pieprzem. Rozłóż je w naczyniu żaroodpornym do Air Fryera, a kiełbasy ułóż na wierzchu.",
+            "Piecz w 190°C przez 18–24 minuty. Obróć kiełbasy i przemieszaj cebulę w połowie czasu. Zmierz temperaturę w środku kiełbasy. Jeśli jest niższa niż 71°C, dopiekaj po 2 minuty i sprawdzaj ponownie."
+          ],
+          "stepTimersMinutes": {
+            "3": 24
+          },
+          "verification": "Wersja do próby w domu. Czas zależy od sprzętu i wielkości porcji."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Kiełbasa Duda z cebulką z Air Fryera",
+          "publisher": "Duda",
+          "url": "https://www.duda.pl/przepisy/kielbasa-duda-z-cebulka-z-air-fryera,przepis-836",
+          "usedFor": [
+            "Pokrojenie i pieczenie kiełbasy z cebulą w Air Fry."
+          ],
+          "accessDate": "2026-12-23"
+        },
+        {
+          "title": "Biała kiełbasa pieczona z jabłkami i cebulką",
+          "publisher": "PrzyślijPrzepis",
+          "url": "https://www.przyslijprzepis.pl/przepis/biala-kielbasa-pieczona-z-jablkami-i-cebulka",
+          "usedFor": [
+            "Połączenie jabłka, cebuli i majeranku z białą kiełbasą."
+          ],
+          "accessDate": "2026-12-23"
+        },
+        {
+          "title": "Cook to a Safe Minimum Internal Temperature",
+          "publisher": "FoodSafety.gov",
+          "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+          "usedFor": [
+            "Bezpieczna temperatura wewnętrzna kiełbasy z mielonego mięsa: 71°C."
+          ],
+          "accessDate": "2026-12-23"
+        }
+      ],
+      "sourceTimesMinutes": {
+        "preparation": 10,
+        "cooking": 21
+      },
+      "nutrition": {
+        "kcalPerServingEstimate": 507,
+        "basis": "Szacunek z ilości białka, tłuszczu i węglowodanów w porcji.",
+        "status": "Wartość orientacyjna."
+      },
+      "cuisine": "Polska",
+      "media": {
+        "dishPhoto": {
+          "path": "media/images/pla20-11-3.jpg",
+          "source": "https://aniagotuje.pl/przepis/biala-kielbasa-pieczona",
+          "author": "AniaGotuje.pl",
+          "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+          "sha256": "B062FBA66782666702A20BA279CE4BFB553E7D649D0EC38D8377957A0A224088",
+          "usage": "Biała kiełbasa z cebulą, jabłkiem i majerankiem · gotowa potrawa",
+          "permissionStatus": "UNVERIFIED",
+          "status": "Przypisano"
+        }
+      }
+    },
+    {
+      "id": "pla20-12",
+      "title": "Frytki z kalarepy z tymiankiem",
+      "category": "Dodatki",
+      "servings": 3,
+      "ingredients": [
+        {
+          "name": "Kalarepa",
+          "quantity": 400,
+          "unit": "g"
+        },
+        {
+          "name": "Oliwa",
+          "quantity": 20,
+          "unit": "ml"
+        },
+        {
+          "name": "Tymianek suszony",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "name": "Parmezan drobno starty",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "name": "Sól",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "name": "Pieprz",
+          "quantity": 1,
+          "unit": "g"
+        }
+      ],
+      "variants": [
+        {
+          "id": "air-fryer",
+          "device": "Air fryer",
+          "program": "Air Fry",
+          "temperatureCelsius": 200,
+          "timeMinutes": {
+            "min": 15,
+            "max": 20
+          },
+          "steps": [
+            "Odetnij liście i twarde końce kalarepy. Obierz, pokrój w równe słupki grubości około 1 cm i osusz papierowym ręcznikiem.",
+            "Wymieszaj kalarepę z oliwą, tymiankiem, solą i pieprzem. Ułóż w koszu luźną warstwą, w razie potrzeby piecz partiami.",
+            "Piecz w 200°C przez 15–20 minut. Potrząśnij koszem w połowie pieczenia. Kiedy słupki zmiękną i będą złociste, przełóż je na talerz i posyp parmezanem."
+          ],
+          "stepTimersMinutes": {
+            "3": 20
+          },
+          "verification": "Wersja do próby w domu. Czas zależy od sprzętu i wielkości porcji."
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "The Top Meal",
+          "title": "Air Fryer Kohlrabi",
+          "url": "https://thetopmeal.com/air-fryer-kohlrabi/",
+          "usedFor": [
+            "Krojenie i pieczenie kalarepy w słupkach."
+          ],
+          "accessDate": "2026-12-23"
+        },
+        {
+          "title": "Pieczona kalarepa z Air Fryer",
+          "publisher": "ChefAirfryer.pl",
+          "url": "https://chefairfryer.pl/pieczona-kalarepa-airfryer/",
+          "usedFor": [
+            "Proporcje kalarepy z oliwą i tymiankiem, temperatura i czas Air Fry."
+          ],
+          "accessDate": "2026-12-23"
+        }
+      ],
+      "sourceTimesMinutes": {
+        "preparation": 10,
+        "cooking": 17
+      },
+      "nutrition": {
+        "kcalPerServingEstimate": 105,
+        "basis": "Szacunek z ilości białka, tłuszczu i węglowodanów w porcji.",
+        "status": "Wartość orientacyjna."
+      },
+      "cuisine": "Polska",
+      "media": {
+        "dishPhoto": {
+          "path": "media/images/pla20-12-3.jpg",
+          "source": "https://thetopmeal.com/air-fryer-kohlrabi/",
+          "author": "thetopmeal.com",
+          "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+          "sha256": "07AE83D26BE811EB35FDA10E20176073F2D40DFDC97B2DC4FDEEF7322D4E548A",
+          "usage": "Frytki z kalarepy z tymiankiem · gotowa potrawa",
+          "permissionStatus": "UNVERIFIED",
+          "status": "Przypisano"
+        }
+      }
+    },
+    {
+      "id": "pla20-13",
+      "title": "Pęczki fasolki szparagowej owinięte boczkiem",
+      "category": "Przekąski",
+      "servings": 4,
+      "ingredients": [
+        {
+          "name": "Fasolka szparagowa zielona",
+          "quantity": 450,
+          "unit": "g"
+        },
+        {
+          "name": "Boczek wędzony surowy w plastrach",
+          "quantity": 120,
+          "unit": "g"
+        },
+        {
+          "name": "Masło",
+          "quantity": 15,
+          "unit": "g"
+        },
+        {
+          "name": "Cukier brązowy",
+          "quantity": 8,
+          "unit": "g"
+        },
+        {
+          "name": "Czosnek granulowany",
+          "quantity": 2,
+          "unit": "g"
+        },
+        {
+          "name": "Pieprz",
+          "quantity": 1,
+          "unit": "g"
+        }
+      ],
+      "variants": [
+        {
+          "id": "air-fryer",
+          "device": "Air fryer",
+          "program": "Air Fry",
+          "temperatureCelsius": 190,
+          "timeMinutes": {
+            "min": 12,
+            "max": 15
+          },
+          "steps": [
+            "Umyj fasolkę i odetnij końcówki. Grube strąki obgotuj przez 3 minuty we wrzątku. Odcedź, dokładnie osusz i podziel na małe pęczki po kilka strąków.",
+            "Owiń każdy pęczek cienkim plastrem boczku. Rozpuść masło i wymieszaj z cukrem, czosnkiem oraz pieprzem. Posmaruj pęczki glazurą.",
+            "Ułóż pęczki łączeniem do dołu w jednej warstwie. Piecz w 190°C przez 12–15 minut, aż boczek się zarumieni, a fasolka będzie miękka. W razie potrzeby piecz partiami."
+          ],
+          "stepTimersMinutes": {
+            "1": 3,
+            "3": 15
+          },
+          "verification": "Wersja do próby w domu. Czas zależy od sprzętu i wielkości porcji."
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Simply Air Fryer",
+          "title": "Air Fryer Bacon-Wrapped Green Beans",
+          "url": "https://www.simplyairfryer.com/air-fryer-bacon-wrapped-green-beans/",
+          "usedFor": [
+            "Przygotowanie fasolki w koszu."
+          ],
+          "accessDate": "2026-12-23"
+        },
+        {
+          "title": "Air Fryer Green Bean Bundles",
+          "publisher": "Simply Air Cook",
+          "url": "https://simplyaircook.com/air-fryer-green-bean-bundles",
+          "usedFor": [
+            "Zawijanie świeżej fasolki w boczek, glazura i temperatura/czas Air Fry."
+          ],
+          "accessDate": "2026-12-23"
+        }
+      ],
+      "sourceTimesMinutes": {
+        "preparation": 15,
+        "cooking": 13
+      },
+      "nutrition": {
+        "kcalPerServingEstimate": 184,
+        "basis": "Szacunek z ilości białka, tłuszczu i węglowodanów w porcji.",
+        "status": "Wartość orientacyjna."
+      },
+      "cuisine": "Polska",
+      "media": {
+        "dishPhoto": {
+          "path": "media/images/pla20-13-3.jpg",
+          "source": "https://www.simplyairfryer.com/air-fryer-bacon-wrapped-green-beans/",
+          "author": "simplyairfryer.com",
+          "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+          "sha256": "7AFB0E33B7739F591226EFF8D5302E92417300DD6D02EE88042D208EC600F503",
+          "usage": "Pęczki fasolki szparagowej owinięte boczkiem · gotowa potrawa",
+          "permissionStatus": "UNVERIFIED",
+          "status": "Przypisano"
+        }
+      }
+    },
+    {
+      "id": "pla20-14",
+      "title": "Jajka zapiekane w bułkach",
+      "category": "Śniadania",
+      "servings": 2,
+      "ingredients": [
+        {
+          "name": "Kajzerki",
+          "quantity": 2,
+          "unit": "szt."
+        },
+        {
+          "name": "Jajka",
+          "quantity": 4,
+          "unit": "szt."
+        },
+        {
+          "name": "Suszone pomidory",
+          "quantity": 15,
+          "unit": "g"
+        },
+        {
+          "name": "Szczypiorek",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "name": "Pieprz",
+          "quantity": 1,
+          "unit": "g"
+        },
+        {
+          "name": "Szynka gotowana",
+          "quantity": 40,
+          "unit": "g"
+        }
+      ],
+      "variants": [
+        {
+          "id": "air-fryer",
+          "device": "Air fryer",
+          "program": "Air Fry",
+          "temperatureCelsius": 165,
+          "timeMinutes": {
+            "min": 10,
+            "max": 14
+          },
+          "steps": [
+            "Przekrój kajzerki poziomo na pół. Wydrąż część miękiszu w każdej połówce, pozostawiając szczelne dno. Ustaw połówki stabilnie w koszu.",
+            "Wyłóż zagłębienia cienkimi plasterkami szynki. Do każdej połówki wbij małe jajko. Posyp drobno pokrojonymi suszonymi pomidorami i pieprzem.",
+            "Piecz w 165°C przez 10–14 minut, aż białko i żółtko całkowicie się zetną. Jeśli trzeba, dopiekaj po 1 minucie. Posyp posiekanym szczypiorkiem i podawaj na gorąco."
+          ],
+          "stepTimersMinutes": {
+            "3": 14
+          },
+          "verification": "Wersja do próby w domu. Czas zależy od sprzętu i wielkości porcji."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Zapiekane jajko w bułce",
+          "publisher": "DoradcaSmaku.pl; autor przepisu Pyszota",
+          "url": "https://www.doradcasmaku.pl/przepis-zapiekane-jajko-w-bulce-320127",
+          "usedFor": [
+            "Nadziewanie połówek bułek jajkiem i przyprawami oraz przygotowanie we frytkownicy."
+          ],
+          "accessDate": "2026-12-23"
+        },
+        {
+          "title": "Safe Minimum Internal Temperature Chart",
+          "publisher": "FoodSafety.gov",
+          "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+          "usedFor": [
+            "Kontrola temperatury potrawy."
+          ],
+          "accessDate": "2026-12-23"
+        }
+      ],
+      "sourceTimesMinutes": {
+        "preparation": 10,
+        "cooking": 12
+      },
+      "nutrition": {
+        "kcalPerServingEstimate": 368,
+        "basis": "Szacunek z ilości białka, tłuszczu i węglowodanów w porcji.",
+        "status": "Wartość orientacyjna."
+      },
+      "cuisine": "Polska",
+      "media": {
+        "dishPhoto": {
+          "path": "media/images/pla20-14-3.jpg",
+          "source": "https://www.doradcasmaku.pl/przepis-zapiekane-jajko-w-bulce-320127",
+          "author": "Pyszota",
+          "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+          "sha256": "C8B282A3ED17A9802813A84496C133E0B79AEEE3D89061BACB979E16D2141109",
+          "usage": "Jajka zapiekane w bułkach · gotowa potrawa",
+          "permissionStatus": "UNVERIFIED",
+          "status": "Przypisano"
+        }
+      }
+    },
+    {
+      "id": "pla20-15",
+      "title": "Kruche ciasteczka z nadzieniem wiśniowym",
+      "category": "Desery",
+      "servings": 6,
+      "sourceTimesMinutes": {
+        "preparation": 55,
+        "cooking": 12
+      },
+      "ingredients": [
+        {
+          "name": "Mąka pszenna",
+          "quantity": 250,
+          "unit": "g"
+        },
+        {
+          "name": "Masło",
+          "quantity": 125,
+          "unit": "g"
+        },
+        {
+          "name": "Cukier puder",
+          "quantity": 35,
+          "unit": "g"
+        },
+        {
+          "name": "Żółtko",
+          "quantity": 1,
+          "unit": "szt."
+        },
+        {
+          "name": "Śmietana 18%",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "name": "Wiśnie",
+          "quantity": 180,
+          "unit": "g"
+        },
+        {
+          "name": "Cukier",
+          "quantity": 25,
+          "unit": "g"
+        },
+        {
+          "name": "Skrobia ziemniaczana",
+          "quantity": 8,
+          "unit": "g"
+        },
+        {
+          "name": "Jajko",
+          "quantity": 1,
+          "unit": "szt."
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 382,
+        "basis": "Szacunek z ilości białka, tłuszczu i węglowodanów w porcji.",
+        "status": "Wartość orientacyjna."
+      },
+      "variants": [
+        {
+          "id": "air-fryer",
+          "device": "Air fryer",
+          "program": "Air Fry",
+          "temperatureCelsius": 180,
+          "timeMinutes": {
+            "min": 12,
+            "max": 12
+          },
+          "verification": "Ustawienia orientacyjne; sprawdź zarumienienie i dopieczenie.",
+          "stepTimersMinutes": {
+            "1": 20,
+            "3": 12,
+            "4": 10
+          },
+          "steps": [
+            "Rozetrzyj mąkę z zimnym masłem i cukrem pudrem. Zagnieć z żółtkiem i śmietaną. Zawiń i schłodź przez 20 minut. Usuń pestki z wiśni, odsącz owoce i wymieszaj z cukrem oraz skrobią.",
+            "Rozwałkuj ciasto na 3 mm i wytnij krążki średnicy 8 cm. Na połowie krążków ułóż po łyżeczce wiśni. Przykryj pozostałymi, dociśnij brzegi widelcem, natnij wierzch i posmaruj roztrzepanym jajkiem.",
+            "Układaj ciastka partiami w jednej warstwie na nieprzywierającej wkładce do Airfryera. Zostaw odstępy. Piecz w 180°C przez 12 minut na partię, aż ciasto będzie złote i dopieczone.",
+            "Przełóż na kratkę i odstaw na 10 minut. Przed podaniem sprawdź, czy nadzienie nie jest zbyt gorące."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Air Fryer Cherry Hand Pies",
+          "publisher": "The Domestic Rebel",
+          "url": "https://thedomesticrebel.com/2019/06/24/air-fryer-cherry-hand-pies/",
+          "usedFor": [
+            "forma pierożków wiśniowych i czas/temperatura air fryera"
+          ],
+          "accessDate": "2026-12-23"
+        }
+      ],
+      "cuisine": "Polska",
+      "media": {
+        "dishPhoto": {
+          "path": "media/images/pla20-15-4.jpg",
+          "source": "https://www.familyfreshmeals.com/air-fryer-cherry-hand-pies/",
+          "author": "familyfreshmeals.com",
+          "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+          "sha256": "D8282A0596377AF8E2190A54D8C83EF90FB879538EF3682562CAB09C448735FE",
+          "usage": "Kruche ciasteczka z nadzieniem wiśniowym · gotowa potrawa",
+          "permissionStatus": "UNVERIFIED",
+          "status": "Przypisano"
+        }
+      }
+    },
+    {
+      "id": "pla20-16",
+      "title": "Jabłka faszerowane bakaliami",
+      "category": "Desery",
+      "servings": 2,
+      "sourceTimesMinutes": {
+        "preparation": 20,
+        "cooking": 20
+      },
+      "ingredients": [
+        {
+          "name": "Jabłka",
+          "quantity": 2,
+          "unit": "szt."
+        },
+        {
+          "name": "Płatki owsiane",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "name": "Orzechy włoskie",
+          "quantity": 15,
+          "unit": "g"
+        },
+        {
+          "name": "Rodzynki",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "name": "Miód",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "name": "Masło",
+          "quantity": 15,
+          "unit": "g"
+        },
+        {
+          "name": "Cynamon",
+          "quantity": 1,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 261,
+        "basis": "Szacunek z ilości białka, tłuszczu i węglowodanów w porcji.",
+        "status": "Wartość orientacyjna."
+      },
+      "variants": [
+        {
+          "id": "air-fryer",
+          "device": "Air fryer",
+          "program": "Air Fry",
+          "temperatureCelsius": 170,
+          "timeMinutes": {
+            "min": 18,
+            "max": 22
+          },
+          "verification": "Sprawdź miękkość jabłek cienkim nożem; zależy od odmiany i wielkości.",
+          "stepTimersMinutes": {
+            "3": 22,
+            "4": 5
+          },
+          "steps": [
+            "Umyj jabłka. Od góry wydrąż łyżeczką gniazda nasienne i odrobinę miąższu. Zostaw nienaruszone dno, żeby nadzienie nie wypłynęło.",
+            "Posiekaj orzechy, wymieszaj z płatkami, rodzynkami, miodem i cynamonem. Napełnij jabłka, dociskając farsz. Na wierzchu połóż kawałek masła.",
+            "Ustaw jabłka pionowo w koszu Airfryera. Piecz w 170°C przez 18–22 minuty, aż miąższ zmięknie i cienki nóż wejdzie w niego bez oporu.",
+            "Ostrożnie przełóż jabłka na talerze i odstaw na 5 minut. Podawaj ciepłe."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Upstate Ramblings",
+          "title": "Air Fryer Baked Apples",
+          "url": "https://www.upstateramblings.com/air-fryer-baked-apples/",
+          "usedFor": [
+            "Pieczenie całych jabłek z nadzieniem."
+          ],
+          "accessDate": "2026-12-23"
+        },
+        {
+          "title": "Air Fryer Baked Apples",
+          "publisher": "Amanda's Cookin'",
+          "url": "https://amandascookin.com/air-fryer-baked-apples/",
+          "usedFor": [
+            "nadziewanie bakaliami i pieczenie jabłek"
+          ],
+          "accessDate": "2026-12-23"
+        }
+      ],
+      "cuisine": "Polska",
+      "media": {
+        "dishPhoto": {
+          "path": "media/images/pla20-16-4.jpg",
+          "source": "https://www.upstateramblings.com/air-fryer-baked-apples/",
+          "author": "upstateramblings.com",
+          "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+          "sha256": "3847A1FCB2A14786A2307C197AD62301A6587F5628CA28190693B313583ADCDE",
+          "usage": "Jabłka faszerowane bakaliami · gotowa potrawa",
+          "permissionStatus": "UNVERIFIED",
+          "status": "Przypisano"
+        }
+      }
+    },
+    {
+      "id": "pla20-17",
+      "title": "Ciasteczka owsiane z rodzynkami",
+      "category": "Desery",
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 35,
+        "cooking": 11
+      },
+      "ingredients": [
+        {
+          "name": "Masło",
+          "quantity": 60,
+          "unit": "g"
+        },
+        {
+          "name": "Cukier brązowy",
+          "quantity": 70,
+          "unit": "g"
+        },
+        {
+          "name": "Jajko",
+          "quantity": 1,
+          "unit": "szt."
+        },
+        {
+          "name": "Ekstrakt waniliowy",
+          "quantity": 5,
+          "unit": "ml"
+        },
+        {
+          "name": "Mąka pszenna",
+          "quantity": 75,
+          "unit": "g"
+        },
+        {
+          "name": "Płatki owsiane",
+          "quantity": 75,
+          "unit": "g"
+        },
+        {
+          "name": "Rodzynki",
+          "quantity": 60,
+          "unit": "g"
+        },
+        {
+          "name": "Cynamon",
+          "quantity": 2,
+          "unit": "g"
+        },
+        {
+          "name": "Proszek do pieczenia",
+          "quantity": 2,
+          "unit": "g"
+        },
+        {
+          "name": "Sól",
+          "quantity": 1,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 376,
+        "basis": "Szacunek z ilości białka, tłuszczu i węglowodanów w porcji.",
+        "status": "Wartość orientacyjna."
+      },
+      "variants": [
+        {
+          "id": "air-fryer",
+          "device": "Air fryer",
+          "program": "Air Fry",
+          "temperatureCelsius": 150,
+          "timeMinutes": {
+            "min": 10,
+            "max": 12
+          },
+          "verification": "Ciasteczka po wyjęciu są miękkie i stężeją podczas studzenia.",
+          "stepTimersMinutes": {
+            "2": 15,
+            "3": 12,
+            "4": 5
+          },
+          "steps": [
+            "Utrzyj miękkie masło z cukrem. Dodaj jajko i ekstrakt waniliowy. Osobno połącz mąkę, płatki, cynamon, proszek do pieczenia i sól. Wymieszaj z masą maślaną i rodzynkami.",
+            "Schłodź masę przez 15 minut. Nabieraj ją po łyżce, formuj małe kulki i spłaszczaj do grubości około 1 cm.",
+            "Układaj ciastka na nieprzywierającej wkładce do Airfryera z odstępem około 3 cm. Piecz partiami w 150°C przez 10–12 minut na partię, aż brzegi będą złote.",
+            "Zostaw w koszu 5 minut, potem przełóż na kratkę do całkowitego wystudzenia."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Air Fryer Oatmeal Cookies",
+          "publisher": "An Edible Mosaic",
+          "url": "https://www.anediblemosaic.com/air-fryer-oatmeal-cookies/",
+          "usedFor": [
+            "proporcje ciastek owsianych i metoda air fry"
+          ],
+          "accessDate": "2026-12-23"
+        }
+      ],
+      "cuisine": "Polska",
+      "media": {
+        "dishPhoto": {
+          "path": "media/images/pla20-17-4.jpg",
+          "source": "https://www.anediblemosaic.com/air-fryer-oatmeal-cookies/",
+          "author": "anediblemosaic.com",
+          "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+          "sha256": "94BCF30ABFDA304829C5E63D75F18DE50B58D04AC0D7E461F1A6113CD9C329DA",
+          "usage": "Ciasteczka owsiane z rodzynkami · gotowa potrawa",
+          "permissionStatus": "UNVERIFIED",
+          "status": "Przypisano"
+        }
+      }
+    },
+    {
+      "id": "pla20-18",
+      "title": "Pierniczki korzenne",
+      "category": "Desery",
+      "servings": 6,
+      "sourceTimesMinutes": {
+        "preparation": 75,
+        "cooking": 8
+      },
+      "ingredients": [
+        {
+          "name": "Masło",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Cukier",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Miód",
+          "quantity": 60,
+          "unit": "g"
+        },
+        {
+          "name": "Mąka pszenna",
+          "quantity": 225,
+          "unit": "g"
+        },
+        {
+          "name": "Imbir mielony",
+          "quantity": 4,
+          "unit": "g"
+        },
+        {
+          "name": "Cynamon",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "name": "Soda oczyszczona",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "name": "Mleko",
+          "quantity": 30,
+          "unit": "ml"
+        },
+        {
+          "name": "Cukier puder",
+          "quantity": 50,
+          "unit": "g"
+        },
+        {
+          "name": "Sok z cytryny",
+          "quantity": 9,
+          "unit": "ml"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 389,
+        "basis": "Szacunek z ilości białka, tłuszczu i węglowodanów w porcji.",
+        "status": "Wartość orientacyjna."
+      },
+      "variants": [
+        {
+          "id": "air-fryer",
+          "device": "Air fryer",
+          "program": "Air Fry",
+          "temperatureCelsius": 160,
+          "timeMinutes": {
+            "min": 7,
+            "max": 8
+          },
+          "verification": "Czas dla ciastek o grubości 4 mm; ostrożnie, twardnieją podczas stygnięcia.",
+          "stepTimersMinutes": {
+            "1": 10,
+            "2": 30,
+            "3": 8
+          },
+          "steps": [
+            "Podgrzej masło, cukier i miód do rozpuszczenia. Zdejmij i ostudź 10 minut.",
+            "Wymieszaj mąkę, imbir, cynamon i sodę. Wlej przestudzoną mieszaninę oraz mleko, zagnieć. Schłodź ciasto 30 minut.",
+            "Rozwałkuj ciasto na 4 mm i wytnij pierniczki. Układaj partiami w jednej warstwie na nieprzywierającej wkładce do Airfryera. Piecz w 160°C przez 7–8 minut na partię, aż brzegi lekko się zarumienią.",
+            "Ostudź na kratce; po wystudzeniu przechowuj szczelnie zamknięte."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Air fryer gingerbread",
+          "publisher": "BBC Good Food",
+          "url": "https://www.bbcgoodfood.com/recipes/air-fryer-gingerbread",
+          "usedFor": [
+            "ciasto, grubość ciastek i temperatura/czas"
+          ],
+          "accessDate": "2026-12-23"
+        }
+      ],
+      "cuisine": "Polska",
+      "media": {
+        "dishPhoto": {
+          "path": "media/images/pla20-18-4.jpg",
+          "source": "https://www.bbcgoodfood.com/recipes/air-fryer-gingerbread",
+          "author": "BBC Good Food",
+          "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+          "sha256": "3DB5256A5ABC162E72D43EBE3577A79E79EDCFE9BE0920104DB806880A436F67",
+          "usage": "Pierniczki korzenne · gotowa potrawa",
+          "permissionStatus": "UNVERIFIED",
+          "status": "Przypisano"
+        }
+      }
+    },
+    {
+      "id": "pla20-19",
+      "title": "Mini serniczki z sosem malinowym",
+      "category": "Desery",
+      "servings": 4,
+      "sourceTimesMinutes": {
+        "preparation": 165,
+        "cooking": 15
+      },
+      "ingredients": [
+        {
+          "name": "Twaróg sernikowy mielony",
+          "quantity": 250,
+          "unit": "g"
+        },
+        {
+          "name": "Cukier",
+          "quantity": 60,
+          "unit": "g"
+        },
+        {
+          "name": "Jajko",
+          "quantity": 1,
+          "unit": "szt."
+        },
+        {
+          "name": "Śmietana 18%",
+          "quantity": 40,
+          "unit": "g"
+        },
+        {
+          "name": "Skrobia ziemniaczana",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "name": "Herbatniki",
+          "quantity": 60,
+          "unit": "g"
+        },
+        {
+          "name": "Masło",
+          "quantity": 25,
+          "unit": "g"
+        },
+        {
+          "name": "Maliny",
+          "quantity": 120,
+          "unit": "g"
+        },
+        {
+          "name": "Cukier do sosu",
+          "quantity": 15,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 301,
+        "basis": "Szacunek z ilości białka, tłuszczu i węglowodanów w porcji.",
+        "status": "Wartość orientacyjna."
+      },
+      "variants": [
+        {
+          "id": "air-fryer",
+          "device": "Air fryer",
+          "program": "Air Fry",
+          "temperatureCelsius": 160,
+          "timeMinutes": {
+            "min": 15,
+            "max": 15
+          },
+          "verification": "Użyj foremek dopuszczonych do 180°C. Masa ma być ścięta przy brzegach i lekko drżąca w środku.",
+          "stepTimersMinutes": {
+            "1": 3,
+            "3": 12,
+            "4": 120,
+            "5": 4
+          },
+          "steps": [
+            "Przygotuj małe żaroodporne foremki o pojemności około 150 ml, po jednej na porcję. Pokrusz herbatniki i połącz z roztopionym masłem. Rozdziel między foremki, dociśnij i podpiecz w 160°C przez 3 minuty.",
+            "Wymieszaj twaróg z cukrem i skrobią, dodaj jajko oraz śmietanę i krótko połącz. Rozdziel masę do foremek, zostawiając wolne miejsce przy górnym brzegu.",
+            "Zmniejsz temperaturę do 150°C. Piecz przez 12 minut. Sprawdź, czy brzegi się ścięły, a środek osiągnął co najmniej 71°C. Jeżeli trzeba, dopiekaj po 2 minuty i sprawdzaj ponownie.",
+            "Wyjmij foremki i odstaw na 20 minut do przestudzenia. Następnie schładzaj w lodówce przez co najmniej 120 minut.",
+            "Podgrzewaj maliny z cukrem do sosu w rondelku przez 3–4 minuty. Rozgnieć i ostudź. Wyjmij schłodzone serniczki z foremek i podaj z sosem."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Mini serniczki waniliowe z Air Fryer",
+          "publisher": "WINIARY",
+          "url": "https://www.winiary.pl/przepisy/mini-serniczki-waniliowe-z-air-fryer/",
+          "usedFor": [
+            "polski twaróg sernikowy i czas/temperatura mini serniczków air fryer; podanie z malinami jest adaptacją"
+          ],
+          "accessDate": "2026-12-23"
+        },
+        {
+          "title": "Safe Minimum Internal Temperature Chart",
+          "publisher": "FoodSafety.gov",
+          "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+          "usedFor": [
+            "Kontrola temperatury potrawy."
+          ],
+          "accessDate": "2026-12-23"
+        }
+      ],
+      "cuisine": "Polska",
+      "media": {
+        "dishPhoto": {
+          "path": "media/images/pla20-19-5.jpg",
+          "source": "https://aniagotuje.pl/przepis/mini-serniczki",
+          "author": "AniaGotuje.pl",
+          "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+          "sha256": "248D805B198295991DF55CFD61918D512FE2E2FFDAD3505BA15F13165B4EC1E5",
+          "usage": "Mini serniczki z sosem malinowym · gotowa potrawa",
+          "permissionStatus": "UNVERIFIED",
+          "status": "Przypisano"
+        }
+      }
+    },
+    {
+      "id": "pla20-20",
+      "title": "Śliwki pod maślaną kruszonką",
+      "category": "Desery",
+      "servings": 3,
+      "sourceTimesMinutes": {
+        "preparation": 25,
+        "cooking": 24
+      },
+      "ingredients": [
+        {
+          "name": "Śliwki",
+          "quantity": 450,
+          "unit": "g"
+        },
+        {
+          "name": "Cukier",
+          "quantity": 25,
+          "unit": "g"
+        },
+        {
+          "name": "Cynamon",
+          "quantity": 2,
+          "unit": "g"
+        },
+        {
+          "name": "Mąka pszenna",
+          "quantity": 70,
+          "unit": "g"
+        },
+        {
+          "name": "Płatki owsiane",
+          "quantity": 30,
+          "unit": "g"
+        },
+        {
+          "name": "Masło",
+          "quantity": 50,
+          "unit": "g"
+        },
+        {
+          "name": "Cukier brązowy",
+          "quantity": 35,
+          "unit": "g"
+        },
+        {
+          "name": "Sól",
+          "quantity": 1,
+          "unit": "g"
+        }
+      ],
+      "nutrition": {
+        "kcalPerServingEstimate": 386,
+        "basis": "Szacunek z ilości białka, tłuszczu i węglowodanów w porcji.",
+        "status": "Wartość orientacyjna."
+      },
+      "variants": [
+        {
+          "id": "air-fryer",
+          "device": "Air fryer",
+          "program": "Air Fry",
+          "temperatureCelsius": 175,
+          "timeMinutes": {
+            "min": 24,
+            "max": 24
+          },
+          "verification": "Użyj płytkiego naczynia żaroodpornego; sprawdź miękkość owoców i rumienienie kruszonki.",
+          "stepTimersMinutes": {
+            "3": 8,
+            "4": 16
+          },
+          "steps": [
+            "Umyj śliwki, usuń pestki i pokrój miąższ w ćwiartki. Wymieszaj z białym cukrem i połową cynamonu. Przełóż do płytkiego naczynia żaroodpornego, które mieści się w koszu.",
+            "Rozetrzyj palcami mąkę, płatki, zimne masło, cukier brązowy, resztę cynamonu i sól na kruszonkę.",
+            "Piecz same śliwki w 175°C przez 8 minut. Ostrożnie wyjmij naczynie i rozsyp kruszonkę równą warstwą.",
+            "Piecz dalej w 175°C przez 16 minut, aż owoce zmiękną i sok zacznie bulgotać, a kruszonka będzie rumiana. Odstaw na 10 minut."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Air Fryer Plum Crumble",
+          "publisher": "Spoon Me Slender",
+          "url": "https://spoonmeslender.com/air-fryer-plum-crumble/",
+          "usedFor": [
+            "dwuetapowe pieczenie owoców i dopieczenie kruszonki"
+          ],
+          "accessDate": "2026-12-23"
+        }
+      ],
+      "cuisine": "Polska",
+      "media": {
+        "dishPhoto": {
+          "path": "media/images/pla20-20-4.jpg",
+          "source": "https://aniagotuje.pl/przepis/sliwki-pod-kruszonka",
+          "author": "AniaGotuje.pl",
+          "license": "Materiał wydawcy. Brak potwierdzonej licencji otwartej.",
+          "sha256": "66710BB8159D31B4FD8A7A3CD6E634E8F4952362AF77EFB6C83BB286E22F8B87",
+          "usage": "Śliwki pod maślaną kruszonką · gotowa potrawa",
+          "permissionStatus": "UNVERIFIED",
+          "status": "Przypisano"
+        }
+      }
+    },
+    {
       "id": "thai-chicken-pad-thai-01",
       "title": "Pad thai z kurczakiem",
       "category": "Dania główne",

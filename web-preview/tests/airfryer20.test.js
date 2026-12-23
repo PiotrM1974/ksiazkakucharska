@@ -84,3 +84,50 @@ test('Katalog, zdjęcia dań i 60 kolejnych kroków na obu platformach',()=>{
   }
   assert.equal(digest.size,60);
 });
+
+test('Polska • urządzenie, czasy i galerie 20 przepisów do Airfryera', () => {
+  const batch = require('../../catalog-staging/polish-batch-08.json');
+  assert.equal(batch.cuisine, 'Polska');
+  assert.equal(batch.recipes.length, 20);
+  const covers = new Set();
+  for (const r of batch.recipes) {
+    assert.match(r.id, /^pla20-(0[1-9]|1[0-9]|20)$/);
+    assert.ok(r.ingredients.every(i=>i.name && i.quantity>0 && i.unit), r.id);
+    assert.ok(r.sources.length && r.sources.every(s=>s.url.startsWith('https://') && s.publisher), r.id);
+    const live = android.find(a => a.id === r.id);
+    assert.deepEqual(live.ingredients, r.ingredients);
+    assert.deepEqual(live.variants, r.variants);
+    const [v] = r.variants;
+    assert.equal(v.device, 'Air fryer');
+    assert.equal(v.program, 'Air Fry');
+    assert.ok(!v.deviceModel && v.steps.length >= 3, r.id);
+    assert.ok(v.steps.some((t,i) => t.includes(v.temperatureCelsius+'°C') && v.stepTimersMinutes[i+1]>0), r.id);
+    for (const [step,time] of Object.entries(v.stepTimersMinutes)) {
+      assert.ok(clock.options(v.steps[step-1]).some(x => !x.inSeconds && x.min<=time && time<=x.max), r.id);
+    }
+    const cover = live.media.dishPhoto;
+    covers.add(cover.sha256);
+    for (const dir of ['../../app/src/main/assets','../assets']) {
+      const file = fs.readFileSync(path.resolve(__dirname,dir,'recipes',path.basename(cover.path)));
+      assert.equal(crypto.createHash('sha256').update(file).digest('hex'), cover.sha256.toLowerCase());
+    }
+    v.steps.forEach((text,stepIndex) => {
+      const frames = files.filter(a => a.recipeId===r.id && a.deviceKind==='AIR_FRYER' && a.stepIndex===stepIndex);
+      const review = steps.find(s => s.key === [r.id,'AIR_FRYER',stepIndex].join('|'));
+      assert.ok(frames.length && review?.status==='verified', r.id);
+      assert.equal(review.text, text);
+      assert.deepEqual(frames.map(f => f.sha256.toLowerCase()), review.gallery.map(g => g.sha256));
+      if (stepIndex === v.steps.length-1) assert.equal(frames.at(-1).sha256.toLowerCase(), cover.sha256.toLowerCase());
+    });
+  }
+  assert.equal(covers.size, 20);
+});
+
+test('Mini serniczki • więcej porcji wymaga więcej foremek tej samej wielkości', () => {
+  const portionText = require('../portions.js');
+  const r = android.find(item => item.id === 'pla20-19');
+  const first = r.variants[0].steps[0];
+  for (const n of [1, 2, 8, 12]) {
+    assert.match(portionText(r.id, first, n, r.servings), /150 ml, po jednej na porcję/);
+  }
+});

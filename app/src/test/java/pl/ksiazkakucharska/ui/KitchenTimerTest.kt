@@ -29,6 +29,11 @@ class KitchenTimerTest {
         for (s in listOf("0","-1","100","", "2.3")) assertNull(validServings(s))
         assertEquals(99, validServings("99"))
     }
+    @Test fun timerNamesTheTimedActionAfterPreparation() {
+        assertEquals("Schłodź", timerOptions("Zagnieć ciasto. Schłodź przez 20 minut.").single().action)
+        assertEquals("Podpiecz", timerOptions("Dociśnij i podpiecz w 160°C przez 3 minuty.").single().action)
+        assertEquals("Obgotuj", timerOptions("Strąki obgotuj przez 3 minuty.").single().action)
+    }
     @Test fun rangeRequiresChoice() {
         assertEquals(10..15, timerRange("Piecz 10–15 minut."))
         assertNull(timerRange("8–10 kawałków, piecz 15 minut."))

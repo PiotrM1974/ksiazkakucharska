@@ -12,6 +12,11 @@ window.CATALOG_RULES = {
         99.48,
         0
       ],
+      "1007": [
+        19.8,
+        24.26,
+        0.46
+      ],
       "1009": [
         22.87,
         33.31,
@@ -41,6 +46,11 @@ window.CATALOG_RULES = {
         35.75,
         25,
         3.22
+      ],
+      "1035": [
+        25.58,
+        26.62,
+        2.14
       ],
       "1036": [
         7.54,
@@ -137,6 +147,11 @@ window.CATALOG_RULES = {
         41.56,
         8.63
       ],
+      "2036": [
+        4.88,
+        15.22,
+        21.46
+      ],
       "2044": [
         3.15,
         0.64,
@@ -217,6 +232,11 @@ window.CATALOG_RULES = {
         4.12,
         0
       ],
+      "5100": [
+        17.52,
+        12.85,
+        0
+      ],
       "5139": [
         11.49,
         39.34,
@@ -236,6 +256,11 @@ window.CATALOG_RULES = {
         17.44,
         8.1,
         0.04
+      ],
+      "5742": [
+        19.54,
+        9.16,
+        0
       ],
       "6081": [
         14.6,
@@ -281,6 +306,11 @@ window.CATALOG_RULES = {
         0.24,
         0.07,
         0.93
+      ],
+      "7036": [
+        13.9,
+        24.26,
+        2.97
       ],
       "7916": [
         12.07,
@@ -341,6 +371,11 @@ window.CATALOG_RULES = {
         0.92,
         0.44,
         9.42
+      ],
+      "9081": [
+        0.9,
+        0.15,
+        39.3
       ],
       "9087": [
         2.45,
@@ -462,6 +497,11 @@ window.CATALOG_RULES = {
         7.14,
         0
       ],
+      "10088": [
+        15.47,
+        23.4,
+        0
+      ],
       "10123": [
         13.66,
         37.13,
@@ -571,6 +611,11 @@ window.CATALOG_RULES = {
         1.82,
         0.75,
         15.77
+      ],
+      "11241": [
+        1.7,
+        0.1,
+        2.6
       ],
       "11246": [
         1.5,
@@ -870,6 +915,11 @@ window.CATALOG_RULES = {
       "15236": [
         20.42,
         13.42,
+        0
+      ],
+      "15240": [
+        19.94,
+        6.18,
         0
       ],
       "15270": [
@@ -1258,6 +1308,7 @@ window.CATALOG_RULES = {
       "bazylia tajska": 2044,
       "biala cebula": 11282,
       "biala kielbasa parzona": 7916,
+      "biala kielbasa wieprzowa surowa": 7036,
       "biala ryba o zwartym miesie": 15015,
       "biala ryba, np. dorsz lub mintaj": 15015,
       "biale miso": 16112,
@@ -1278,6 +1329,8 @@ window.CATALOG_RULES = {
       "boczek wedzony": 10123,
       "boczek wedzony lub pancetta": 10123,
       "boczek wedzony surowy": 10123,
+      "boczek wedzony surowy w plastrach": 10123,
+      "boczek wedzony w cienkich plastrach": 10123,
       "boczek wedzony w lardons": 10123,
       "boczek wieprzowy bez skory": 10005,
       "boczniaki": 11260,
@@ -1322,6 +1375,7 @@ window.CATALOG_RULES = {
       "cala kaczka": 5140,
       "caly kurczak": 5006,
       "caly kurczak lub kura": 5006,
+      "camembert": 1007,
       "cebula": 11282,
       "cebula biala": 11282,
       "cebula czerwona": 11282,
@@ -1406,6 +1460,7 @@ window.CATALOG_RULES = {
       "cukier do kruszonki": 19335,
       "cukier do nadzienia": 19335,
       "cukier do obtoczenia": 19335,
+      "cukier do sosu": 19335,
       "cukier do spodu": 19335,
       "cukier do syropu": 19350,
       "cukier do wierzchu": 19335,
@@ -1523,6 +1578,7 @@ window.CATALOG_RULES = {
       "fasolka dluga": 11052,
       "fasolka francuska": 11052,
       "fasolka szparagowa": 11052,
+      "fasolka szparagowa zielona": 11052,
       "fasolka zielona": 11052,
       "fenkul": 11957,
       "fermentowana czarna fasola": 16145,
@@ -1546,6 +1602,7 @@ window.CATALOG_RULES = {
       "filety z mintaja mrozone": 15015,
       "filety z okonia morskiego lub dorady": 15015,
       "filety z piersi kurczaka": 5062,
+      "filety z pstraga ze skora": 15240,
       "filety z udek kurczaka bez skory i kosci": 5096,
       "flaki wolowe krojone": 13341,
       "galangal": 11216,
@@ -1656,6 +1713,7 @@ window.CATALOG_RULES = {
       "kakao nieslodzone": 19165,
       "kalafior": 11135,
       "kalamarnica oczyszczona": 15175,
+      "kalarepa": 11241,
       "kalmary oczyszczone — tuby i macki": 15175,
       "kamaboko, japonska rolada rybna": 15109,
       "kandyzowana skorka pomaranczowa": 9156,
@@ -1718,6 +1776,7 @@ window.CATALOG_RULES = {
       "koncentrat pomidorowy": 11546,
       "konfitura": 19297,
       "konfitura wisniowa": 19297,
+      "konfitura zurawinowa": 9081,
       "koniak lub brandy": 14106,
       "koper wloski": 11957,
       "koper z baldachami": 2044,
@@ -1858,6 +1917,7 @@ window.CATALOG_RULES = {
       "male pieczarki": 11260,
       "male tortille kukurydziane lub pszenne": 18363,
       "maliny": 9302,
+      "maly oscypek": 1035,
       "malze": 15157,
       "malze oczyszczone": 15157,
       "malze swieze w muszlach": 15157,
@@ -2111,6 +2171,7 @@ window.CATALOG_RULES = {
       "papryki poblano": 11821,
       "papryki poblano duze": 11821,
       "parmezan": 1033,
+      "parmezan drobno starty": 1033,
       "parmigiano reggiano": 1033,
       "parowki frankfurterki": 7950,
       "passata": 11549,
@@ -2166,6 +2227,7 @@ window.CATALOG_RULES = {
       "piers z indyka": 5305,
       "piers z kurczaka": 5062,
       "piersi kaczki bez kosci ze skora": 5140,
+      "piersi kaczki ze skora": 5139,
       "piersi kurczaka": 5062,
       "piersi kurczaka bez skory": 5062,
       "piersi kurczaka ze skora": 5062,
@@ -2243,6 +2305,7 @@ window.CATALOG_RULES = {
       "ricotta salata": 1036,
       "rodzynki": 9297,
       "rodzynki, zurawina i morele suszone": 9032,
+      "rozmaryn suszony": 2036,
       "rozmaryn swiezy": 2044,
       "rukiew wodna": 11250,
       "ryz": 20044,
@@ -2330,11 +2393,13 @@ window.CATALOG_RULES = {
       "skrobia ziemniaczana": 20027,
       "skrobia ziemniaczana lub kukurydziana": 20027,
       "skrzydelka kurczaka": 5006,
+      "skrzydelka kurczaka z koscia": 5100,
       "skyr": 1256,
       "skyr naturalny": 1256,
       "sledzie z oleju": 15039,
       "sliwki": 9279,
       "sliwki suszone": 9291,
+      "sliwki suszone bez pestek": 9291,
       "sliwki wegierki": 9279,
       "slodka musztarda": 2046,
       "slodka pasta z czerwonej fasoli azuki (anko)": 50008,
@@ -2430,6 +2495,7 @@ window.CATALOG_RULES = {
       "suszone oregano": 2044,
       "suszone papryczki ancho": 11819,
       "suszone platy lasagne": 20120,
+      "suszone pomidory": 11955,
       "suszone pomidory w oleju": 11956,
       "suszone pomidory w oleju po odsaczeniu": 11956,
       "swieze chili": 11819,
@@ -2492,6 +2558,7 @@ window.CATALOG_RULES = {
       "twarog poltlusty": 50001,
       "twarog poltlusty w kostce": 50001,
       "twarog sernikowy": 1012,
+      "twarog sernikowy mielony": 1012,
       "twarog tlusty": 50001,
       "tymianek": 2044,
       "tymianek suszony": 2044,
@@ -2509,6 +2576,7 @@ window.CATALOG_RULES = {
       "udka lub podudzia z kurczaka": 5006,
       "udka z kurczaka": 5096,
       "udziec jagniecy chudy": 17224,
+      "udziec z indyka ze skora i koscia": 5742,
       "ugotowany kurczak lub tofu": 5006,
       "urad dal luskany polowki": 16069,
       "urad dal, luskany": 16069,
@@ -2530,6 +2598,7 @@ window.CATALOG_RULES = {
       "wino shaoxing lub sherry": 14106,
       "wino shaoxing lub wytrawne sherry": 14106,
       "wiorki kokosowe": 12108,
+      "wisnie": 9068,
       "wisnie bez pestek": 9064,
       "wisnie mrozone bez pestek": 9068,
       "woda": 14411,
@@ -2576,6 +2645,7 @@ window.CATALOG_RULES = {
       "zeberka wieprzowe": 10070,
       "zeberka wieprzowe baby back": 10070,
       "zeberka wieprzowe chude z koscia": 10070,
+      "zeberka wieprzowe z koscia": 10088,
       "zelatyna": 19177,
       "zelatyna w platkach": 19177,
       "ziarna granatu": 9286,
@@ -4746,6 +4816,9 @@ window.CATALOG_RULES = {
       "skrzydelka kurczaka": {
         "szt.": 100
       },
+      "sliwki suszone bez pestek": {
+        "szt.": 9.5
+      },
       "smalec": {
         "ml": 0.91
       },
@@ -5530,6 +5603,27 @@ window.CATALOG_RULES = {
           1000,
           "ml",
           36
+        ]
+      },
+      "pla20-01": {
+        "skrzydelka kurczaka z koscia": [
+          700,
+          "g",
+          420
+        ]
+      },
+      "pla20-03": {
+        "zeberka wieprzowe z koscia": [
+          800,
+          "g",
+          520
+        ]
+      },
+      "pla20-06": {
+        "udziec z indyka ze skora i koscia": [
+          700,
+          "g",
+          560
         ]
       },
       "polish-barszcz-czerwony-01": {
